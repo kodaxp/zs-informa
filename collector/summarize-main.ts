@@ -8,6 +8,7 @@ import type { Evento, Noticia } from '../src/domain/types.ts';
 import { buildActivos } from './activos.ts';
 import { positiveIntArg } from './cli.ts';
 import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
+import { refreshSummaries } from './ai/rewrite.ts';
 import { closeStale } from './events.ts';
 import {
   allJsonFiles,
@@ -19,6 +20,7 @@ import {
   NOTICIAS,
   readJson,
   recentDayFiles,
+  rewriteNews,
   writeJson,
 } from './files.ts';
 import type { Candidato } from './filter.ts';
@@ -48,16 +50,20 @@ const stale = closeStale(
   now,
 );
 
-const { nuevas, cache, reporte, eventos, cambiados } = await runSummarize({
+const ai = createGeminiClient(apiKey, model);
+const run = await runSummarize({
   candidatos,
   cache: readJson<Record<string, CacheEntry>>(cacheFile, {}),
   publicadas,
-  ai: createGeminiClient(apiKey, model),
+  ai,
   now,
   limite,
   ventanaHoras,
   eventos: stale.eventos,
 });
+const { nuevas, cache, reporte, cambiados, reagrupadas } = run;
+// One call rewrites the title and summary of every event that got news, from all its updates.
+const eventos = await refreshSummaries(run.eventos, cambiados, ai);
 
 console.log(
   `Modelo ${model} | enviados ${reporte.enviados} | publicadas ${reporte.publicadas} | ` +
@@ -66,7 +72,10 @@ console.log(
 );
 for (const e of reporte.errores) console.log(`  error: ${e}`);
 if (cambiados.length || stale.cerrados.length) {
-  console.log(`Eventos: ${cambiados.length} con novedades, ${stale.cerrados.length} finalizados por 24 h sin novedades`);
+  console.log(
+    `Eventos: ${cambiados.length} con novedades, ${stale.cerrados.length} finalizados por 24 h sin novedades, ` +
+      `${reagrupadas.length} noticias anteriores sumadas a un evento`,
+  );
 }
 
 if (dryRun) {
@@ -81,10 +90,11 @@ if (dryRun) {
     const dayFile = new URL(`${chileDay(now)}.json`, NOTICIAS);
     writeJson(dayFile, [...readJson<Noticia[]>(dayFile, []), ...nuevas]);
   }
+  rewriteNews(NOTICIAS, reagrupadas);
   writeJson(cacheFile, pruneCache(cache, now));
   writeJson(new URL('ultimo-resumen.json', ESTADO), { en: now.toISOString(), modelo: model, ...reporte });
   for (const e of eventos.filter((x) => cambiados.includes(x.id) || stale.cerrados.includes(x.id))) {
     writeJson(new URL(`${e.id}.json`, EVENTOS), e);
   }
-  writeJson(new URL('activos.json', DATA), buildActivos({ noticias: [...publicadas, ...nuevas], eventos, now }));
+  writeJson(new URL('activos.json', DATA), buildActivos({ noticias: [...publicadas, ...reagrupadas, ...nuevas], eventos, now }));
 }

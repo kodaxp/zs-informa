@@ -14,6 +14,8 @@ const href = url(`evento/${e.id}/`);
 const place = placeLabel(e);
 const sources = eventSources(e.actualizaciones);
 const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : 'Actualización anterior'} · ${steps[i]?.fuente ?? ''}`;
+// The card opens on the event summary, which joins every update; tapping a step shows that update.
+const summaryInfo = `Resumen de ${e.actualizaciones.length} ${e.actualizaciones.length === 1 ? 'actualización' : 'actualizaciones'}`;
 ---
 <article
   class:list={['card', `card--${e.nivel}`, { 'card--pinned': e.estado === 'en_curso' }]}
@@ -33,7 +35,7 @@ const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : '
     <span class="meta-time">act. {clock(e.actualizado_en)}</span>
   </div>
   <h3><a href={href}>{e.titulo}</a></h3>
-  <p class="text" data-step-text>{last?.texto ?? e.resumen_actual}</p>
+  <p class="text" data-step-text>{e.resumen_actual}</p>
   {e.cita_oficial && (
     <div class="cita"><b>Instrucción oficial:</b> «{e.cita_oficial}»</div>
   )}
@@ -44,7 +46,7 @@ const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : '
         <button
           type="button"
           class="step"
-          aria-pressed={i === steps.length - 1 ? 'true' : 'false'}
+          aria-pressed="false"
           aria-label={`${s.time}: ${s.texto}`}
           data-step
           data-text={s.texto}
@@ -58,7 +60,7 @@ const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : '
   )}
   {last && (
     <div class="step-footer">
-      <span data-step-info>{stepInfo(steps.length - 1)}</span>
+      <span data-step-info>{summaryInfo}</span>
       <a class="more" href={href}>Ver evento ›</a>
     </div>
   )}

@@ -18,7 +18,8 @@
     "data:sample:critico": "node scripts/sample-data.ts --critico",
     "icons": "pwa-assets-generator",
     "collect": "node collector/main.ts",
-    "summarize": "node --env-file-if-exists=.env collector/summarize-main.ts"
+    "summarize": "node --env-file-if-exists=.env collector/summarize-main.ts",
+    "regroup": "node --env-file-if-exists=.env collector/regroup-main.ts"
   },
   "dependencies": {
     "@google/genai": "^3.7.0",

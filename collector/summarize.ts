@@ -4,7 +4,7 @@ import type { Evento, Nivel, Noticia, Provincia } from '../src/domain/types.ts';
 import { type AiClient, RetryLaterError } from './ai/client.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
 import { loadComunas } from './config.ts';
-import { applyToEvents, isOpen } from './events.ts';
+import { absorb, applyToEvents, isOpen } from './events.ts';
 import type { Candidato } from './filter.ts';
 import { type Validation, validateLevel } from './validate.ts';
 
@@ -164,6 +164,9 @@ export async function runSummarize(input: SummarizeInput) {
   const size = input.lote ?? DEFAULT_BATCH;
   let eventos = input.eventos ?? [];
   const cambiados = new Set<string>();
+  // Published news that join an event now; the caller rewrites them with their evento_id.
+  const loose = new Map(input.publicadas.filter((n) => n.evento_id === null).map((n) => [n.id, n]));
+  const reagrupadas = new Map<string, Noticia>();
 
   for (let i = 0; i < pending.length; i += size) {
     const batch = pending.slice(i, i + size);
@@ -211,6 +214,15 @@ export async function runSummarize(input: SummarizeInput) {
       if (grouped.evento) {
         noticia.evento_id = grouped.evento.id;
         cambiados.add(grouped.evento.id);
+        const related = r.relacionadas.map((id) => loose.get(id)).filter((n): n is Noticia => n !== undefined);
+        if (related.length) {
+          const evento = absorb(grouped.evento, related);
+          eventos = eventos.map((e) => (e.id === evento.id ? evento : e));
+          for (const n of related) {
+            loose.delete(n.id);
+            reagrupadas.set(n.id, { ...n, evento_id: evento.id });
+          }
+        }
       }
       nuevas.push(noticia);
       published.push({ id: noticia.id, titulo: noticia.titulo });
@@ -219,5 +231,5 @@ export async function runSummarize(input: SummarizeInput) {
     }
   }
 
-  return { nuevas, cache, reporte, eventos, cambiados: [...cambiados] };
+  return { nuevas, cache, reporte, eventos, cambiados: [...cambiados], reagrupadas: [...reagrupadas.values()] };
 }

@@ -53,3 +53,18 @@ export function pruneDayFiles(dir: URL, now: Date, keepDays: number): string[] {
   for (const f of old) rmSync(new URL(f, dir));
   return old;
 }
+
+/** Replaces published news by id in the daily files (for example when they join an event). Returns the files it rewrote. */
+export function rewriteNews(dir: URL, updated: { id: string }[]): string[] {
+  if (!updated.length || !existsSync(dir)) return [];
+  const byId = new Map(updated.map((n) => [n.id, n]));
+  const changed: string[] = [];
+  for (const f of readdirSync(dir).filter((x) => x.endsWith('.json')).sort()) {
+    const file = new URL(f, dir);
+    const items = readJson<{ id: string }[]>(file, []);
+    if (!items.some((n) => byId.has(n.id))) continue;
+    writeJson(file, items.map((n) => byId.get(n.id) ?? n));
+    changed.push(f);
+  }
+  return changed;
+}

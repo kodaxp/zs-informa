@@ -47,6 +47,15 @@ function levelOf(e: Evento): Nivel {
   return e.actualizaciones.reduce<Nivel>((max, a) => (a.nivel && RANK[a.nivel] > RANK[max] ? a.nivel : max), 'informativo');
 }
 
+const toUpdate = (n: Noticia) => ({
+  hora: n.publicado_en,
+  texto: n.resumen || n.titulo,
+  fuente: n.fuente.nombre,
+  url: n.fuente.url,
+  nivel: n.nivel,
+  oficial: n.fuente.tipo === 'oficial',
+});
+
 function create(u: EventInput): Evento {
   const n = u.noticia;
   const oficial = n.fuente.tipo === 'oficial';
@@ -65,7 +74,7 @@ function create(u: EventInput): Evento {
     ubicacion: n.ubicacion,
     resumen_actual: n.resumen || n.titulo,
     cita_oficial: n.cita_oficial,
-    actualizaciones: [{ hora: n.publicado_en, texto: n.resumen || n.titulo, fuente: n.fuente.nombre, url: n.fuente.url, nivel: n.nivel, oficial }],
+    actualizaciones: [toUpdate(n)],
     creado_en: n.publicado_en,
     actualizado_en: n.publicado_en,
     fijado: isPinned({ estado, nivel: n.nivel }),
@@ -76,10 +85,7 @@ function update(e: Evento, u: EventInput): Evento {
   const n = u.noticia;
   const oficial = n.fuente.tipo === 'oficial';
   const latest = time(n.publicado_en) >= time(e.actualizado_en);
-  const actualizaciones = [
-    ...e.actualizaciones,
-    { hora: n.publicado_en, texto: n.resumen || n.titulo, fuente: n.fuente.nombre, url: n.fuente.url, nivel: n.nivel, oficial },
-  ].sort((a, b) => time(a.hora) - time(b.hora));
+  const actualizaciones = [...e.actualizaciones, toUpdate(n)].sort((a, b) => time(a.hora) - time(b.hora));
   const next: Evento = {
     ...e,
     // A late item that is older than the last update does not change the state.
@@ -120,4 +126,73 @@ export function closeStale(eventos: Evento[], now: Date): { eventos: Evento[]; c
     return { ...e, estado: 'finalizado' as const, fijado: false };
   });
   return { eventos: out, cerrados };
+}
+
+/**
+ * Adds news already published about the same incident as updates. They are older than what the
+ * event already knows, so they fill the timeline without changing its state.
+ */
+export function absorb(e: Evento, noticias: Noticia[]): Evento {
+  const known = new Set(e.actualizaciones.map((a) => a.url));
+  const fresh = noticias.filter((n) => !known.has(n.fuente.url));
+  if (!fresh.length) return e;
+  const actualizaciones = [...e.actualizaciones, ...fresh.map(toUpdate)].sort((a, b) => time(a.hora) - time(b.hora));
+  const next: Evento = {
+    ...e,
+    comunas: [...new Set([...e.comunas, ...fresh.flatMap((n) => n.comunas)])],
+    actualizaciones,
+    resumen_actual: actualizaciones.at(-1)!.texto,
+    creado_en: actualizaciones[0]!.hora,
+    actualizado_en: actualizaciones.at(-1)!.hora,
+  };
+  next.nivel = levelOf(next);
+  if (next.nivel !== e.nivel) next.historial_nivel = [...e.historial_nivel, { nivel: next.nivel, desde: next.actualizado_en }];
+  next.fijado = isPinned(next);
+  return next;
+}
+
+export interface Group {
+  /** Open event the news belong to, or null to open one with them. */
+  evento_id: string | null;
+  tipo: TipoEvento | 'ninguno';
+  estado: EstadoEvento | null;
+  ids: string[];
+}
+
+/**
+ * Regroups published news that are about the same incident: each group joins an open event or,
+ * with two news or more, becomes a new event. Only news not yet in an event are moved.
+ */
+export function applyGroups(
+  eventos: Evento[],
+  noticias: Noticia[],
+  groups: Group[],
+  now: Date,
+): { eventos: Evento[]; noticias: Noticia[]; cambiados: string[] } {
+  let out = eventos;
+  const link = new Map<string, string>();
+  const cambiados = new Set<string>();
+  for (const g of groups) {
+    const members = noticias
+      .filter((n) => g.ids.includes(n.id) && n.evento_id === null && !link.has(n.id))
+      .sort((a, b) => time(a.publicado_en) - time(b.publicado_en));
+    const target = out.find((e) => e.id === g.evento_id && isOpen(e, now));
+    let evento: Evento;
+    if (target) {
+      if (!members.length) continue;
+      evento = absorb(target, members);
+    } else {
+      if (members.length < 2) continue;
+      const tipo = g.tipo === 'ninguno' ? 'otro' : g.tipo;
+      evento = absorb(create({ noticia: members[0]!, tipo, estado: g.estado, sugerido: null }), members.slice(1));
+    }
+    out = target ? out.map((e) => (e.id === evento.id ? evento : e)) : [...out, evento];
+    for (const n of members) link.set(n.id, evento.id);
+    cambiados.add(evento.id);
+  }
+  return {
+    eventos: out,
+    noticias: noticias.map((n) => (link.has(n.id) ? { ...n, evento_id: link.get(n.id)! } : n)),
+    cambiados: [...cambiados],
+  };
 }

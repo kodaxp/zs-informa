@@ -38,6 +38,7 @@ const ok = {
   tipo_evento: 'ninguno',
   estado_evento: null,
   evento_id: null,
+  relacionadas: [],
 };
 
 describe('buildPrompt', () => {
@@ -123,5 +124,11 @@ describe('events in the classification call', () => {
     const raw = { items: [{ ...ok, tipo_evento: 'terremoto', estado_evento: 'raro', evento_id: '' }] };
     const r = parseAiResponse(raw, ['a1']).get('a1');
     expect([r?.tipo_evento, r?.estado_evento, r?.evento_id]).toEqual(['ninguno', null, null]);
+  });
+
+  it('reads the published news about the same incident, ignoring anything that is not an id', () => {
+    const raw = { items: [{ ...ok, tipo_evento: 'corte_agua', relacionadas: ['p1', 7, '', 'p2'] }] };
+    expect(parseAiResponse(raw, ['a1']).get('a1')?.relacionadas).toEqual(['p1', 'p2']);
+    expect(SYSTEM_INSTRUCTION).toContain('relacionadas:');
   });
 });

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Evento, Noticia } from '../src/domain/types.ts';
-import { applyToEvents, closeStale, type EventInput } from './events.ts';
+import { absorb, applyGroups, applyToEvents, closeStale, type EventInput } from './events.ts';
 
 const NOW = new Date('2026-12-04T15:00:00Z');
 const ago = (h: number) => new Date(NOW.getTime() - h * 3600_000).toISOString();
@@ -139,5 +139,46 @@ describe('closeStale', () => {
       ['e-b', 'en_curso', false],
     ]);
     expect(cerrados).toEqual(['e-a']);
+  });
+});
+
+describe('absorb', () => {
+  it('adds earlier published news of the same incident as updates, without changing the state', () => {
+    const first = run([input(noticia('d', { publicado_en: ago(1) }), { estado: 'seguimiento' })]).eventos[0]!;
+    const older = [noticia('a', { publicado_en: ago(6), nivel: 'alto', validacion: 'aprobada' }), noticia('b', { publicado_en: ago(4) })];
+    const e = absorb(first, older);
+    expect(e.actualizaciones.map((u) => u.texto)).toEqual(['Resumen a.', 'Resumen b.', 'Resumen d.']);
+    expect([e.estado, e.creado_en, e.actualizado_en, e.resumen_actual, e.nivel]).toEqual(['seguimiento', ago(6), ago(1), 'Resumen d.', 'alto']);
+    expect(absorb(e, older).actualizaciones).toHaveLength(3);
+  });
+});
+
+describe('applyGroups (regroup what is already published)', () => {
+  const water = (id: string, h: number) => noticia(id, { categoria: 'servicios', comunas: ['osorno'], publicado_en: ago(h) });
+
+  it('turns a group of loose news into one event and links every news item to it', () => {
+    const noticias = [water('a', 6), water('b', 4), water('c', 2), noticia('x')];
+    const out = applyGroups([], noticias, [{ evento_id: null, tipo: 'corte_agua', estado: 'en_curso', ids: ['b', 'a', 'c'] }], NOW);
+    expect(out.eventos.map((e) => [e.id, e.tipo, e.actualizaciones.length])).toEqual([['e-a', 'corte_agua', 3]]);
+    expect(out.noticias.map((n) => [n.id, n.evento_id])).toEqual([['a', 'e-a'], ['b', 'e-a'], ['c', 'e-a'], ['x', null]]);
+    expect(out.cambiados).toEqual(['e-a']);
+  });
+
+  it('adds loose news to an existing open event', () => {
+    const start = run([input(water('d', 1), { tipo: 'corte_agua' })]).eventos;
+    const out = applyGroups(start, [water('a', 6), water('d', 1)], [{ evento_id: 'e-d', tipo: 'corte_agua', estado: 'en_curso', ids: ['a'] }], NOW);
+    expect(out.eventos[0]!.actualizaciones).toHaveLength(2);
+    expect(out.noticias.find((n) => n.id === 'a')!.evento_id).toBe('e-d');
+  });
+
+  it('ignores single news, unknown ids and news already in an event', () => {
+    const linked = water('b', 4);
+    linked.evento_id = 'e-otro';
+    const out = applyGroups([], [water('a', 6), linked], [
+      { evento_id: null, tipo: 'corte_agua', estado: 'en_curso', ids: ['a'] },
+      { evento_id: null, tipo: 'corte_agua', estado: 'en_curso', ids: ['a', 'b', 'zz'] },
+    ], NOW);
+    expect(out.eventos).toEqual([]);
+    expect(out.cambiados).toEqual([]);
   });
 });

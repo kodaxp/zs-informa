@@ -45,6 +45,7 @@ const result = (id: string, over: Partial<AiResult> = {}): AiResult => ({
   tipo_evento: 'ninguno',
   estado_evento: null,
   evento_id: null,
+  relacionadas: [],
   ...over,
 });
 
@@ -258,5 +259,18 @@ describe('runSummarize with events', () => {
     expect(nuevas[0]!.evento_id).toBeNull();
     expect(eventos).toEqual([]);
     expect(cambiados).toEqual([]);
+  });
+});
+
+describe('runSummarize joins earlier news of the same incident', () => {
+  it('adds the published news the AI marks as the same incident to the event, and returns them relinked', async () => {
+    const loose = { id: 'p1', titulo: 'Corte de agua en Frutillar', resumen: '', evento_id: null, publicado_en: ago(300),
+      fuente: { id: 'google-news', nombre: 'Radio Sago', tipo: 'medio', url: 'https://example.cl/p1' }, nivel: 'medio', comunas: ['frutillar'] } as Noticia;
+    const other = { ...loose, id: 'p2', evento_id: 'e-otro', fuente: { ...loose.fuente, url: 'https://example.cl/p2' } } as Noticia;
+    const ai = fakeAi({ a: { tipo_evento: 'corte_agua', estado_evento: 'en_curso', relacionadas: ['p1', 'p2', 'nope'] } });
+    const { eventos, reagrupadas } = await run([cand('a')], ai.client, { publicadas: [loose, other] });
+    expect(eventos[0]!.actualizaciones.map((u) => u.fuente)).toEqual(['Radio Sago', 'El Llanquihue']);
+    expect(reagrupadas.map((n) => [n.id, n.evento_id])).toEqual([['p1', 'e-a']]);
+    expect(loose.evento_id).toBeNull();
   });
 });

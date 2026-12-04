@@ -17,6 +17,7 @@ Node 22.23 or newer (Node runs the TypeScript scripts directly) and npm.
 | `npm run data:sample` | Writes example data to `data/activos.json` (`data:sample:critico` adds a Crítico event) |
 | `npm run collect` | Runs the collector once (see below) |
 | `npm run summarize` | Sends the pending candidates to Gemini and rebuilds the site data (see below) |
+| `npm run regroup` | Groups news already published about the same story into one event (see below) |
 | `npm run icons` | Regenerates the app icons from `public/logo.svg` |
 
 ## Collector
@@ -67,6 +68,9 @@ News about one incident (a fire, an alert, an unscheduled outage, a closed road)
 - State: `en_curso`, `seguimiento` (controlled, restoring) or `finalizado`. Only an official source finishes an event; with no news for 24 hours it is finished automatically. An event is pinned while it is `en_curso` and Alto or Crítico.
 - Level: the latest official update's, otherwise the highest of its updates.
 - The home page does not repeat the news of an open event as separate cards; the archive lists them.
+- When an event opens, the classification call also points out the news already published about the same incident (`relacionadas`); they join the event's timeline.
+- One AI call per run rewrites the title and the 3 or 4 lines of every event that got news, from all its updates. The card shows that summary and lists every source; tapping a step shows that update.
+- `npm run regroup` (add `-- --dry-run` to only print) asks the AI which news published in the last 48 hours are about the same story and groups them into one event. Use it after a backfill or for news published before events existed.
 
 ### Double validation (Alto and Crítico)
 

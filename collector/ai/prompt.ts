@@ -43,11 +43,12 @@ export const RESPONSE_SCHEMA = {
           tipo_evento: { type: 'string', enum: [...TIPOS_EVENTO, 'ninguno'] },
           estado_evento: { anyOf: [{ type: 'string', enum: [...ESTADOS_EVENTO] }, { type: 'null' }] },
           evento_id: { anyOf: [{ type: 'string' }, { type: 'null' }] },
+          relacionadas: { type: 'array', items: { type: 'string' } },
         },
         required: [
           'id', 'descartar', 'motivo', 'repetida_de', 'categoria', 'nivel', 'puntajes', 'comunas',
           'efecto_regional', 'titulo', 'resumen', 'cita_oficial', 'vigente_hasta',
-          'tipo_evento', 'estado_evento', 'evento_id',
+          'tipo_evento', 'estado_evento', 'evento_id', 'relacionadas',
         ],
       },
     },
@@ -73,7 +74,8 @@ Reglas:
 - efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.
 - tipo_evento: si el elemento trata de un incidente que está pasando o acaba de pasar (incendio, alerta, corte de luz o de agua no programado, ruta cortada, volcán, temporal), su tipo: incendio, alerta, corte_luz, corte_agua, ruta, volcan, clima u otro. Los cortes programados, avisos, trámites y el resto: "ninguno".
 - estado_evento: si tipo_evento no es "ninguno", lo que dice la fuente: en_curso (sigue), seguimiento (controlado, reponiéndose, con restricción, alerta rebajada) o finalizado (terminó, repuesto, alerta cancelada). Si no, null.
-- evento_id: si el elemento es sobre uno de los eventos abiertos (mismo incidente, mismo lugar), su id; si no, null. Si trae algo nuevo sobre ese evento (cambio de estado, nueva cifra, una instrucción, una acción de una autoridad), no la descartes como "repetida": publícala con ese evento_id. Solo es "repetida" si no agrega nada.`;
+- evento_id: si el elemento es sobre uno de los eventos abiertos (mismo incidente, mismo lugar), su id; si no, null. Si trae algo nuevo sobre ese evento (cambio de estado, nueva cifra, una instrucción, una acción de una autoridad), no la descartes como "repetida": publícala con ese evento_id. Solo es "repetida" si no agrega nada.
+- relacionadas: si tipo_evento no es "ninguno", los ids de las noticias ya publicadas que tratan del mismo incidente (mismo hecho y mismo lugar, aunque cuenten otro aspecto: la cifra de afectados, un sector, una extensión del plazo). Si no hay, [].`;
 
 export interface OpenEvent {
   id: string;
@@ -130,6 +132,8 @@ export interface AiResult {
   tipo_evento: TipoEvento | 'ninguno';
   estado_evento: EstadoEvento | null;
   evento_id: string | null;
+  /** Published news about the same incident. */
+  relacionadas: string[];
 }
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -170,6 +174,7 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
       tipo_evento: oneOf(TIPOS_EVENTO, it.tipo_evento) ? it.tipo_evento : 'ninguno',
       estado_evento: oneOf(ESTADOS_EVENTO, it.estado_evento) ? it.estado_evento : null,
       evento_id: strOrNull(it.evento_id),
+      relacionadas: Array.isArray(it.relacionadas) ? it.relacionadas.filter((x): x is string => typeof x === 'string' && x !== '') : [],
     });
   }
   return out;
