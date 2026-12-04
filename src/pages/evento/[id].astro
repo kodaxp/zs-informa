@@ -5,7 +5,7 @@ import Layout from '../../layouts/Layout.astro';
 import DetailHeader from '../../components/DetailHeader.astro';
 import MapBlock from '../../components/MapBlock.astro';
 import Icon from '../../components/Icon.astro';
-import { clock, estadoLabel, timelineSteps } from '../../domain/feed';
+import { estadoLabel, timelineSteps, updatedLabel } from '../../domain/feed';
 import { allEventos, CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../../lib/data';
 
 export const getStaticPaths = (() =>
@@ -32,7 +32,7 @@ const officialSource = timeline.find((u) => u.url)?.fuente;
 
     <div class="heading">
       <h1>{e.titulo}</h1>
-      <p class="sub">Última actualización {clock(e.actualizado_en)} · {placeLabel(e)}{e.alcance === 'regional' ? ', Los Lagos' : ''}</p>
+      <p class="sub">Última actualización {updatedLabel(e.actualizado_en, new Date())} · {placeLabel(e)}{e.alcance === 'regional' ? ', Los Lagos' : ''}</p>
     </div>
 
     <p class="summary">{e.resumen_actual}</p>

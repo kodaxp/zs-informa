@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Evento, Noticia } from './types';
 import {
   archiveByDay,
+  updatedLabel,
   eventSources,
   buildHome,
   estadoLabel,
@@ -281,5 +282,15 @@ describe('eventSources', () => {
     const u = (hora: string, fuente: string) => ({ hora, texto: '', fuente, url: '' });
     expect(eventSources([u('2026-12-04T10:00:00Z', 'Paislobo'), u('2026-12-04T12:00:00Z', 'BioBioChile'), u('2026-12-04T14:00:00Z', 'Paislobo')]))
       .toEqual(['Paislobo', 'BioBioChile']);
+  });
+});
+
+describe('updatedLabel', () => {
+  it.each([
+    ['2026-12-04T17:11:00-03:00', '17:11'],
+    ['2026-12-03T17:11:00-03:00', 'ayer 17:11'],
+    ['2026-12-01T09:05:00-03:00', '1 dic 09:05'],
+  ])('%s -> %s', (iso, expected) => {
+    expect(updatedLabel(iso, NOW)).toBe(expected);
   });
 });

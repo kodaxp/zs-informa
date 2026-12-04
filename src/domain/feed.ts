@@ -203,3 +203,11 @@ export function archiveByDay(noticias: Noticia[], now: Date): ArchiveDay[] {
 export function eventSources(updates: Actualizacion[]): string[] {
   return [...new Set([...updates].sort((a, b) => time(b.hora) - time(a.hora)).map((u) => u.fuente))];
 }
+
+/** Time of the last update, with "ayer" or the date when it is not today (Chile time). */
+export function updatedLabel(iso: string, now: Date): string {
+  const then = chileDate(new Date(iso));
+  if (then.key === chileDate(now).key) return clock(iso);
+  if (then.key === chileDate(new Date(now.getTime() - 24 * HOUR)).key) return `ayer ${clock(iso)}`;
+  return `${then.day} ${MONTHS[then.month - 1]} ${clock(iso)}`;
+}

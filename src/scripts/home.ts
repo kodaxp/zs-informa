@@ -1,4 +1,4 @@
-import { freshness, relativeTime } from '../domain/feed';
+import { freshness, relativeTime, updatedLabel } from '../domain/feed';
 import { getPrefs } from './prefs';
 
 const POLL_MS = 60_000;
@@ -82,6 +82,7 @@ function initFreshness(): void {
     const stale = document.querySelector<HTMLElement>('[data-stale]');
     if (stale) stale.hidden = !f.stale;
     for (const el of qsa('[data-time]')) el.textContent = relativeTime(el.dataset.time ?? '', now);
+    for (const el of qsa('[data-updated]')) el.textContent = `act. ${updatedLabel(el.dataset.updated ?? '', now)}`;
   };
 
   const poll = async (): Promise<void> => {

@@ -1,6 +1,6 @@
 ---
 import type { Evento } from '../domain/types';
-import { clock, estadoLabel, eventSources, timelineSteps } from '../domain/feed';
+import { estadoLabel, eventSources, timelineSteps, updatedLabel } from '../domain/feed';
 import { CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../lib/data';
 import Icon from './Icon.astro';
 import ShareButton from './ShareButton.astro';
@@ -32,7 +32,7 @@ const summaryInfo = `Resumen de ${e.actualizaciones.length} ${e.actualizaciones.
       {e.estado === 'en_curso' && <Icon name="en-vivo" size={14} />}
       {e.estado === 'en_curso' ? 'En vivo' : estadoLabel(e.estado)}
     </span>
-    <span class="meta-time">act. {clock(e.actualizado_en)}</span>
+    <span class="meta-time" data-updated={e.actualizado_en}>act. {updatedLabel(e.actualizado_en, new Date())}</span>
   </div>
   <h3><a href={href}>{e.titulo}</a></h3>
   <p class="text" data-step-text>{e.resumen_actual}</p>
