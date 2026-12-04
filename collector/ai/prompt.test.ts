@@ -1,0 +1,89 @@
+import { describe, expect, it } from 'vitest';
+import type { Candidato } from '../filter.ts';
+import { buildPrompt, parseAiResponse, RESPONSE_SCHEMA } from './prompt.ts';
+
+const cand = (over: Partial<Candidato> = {}): Candidato => ({
+  id: 'a1',
+  fuente: { id: 'google-news', nombre: 'Google Noticias', tipo: 'medio', url: 'https://example.cl/a' },
+  medio: 'El Llanquihue',
+  titulo: 'Corte de agua en Frutillar',
+  texto: 'Suralis informa corte hasta las 18:00.',
+  publicado_en: '2026-12-04T12:00:00.000Z',
+  detectado_en: '2026-12-04T12:05:00.000Z',
+  comunas: ['frutillar'],
+  provincia: 'llanquihue',
+  region: 'los-lagos',
+  alcance: 'regional',
+  ubicacion: null,
+  categoria_sugerida: 'servicios',
+  nivel_oficial: null,
+  uso: 'publicar',
+  ...over,
+});
+
+const ok = {
+  id: 'a1',
+  descartar: false,
+  motivo: null,
+  repetida_de: null,
+  categoria: 'servicios',
+  nivel: 'medio',
+  puntajes: { urgencia: 3, alcance: 2, cercania: 4, novedad: 4 },
+  comunas: ['frutillar'],
+  efecto_regional: null,
+  titulo: 'Corte de agua en Frutillar hasta las 18:00',
+  resumen: 'Suralis informa un corte de agua en Frutillar hasta las 18:00.',
+  cita_oficial: null,
+  vigente_hasta: '2026-12-04T21:00:00.000Z',
+};
+
+describe('buildPrompt', () => {
+  it('sends each candidate with its id, source and text, and the published titles', () => {
+    const prompt = buildPrompt([cand()], [{ id: 'p9', titulo: 'Alerta por calor extremo' }]);
+    expect(prompt).toContain('"id":"a1"');
+    expect(prompt).toContain('Suralis informa corte hasta las 18:00.');
+    expect(prompt).toContain('El Llanquihue');
+    expect(prompt).toContain('p9: Alerta por calor extremo');
+  });
+
+  it('asks the national question only for national items', () => {
+    expect(buildPrompt([cand()], [])).not.toContain('efecto_regional: responde');
+    expect(buildPrompt([cand({ alcance: 'nacional', comunas: [] })], [])).toContain('efecto_regional: responde');
+  });
+
+  it('keeps the closed category list without sports', () => {
+    const categorias = RESPONSE_SCHEMA.properties.items.items.properties.categoria.enum;
+    expect(categorias).toEqual(['emergencias', 'servicios', 'clima', 'comunidad', 'seguridad']);
+  });
+});
+
+describe('parseAiResponse', () => {
+  it('returns the valid result for each requested id', () => {
+    expect(parseAiResponse({ items: [ok] }, ['a1'])).toEqual(new Map([['a1', ok]]));
+  });
+
+  it('drops results for ids that were not asked, and malformed ones', () => {
+    const res = parseAiResponse({ items: [{ ...ok, id: 'zz' }, { id: 'a1', descartar: 'no' }] }, ['a1']);
+    expect(res.size).toBe(0);
+  });
+
+  it('removes unknown communes and clamps scores', () => {
+    const res = parseAiResponse(
+      { items: [{ ...ok, comunas: ['frutillar', 'santiago'], puntajes: { urgencia: 9, alcance: 0, cercania: 3, novedad: 2.6 } }] },
+      ['a1'],
+    );
+    expect(res.get('a1')).toMatchObject({ comunas: ['frutillar'], puntajes: { urgencia: 5, alcance: 1, cercania: 3, novedad: 3 } });
+  });
+
+  it('rejects a kept item without title or summary', () => {
+    expect(parseAiResponse({ items: [{ ...ok, resumen: '  ' }] }, ['a1']).size).toBe(0);
+  });
+
+  it('rejects an invalid date for vigente_hasta by setting it to null', () => {
+    expect(parseAiResponse({ items: [{ ...ok, vigente_hasta: 'mañana' }] }, ['a1']).get('a1')?.vigente_hasta).toBeNull();
+  });
+
+  it('returns nothing for a response that is not an object with items', () => {
+    expect(parseAiResponse('hola', ['a1']).size).toBe(0);
+  });
+});

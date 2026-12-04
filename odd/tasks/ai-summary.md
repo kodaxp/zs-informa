@@ -1,0 +1,43 @@
+# AI summary (phase 3)
+
+Objective: turn the collector candidates (`data/entrada/`) into published news with Gemini: classify, summarize and decide what is discarded; write `data/noticias/AAAA-MM-DD.json` and rebuild `data/activos.json` for the site. Branch: `feat/ai-summary` (stacked on `feat/collector`). Delivery: work-unit commits, no push without asking. Test runner: Vitest (`npm test`).
+
+## Specs
+
+Source of truth: `../Noticias Zona Sur análisis de viabilidad.md`, sections 4, 5 and 6.
+
+- S1. "Todas las llamadas piden respuesta en JSON. Para no pasar los límites de la capa gratuita, la IA solo procesa lo que sobrevive al paso 3, y los resultados se guardan para no repetir llamadas."
+- S2. "Clasificar: recibe el texto y la fuente. Devuelve categoría (de la lista cerrada), comunas, nivel sugerido, puntaje de 1 a 5 en urgencia, alcance, cercanía y novedad, y si se descarta, con el motivo. Para la fuente `nacional`, responde además si cambia algo práctico para alguien en Los Lagos esta semana."
+- S3. "Resumir: 3 a 4 líneas con qué pasó, dónde, qué hacer y quién lo dijo. Sin adjetivos, sin cifras que no estén en la fuente. Si hay una instrucción oficial, va textual."
+- S4. Business rules (section 5): exclusions ("farándula, publicidad, opinión, aniversarios sin novedad, noticias nacionales que no cambian nada en la región y notas repetidas"), crime news ("Nunca se publican nombres de víctimas, detenidos ni menores"), national news ("entra si tiene efecto directo ... se descarta si es una pelea, una declaración o una encuesta"), deporte out of the MVP.
+- S5. Levels: "primero el oficial, después reglas fijas y al final el puntaje de la IA".
+- S6. "Ninguna noticia se publica sin fuente y link."
+- S7. `data/activos.json`: "eventos activos y noticias de las últimas 48 horas (lo que lee la portada)"; news stay while `vigente_hasta` is in the future.
+- S8. Secret `GEMINI_API_KEY` from the environment (GitHub Secrets or local `.env`), never in the code.
+
+Assumptions:
+
+- A1. Classify and summarize run in one call per batch of candidates (several items per request), to stay under the free-tier request limits. Validation (step 7) and event grouping (step 5) are phase 4.
+- A2. Until double validation exists (phase 4), Alto or Crítico suggested only by the AI is published as Medio with `validacion: pendiente`. Official levels (Senapred) are kept, also with `validacion: pendiente`.
+- A3. Repeated stories (the same fact from several outlets) are detected by the AI against the titles already published in the last 48 hours and discarded as `repetida`.
+- A4. Crime items marked `resumen_seguridad` by the collector are not sent to the AI in this phase; the weekly security summary is a later task.
+- A5. Each run processes at most a configurable number of candidates (default 40), official sources first, then newest. A rate-limit error stops the run and leaves the rest for the next one.
+- A6. The model is configurable with `GEMINI_MODEL`; the default is the one the SDK docs use as example (`gemini-3.8-flash`). Not verified against the free tier yet (no key available in this session).
+
+## Tasks
+
+| ID | Specs | Route | Status | Commit |
+|---|---|---|---|---|
+| T1 | S1, S2, S3, S4, S8, A1, A6 | inline | pending | |
+| T2 | S2, S4, S5, S6, A2, A3, A4, A5 | inline | pending | |
+| T3 | S7 | inline | pending | |
+| T4 | S1, S8 | inline | pending | |
+
+T1: AI port, Gemini adapter, prompt and response schema. T2: summarize step (batches, cache, level rules, mapping to `Noticia`). T3: rebuild `data/activos.json`. T4: CLI `npm run summarize`, docs.
+
+Route evidence: one sequential feature; no writer trigger, so all inline.
+
+## Log
+
+- L1 (2026-12-04): "no sigue nomas" (continue without review; next phase after the collector).
+- L2 (2026-12-04): `.env` cannot be read in this session (deny rule), so the real Gemini call is not verified; tests use a fake client.

@@ -1,0 +1,145 @@
+// Prompt and response schema for the classify + summarize call (spec section 6, steps 1 and 2).
+// The prompt is in Spanish because the model must answer in Spanish for a Chilean audience.
+import type { Categoria, Nivel } from '../../src/domain/types.ts';
+import { loadComunas } from '../config.ts';
+import type { Candidato } from '../filter.ts';
+
+const CATEGORIAS = ['emergencias', 'servicios', 'clima', 'comunidad', 'seguridad'] as const;
+const NIVELES = ['critico', 'alto', 'medio', 'informativo'] as const;
+const MOTIVOS = ['farandula', 'publicidad', 'opinion', 'aniversario', 'repetida', 'sin_efecto_regional', 'deporte', 'policial', 'irrelevante'] as const;
+
+const COMUNAS = loadComunas().comunas;
+const COMUNA_IDS = new Set(COMUNAS.map((c) => c.id));
+
+const score = { type: 'integer', minimum: 1, maximum: 5 } as const;
+
+export const RESPONSE_SCHEMA = {
+  type: 'object',
+  properties: {
+    items: {
+      type: 'array',
+      items: {
+        type: 'object',
+        properties: {
+          id: { type: 'string' },
+          descartar: { type: 'boolean' },
+          motivo: { anyOf: [{ type: 'string', enum: [...MOTIVOS] }, { type: 'null' }] },
+          repetida_de: { anyOf: [{ type: 'string' }, { type: 'null' }] },
+          categoria: { type: 'string', enum: [...CATEGORIAS] },
+          nivel: { type: 'string', enum: [...NIVELES] },
+          puntajes: {
+            type: 'object',
+            properties: { urgencia: score, alcance: score, cercania: score, novedad: score },
+            required: ['urgencia', 'alcance', 'cercania', 'novedad'],
+          },
+          comunas: { type: 'array', items: { type: 'string' } },
+          efecto_regional: { anyOf: [{ type: 'boolean' }, { type: 'null' }] },
+          titulo: { type: 'string' },
+          resumen: { type: 'string' },
+          cita_oficial: { anyOf: [{ type: 'string' }, { type: 'null' }] },
+          vigente_hasta: { anyOf: [{ type: 'string', format: 'date-time' }, { type: 'null' }] },
+        },
+        required: [
+          'id', 'descartar', 'motivo', 'repetida_de', 'categoria', 'nivel', 'puntajes', 'comunas',
+          'efecto_regional', 'titulo', 'resumen', 'cita_oficial', 'vigente_hasta',
+        ],
+      },
+    },
+  },
+  required: ['items'],
+} as const;
+
+export const SYSTEM_INSTRUCTION = `Eres el editor de ZS Informa, un servicio que resume lo importante de la Región de Los Lagos (Chile) para sus habitantes.
+Para cada elemento decides si se publica, lo clasificas y lo resumes. Respondes solo con el JSON pedido, en español de Chile neutro.
+
+Reglas:
+- categoria: una de emergencias, servicios, clima, comunidad, seguridad. El deporte no se publica (descartar, motivo "deporte").
+- Descarta (descartar: true, con motivo): farándula (también la farándula política), publicidad, opinión o columnas, aniversarios sin novedad, notas sin utilidad práctica para quien vive en la región ("irrelevante"), y la misma noticia ya publicada ("repetida", con repetida_de igual al id publicado).
+- Policial: solo se publica si pide evitar una zona, busca a una persona, avisa de una estafa activa o corta una calle; si no, descartar con motivo "policial". Nunca escribas nombres de víctimas, detenidos ni menores.
+- nivel: critico (alerta roja, evacuación, volcán en alerta EAV 3 o más), alto (alerta amarilla, incendio en combate cerca de zonas pobladas, Ruta 5 o paso Cardenal Samoré cortados), medio (cortes de servicios, alertas preventivas, emergencias controladas), informativo (el resto).
+- puntajes de 1 a 5: urgencia, alcance (cuánta gente afecta), cercania (a la Región de Los Lagos), novedad.
+- comunas: ids de esta lista que la noticia menciona: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
+- titulo: corto, informativo, sin adjetivos ni signos de exclamación.
+- resumen: 3 a 4 líneas con qué pasó, dónde, qué hacer y quién lo dijo. Sin adjetivos. No inventes cifras, horas ni lugares que no estén en el texto.
+- cita_oficial: la instrucción oficial textual (por ejemplo "Evacuar la ribera del río Lenca") si el texto la trae; si no, null.
+- vigente_hasta: fecha y hora ISO 8601 hasta la que la información sirve (fin de una alerta o de un corte) si el texto la dice; si no, null.
+- efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.`;
+
+export interface PublishedTitle {
+  id: string;
+  titulo: string;
+}
+
+export function buildPrompt(items: Candidato[], published: PublishedTitle[]): string {
+  const lines = items.map((c) =>
+    JSON.stringify({
+      id: c.id,
+      fuente: c.fuente.nombre,
+      medio: c.medio,
+      alcance: c.alcance,
+      publicado_en: c.publicado_en,
+      titulo: c.titulo,
+      texto: c.texto,
+    }),
+  );
+  const national = items.some((c) => c.alcance === 'nacional')
+    ? '\nPara los elementos con alcance "nacional", efecto_regional: responde true solo si cambia algo práctico para alguien en Los Lagos esta semana (una ley que cambia cuentas o trámites, un bono con plazo, un paro que corta rutas, el día de una elección). Una pelea, una declaración o una encuesta es false. Si es false, descartar con motivo "sin_efecto_regional".\n'
+    : '';
+  const already = published.length
+    ? `Ya publicadas en las últimas 48 horas (para detectar repetidas):\n${published.map((p) => `${p.id}: ${p.titulo}`).join('\n')}\n`
+    : 'No hay noticias publicadas en las últimas 48 horas.\n';
+  return `${already}${national}\nElementos a revisar (uno por línea, JSON):\n${lines.join('\n')}\n\nDevuelve un resultado por cada id.`;
+}
+
+export interface AiResult {
+  id: string;
+  descartar: boolean;
+  motivo: (typeof MOTIVOS)[number] | null;
+  repetida_de: string | null;
+  categoria: Categoria;
+  nivel: Nivel;
+  puntajes: { urgencia: number; alcance: number; cercania: number; novedad: number };
+  comunas: string[];
+  efecto_regional: boolean | null;
+  titulo: string;
+  resumen: string;
+  cita_oficial: string | null;
+  vigente_hasta: string | null;
+}
+
+const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
+const oneOf = <T extends string>(list: readonly T[], v: unknown): v is T => typeof v === 'string' && list.includes(v as T);
+const strOrNull = (v: unknown): string | null => (typeof v === 'string' && v.trim() ? v.trim() : null);
+const clamp = (v: unknown): number => Math.min(5, Math.max(1, Math.round(typeof v === 'number' ? v : 1)));
+
+/** Validates the model output. Anything malformed is dropped, so the candidate is retried next run. */
+export function parseAiResponse(raw: unknown, ids: string[]): Map<string, AiResult> {
+  const out = new Map<string, AiResult>();
+  if (!isObj(raw) || !Array.isArray(raw.items)) return out;
+  const wanted = new Set(ids);
+  for (const it of raw.items) {
+    if (!isObj(it) || typeof it.id !== 'string' || !wanted.has(it.id)) continue;
+    if (typeof it.descartar !== 'boolean' || !oneOf(CATEGORIAS, it.categoria) || !oneOf(NIVELES, it.nivel)) continue;
+    const titulo = strOrNull(it.titulo);
+    const resumen = strOrNull(it.resumen);
+    if (!it.descartar && (!titulo || !resumen)) continue;
+    const p = isObj(it.puntajes) ? it.puntajes : {};
+    const vigente = strOrNull(it.vigente_hasta);
+    out.set(it.id, {
+      id: it.id,
+      descartar: it.descartar,
+      motivo: oneOf(MOTIVOS, it.motivo) ? it.motivo : null,
+      repetida_de: strOrNull(it.repetida_de),
+      categoria: it.categoria,
+      nivel: it.nivel,
+      puntajes: { urgencia: clamp(p.urgencia), alcance: clamp(p.alcance), cercania: clamp(p.cercania), novedad: clamp(p.novedad) },
+      comunas: Array.isArray(it.comunas) ? it.comunas.filter((c): c is string => typeof c === 'string' && COMUNA_IDS.has(c)) : [],
+      efecto_regional: typeof it.efecto_regional === 'boolean' ? it.efecto_regional : null,
+      titulo: titulo ?? '',
+      resumen: resumen ?? '',
+      cita_oficial: strOrNull(it.cita_oficial),
+      vigente_hasta: vigente && !Number.isNaN(new Date(vigente).getTime()) ? new Date(vigente).toISOString() : null,
+    });
+  }
+  return out;
+}
