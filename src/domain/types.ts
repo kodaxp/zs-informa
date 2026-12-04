@@ -55,6 +55,9 @@ export interface Actualizacion {
   texto: string;
   fuente: string;
   url: string;
+  /** Level of the news behind this update and whether its source is official (decide the event level). */
+  nivel?: Nivel;
+  oficial?: boolean;
 }
 
 // Assumption A1: categoria, region, alcance and cita_oficial are not listed

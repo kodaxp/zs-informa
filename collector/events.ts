@@ -1,0 +1,122 @@
+// Live events (spec, "Eventos en vivo"): news about the same incident join one event with a
+// timeline, a state and a level. Simple rules first; the AI suggestion settles doubtful cases.
+import type { EstadoEvento, Evento, Nivel, Noticia, TipoEvento } from '../src/domain/types.ts';
+
+/** An event with no news for this long is finished (spec: "tras 24 horas sin novedades"). */
+const STALE_MS = 24 * 3600_000;
+const RANK: Record<Nivel, number> = { informativo: 0, medio: 1, alto: 2, critico: 3 };
+
+export interface EventInput {
+  /** The news item just published (level already validated). */
+  noticia: Noticia;
+  tipo: TipoEvento | 'ninguno';
+  /** State the source reports, when it is about an incident. */
+  estado: EstadoEvento | null;
+  /** Open event the AI says this news is about. */
+  sugerido: string | null;
+}
+
+const time = (iso: string) => new Date(iso).getTime();
+const isOpen = (e: Evento, now: Date) => e.estado !== 'finalizado' && now.getTime() - time(e.actualizado_en) <= STALE_MS;
+const isPinned = (e: Pick<Evento, 'estado' | 'nivel'>) => e.estado === 'en_curso' && RANK[e.nivel] >= RANK.alto;
+const sameZone = (e: Evento, n: Noticia) =>
+  (e.comunas.length === 0 && n.comunas.length === 0) || n.comunas.some((c) => e.comunas.includes(c));
+
+/** Only an official source can declare an event finished; a medium saying so moves it to follow-up. */
+const stateFrom = (estado: EstadoEvento, oficial: boolean): EstadoEvento =>
+  estado === 'finalizado' && !oficial ? 'seguimiento' : estado;
+
+function findEvent(eventos: Evento[], u: EventInput, now: Date): Evento | undefined {
+  const open = eventos.filter((e) => isOpen(e, now));
+  const suggested = open.find((e) => e.id === u.sugerido);
+  // A follow-up that is not an incident itself (a complaint, a statement) joins only by the AI.
+  if (u.tipo === 'ninguno') return suggested;
+  const sameType = open.filter((e) => e.tipo === u.tipo);
+  const byRule = sameType.filter((e) => sameZone(e, u.noticia));
+  if (byRule.length) {
+    return byRule.find((e) => e.id === u.sugerido) ?? byRule.sort((a, b) => time(b.actualizado_en) - time(a.actualizado_en))[0];
+  }
+  return suggested?.tipo === u.tipo ? suggested : undefined;
+}
+
+/** Level: the latest official update's, otherwise the highest of its updates. */
+function levelOf(e: Evento): Nivel {
+  const oficiales = e.actualizaciones.filter((a) => a.oficial && a.nivel);
+  if (oficiales.length) return oficiales.at(-1)!.nivel!;
+  return e.actualizaciones.reduce<Nivel>((max, a) => (a.nivel && RANK[a.nivel] > RANK[max] ? a.nivel : max), 'informativo');
+}
+
+function create(u: EventInput): Evento {
+  const n = u.noticia;
+  const oficial = n.fuente.tipo === 'oficial';
+  const estado = stateFrom(u.estado ?? 'en_curso', oficial);
+  return {
+    id: `e-${n.id}`,
+    tipo: u.tipo as TipoEvento,
+    categoria: n.categoria,
+    titulo: n.titulo,
+    estado,
+    nivel: n.nivel,
+    historial_nivel: [{ nivel: n.nivel, desde: n.publicado_en }],
+    comunas: [...n.comunas],
+    region: n.region,
+    alcance: n.alcance,
+    ubicacion: n.ubicacion,
+    resumen_actual: n.resumen || n.titulo,
+    cita_oficial: n.cita_oficial,
+    actualizaciones: [{ hora: n.publicado_en, texto: n.resumen || n.titulo, fuente: n.fuente.nombre, url: n.fuente.url, nivel: n.nivel, oficial }],
+    creado_en: n.publicado_en,
+    actualizado_en: n.publicado_en,
+    fijado: isPinned({ estado, nivel: n.nivel }),
+  };
+}
+
+function update(e: Evento, u: EventInput): Evento {
+  const n = u.noticia;
+  const oficial = n.fuente.tipo === 'oficial';
+  const latest = time(n.publicado_en) >= time(e.actualizado_en);
+  const actualizaciones = [
+    ...e.actualizaciones,
+    { hora: n.publicado_en, texto: n.resumen || n.titulo, fuente: n.fuente.nombre, url: n.fuente.url, nivel: n.nivel, oficial },
+  ].sort((a, b) => time(a.hora) - time(b.hora));
+  const next: Evento = {
+    ...e,
+    // A late item that is older than the last update does not change the state.
+    estado: latest && u.estado ? stateFrom(u.estado, oficial) : e.estado,
+    comunas: [...new Set([...e.comunas, ...n.comunas])],
+    resumen_actual: actualizaciones.at(-1)!.texto,
+    cita_oficial: (latest && n.cita_oficial) || e.cita_oficial,
+    actualizaciones,
+    actualizado_en: latest ? n.publicado_en : e.actualizado_en,
+  };
+  next.nivel = levelOf(next);
+  if (next.nivel !== e.nivel) next.historial_nivel = [...e.historial_nivel, { nivel: next.nivel, desde: n.publicado_en }];
+  next.fijado = isPinned(next);
+  return next;
+}
+
+/**
+ * Adds a published news item to its event, or opens a new event for an incident of level Medio
+ * or higher. Returns the updated list and the event the news belongs to (null if none).
+ */
+export function applyToEvents(eventos: Evento[], u: EventInput, now: Date): { eventos: Evento[]; evento: Evento | null } {
+  const found = findEvent(eventos, u, now);
+  if (found) {
+    const evento = update(found, u);
+    return { eventos: eventos.map((e) => (e.id === found.id ? evento : e)), evento };
+  }
+  if (u.tipo === 'ninguno' || RANK[u.noticia.nivel] < RANK.medio) return { eventos, evento: null };
+  const evento = create(u);
+  return { eventos: [...eventos, evento], evento };
+}
+
+/** Finishes events with no news for 24 hours. Returns the list and the ids it closed. */
+export function closeStale(eventos: Evento[], now: Date): { eventos: Evento[]; cerrados: string[] } {
+  const cerrados: string[] = [];
+  const out = eventos.map((e) => {
+    if (e.estado === 'finalizado' || now.getTime() - time(e.actualizado_en) <= STALE_MS) return e;
+    cerrados.push(e.id);
+    return { ...e, estado: 'finalizado' as const, fijado: false };
+  });
+  return { eventos: out, cerrados };
+}
