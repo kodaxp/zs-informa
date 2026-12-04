@@ -28,10 +28,10 @@ Assumptions:
 
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
-| T1 | S1, S2, S3, S4, S8, A1, A6 | inline | pending | |
-| T2 | S2, S4, S5, S6, A2, A3, A4, A5 | inline | pending | |
-| T3 | S7 | inline | pending | |
-| T4 | S1, S8 | inline | pending | |
+| T1 | S1, S2, S3, S4, S8, A1, A6 | inline | done | dbbfdda |
+| T2 | S2, S4, S5, S6, A2, A3, A4, A5 | inline | done | 8e16b09 |
+| T3 | S7 | inline | done | 959e7c7 |
+| T4 | S1, S8 | inline | done | (this commit) |
 
 T1: AI port, Gemini adapter, prompt and response schema. T2: summarize step (batches, cache, level rules, mapping to `Noticia`). T3: rebuild `data/activos.json`. T4: CLI `npm run summarize`, docs.
 
@@ -41,3 +41,4 @@ Route evidence: one sequential feature; no writer trigger, so all inline.
 
 - L1 (2026-12-04): "no sigue nomas" (continue without review; next phase after the collector).
 - L2 (2026-12-04): `.env` cannot be read in this session (deny rule), so the real Gemini call is not verified; tests use a fake client.
+- L3 (2026-12-04): T1-T4 done. Checks: vitest 80/80 (prompt/response validation, summarize, activos, chileDay each RED then GREEN; existing home tests still pass with the exported visibility rule), tsc clean, `npm run summarize` without key exits 1 with the message, `npm run collect -- --dry-run` unchanged after extracting files.ts. Not verified: a real Gemini call (no key in this session) and the default model name on the free tier.

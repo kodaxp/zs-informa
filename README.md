@@ -16,6 +16,7 @@ Node 22.23 or newer (Node runs the TypeScript scripts directly) and npm.
 | `npm run check` | Type and template checks (`astro check`) |
 | `npm run data:sample` | Writes example data to `data/activos.json` (`data:sample:critico` adds a Crítico event) |
 | `npm run collect` | Runs the collector once (see below) |
+| `npm run summarize` | Sends the pending candidates to Gemini and rebuilds the site data (see below) |
 | `npm run icons` | Regenerates the app icons from `public/logo.svg` |
 
 ## Collector
@@ -44,4 +45,13 @@ Files it writes:
 
 Sources: Senapred through its public Telegram preview, Google News (one search per commune, per province and per topic), Radio Bío-Bío through Google News, the Puerto Montt municipal feed, and national news. Conaf and SAESA have no readable format yet.
 
-The AI summary (phase 3) is not built yet, so the site still shows the example data in `data/activos.json`.
+## AI summary
+
+`npm run summarize` sends the collector candidates of the last 48 hours to Gemini, in batches, to classify, summarize and discard (farándula, opinion, repeated stories, national news with no effect in the region, crime news that asks nothing of people). It needs `GEMINI_API_KEY`: put it in a local `.env` file (git-ignored) or in a GitHub Actions secret. `GEMINI_MODEL` changes the model (default `gemini-3.8-flash`).
+
+- Official sources go first, then the newest, up to 40 candidates per run (`-- --limite N` changes it). A rate-limit error stops the run; the rest waits for the next one.
+- Every outcome is cached in `data/estado/ia.json`, so nothing is sent twice. Items without a valid answer are retried up to three times.
+- Levels: the official one (Senapred) wins. Until double validation exists, an Alto or Crítico suggested only by the AI is published as Medio and marked `validacion: pendiente`.
+- `-- --dry-run` prints the result and writes nothing.
+
+Files it writes: `data/noticias/AAAA-MM-DD.json` (published news), `data/estado/ia.json`, `data/estado/ultimo-resumen.json` and `data/activos.json`, which the site reads. Running it replaces the example data; `npm run data:sample` restores it.

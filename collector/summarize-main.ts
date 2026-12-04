@@ -1,0 +1,74 @@
+// `npm run summarize`: sends the pending candidates to Gemini, appends the published news to
+// data/noticias/AAAA-MM-DD.json and rebuilds data/activos.json for the site.
+//
+// Needs GEMINI_API_KEY (GitHub Secret, or a local .env file that is git-ignored).
+// Options: --dry-run (print, write nothing), --limite N (max candidates sent this run).
+import type { Evento, Noticia } from '../src/domain/types.ts';
+import { buildActivos } from './activos.ts';
+import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
+import {
+  allJsonFiles,
+  chileDay,
+  DATA,
+  ENTRADA,
+  ESTADO,
+  EVENTOS,
+  NOTICIAS,
+  readJson,
+  recentDayFiles,
+  writeJson,
+} from './files.ts';
+import type { Candidato } from './filter.ts';
+import { type CacheEntry, runSummarize } from './summarize.ts';
+
+const argv = process.argv.slice(2);
+const dryRun = argv.includes('--dry-run');
+const limitArg = argv.indexOf('--limite');
+const limite = limitArg >= 0 ? Number(argv[limitArg + 1]) : undefined;
+if (limite !== undefined && !(Number.isInteger(limite) && limite > 0)) {
+  console.error('--limite necesita un número entero mayor que 0.');
+  process.exit(1);
+}
+
+const apiKey = process.env.GEMINI_API_KEY;
+if (!apiKey) {
+  console.error('Falta GEMINI_API_KEY. Agrégala a un archivo .env (está en .gitignore) o como secreto de GitHub Actions.');
+  process.exit(1);
+}
+
+const now = new Date();
+const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
+// Three Chile days cover the 48-hour window across midnight.
+const candidatos = recentDayFiles(ENTRADA, now, 3).flatMap((f) => readJson<Candidato[]>(f, []));
+const noticiaFiles = recentDayFiles(NOTICIAS, now, 8);
+const publicadas = noticiaFiles.flatMap((f) => readJson<Noticia[]>(f, []));
+const cacheFile = new URL('ia.json', ESTADO);
+
+const { nuevas, cache, reporte } = await runSummarize({
+  candidatos,
+  cache: readJson<Record<string, CacheEntry>>(cacheFile, {}),
+  publicadas,
+  ai: createGeminiClient(apiKey, model),
+  now,
+  limite,
+});
+
+console.log(
+  `Modelo ${model} | enviados ${reporte.enviados} | publicadas ${reporte.publicadas} | ` +
+    `descartes ${JSON.stringify(reporte.descartes)} | sin respuesta ${reporte.sin_respuesta}` +
+    (reporte.detenido_por_limite ? ' | detenido por límite de la API' : ''),
+);
+for (const e of reporte.errores) console.log(`  error: ${e}`);
+
+if (dryRun) {
+  for (const n of nuevas) console.log(`  + [${n.categoria}/${n.nivel}] ${n.titulo}\n    ${n.resumen}`);
+} else {
+  if (nuevas.length) {
+    const dayFile = new URL(`${chileDay(now)}.json`, NOTICIAS);
+    writeJson(dayFile, [...readJson<Noticia[]>(dayFile, []), ...nuevas]);
+  }
+  writeJson(cacheFile, cache);
+  writeJson(new URL('ultimo-resumen.json', ESTADO), { en: now.toISOString(), modelo: model, ...reporte });
+  const eventos = allJsonFiles(EVENTOS).map((f) => readJson<Evento>(f, {} as Evento));
+  writeJson(new URL('activos.json', DATA), buildActivos({ noticias: [...publicadas, ...nuevas], eventos, now }));
+}

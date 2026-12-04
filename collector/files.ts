@@ -1,0 +1,38 @@
+// File helpers shared by the collector and summarize commands.
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { TIME_ZONE } from '../src/domain/feed.ts';
+
+export const DATA = new URL('../data/', import.meta.url);
+export const ESTADO = new URL('estado/', DATA);
+export const ENTRADA = new URL('entrada/', DATA);
+export const NOTICIAS = new URL('noticias/', DATA);
+export const EVENTOS = new URL('eventos/', DATA);
+
+export const readJson = <T>(url: URL, fallback: T): T =>
+  existsSync(url) ? (JSON.parse(readFileSync(url, 'utf8')) as T) : fallback;
+
+export function writeJson(url: URL, value: unknown): void {
+  mkdirSync(new URL('.', url), { recursive: true });
+  writeFileSync(url, JSON.stringify(value, null, 2) + '\n');
+}
+
+/** Chile calendar date (AAAA-MM-DD) of an instant. */
+export const chileDay = (d: Date): string => new Intl.DateTimeFormat('en-CA', { timeZone: TIME_ZONE }).format(d);
+
+/** Daily files (AAAA-MM-DD.json) of the last `days` Chile days, oldest first, that exist. */
+export function recentDayFiles(dir: URL, now: Date, days: number): URL[] {
+  const wanted = new Set(Array.from({ length: days }, (_, i) => `${chileDay(new Date(now.getTime() - i * 86_400_000))}.json`));
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((f) => wanted.has(f))
+    .sort()
+    .map((f) => new URL(f, dir));
+}
+
+/** Every JSON file in a directory (for data/eventos/). */
+export function allJsonFiles(dir: URL): URL[] {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => new URL(f, dir));
+}
