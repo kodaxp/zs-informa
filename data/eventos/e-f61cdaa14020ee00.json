@@ -1,0 +1,35 @@
+{
+  "id": "e-f61cdaa14020ee00",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Controlan incendio forestal en Parque Vivero Alerce",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-03T19:51:39.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Controlaron un incendio forestal en el Parque Vivero Alerce, según informaron medios locales.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-03T19:51:39.000Z",
+      "texto": "Controlan incendio forestal en Parque Vivero Alerce",
+      "fuente": "soychile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWJrWFBGR21JLXJMM1hiSDNNVHEzTmRJMmYwbzVxaWh1UGZTRkFqWXJ3bzE0a3dNbE5rWElWLXR4S3NSY2YxXzZ6NHJJZUtNanVhODhsYlFsaUl1a2FrNXA1aGdwUlc4RnlUY0hHcjNoOHRrQThUeE9DUGF5RUF6Vm04WVloekd1Slhac19nQ1libkNMWldveUdGdFlYd1BLd3N0MTdSLXF1dm8?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-03T19:51:39.000Z",
+  "actualizado_en": "2026-12-03T19:51:39.000Z",
+  "fijado": false
+}

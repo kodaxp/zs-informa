@@ -2,8 +2,8 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Extienden horario de reposición de corte de agua potable en Osorno",
-  "estado": "en_curso",
+  "titulo": "Extienden horario de reposición tras corte de agua en Osorno",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis modificó el horario de reposición del suministro de agua potable en Osorno, afectando a sesenta mil clientes en el sector Rahue y generando malestar entre los vecinos por las postergaciones. El hecho fue informado por BioBioChile, Radio Sago y MiradaSurTV.",
+  "resumen_actual": "La empresa Suralis modificó el horario estimado de reposición del suministro de agua potable en Osorno, afectando a 60 mil clientes, especialmente en el sector Rahue. Vecinos manifestaron malestar por la prolongación del corte y la postergación anunciada. La Municipalidad de Osorno desplegó apoyo a las familias afectadas.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -47,9 +47,17 @@
       "url": "https://miradasurtv.cl/vecinos-de-osorno-manifiestan-molestia-por-prolongacion-del-corte-de-agua-y-nueva-postergacion-de-reposicion/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-04T20:45:41.000Z",
+      "texto": "Municipalidad de Osorno despliega apoyo a familias afectadas por corte de agua",
+      "fuente": "Radio Sago",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMkNjSXhnd0Q5Qk1kRV8xTkkzcjFyWlpPVURfSDJoQ0ZBQmQ4RXN4VWJxMGdCTUV4RGFOWVRaaFVXVEdielZQUVMyTlFLdF9DRk9pOTAyYWxmVjNXeXY1dllmSUxaX0E0bE0yQXlZQ0pVQTRYLU4wVmRONXluQUpNNGZLbVNwczRNRlljYXJTRWsxU0JHem1jVmdnZVNkYm82UjBJbTZCNHdFdDFiOG43NU1VMzRudGlxLUpCN1J0WGNDNkhEUmtYQnZHMVJhN0pxMkNLcjZoYlczcjlvX1JZU0tVd0NpM3lk?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T14:08:49.000Z",
-  "actualizado_en": "2026-12-04T20:11:49.000Z",
-  "fijado": true
+  "actualizado_en": "2026-12-04T20:45:41.000Z",
+  "fijado": false
 }

@@ -971,5 +971,92 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "86b7164a48a39718",
+    "titulo": "Municipalidad de Osorno despliega apoyo a familias afectadas por corte de agua",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMkNjSXhnd0Q5Qk1kRV8xTkkzcjFyWlpPVURfSDJoQ0ZBQmQ4RXN4VWJxMGdCTUV4RGFOWVRaaFVXVEdielZQUVMyTlFLdF9DRk9pOTAyYWxmVjNXeXY1dllmSUxaX0E0bE0yQXlZQ0pVQTRYLU4wVmRONXluQUpNNGZLbVNwczRNRlljYXJTRWsxU0JHem1jVmdnZVNkYm82UjBJbTZCNHdFdDFiOG43NU1VMzRudGlxLUpCN1J0WGNDNkhEUmtYQnZHMVJhN0pxMkNLcjZoYlczcjlvX1JZU0tVd0NpM3lk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T20:45:41.000Z",
+    "detectado_en": "2026-12-04T20:55:32.401Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "aprobada"
+  },
+  {
+    "id": "f61cdaa14020ee00",
+    "titulo": "Controlan incendio forestal en Parque Vivero Alerce",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "soychile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWJrWFBGR21JLXJMM1hiSDNNVHEzTmRJMmYwbzVxaWh1UGZTRkFqWXJ3bzE0a3dNbE5rWElWLXR4S3NSY2YxXzZ6NHJJZUtNanVhODhsYlFsaUl1a2FrNXA1aGdwUlc4RnlUY0hHcjNoOHRrQThUeE9DUGF5RUF6Vm04WVloekd1Slhac19nQ1libkNMWldveUdGdFlYd1BLd3N0MTdSLXF1dm8?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T19:51:39.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": "e-f61cdaa14020ee00",
+    "validacion": "rebajada"
+  },
+  {
+    "id": "cefd6e9a0cfa4743",
+    "titulo": "Anuncian alza en cuentas de electricidad en Chiloé",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYlZleVh1eTBrME1kbExQUGhaUHhIRmtjMjhDOVNiRC1aTFBvNGJEb1VYWUtvRkhMMEVodGFUSVRLT2VEaFJScG9QdF8yc1lua2xaZjVzaU9vLUwzRkV0c0JDbnpaTmlodWZic3NmdXBHeGw5RVJkQ250dVhOa3BEZHdHNTRKQWtTUU4zZkpnbDV4U2M?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T19:31:39.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": "2027-01-31T23:59:59.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
