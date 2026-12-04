@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Evento, Noticia } from '../src/domain/types.ts';
-import { absorb, applyDuplicates, applyGroups, applyToEvents, closeStale, type EventInput, relevel } from './events.ts';
+import { absorb, applyDuplicates, applyGroups, applyToEvents, closeStale, type EventInput, applyFixedRules, findDuplicates, joinLooseByRule, mergeEvents, relevel } from './events.ts';
 
 const NOW = new Date('2026-12-04T15:00:00Z');
 const ago = (h: number) => new Date(NOW.getTime() - h * 3600_000).toISOString();
@@ -220,15 +220,14 @@ describe('fixed rule: unscheduled water and power cuts', () => {
     }
   });
 
-  it('keeps a scheduled cut at its validated level and unpinned', () => {
+  it('a scheduled cut is a news item, not an event, even if the AI calls it an incident', () => {
     const programado = noticia('a', { titulo: 'Corte de luz programado en Osorno para el martes 8 de diciembre' });
-    const e = run([input(programado, { tipo: 'corte_luz' })]).eventos[0]!;
-    expect([e.nivel, e.fijado]).toEqual(['medio', false]);
+    expect(run([input(programado, { tipo: 'corte_luz' })]).ids).toEqual([null]);
   });
 
   it('relevel brings a saved scheduled cut back from Alto', () => {
-    const e = run([input(noticia('a', { resumen: 'SAESA programa un corte de energía el martes.' }), { tipo: 'corte_luz' })]).eventos[0]!;
-    const out = relevel([{ ...e, nivel: 'alto', fijado: true }], NOW);
+    const e = run([input(noticia('a'), { tipo: 'corte_luz' })]).eventos[0]!;
+    const out = relevel([{ ...e, titulo: 'Programan corte de luz en Osorno', nivel: 'alto', fijado: true }], NOW);
     expect([out.eventos[0]!.nivel, out.eventos[0]!.fijado, out.cambiados]).toEqual(['medio', false, ['e-a']]);
   });
 
@@ -249,5 +248,121 @@ describe('fixed rule: unscheduled water and power cuts', () => {
     const { eventos, cambiados } = relevel([old], NOW);
     expect([eventos[0]!.nivel, eventos[0]!.fijado, cambiados]).toEqual(['alto', true, ['e-a']]);
     expect(relevel(eventos, NOW).cambiados).toEqual([]);
+  });
+});
+
+describe('mergeEvents', () => {
+  const ev = (id: string, horas: number[], over: Partial<Evento> = {}): Evento => {
+    let e = run([input(noticia(id, { publicado_en: ago(horas[0]!) }))]).eventos[0]!;
+    for (const [i, h] of horas.slice(1).entries()) e = absorb(e, [noticia(`${id}${i}`, { publicado_en: ago(h) })]);
+    return { ...e, ...over };
+  };
+
+  it('spec case: three fire events in Alerce within a day become one, under the oldest id', () => {
+    const out = mergeEvents([ev('a', [30]), ev('b', [25]), ev('c', [22], { estado: 'finalizado' })], NOW);
+    expect(out.eventos.map((e) => [e.id, e.actualizaciones.length, e.estado])).toEqual([['e-a', 3, 'finalizado']]);
+    expect(out.fusiones).toEqual({ 'e-b': 'e-a', 'e-c': 'e-a' });
+    expect(out.cambiados).toEqual(['e-a']);
+  });
+
+  it('keeps apart events of another commune, another type, or more than 24 hours apart', () => {
+    const otraComuna = ev('b', [25], { comunas: ['osorno'] });
+    const otroTipo = ev('c', [25], { tipo: 'ruta' });
+    const lejos = ev('d', [60]);
+    const out = mergeEvents([ev('a', [30]), otraComuna, otroTipo, lejos], NOW);
+    expect(out.eventos).toHaveLength(4);
+    expect(out.fusiones).toEqual({});
+  });
+
+  it('never merges events of type otro, ruta or alerta (different incidents share a commune)', () => {
+    const out = mergeEvents([ev('a', [30], { tipo: 'otro' }), ev('b', [25], { tipo: 'otro' })], NOW);
+    expect(out.eventos).toHaveLength(2);
+  });
+});
+
+describe('joinLooseByRule', () => {
+  const agua = () => run([input(noticia('a', { comunas: ['osorno'], publicado_en: ago(6) }), { tipo: 'corte_agua' })]).eventos;
+
+  it('spec case: an earlier report of the water cut in the same commune joins the event', () => {
+    const rahue = noticia('r', { titulo: 'Cortes no programados de agua afectan a sectores de Rahue Alto', comunas: ['osorno'], publicado_en: ago(10) });
+    const out = joinLooseByRule(agua(), [rahue], NOW);
+    expect(out.movidas.map((n) => [n.id, n.evento_id])).toEqual([['r', 'e-a']]);
+    expect(out.eventos[0]!.actualizaciones).toHaveLength(2);
+    expect(out.cambiados).toEqual(['e-a']);
+  });
+
+  it('leaves news that only share a word, another commune, or are out of the time window', () => {
+    const cuentas = noticia('x', { titulo: 'Estudio señala alza en cuentas de agua en Osorno', comunas: ['osorno'] });
+    const otra = noticia('y', { titulo: 'Corte de agua en Castro', comunas: ['castro'] });
+    const vieja = noticia('z', { titulo: 'Corte de agua en Osorno', comunas: ['osorno'], publicado_en: ago(40) });
+    expect(joinLooseByRule(agua(), [cuentas, otra, vieja], NOW).movidas).toEqual([]);
+  });
+
+  it('does not move news already in an event or hidden as repeated', () => {
+    const enEvento = noticia('r', { titulo: 'Corte de agua en Osorno', comunas: ['osorno'], evento_id: 'e-x' });
+    const repetida = noticia('s', { titulo: 'Corte de agua en Osorno', comunas: ['osorno'], duplicada_de: 'r' });
+    expect(joinLooseByRule(agua(), [enEvento, repetida], NOW).movidas).toEqual([]);
+  });
+});
+
+describe('scheduled or not', () => {
+  it('"cortes no programados" is an unscheduled cut: it opens an Alto event', () => {
+    const n = noticia('a', { titulo: 'Cortes no programados de agua afectan a sectores de Rahue Alto' });
+    expect(run([input(n, { tipo: 'corte_agua' })]).eventos[0]!.nivel).toBe('alto');
+  });
+});
+
+describe('findDuplicates', () => {
+  const at = (id: string, titulo: string, comunas: string[], h = 3) => noticia(id, { titulo, resumen: '', comunas, publicado_en: ago(h) });
+
+  it('groups the same story in the same commune by its distinctive words', () => {
+    const groups = findDuplicates([
+      at('a', 'Norma frena cámara hiperbárica en Quellón', ['quellon'], 20),
+      at('x', 'Chiloé alcanza cobertura en vacunación escolar', ['quellon', 'castro'], 15),
+      at('y', 'Asume nuevo director del Servicio de Salud Chiloé', ['castro'], 12),
+      at('b', 'Autoridades evalúan homologación de cámara hiperbárica en Quellón', ['quellon'], 10),
+      at('c', 'Gobierno proyecta habilitación de cámara hiperbárica en Quellón para 2027', ['quellon'], 2),
+    ]);
+    expect(groups.map((g) => g.ids)).toEqual([['a', 'b', 'c']]);
+  });
+
+  it('keeps apart stories that only share the commune, the type of service, or one word', () => {
+    expect(
+      findDuplicates([
+        at('a', 'Pronóstico de lluvia para Puerto Montt este sábado', ['puerto-montt']),
+        at('b', 'Pronóstico de lluvia para Osorno este sábado', ['osorno']),
+        at('c', 'Anuncian corte de luz de seis horas para este sábado en Osorno', ['osorno']),
+        at('d', 'Estudio señala alza en cuentas de luz en Osorno', ['osorno']),
+        at('e', 'Caravana Coca Cola en Osorno', ['osorno']),
+        at('f', 'Caravana de bomberos en Osorno', ['osorno']),
+      ]),
+    ).toEqual([]);
+  });
+
+  it('does not touch news in an event, already hidden, or more than 48 hours apart', () => {
+    expect(
+      findDuplicates([
+        at('a', 'Norma frena cámara hiperbárica en Quellón', ['quellon'], 60),
+        at('b', 'Autoridades evalúan cámara hiperbárica en Quellón', ['quellon'], 2),
+        { ...at('c', 'Cámara hiperbárica en Quellón', ['quellon']), evento_id: 'e-x' },
+        { ...at('d', 'Cámara hiperbárica en Quellón', ['quellon']), duplicada_de: 'b' },
+      ]),
+    ).toEqual([]);
+  });
+});
+
+describe('applyFixedRules', () => {
+  it('moves the news of a merged event to the kept one and leaves untouched news as the same objects', () => {
+    const a = run([input(noticia('a', { titulo: 'Incendio en Alerce', publicado_en: ago(30) }))]).eventos[0]!;
+    const b = run([input(noticia('b', { titulo: 'Incendio en Alerce contenido', publicado_en: ago(25) }))]).eventos[0]!;
+    const news = [
+      noticia('a', { titulo: 'Incendio en Alerce', evento_id: 'e-a' }),
+      noticia('b', { titulo: 'Incendio en Alerce contenido', evento_id: 'e-b' }),
+      noticia('z', { titulo: 'Feria costumbrista en Castro', comunas: ['castro'] }),
+    ];
+    const out = applyFixedRules([a, b], news, NOW);
+    expect(out.fusiones).toEqual({ 'e-b': 'e-a' });
+    expect(out.noticias.map((n) => n.evento_id)).toEqual(['e-a', 'e-a', null]);
+    expect(out.noticias[2]).toBe(news[2]);
   });
 });

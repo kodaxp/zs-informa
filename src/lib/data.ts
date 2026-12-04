@@ -9,6 +9,13 @@ export const activos = activosJson as Activos;
 // shared link keeps working after the item leaves the home page.
 const eventFiles = import.meta.glob<Evento>('../../data/eventos/*.json', { eager: true, import: 'default' });
 const newsFiles = import.meta.glob<Noticia[]>('../../data/noticias/*.json', { eager: true, import: 'default' });
+// Merged events: old id → page that replaces it (written by the collector; may not exist yet).
+const mergeFiles = import.meta.glob<Record<string, string>>('../../data/fusiones.json', { eager: true, import: 'default' });
+
+/** Old event ids that were merged into another event (or turned into a news item), with their new path. */
+export function fusiones(): Record<string, string> {
+  return Object.values(mergeFiles)[0] ?? {};
+}
 
 function mergeById<T extends { id: string }>(archive: T[], active: T[]): T[] {
   const byId = new Map(archive.map((x) => [x.id, x]));

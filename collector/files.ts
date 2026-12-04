@@ -68,3 +68,25 @@ export function rewriteNews(dir: URL, updated: { id: string }[]): string[] {
   }
   return changed;
 }
+
+/** Deletes the files of events merged into another one. */
+export function removeEvents(dir: URL, ids: string[]): void {
+  for (const id of ids) rmSync(new URL(`${id}.json`, dir), { force: true });
+}
+
+/**
+ * Keeps old event links working: maps each merged id to the page that replaces it ("evento/<id>/").
+ * An old entry that pointed to an event merged now is pointed further.
+ */
+export function recordMerges(file: URL, fusiones: Record<string, string>): void {
+  if (!Object.keys(fusiones).length) return;
+  const target = (id: string) => `evento/${id}/`;
+  const prev = readJson<Record<string, string>>(file, {});
+  const next: Record<string, string> = {};
+  for (const [old, path] of Object.entries(prev)) {
+    const id = path.match(/^evento\/([^/]+)\/$/)?.[1];
+    next[old] = id && fusiones[id] ? target(fusiones[id]!) : path;
+  }
+  for (const [old, kept] of Object.entries(fusiones)) next[old] = target(kept);
+  writeJson(file, next);
+}

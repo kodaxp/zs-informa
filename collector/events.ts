@@ -1,6 +1,7 @@
 // Live events (spec, "Eventos en vivo"): news about the same incident join one event with a
 // timeline, a state and a level. Simple rules first; the AI suggestion settles doubtful cases.
 import type { EstadoEvento, Evento, Nivel, Noticia, TipoEvento } from '../src/domain/types.ts';
+import { distinctive, normalize, shared } from './similarity.ts';
 
 /** An event with no news for this long is finished (spec: "tras 24 horas sin novedades"). */
 const STALE_MS = 24 * 3600_000;
@@ -43,7 +44,8 @@ function findEvent(eventos: Evento[], u: EventInput, now: Date): Evento | undefi
 /** Unscheduled water and power cuts in progress are Alto (spec levels: "corte de luz masivo" is Alto). */
 const OUTAGES: TipoEvento[] = ['corte_agua', 'corte_luz'];
 /** A scheduled cut ("corte programado", "programan un corte") keeps its validated level, usually Medio. */
-const SCHEDULED = /\bprograma(?:do|da|dos|das|n|r)?\b/i;
+// "Cortes no programados" is the opposite: an unscheduled cut.
+const SCHEDULED = /(?<!\bno\s)\bprograma(?:do|da|dos|das|n|r)?\b/i;
 const isScheduled = (e: Evento) => SCHEDULED.test(e.titulo) || e.actualizaciones.some((a) => SCHEDULED.test(a.texto));
 
 /**
@@ -121,7 +123,11 @@ function update(e: Evento, u: EventInput): Evento {
  * Adds a published news item to its event, or opens a new event for an incident of level Medio
  * or higher. Returns the updated list and the event the news belongs to (null if none).
  */
-export function applyToEvents(eventos: Evento[], u: EventInput, now: Date): { eventos: Evento[]; evento: Evento | null } {
+export function applyToEvents(eventos: Evento[], input: EventInput, now: Date): { eventos: Evento[]; evento: Evento | null } {
+  // A scheduled cut is an announcement, not an incident, even when the AI tags it as one.
+  const n = input.noticia;
+  const scheduledCut = OUTAGES.includes(input.tipo as TipoEvento) && SCHEDULED.test(`${n.titulo} ${n.resumen}`);
+  const u: EventInput = scheduledCut ? { ...input, tipo: 'ninguno' } : input;
   const found = findEvent(eventos, u, now);
   if (found) {
     const evento = update(found, u);
@@ -225,7 +231,11 @@ export function applyDuplicates(noticias: Noticia[], groups: Group[]): Noticia[]
     );
     if (members.length < 2) continue;
     const [keep, ...rest] = [...members].sort(
-      (a, b) => b.resumen.length - a.resumen.length || time(a.publicado_en) - time(b.publicado_en),
+      // A card that already lists other sources stays the card, so later repeats never hide it.
+      (a, b) =>
+        (b.otras_fuentes?.length ?? 0) - (a.otras_fuentes?.length ?? 0) ||
+        b.resumen.length - a.resumen.length ||
+        time(a.publicado_en) - time(b.publicado_en),
     );
     const otras = [...(keep!.otras_fuentes ?? []), ...rest.map((n) => n.fuente)];
     updates.set(keep!.id, { ...keep!, otras_fuentes: otras.filter((f, i) => otras.findIndex((x) => x.url === f.url) === i) });
@@ -247,4 +257,160 @@ export function relevel(eventos: Evento[], now: Date): { eventos: Evento[]; camb
     return next;
   });
   return { eventos: out, cambiados };
+}
+
+// ---------------------------------------------------------------------------------------------
+// Fixed grouping rules (no AI). Same place, same type and the same distinctive words mean the
+// same incident. Merging events loses nothing (every update stays in the timeline), so these
+// rules are broad; hiding a repeated news item does, so that rule asks for more evidence.
+
+const DAY_MS = 24 * 3600_000;
+/** Types where two events in the same commune on the same day are the same incident. */
+const MERGEABLE: TipoEvento[] = ['incendio', 'corte_agua', 'corte_luz', 'volcan'];
+/** Types where a commune can have two at once, so they also need a distinctive word in common. */
+const NEEDS_NAME: TipoEvento[] = ['incendio'];
+
+const eventWords = (e: Evento) => distinctive([e.titulo, ...e.actualizaciones.map((a) => a.texto)].join(' '), e.comunas);
+const newsWords = (n: Noticia) => distinctive(`${n.titulo} ${n.resumen}`, n.comunas);
+const shareCommune = (a: string[], b: string[]) => a.some((c) => b.includes(c));
+
+/** Two events are the same incident: same type, same commune, at most a day apart, and for fires a shared name. */
+function sameIncident(a: Evento, b: Evento): boolean {
+  if (a.tipo !== b.tipo || !MERGEABLE.includes(a.tipo) || !shareCommune(a.comunas, b.comunas)) return false;
+  const gap = Math.max(time(a.creado_en), time(b.creado_en)) - Math.min(time(a.actualizado_en), time(b.actualizado_en));
+  if (gap > DAY_MS) return false;
+  return !NEEDS_NAME.includes(a.tipo) || shared(eventWords(a), eventWords(b)) > 0;
+}
+
+function mergeInto(target: Evento, other: Evento): Evento {
+  const known = new Set(target.actualizaciones.map((a) => a.url));
+  const actualizaciones = [...target.actualizaciones, ...other.actualizaciones.filter((a) => !known.has(a.url))].sort(
+    (a, b) => time(a.hora) - time(b.hora),
+  );
+  const latest = time(other.actualizado_en) > time(target.actualizado_en) ? other : target;
+  const next: Evento = {
+    ...target,
+    estado: latest.estado,
+    comunas: [...new Set([...target.comunas, ...other.comunas])],
+    actualizaciones,
+    resumen_actual: latest.resumen_actual,
+    cita_oficial: latest.cita_oficial ?? target.cita_oficial ?? other.cita_oficial,
+    creado_en: actualizaciones[0]!.hora,
+    actualizado_en: latest.actualizado_en,
+  };
+  next.nivel = levelOf(next);
+  if (next.nivel !== target.nivel) next.historial_nivel = [...target.historial_nivel, { nivel: next.nivel, desde: next.actualizado_en }];
+  next.fijado = isPinned(next);
+  return next;
+}
+
+/**
+ * Merges events that are the same incident into the oldest one. Returns the remaining events, the
+ * merged ids (old id → kept id, for redirects and for moving their news) and the kept ids that changed.
+ */
+export function mergeEvents(eventos: Evento[], _now: Date): { eventos: Evento[]; fusiones: Record<string, string>; cambiados: string[] } {
+  const ordered = [...eventos].sort((a, b) => time(a.creado_en) - time(b.creado_en));
+  const kept: Evento[] = [];
+  const fusiones: Record<string, string> = {};
+  const cambiados = new Set<string>();
+  for (const e of ordered) {
+    const i = kept.findIndex((k) => sameIncident(k, e));
+    if (i === -1) {
+      kept.push(e);
+      continue;
+    }
+    kept[i] = mergeInto(kept[i]!, e);
+    fusiones[e.id] = kept[i]!.id;
+    cambiados.add(kept[i]!.id);
+  }
+  const keptIds = new Set(kept.map((e) => e.id));
+  return { eventos: eventos.filter((e) => keptIds.has(e.id)).map((e) => kept.find((k) => k.id === e.id)!), fusiones, cambiados: [...cambiados] };
+}
+
+/** Words that tell a news item is about an incident of this type. */
+const TYPE_WORDS: Partial<Record<TipoEvento, RegExp[]>> = {
+  corte_agua: [/\bagua\b/, /\b(corte|cortes|suministro|reposicion|sin agua|interrup\w*|restablec\w*)\b/],
+  corte_luz: [/\b(luz|energia|electric\w*)\b/, /\b(corte|cortes|suministro|reposicion|sin luz|apagon|interrup\w*|restablec\w*)\b/],
+  incendio: [/\b(incendio|incendios|fuego|siniestro)\b/],
+  volcan: [/\bvolcan\w*\b/],
+};
+
+/**
+ * Loose news that belong to an event: same commune, published from a day before the event began
+ * to a day after its last update, with the words of its type (for fires, also a shared name).
+ * Catches the first report of an incident that came in before its event existed.
+ */
+export function joinLooseByRule(eventos: Evento[], noticias: Noticia[], _now: Date): { eventos: Evento[]; movidas: Noticia[]; cambiados: string[] } {
+  let out = eventos;
+  const movidas: Noticia[] = [];
+  const cambiados = new Set<string>();
+  for (const n of noticias) {
+    if (n.evento_id !== null || n.duplicada_de) continue;
+    const text = normalize(`${n.titulo} ${n.resumen}`);
+    const t = time(n.publicado_en);
+    const target = out.find((e) => {
+      const words = TYPE_WORDS[e.tipo];
+      if (!words || !shareCommune(e.comunas, n.comunas)) return false;
+      if (t < time(e.creado_en) - DAY_MS || t > time(e.actualizado_en) + DAY_MS) return false;
+      if (!words.every((re) => re.test(text))) return false;
+      if (OUTAGES.includes(e.tipo) && SCHEDULED.test(text)) return false;
+      return !NEEDS_NAME.includes(e.tipo) || shared(eventWords(e), newsWords(n)) > 0;
+    });
+    if (!target) continue;
+    const evento = absorb(target, [n]);
+    out = out.map((e) => (e.id === evento.id ? evento : e));
+    movidas.push({ ...n, evento_id: evento.id });
+    cambiados.add(evento.id);
+  }
+  return { eventos: out, movidas, cambiados: [...cambiados] };
+}
+
+/**
+ * Repeated news that are not an incident (the same story told by several outlets): same commune,
+ * published within 48 hours, with at least two distinctive words in common. Strict on purpose:
+ * a repeated item is hidden behind the one kept, so a wrong match would hide a different story.
+ */
+export function findDuplicates(noticias: Noticia[]): Group[] {
+  const loose = noticias
+    .filter((n) => n.evento_id === null && !n.duplicada_de)
+    .sort((a, b) => time(a.publicado_en) - time(b.publicado_en));
+  // Titles only: summaries add background words ("Chiloé", "salud") that unrelated stories share.
+  const words = new Map(loose.map((n) => [n.id, distinctive(n.titulo, n.comunas)]));
+  const same = (a: Noticia, b: Noticia) =>
+    (a.comunas.length === 0 ? b.comunas.length === 0 : shareCommune(a.comunas, b.comunas)) &&
+    Math.abs(time(a.publicado_en) - time(b.publicado_en)) <= 2 * DAY_MS &&
+    shared(words.get(a.id)!, words.get(b.id)!) >= 2;
+  // Every member must match every other one, so a chain of loose resemblances never joins two stories.
+  const groups: Noticia[][] = [];
+  for (const n of loose) {
+    const g = groups.find((members) => members.every((m) => same(m, n)));
+    if (g) g.push(n);
+    else groups.push([n]);
+  }
+  return groups.filter((g) => g.length > 1).map((g) => ({ evento_id: null, tipo: 'ninguno', estado: null, ids: g.map((n) => n.id) }));
+}
+
+/**
+ * Every fixed rule in order: merge events that are the same incident (their news follow), join
+ * loose news to their event, then mark repeated news. Returns the full lists, the events that
+ * changed and the merged ids (old → kept).
+ */
+export function applyFixedRules(
+  eventos: Evento[],
+  noticias: Noticia[],
+  now: Date,
+): { eventos: Evento[]; noticias: Noticia[]; cambiados: string[]; fusiones: Record<string, string> } {
+  const merged = mergeEvents(eventos, now);
+  const remapped = noticias.map((n) =>
+    n.evento_id && merged.fusiones[n.evento_id] ? { ...n, evento_id: merged.fusiones[n.evento_id]! } : n,
+  );
+  const joined = joinLooseByRule(merged.eventos, remapped, now);
+  const byId = new Map(joined.movidas.map((n) => [n.id, n]));
+  const linked = remapped.map((n) => byId.get(n.id) ?? n);
+  return {
+    eventos: joined.eventos,
+    noticias: applyDuplicates(linked, findDuplicates(linked)),
+    cambiados: [...new Set([...merged.cambiados, ...joined.cambiados])],
+    fusiones: merged.fusiones,
+  };
 }

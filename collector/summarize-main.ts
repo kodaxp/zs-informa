@@ -10,7 +10,7 @@ import { positiveIntArg } from './cli.ts';
 import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
 import { joinLooseNews } from './ai/regroup.ts';
 import { refreshSummaries } from './ai/rewrite.ts';
-import { closeStale, relevel } from './events.ts';
+import { applyFixedRules, closeStale, relevel } from './events.ts';
 import {
   allJsonFiles,
   chileDay,
@@ -21,6 +21,8 @@ import {
   NOTICIAS,
   readJson,
   recentDayFiles,
+  recordMerges,
+  removeEvents,
   rewriteNews,
   writeJson,
 } from './files.ts';
@@ -75,10 +77,15 @@ const joined = await joinLooseNews({
   ai,
   now,
 });
-const cambiados = [...new Set([...run.cambiados, ...joined.cambiados])];
-const reagrupadas = [...run.reagrupadas, ...joined.movidas];
+const movidas = new Map([...run.reagrupadas, ...joined.movidas].map((n) => [n.id, n]));
+// Fixed rules (no AI): same place, type and name is the same incident; repeated stories become one card.
+const pool = [...publicadas.map((n) => movidas.get(n.id) ?? n), ...nuevas];
+const fixed = applyFixedRules(joined.eventos, pool, now);
+const cambiados = [...new Set([...run.cambiados, ...joined.cambiados, ...fixed.cambiados])];
+const nuevasFinal = fixed.noticias.slice(publicadas.length);
+const reagrupadas = fixed.noticias.slice(0, publicadas.length).filter((n, i) => n !== publicadas[i]);
 // One call rewrites the title and summary of every event that got news, from all its updates.
-const eventos = await refreshSummaries(joined.eventos, cambiados, ai);
+const eventos = await refreshSummaries(fixed.eventos, cambiados, ai);
 
 console.log(
   `Modelo ${model} | enviados ${reporte.enviados} | publicadas ${reporte.publicadas} | ` +
@@ -86,10 +93,11 @@ console.log(
     (reporte.detenido_por_limite ? ' | detenido por límite de la API' : ''),
 );
 for (const e of reporte.errores) console.log(`  error: ${e}`);
-if (cambiados.length || stale.cerrados.length || stale.renivelados.length) {
+if (cambiados.length || stale.cerrados.length || stale.renivelados.length || reagrupadas.length) {
   console.log(
     `Eventos: ${cambiados.length} con novedades, ${stale.cerrados.length} finalizados por 24 h sin novedades, ` +
-      `${stale.renivelados.length} con nivel recalculado, ${reagrupadas.length} noticias anteriores sumadas a un evento`,
+      `${stale.renivelados.length} con nivel recalculado, ${reagrupadas.length} noticias anteriores reagrupadas, ` +
+      `${Object.keys(fixed.fusiones).length} eventos fusionados`,
   );
 }
 
@@ -101,9 +109,9 @@ if (dryRun) {
     console.log(`  evento ${e.id} [${e.tipo}/${e.nivel}/${e.estado}] ${e.titulo} (${e.actualizaciones.length} actualizaciones)`);
   }
 } else {
-  if (nuevas.length) {
+  if (nuevasFinal.length) {
     const dayFile = new URL(`${chileDay(now)}.json`, NOTICIAS);
-    writeJson(dayFile, [...readJson<Noticia[]>(dayFile, []), ...nuevas]);
+    writeJson(dayFile, [...readJson<Noticia[]>(dayFile, []), ...nuevasFinal]);
   }
   rewriteNews(NOTICIAS, reagrupadas);
   writeJson(cacheFile, pruneCache(cache, now));
@@ -111,5 +119,8 @@ if (dryRun) {
   for (const e of eventos.filter((x) => cambiados.includes(x.id) || stale.cerrados.includes(x.id) || stale.renivelados.includes(x.id))) {
     writeJson(new URL(`${e.id}.json`, EVENTOS), e);
   }
-  writeJson(new URL('activos.json', DATA), buildActivos({ noticias: [...publicadas, ...reagrupadas, ...nuevas], eventos, now }));
+  // Merged events are removed; their old links redirect to the kept event.
+  removeEvents(EVENTOS, Object.keys(fixed.fusiones));
+  recordMerges(new URL('fusiones.json', DATA), fixed.fusiones);
+  writeJson(new URL('activos.json', DATA), buildActivos({ noticias: fixed.noticias, eventos, now }));
 }
