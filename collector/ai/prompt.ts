@@ -63,7 +63,7 @@ Reglas:
 - categoria: una de emergencias, servicios, clima, comunidad, seguridad. El deporte no se publica (descartar, motivo "deporte").
 - Descarta (descartar: true, con motivo): farándula (también la farándula política), publicidad, opinión o columnas, aniversarios sin novedad, notas sin utilidad práctica para quien vive en la región ("irrelevante"), y la misma noticia ya publicada ("repetida", con repetida_de igual al id publicado).
 - Policial: solo se publica si pide evitar una zona, busca a una persona, avisa de una estafa activa o corta una calle; si no, descartar con motivo "policial". Nunca escribas nombres de víctimas, detenidos ni menores.
-- nivel: critico (alerta roja, evacuación, volcán en alerta EAV 3 o más), alto (alerta amarilla, incendio en combate cerca de zonas pobladas, Ruta 5 o paso Cardenal Samoré cortados), medio (cortes de servicios, alertas preventivas, emergencias controladas), informativo (el resto).
+- nivel: critico (alerta roja, evacuación, volcán en alerta EAV 3 o más), alto (alerta amarilla, incendio en combate cerca de zonas pobladas, Ruta 5 o paso Cardenal Samoré cortados, un corte de agua o de luz no programado que sigue afectando a un sector o una comuna), medio (cortes de servicios programados, alertas preventivas, emergencias controladas), informativo (el resto).
 - puntajes de 1 a 5: urgencia, alcance (cuánta gente afecta), cercania (a la Región de Los Lagos), novedad.
 - comunas: ids de esta lista que la noticia menciona: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
 - titulo: corto, informativo, sin adjetivos ni signos de exclamación.

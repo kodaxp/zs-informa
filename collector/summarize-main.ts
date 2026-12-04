@@ -9,7 +9,7 @@ import { buildActivos } from './activos.ts';
 import { positiveIntArg } from './cli.ts';
 import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
 import { refreshSummaries } from './ai/rewrite.ts';
-import { closeStale } from './events.ts';
+import { closeStale, relevel } from './events.ts';
 import {
   allJsonFiles,
   chileDay,
@@ -45,10 +45,13 @@ const noticiaFiles = recentDayFiles(NOTICIAS, now, 8);
 const publicadas = noticiaFiles.flatMap((f) => readJson<Noticia[]>(f, []));
 const cacheFile = new URL('ia.json', ESTADO);
 // Events with no news for 24 hours are finished before the new news are grouped.
-const stale = closeStale(
+const closed = closeStale(
   allJsonFiles(EVENTOS).map((f) => readJson<Evento>(f, {} as Evento)),
   now,
 );
+// Fixed level rules apply to open events too (for example an ongoing water cut is Alto).
+const leveled = relevel(closed.eventos, now);
+const stale = { eventos: leveled.eventos, cerrados: closed.cerrados, renivelados: leveled.cambiados };
 
 const ai = createGeminiClient(apiKey, model);
 const run = await runSummarize({
@@ -71,10 +74,10 @@ console.log(
     (reporte.detenido_por_limite ? ' | detenido por límite de la API' : ''),
 );
 for (const e of reporte.errores) console.log(`  error: ${e}`);
-if (cambiados.length || stale.cerrados.length) {
+if (cambiados.length || stale.cerrados.length || stale.renivelados.length) {
   console.log(
     `Eventos: ${cambiados.length} con novedades, ${stale.cerrados.length} finalizados por 24 h sin novedades, ` +
-      `${reagrupadas.length} noticias anteriores sumadas a un evento`,
+      `${stale.renivelados.length} con nivel recalculado, ${reagrupadas.length} noticias anteriores sumadas a un evento`,
   );
 }
 
@@ -93,7 +96,7 @@ if (dryRun) {
   rewriteNews(NOTICIAS, reagrupadas);
   writeJson(cacheFile, pruneCache(cache, now));
   writeJson(new URL('ultimo-resumen.json', ESTADO), { en: now.toISOString(), modelo: model, ...reporte });
-  for (const e of eventos.filter((x) => cambiados.includes(x.id) || stale.cerrados.includes(x.id))) {
+  for (const e of eventos.filter((x) => cambiados.includes(x.id) || stale.cerrados.includes(x.id) || stale.renivelados.includes(x.id))) {
     writeJson(new URL(`${e.id}.json`, EVENTOS), e);
   }
   writeJson(new URL('activos.json', DATA), buildActivos({ noticias: [...publicadas, ...reagrupadas, ...nuevas], eventos, now }));

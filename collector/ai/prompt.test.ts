@@ -111,6 +111,7 @@ describe('events in the classification call', () => {
     ]);
     expect(prompt).toContain('e-1 [incendio, en_curso] Incendio forestal en Alerce (puerto-montt)');
     expect(SYSTEM_INSTRUCTION).toContain('no la descartes como "repetida"');
+    expect(SYSTEM_INSTRUCTION).toContain('corte de agua o de luz no programado que sigue afectando');
     expect(buildPrompt([cand()], [])).toContain('No hay eventos abiertos.');
   });
 

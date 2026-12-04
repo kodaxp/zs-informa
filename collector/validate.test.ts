@@ -47,6 +47,7 @@ describe('validateLevel (double validation for Alto and Crítico)', () => {
     expect(await validateLevel({ ...input('alto'), ai: ai.client })).toEqual({ nivel: 'alto', validacion: 'aprobada' });
     expect(ai.calls[0]!.prompt).toContain(TEXTO);
     expect(ai.calls[0]!.prompt).toContain('Nivel propuesto: alto');
+    expect(ai.calls[0]!.system).toContain('corte de agua o de luz no programado que sigue afectando');
   });
 
   it('lowers to Medio when the source does not back the place, level or time', async () => {

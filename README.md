@@ -66,7 +66,7 @@ News about one incident (a fire, an alert, an unscheduled outage, a closed road)
 - Grouping: an open event of the same type that shares a commune gets the update. The classification call also lists the open events, and the AI settles doubtful cases and attaches follow-ups (for example a complaint about a fire). News that add something to an event are kept as updates, not discarded as repeated.
 - New events open only for incidents of level Medio or higher; scheduled outages and notices stay as news.
 - State: `en_curso`, `seguimiento` (controlled, restoring) or `finalizado`. Only an official source finishes an event; with no news for 24 hours it is finished automatically. An event is pinned while it is `en_curso` and Alto or Crítico.
-- Level: the latest official update's, otherwise the highest of its updates.
+- Level, in the spec's order: the latest official update's; then fixed rules (an unscheduled water or power cut in progress is Alto, and goes back to its base level in follow-up); then the highest validated level of its updates. Open events are re-leveled on every run.
 - The home page does not repeat the news of an open event as separate cards; the archive lists them.
 - When an event opens, the classification call also points out the news already published about the same incident (`relacionadas`); they join the event's timeline.
 - One AI call per run rewrites the title and the 3 or 4 lines of every event that got news, from all its updates. The card shows that summary and lists every source; tapping a step shows that update.

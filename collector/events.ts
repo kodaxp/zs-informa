@@ -40,11 +40,19 @@ function findEvent(eventos: Evento[], u: EventInput, now: Date): Evento | undefi
   return suggested?.tipo === u.tipo ? suggested : undefined;
 }
 
-/** Level: the latest official update's, otherwise the highest of its updates. */
+/** Unscheduled water and power cuts in progress are Alto (spec levels: "corte de luz masivo" is Alto). */
+const OUTAGES: TipoEvento[] = ['corte_agua', 'corte_luz'];
+
+/**
+ * Level, in the spec's order: the latest official update's; otherwise the fixed rules (an ongoing
+ * water or power cut is at least Alto); otherwise the highest validated level of its updates.
+ */
 function levelOf(e: Evento): Nivel {
   const oficiales = e.actualizaciones.filter((a) => a.oficial && a.nivel);
   if (oficiales.length) return oficiales.at(-1)!.nivel!;
-  return e.actualizaciones.reduce<Nivel>((max, a) => (a.nivel && RANK[a.nivel] > RANK[max] ? a.nivel : max), 'informativo');
+  const base = e.actualizaciones.reduce<Nivel>((max, a) => (a.nivel && RANK[a.nivel] > RANK[max] ? a.nivel : max), 'informativo');
+  if (OUTAGES.includes(e.tipo) && e.estado === 'en_curso' && RANK[base] < RANK.alto) return 'alto';
+  return base;
 }
 
 const toUpdate = (n: Noticia) => ({
@@ -60,7 +68,7 @@ function create(u: EventInput): Evento {
   const n = u.noticia;
   const oficial = n.fuente.tipo === 'oficial';
   const estado = stateFrom(u.estado ?? 'en_curso', oficial);
-  return {
+  const e: Evento = {
     id: `e-${n.id}`,
     tipo: u.tipo as TipoEvento,
     categoria: n.categoria,
@@ -77,8 +85,12 @@ function create(u: EventInput): Evento {
     actualizaciones: [toUpdate(n)],
     creado_en: n.publicado_en,
     actualizado_en: n.publicado_en,
-    fijado: isPinned({ estado, nivel: n.nivel }),
+    fijado: false,
   };
+  e.nivel = levelOf(e);
+  e.historial_nivel = [{ nivel: e.nivel, desde: n.publicado_en }];
+  e.fijado = isPinned(e);
+  return e;
 }
 
 function update(e: Evento, u: EventInput): Evento {
@@ -217,4 +229,19 @@ export function applyDuplicates(noticias: Noticia[], groups: Group[]): Noticia[]
     for (const n of rest) updates.set(n.id, { ...n, duplicada_de: keep!.id });
   }
   return noticias.map((n) => updates.get(n.id) ?? n);
+}
+
+/** Recomputes the level of open events (for example after a new fixed rule). Returns the list and the ids that changed. */
+export function relevel(eventos: Evento[], now: Date): { eventos: Evento[]; cambiados: string[] } {
+  const cambiados: string[] = [];
+  const out = eventos.map((e) => {
+    if (e.estado === 'finalizado') return e;
+    const nivel = levelOf(e);
+    if (nivel === e.nivel) return e;
+    cambiados.push(e.id);
+    const next: Evento = { ...e, nivel, historial_nivel: [...e.historial_nivel, { nivel, desde: now.toISOString() }] };
+    next.fijado = isPinned(next);
+    return next;
+  });
+  return { eventos: out, cambiados };
 }

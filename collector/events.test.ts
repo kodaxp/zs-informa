@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Evento, Noticia } from '../src/domain/types.ts';
-import { absorb, applyDuplicates, applyGroups, applyToEvents, closeStale, type EventInput } from './events.ts';
+import { absorb, applyDuplicates, applyGroups, applyToEvents, closeStale, type EventInput, relevel } from './events.ts';
 
 const NOW = new Date('2026-12-04T15:00:00Z');
 const ago = (h: number) => new Date(NOW.getTime() - h * 3600_000).toISOString();
@@ -209,5 +209,33 @@ describe('applyDuplicates (one card for repeated news that are not an incident)'
       { evento_id: null, tipo: 'ninguno', estado: null, ids: ['a', 'b'] },
     ]);
     expect(out.some((n) => n.duplicada_de)).toBe(false);
+  });
+});
+
+describe('fixed rule: unscheduled water and power cuts', () => {
+  it('makes an ongoing water or power cut event Alto and pins it', () => {
+    for (const tipo of ['corte_agua', 'corte_luz'] as const) {
+      const e = run([input(noticia('a'), { tipo })]).eventos[0]!;
+      expect([e.nivel, e.fijado]).toEqual(['alto', true]);
+    }
+  });
+
+  it('goes back to its base level and unpins when the cut is in follow-up', () => {
+    const first = run([input(noticia('a', { publicado_en: ago(3) }), { tipo: 'corte_agua' })]).eventos;
+    const e = run([input(noticia('b', { publicado_en: ago(1) }), { tipo: 'corte_agua', estado: 'seguimiento' })], first).eventos[0]!;
+    expect([e.nivel, e.fijado, e.historial_nivel.map((h) => h.nivel)]).toEqual(['medio', false, ['alto', 'medio']]);
+  });
+
+  it('does not change other incident types, and the official level still wins', () => {
+    expect(run([input(noticia('a'), { tipo: 'incendio' })]).eventos[0]!.nivel).toBe('medio');
+    const oficial = noticia('a', { fuente: { id: 'saesa', nombre: 'SAESA', tipo: 'oficial', url: 'https://saesa' } });
+    expect(run([input(oficial, { tipo: 'corte_luz' })]).eventos[0]!.nivel).toBe('medio');
+  });
+
+  it('relevel applies the rule to events saved before it existed', () => {
+    const old = { ...run([input(noticia('a'), { tipo: 'incendio' })]).eventos[0]!, tipo: 'corte_agua' as const };
+    const { eventos, cambiados } = relevel([old], NOW);
+    expect([eventos[0]!.nivel, eventos[0]!.fijado, cambiados]).toEqual(['alto', true, ['e-a']]);
+    expect(relevel(eventos, NOW).cambiados).toEqual([]);
   });
 });
