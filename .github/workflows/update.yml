@@ -1,0 +1,95 @@
+# Every 10 minutes: read the sources, summarize with Gemini, save the new news and publish the site.
+# Setup (once): Settings > Pages > Source: GitHub Actions; secret GEMINI_API_KEY.
+name: Update and publish
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# One run at a time: state is shared through the cache and the archive through git.
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: npm
+
+      - run: npm ci
+
+      # Collector state (seen items, source health, AI cache, candidates) is not in git.
+      - name: Restore state
+        uses: actions/cache/restore@v6
+        with:
+          path: |
+            data/estado
+            data/entrada
+          key: state-${{ github.run_id }}
+          restore-keys: state-
+
+      - name: Collect
+        run: npm run collect
+
+      - name: Summarize
+        run: npm run summarize
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Save state
+        if: always()
+        uses: actions/cache/save@v6
+        with:
+          path: |
+            data/estado
+            data/entrada
+          key: state-${{ github.run_id }}
+
+      # Only the published news archive is committed, and only when it changed.
+      - name: Commit new news
+        run: |
+          for dir in data/noticias data/eventos; do
+            if [ -d "$dir" ]; then git add "$dir"; fi
+          done
+          if git diff --cached --quiet; then
+            echo "No new news."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(data): add news $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
+
+      - run: npm run build
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

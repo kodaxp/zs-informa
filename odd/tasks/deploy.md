@@ -19,11 +19,12 @@ Assumptions:
 
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
-| T1 | A2, A3 | inline | pending | |
-| T2 | S1, S2, S3, A1, A4 | inline | pending | |
+| T1 | A2, A3 | inline | done | db15491 |
+| T2 | S1, S2, S3, A1, A4 | inline | done | (this commit) |
 
 T1: guard against republishing and pruning. T2: workflow, setup docs.
 
 ## Log
 
 - L1 (2026-12-04): "vamos con la 7 entonces".
+- L2 (2026-12-04): T1 and T2 done. Checks: vitest 89/89 (republish guard, cache pruning, day-file pruning RED then GREEN), tsc clean, workflow YAML parses. Not verified: the workflow itself (actionlint not installed; first real run needs push, Pages source set to GitHub Actions and the GEMINI_API_KEY secret).

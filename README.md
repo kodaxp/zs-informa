@@ -57,3 +57,18 @@ Sources: Senapred through its public Telegram preview, Google News (one search p
 - `-- --dry-run` prints the result and writes nothing.
 
 Files it writes: `data/noticias/AAAA-MM-DD.json` (published news), `data/estado/ia.json`, `data/estado/ultimo-resumen.json` and `data/activos.json`, which the site reads. Running it replaces the example data; `npm run data:sample` restores it.
+
+## Publishing (GitHub Actions)
+
+`.github/workflows/update.yml` runs every 10 minutes (GitHub may delay scheduled runs), on every push to `main` and by hand (Actions > Update and publish > Run workflow). It collects, summarizes, commits new news to `data/noticias/` and publishes the site on GitHub Pages.
+
+- Collector state (`data/estado/`, `data/entrada/`) lives in the Actions cache, not in git. If the cache is lost, news already published are not sent to the AI again.
+- `data/activos.json` is rebuilt on every run for the published site but not committed; in the repository it keeps the example data for local work.
+
+One-time setup:
+
+1. Settings > Pages > Build and deployment > Source: **GitHub Actions**.
+2. Add the Gemini key as a secret, from the repository folder (reads `.env`, never prints the key):
+   ```
+   gh secret set GEMINI_API_KEY --body "$(sed -n 's/^GEMINI_API_KEY=//p' .env)"
+   ```
