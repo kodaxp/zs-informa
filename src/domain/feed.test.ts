@@ -5,7 +5,9 @@ import {
   updatedLabel,
   eventSources,
   buildHome,
+  contentVersion,
   estadoLabel,
+  liveState,
   freshness,
   relativeTime,
   timelineSteps,
@@ -77,7 +79,7 @@ describe('buildHome', () => {
   it('does not pin events in seguimiento or finalizado, and hides finalizado', () => {
     const home = buildHome({
       eventos: [
-        evento({ id: 'seg', estado: 'seguimiento' }),
+        evento({ id: 'seg', actualizado_en: '2026-12-04T08:00:00-03:00' }),
         evento({ id: 'fin', estado: 'finalizado' }),
       ],
       noticias: [],
@@ -255,7 +257,7 @@ describe('relativeTime', () => {
 
 describe('estadoLabel', () => {
   it('maps every state to a general label', () => {
-    expect(estadoLabel('en_curso')).toBe('En curso');
+    expect(estadoLabel('en_curso')).toBe('En vivo');
     expect(estadoLabel('seguimiento')).toBe('En seguimiento');
     expect(estadoLabel('finalizado')).toBe('Finalizado');
   });
@@ -314,5 +316,46 @@ describe('archiveByDay with events', () => {
       [fin, abierto],
     );
     expect(days.map((d) => [d.label, d.items.map(itemId)])).toEqual([['Miércoles 2 de diciembre', ['e-fin', 'd']]]);
+  });
+});
+
+describe('contentVersion', () => {
+  const base = { generado_en: '2026-12-04T20:00:00Z', region: 'los-lagos', eventos: [], noticias: [] };
+
+  it('does not change when only the generation time changes', () => {
+    expect(contentVersion({ ...base, generado_en: '2026-12-04T20:10:00Z' })).toBe(contentVersion(base));
+  });
+
+  it('changes when the news or events change', () => {
+    const conNoticia = { ...base, noticias: [{ id: 'a' }] } as unknown as typeof base;
+    expect(contentVersion(conNoticia)).not.toBe(contentVersion(base));
+  });
+});
+
+describe('liveState', () => {
+  const at = (iso: string) => new Date(iso);
+  const last = (iso: string) => evento({ actualizado_en: iso });
+
+  it('is En vivo for 6 hours of activity after the last update, then En seguimiento', () => {
+    const e = last('2026-12-04T17:00:00-03:00');
+    expect(liveState(e, at('2026-12-04T22:59:00-03:00'))).toBe('en_curso');
+    expect(liveState(e, at('2026-12-04T23:00:00-03:00'))).toBe('seguimiento');
+  });
+
+  it('does not count the night (00:00 to 07:00): an update at 21:00 stays En vivo until 10:00', () => {
+    const e = last('2026-12-04T21:00:00-03:00');
+    expect(liveState(e, at('2026-12-05T09:59:00-03:00'))).toBe('en_curso');
+    expect(liveState(e, at('2026-12-05T10:00:00-03:00'))).toBe('seguimiento');
+  });
+
+  it('counts from 07:00 for an update made during the night', () => {
+    const e = last('2026-12-05T02:00:00-03:00');
+    expect(liveState(e, at('2026-12-05T12:59:00-03:00'))).toBe('en_curso');
+    expect(liveState(e, at('2026-12-05T13:00:00-03:00'))).toBe('seguimiento');
+  });
+
+  it('ignores the state the AI read from the text, except finalizado', () => {
+    expect(liveState(evento({ estado: 'seguimiento', actualizado_en: '2026-12-04T17:00:00-03:00' }), NOW)).toBe('en_curso');
+    expect(liveState(evento({ estado: 'finalizado', actualizado_en: '2026-12-04T17:00:00-03:00' }), NOW)).toBe('finalizado');
   });
 });

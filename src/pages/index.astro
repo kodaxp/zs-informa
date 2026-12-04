@@ -5,7 +5,7 @@ import Icon from '../components/Icon.astro';
 import EventCard from '../components/EventCard.astro';
 import NewsCard from '../components/NewsCard.astro';
 import CategoryChips from '../components/CategoryChips.astro';
-import { buildHome, freshness } from '../domain/feed';
+import { buildHome, contentVersion, freshness } from '../domain/feed';
 import { activos, url } from '../lib/data';
 
 const now = new Date();
@@ -41,7 +41,7 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
     </div>
   </header>
 
-  <main class="container feed" data-generado={activos.generado_en}>
+  <main class="container feed" data-generado={activos.generado_en} data-version={contentVersion(activos)}>
     <div class="stale" data-stale hidden={!fresh.stale} role="status">
       <Icon name="alerta" size={18} />
       <span>Los datos pueden estar atrasados. <span data-fresh-full>{fresh.label}</span>.</span>

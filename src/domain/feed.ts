@@ -1,4 +1,4 @@
-import type { Actualizacion, Categoria, EstadoEvento, Evento, Nivel, Noticia } from './types';
+import type { Activos, Actualizacion, Categoria, EstadoEvento, Evento, Nivel, Noticia } from './types';
 
 export const TIME_ZONE = 'America/Santiago';
 const HOUR = 60 * 60 * 1000;
@@ -9,7 +9,7 @@ const MAX_STEPS = 5;
 const LEVEL_RANK: Record<Nivel, number> = { critico: 0, alto: 1, medio: 2, informativo: 3 };
 
 const ESTADO_LABEL: Record<EstadoEvento, string> = {
-  en_curso: 'En curso',
+  en_curso: 'En vivo',
   seguimiento: 'En seguimiento',
   finalizado: 'Finalizado',
 };
@@ -49,8 +49,55 @@ export interface Home {
   hasCritical: boolean;
 }
 
-function isPinned(e: Evento): boolean {
-  return e.estado === 'en_curso' && (e.nivel === 'critico' || e.nivel === 'alto');
+/** Hours of activity without news after which an open event goes from En vivo to En seguimiento. */
+const LIVE_ACTIVE_HOURS = 6;
+/** Night hours in Chile (00:00 to 07:00) do not count: outlets rarely publish then. */
+const NIGHT_END_HOUR = 7;
+
+const localClock = new Intl.DateTimeFormat('en-GB', {
+  timeZone: TIME_ZONE,
+  hour: '2-digit',
+  minute: '2-digit',
+  second: '2-digit',
+  hourCycle: 'h23',
+});
+
+/** Milliseconds since local midnight in Chile. */
+function msSinceLocalMidnight(ms: number): number {
+  const parts = Object.fromEntries(localClock.formatToParts(ms).map((p) => [p.type, Number(p.value)]));
+  return ((parts.hour ?? 0) * 3600 + (parts.minute ?? 0) * 60 + (parts.second ?? 0)) * 1000 + (ms % 1000);
+}
+
+/** Time between two instants, leaving out the night hours. */
+export function activeMsBetween(from: number, to: number): number {
+  const nightEnd = NIGHT_END_HOUR * HOUR;
+  let active = 0;
+  let cur = from;
+  while (cur < to) {
+    const sinceMidnight = msSinceLocalMidnight(cur);
+    if (sinceMidnight < nightEnd) {
+      cur += nightEnd - sinceMidnight;
+    } else {
+      const next = cur + (24 * HOUR - sinceMidnight);
+      active += Math.min(next, to) - cur;
+      cur = next;
+    }
+  }
+  return active;
+}
+
+/**
+ * State shown to people, from the time of the last update rather than the AI's reading of the text:
+ * En vivo for 6 hours of activity after the last update, then En seguimiento. Finalizado (an official
+ * source said so, or 24 hours without news) is kept.
+ */
+export function liveState(e: Pick<Evento, 'estado' | 'actualizado_en'>, now: Date): EstadoEvento {
+  if (e.estado === 'finalizado') return 'finalizado';
+  return activeMsBetween(time(e.actualizado_en), now.getTime()) < LIVE_ACTIVE_HOURS * HOUR ? 'en_curso' : 'seguimiento';
+}
+
+function isPinned(e: Evento, now: Date): boolean {
+  return liveState(e, now) === 'en_curso' && (e.nivel === 'critico' || e.nivel === 'alto');
 }
 
 /** A news item is shown while in force, or for 48 hours when it has no end date. */
@@ -67,13 +114,13 @@ export function buildHome(input: HomeInput): Home {
   const inCategory = (x: { categoria: Categoria }) => cat === null || x.categoria === cat;
 
   const open = input.eventos.filter((e) => e.estado !== 'finalizado' && allowed(e));
-  const hasCritical = open.some((e) => isPinned(e) && e.nivel === 'critico');
+  const hasCritical = open.some((e) => isPinned(e, input.now) && e.nivel === 'critico');
   const byEventDate = byLevelThenNewest<Evento>((e) => e.actualizado_en);
 
   // The news of an open event are already in its card and timeline.
   const inOpenEvent = new Set(open.map((e) => e.id));
 
-  const followUp = open.filter((e) => !isPinned(e) && inCategory(e)).sort(byEventDate);
+  const followUp = open.filter((e) => !isPinned(e, input.now) && inCategory(e)).sort(byEventDate);
   const news = input.noticias
       .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now) && !n.duplicada_de && !(n.evento_id && inOpenEvent.has(n.evento_id)))
       .sort(byLevelThenNewest<Noticia>((n) => n.publicado_en));
@@ -85,7 +132,7 @@ export function buildHome(input: HomeInput): Home {
     .map((x) => (x.tipo === 'evento' ? { tipo: 'evento', evento: x.evento } : { tipo: 'noticia', noticia: x.noticia }));
 
   return {
-    pinned: open.filter((e) => isPinned(e) && inCategory(e)).sort(byEventDate),
+    pinned: open.filter((e) => isPinned(e, input.now) && inCategory(e)).sort(byEventDate),
     followUp,
     news,
     recent,
@@ -229,4 +276,15 @@ export function updatedLabel(iso: string, now: Date): string {
   if (then.key === chileDate(now).key) return clock(iso);
   if (then.key === chileDate(new Date(now.getTime() - 24 * HOUR)).key) return `ayer ${clock(iso)}`;
   return `${then.day} ${MONTHS[then.month - 1]} ${clock(iso)}`;
+}
+
+/**
+ * Short hash of what the home page shows. The collector rewrites generado_en on every run, so open
+ * pages compare this instead and reload only when the news or events changed.
+ */
+export function contentVersion(a: Activos): string {
+  const text = JSON.stringify([a.eventos, a.noticias]);
+  let h = 0x811c9dc5;
+  for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 0x01000193);
+  return (h >>> 0).toString(36);
 }

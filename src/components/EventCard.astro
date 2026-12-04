@@ -1,6 +1,6 @@
 ---
 import type { Evento } from '../domain/types';
-import { estadoLabel, eventSources, timelineSteps, updatedLabel } from '../domain/feed';
+import { estadoLabel, eventSources, liveState, timelineSteps, updatedLabel } from '../domain/feed';
 import { CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../lib/data';
 import Icon from './Icon.astro';
 import ShareButton from './ShareButton.astro';
@@ -9,6 +9,8 @@ interface Props { evento: Evento }
 const { evento: e } = Astro.props;
 
 const steps = timelineSteps(e.actualizaciones);
+// Shown state comes from the time of the last update (see liveState); the page refreshes it while open.
+const estado = liveState(e, new Date());
 const last = steps.at(-1);
 const href = url(`evento/${e.id}/`);
 const place = placeLabel(e);
@@ -18,7 +20,7 @@ const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : '
 const summaryInfo = `Resumen de ${e.actualizaciones.length} ${e.actualizaciones.length === 1 ? 'actualización' : 'actualizaciones'}`;
 ---
 <article
-  class:list={['card', `card--${e.nivel}`, { 'card--pinned': e.estado === 'en_curso' }]}
+  class:list={['card', `card--${e.nivel}`, { 'card--pinned': estado === 'en_curso' }]}
   data-card
   data-categoria={e.categoria}
   data-alcance={e.alcance}
@@ -28,9 +30,9 @@ const summaryInfo = `Resumen de ${e.actualizaciones.length} ${e.actualizaciones.
     <span class={`badge badge--${e.nivel}`}>{NIVEL_LABEL[e.nivel]}</span>
     <Icon name={e.categoria} size={18} />
     <span>{CATEGORIA_LABEL[e.categoria]}</span>
-    <span class:list={['estado', `estado--${e.estado}`]}>
-      {e.estado === 'en_curso' && <Icon name="en-vivo" size={14} />}
-      {e.estado === 'en_curso' ? 'En vivo' : estadoLabel(e.estado)}
+    <span class:list={['estado', `estado--${estado}`]} data-live={e.estado === 'finalizado' ? undefined : e.actualizado_en}>
+      <span class="live-icon" hidden={estado !== 'en_curso'}><Icon name="en-vivo" size={14} /></span>
+      <span data-live-label>{estadoLabel(estado)}</span>
     </span>
     <span class="meta-time" data-updated={e.actualizado_en}>act. {updatedLabel(e.actualizado_en, new Date())}</span>
   </div>
@@ -86,6 +88,8 @@ const summaryInfo = `Resumen de ${e.actualizaciones.length} ${e.actualizaciones.
     border: 1px solid var(--line); font-size: 12px; font-weight: 700; color: var(--muted);
   }
   .estado--en_curso { color: var(--critico); border-color: var(--critico-line); }
+  .live-icon { display: inline-flex; }
+  .live-icon[hidden] { display: none; }
   .meta { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
   .meta-time { margin-left: auto; }
   h3 { font-size: 17px; line-height: 1.3; }
