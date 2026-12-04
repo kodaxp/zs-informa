@@ -16,6 +16,8 @@ export interface Places {
 export interface PlaceHint {
   /** The commune a source query was about (for example a Google News search per commune). */
   comuna?: string;
+  /** Fixed commune of the source (a municipal feed): used when the text names no place. */
+  fija?: string;
 }
 
 interface Term {
@@ -50,6 +52,9 @@ export function createPlaceDetector(config: ComunasConfig) {
       .sort((a, b) => a.pos - b.pos);
 
     const comunas = [...new Set(accepted.map((h) => h.comuna))];
+    if (comunas.length === 0 && provinces.length === 0 && !regionMention && hint.fija && byId.has(hint.fija)) {
+      comunas.push(hint.fija);
+    }
     const provinceIds = new Set<Provincia>([
       ...comunas.map((id) => byId.get(id)!.provincia),
       ...(comunas.length === 0 ? provinces.map((p) => p.id) : []),

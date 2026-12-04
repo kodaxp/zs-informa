@@ -1,0 +1,51 @@
+{
+  "excluir": [
+    "farándula",
+    "horóscopo",
+    "reality",
+    "teleserie",
+    "publirreportaje",
+    "contenido patrocinado",
+    "carta al director",
+    "columna de opinión"
+  ],
+  "deporte": [
+    "fútbol",
+    "campeonato",
+    "Deportes Puerto Montt",
+    "Provincial Osorno",
+    "Deportes Osorno",
+    "Primera B",
+    "Segunda División",
+    "Tercera División"
+  ],
+  "policial": [
+    "homicidio",
+    "asesinato",
+    "femicidio",
+    "detenido",
+    "detenidos",
+    "detenida",
+    "formalizado",
+    "formalizada",
+    "robo",
+    "robos",
+    "asalto",
+    "portonazo",
+    "encerrona",
+    "balacera",
+    "baleado",
+    "apuñalado",
+    "microtráfico"
+  ],
+  "policial_publicable": [
+    "presunta desgracia",
+    "se busca",
+    "búsqueda de",
+    "estafa",
+    "evite el sector",
+    "evitar el sector",
+    "desvío",
+    "corte de tránsito"
+  ]
+}

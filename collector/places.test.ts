@@ -67,3 +67,10 @@ describe('detectPlaces', () => {
     expect(detect('Corte de agua en Frutillar').ubicacion).toEqual({ lat: -41.1258, lng: -73.0604 });
   });
 });
+
+describe('fixed commune of a source', () => {
+  it('is used only when the text names no place', () => {
+    expect(detect('Convocatoria Foodtrucks', { fija: 'puerto-montt' }).comunas).toEqual(['puerto-montt']);
+    expect(detect('Operativo en Frutillar', { fija: 'puerto-montt' }).comunas).toEqual(['frutillar']);
+  });
+});
