@@ -1,0 +1,20 @@
+---
+import Icon from './Icon.astro';
+import ShareButton from './ShareButton.astro';
+import { url } from '../lib/data';
+
+interface Props { label: string; shareUrl: string; shareTitle: string }
+const { label, shareUrl, shareTitle } = Astro.props;
+---
+<header class="top">
+  <div class="container inner">
+    <a class="icon-btn" href={url('')} aria-label="Volver al inicio"><Icon name="volver" size={22} strokeWidth={2.2} /></a>
+    <span class="label">{label}</span>
+    <ShareButton variant="pill" url={shareUrl} title={shareTitle} />
+  </div>
+</header>
+<style>
+  .top { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .inner { display: flex; align-items: center; gap: 4px; padding: 8px 12px 8px 4px; }
+  .label { flex-grow: 1; font-weight: 700; font-size: 16px; }
+</style>

@@ -1,8 +1,28 @@
-import type { Activos, Categoria } from '../domain/types';
+import type { Activos, Categoria, Evento, Noticia } from '../domain/types';
 import activosJson from '../../data/activos.json';
 
 /** Data read at build time. The site is rebuilt whenever data/activos.json changes. */
 export const activos = activosJson as Activos;
+
+// Archive written by the collector (phase 2): one file per event and one per day
+// of news. Detail pages are built from the archive plus the active data, so a
+// shared link keeps working after the item leaves the home page.
+const eventFiles = import.meta.glob<Evento>('../../data/eventos/*.json', { eager: true, import: 'default' });
+const newsFiles = import.meta.glob<Noticia[]>('../../data/noticias/*.json', { eager: true, import: 'default' });
+
+function mergeById<T extends { id: string }>(archive: T[], active: T[]): T[] {
+  const byId = new Map(archive.map((x) => [x.id, x]));
+  for (const x of active) byId.set(x.id, x);
+  return [...byId.values()];
+}
+
+export function allEventos(): Evento[] {
+  return mergeById(Object.values(eventFiles), activos.eventos);
+}
+
+export function allNoticias(): Noticia[] {
+  return mergeById(Object.values(newsFiles).flat(), activos.noticias);
+}
 
 /** Prefixes a site-relative path with the deploy base (GitHub Pages project path). */
 export function url(path = ''): string {

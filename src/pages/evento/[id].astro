@@ -1,0 +1,102 @@
+---
+import type { GetStaticPaths } from 'astro';
+import type { Evento } from '../../domain/types';
+import Layout from '../../layouts/Layout.astro';
+import DetailHeader from '../../components/DetailHeader.astro';
+import MapBlock from '../../components/MapBlock.astro';
+import Icon from '../../components/Icon.astro';
+import { clock, estadoLabel } from '../../domain/feed';
+import { allEventos, CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../../lib/data';
+
+export const getStaticPaths = (() =>
+  allEventos().map((evento) => ({ params: { id: evento.id }, props: { evento } }))) satisfies GetStaticPaths;
+
+interface Props { evento: Evento }
+const { evento: e } = Astro.props;
+const href = url(`evento/${e.id}/`);
+const timeline = [...e.actualizaciones].sort((a, b) => b.hora.localeCompare(a.hora));
+const officialSource = timeline.find((u) => u.url)?.fuente;
+---
+<Layout title={e.titulo} description={e.resumen_actual}>
+  <DetailHeader label={e.estado === 'finalizado' ? 'Evento' : 'Evento en vivo'} shareUrl={href} shareTitle={e.titulo} />
+  <main class="container page" style={`--lvl: var(--${e.nivel === 'informativo' ? 'info' : e.nivel})`}>
+    <div class="tags">
+      <span class={`badge badge--${e.nivel}`}>{NIVEL_LABEL[e.nivel]}</span>
+      <span class:list={['estado', `estado--${e.estado}`]}>
+        {e.estado === 'en_curso' && <Icon name="en-vivo" size={14} />}
+        {estadoLabel(e.estado)}
+      </span>
+      <span class="cat"><Icon name={e.categoria} size={16} />{CATEGORIA_LABEL[e.categoria]}</span>
+    </div>
+
+    <div class="heading">
+      <h1>{e.titulo}</h1>
+      <p class="sub">Última actualización {clock(e.actualizado_en)} · {placeLabel(e)}{e.alcance === 'regional' ? ', Los Lagos' : ''}</p>
+    </div>
+
+    <p class="summary">{e.resumen_actual}</p>
+
+    {e.cita_oficial && (
+      <div class="box official">
+        <span class="kicker">Instrucción oficial{officialSource ? ` · ${officialSource}` : ''}</span>
+        <p class="quote">«{e.cita_oficial}»</p>
+      </div>
+    )}
+
+    {e.ubicacion && <MapBlock ubicacion={e.ubicacion} nivel={e.nivel} titulo={e.titulo} />}
+
+    <section class="timeline-section" aria-labelledby="tl">
+      <h2 id="tl">Línea de tiempo</h2>
+      <ol class="timeline">
+        {timeline.map((u, i) => (
+          <li class:list={['tl-item', { current: i === 0 }]}>
+            <span class="tl-time">{clock(u.hora)}</span>
+            <span class="tl-rail" aria-hidden="true"><span class="tl-dot"></span><span class="tl-line"></span></span>
+            <span class="tl-body">
+              <span class="tl-text">{u.texto}</span>
+              <a class="tl-source" href={u.url} target="_blank" rel="noopener">{u.fuente}</a>
+            </span>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <p class="note">Resumen automático de fuentes oficiales y medios. Ante una emergencia, sigue las instrucciones de Senapred y las autoridades.</p>
+  </main>
+</Layout>
+
+<style>
+  .page { padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+  .tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
+  .estado {
+    display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: 12px;
+    font-weight: 700; background: var(--surface); border: 1px solid var(--line); color: var(--muted);
+  }
+  .estado--en_curso { color: var(--critico); border-color: var(--critico-line); }
+  .cat { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); }
+  .heading { display: flex; flex-direction: column; gap: 6px; }
+  h1 { font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; }
+  .sub { font-size: 14px; color: var(--muted); }
+  .summary { font-size: 16px; line-height: 1.5; color: #23262c; }
+  .box { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+  .official { border-color: var(--critico-line); }
+  .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+  .quote { font-size: 16px; line-height: 1.45; font-weight: 600; }
+  .timeline-section { display: flex; flex-direction: column; gap: 12px; }
+  h2 { font-size: 17px; }
+  .timeline { list-style: none; margin: 0; padding: 0; }
+  .tl-item { display: grid; grid-template-columns: 52px 16px minmax(0, 1fr); gap: 8px; }
+  .tl-time { font-size: 14px; font-weight: 700; padding-top: 1px; }
+  .tl-rail { display: flex; flex-direction: column; align-items: center; }
+  .tl-dot { width: 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: #8a8d94; flex-shrink: 0; }
+  .current .tl-dot {
+    width: 14px; height: 14px; margin-top: 3px; background: var(--lvl);
+    box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--lvl);
+  }
+  .tl-line { flex-grow: 1; width: 2px; margin-top: 6px; background: #d0d0cb; }
+  .tl-item:last-child .tl-line { background: transparent; }
+  .tl-body { display: flex; flex-direction: column; gap: 4px; padding-bottom: 18px; }
+  .tl-text { font-size: 15px; line-height: 1.45; }
+  .tl-source { font-size: 13px; color: var(--link); text-decoration: underline; }
+  .note { font-size: 13px; line-height: 1.45; color: var(--muted); }
+</style>

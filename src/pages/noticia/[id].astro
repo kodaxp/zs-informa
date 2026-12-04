@@ -1,0 +1,82 @@
+---
+import type { GetStaticPaths } from 'astro';
+import type { Noticia } from '../../domain/types';
+import Layout from '../../layouts/Layout.astro';
+import DetailHeader from '../../components/DetailHeader.astro';
+import MapBlock from '../../components/MapBlock.astro';
+import Icon from '../../components/Icon.astro';
+import { clock, TIME_ZONE } from '../../domain/feed';
+import { allNoticias, CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../../lib/data';
+
+export const getStaticPaths = (() =>
+  allNoticias().map((noticia) => ({ params: { id: noticia.id }, props: { noticia } }))) satisfies GetStaticPaths;
+
+interface Props { noticia: Noticia }
+const { noticia: n } = Astro.props;
+const href = url(`noticia/${n.id}/`);
+const dateFmt = new Intl.DateTimeFormat('es-CL', { timeZone: TIME_ZONE, day: 'numeric', month: 'long' });
+const when = (iso: string) => `${dateFmt.format(new Date(iso))}, ${clock(iso)}`;
+const datos = [...(n.datos ?? [])];
+if (n.vigente_hasta) datos.push({ etiqueta: 'Vigente hasta', valor: when(n.vigente_hasta) });
+---
+<Layout title={n.titulo} description={n.resumen}>
+  <DetailHeader label="Noticia" shareUrl={href} shareTitle={n.titulo} />
+  <main class="container page">
+    <div class="tags">
+      <span class={`badge badge--${n.nivel}`}>{NIVEL_LABEL[n.nivel]}</span>
+      <span class="cat"><Icon name={n.categoria} size={16} />{CATEGORIA_LABEL[n.categoria]}</span>
+      {n.alcance === 'nacional' && <span class="place--nacional">Nacional</span>}
+    </div>
+    <div class="heading">
+      <h1>{n.titulo}</h1>
+      <p class="sub">Publicado el {when(n.publicado_en)} · {placeLabel(n)}</p>
+    </div>
+    <p class="summary">{n.resumen}</p>
+
+    {n.cita_oficial && (
+      <div class="box">
+        <span class="kicker">Instrucción oficial · {n.fuente.nombre}</span>
+        <p class="quote">«{n.cita_oficial}»</p>
+      </div>
+    )}
+
+    {datos.length > 0 && (
+      <dl class="facts">
+        {datos.map((d) => (
+          <div class="fact"><dt>{d.etiqueta}</dt><dd>{d.valor}</dd></div>
+        ))}
+      </dl>
+    )}
+
+    {n.ubicacion && <MapBlock ubicacion={n.ubicacion} nivel={n.nivel} titulo={n.titulo} />}
+
+    <a class="source" href={n.fuente.url} target="_blank" rel="noopener">
+      Ver fuente original: {n.fuente.nombre}
+      <Icon name="externo" size={18} />
+    </a>
+    <p class="note">Resumen automático de la fuente citada. Ante una emergencia, sigue las instrucciones de Senapred y las autoridades.</p>
+  </main>
+</Layout>
+
+<style>
+  .page { padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+  .tags { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; }
+  .cat { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); }
+  .heading { display: flex; flex-direction: column; gap: 6px; }
+  h1 { font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; }
+  .sub { font-size: 14px; color: var(--muted); }
+  .summary { font-size: 16px; line-height: 1.5; color: #23262c; }
+  .box { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--critico-line); }
+  .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+  .quote { font-size: 16px; line-height: 1.45; font-weight: 600; }
+  .facts { margin: 0; padding: 4px 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); font-size: 15px; }
+  .fact { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; }
+  .fact + .fact { border-top: 1px solid var(--line-2); }
+  dt { color: var(--muted); }
+  dd { margin: 0; text-align: right; }
+  .source {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 52px; padding: 0 14px;
+    border-radius: 14px; background: var(--surface); border: 1px solid var(--line); font-size: 15px; font-weight: 600; color: var(--link);
+  }
+  .note { font-size: 13px; line-height: 1.45; color: var(--muted); }
+</style>

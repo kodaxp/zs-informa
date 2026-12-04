@@ -1,0 +1,36 @@
+---
+import type { Nivel, Ubicacion } from '../domain/types';
+import { distanceLabel, nearestCity } from '../domain/geo';
+import Icon from './Icon.astro';
+
+interface Props { ubicacion: Ubicacion; nivel: Nivel; titulo: string }
+const { ubicacion, nivel, titulo } = Astro.props;
+const distance = distanceLabel(nearestCity(ubicacion));
+---
+<div class="map-block" data-map data-lat={ubicacion.lat} data-lng={ubicacion.lng} data-nivel={nivel} data-titulo={titulo}>
+  <button type="button" class="toggle" aria-expanded="false" data-map-toggle>
+    <Icon name="ubicacion" />
+    <span class="labels">
+      <span class="title" data-map-label>Ver mapa</span>
+      <span class="sub">{distance}</span>
+    </span>
+    <Icon name="chevron" size={18} strokeWidth={2.5} class="chev" />
+  </button>
+  <div class="map" data-map-canvas hidden></div>
+</div>
+<script>
+  import { initMaps } from '../scripts/map';
+  initMaps();
+</script>
+<style>
+  .map-block { border-radius: 14px; background: var(--surface); border: 1px solid var(--line); overflow: hidden; }
+  .toggle {
+    width: 100%; min-height: 52px; display: flex; align-items: center; gap: 10px; padding: 0 14px;
+    border: none; background: transparent; text-align: left;
+  }
+  .labels { flex-grow: 1; display: flex; flex-direction: column; }
+  .title { font-weight: 700; font-size: 15px; }
+  .sub { font-size: 13px; color: var(--muted); }
+  .toggle[aria-expanded='true'] :global(.chev) { transform: rotate(180deg); }
+  .map { height: 240px; border-top: 1px solid var(--line); }
+</style>
