@@ -2,7 +2,7 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Extienden horario de reposición tras corte de agua en Osorno",
+  "titulo": "Extienden horario de reposición por corte de agua en Osorno",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis modificó el horario estimado de reposición del suministro de agua potable en Osorno, afectando a 60 mil clientes, especialmente en el sector Rahue. Vecinos manifestaron malestar por la prolongación del corte y la postergación anunciada. La Municipalidad de Osorno desplegó apoyo a las familias afectadas.",
+  "resumen_actual": "La empresa Suralis modificó el horario estimado de reposición del suministro de agua potable que afecta a sesenta mil clientes en Osorno, tras ajustar la hora en dos ocasiones. Vecinos manifiestan malestar por la prolongación del corte y la municipalidad despliega apoyo a familias afectadas mientras se pide mayor información y puntos de reparto.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -55,9 +55,17 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMkNjSXhnd0Q5Qk1kRV8xTkkzcjFyWlpPVURfSDJoQ0ZBQmQ4RXN4VWJxMGdCTUV4RGFOWVRaaFVXVEdielZQUVMyTlFLdF9DRk9pOTAyYWxmVjNXeXY1dllmSUxaX0E0bE0yQXlZQ0pVQTRYLU4wVmRONXluQUpNNGZLbVNwczRNRlljYXJTRWsxU0JHem1jVmdnZVNkYm82UjBJbTZCNHdFdDFiOG43NU1VMzRudGlxLUpCN1J0WGNDNkhEUmtYQnZHMVJhN0pxMkNLcjZoYlczcjlvX1JZU0tVd0NpM3lk?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-04T22:18:08.000Z",
+      "texto": "La empresa modificó el horario de reposición del servicio en Osorno mientras familias y autoridades piden mayor información y puntos de reparto. Suralis ajustó la hora en dos ocasiones ante la persistencia del corte de agua.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/suralis-ajusta-hora-de-reposicion-mientras-vecinos-siguen-sin-agua-en-osorno/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T14:08:49.000Z",
-  "actualizado_en": "2026-12-04T20:45:41.000Z",
+  "actualizado_en": "2026-12-04T22:18:08.000Z",
   "fijado": false
 }

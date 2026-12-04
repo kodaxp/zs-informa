@@ -1058,5 +1058,367 @@
     "vigente_hasta": "2027-01-31T23:59:59.000Z",
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "d791bbcfdeba91cd",
+    "titulo": "Suralis ajusta horario de reposición de agua en Osorno",
+    "resumen": "La empresa modificó el horario de reposición del servicio en Osorno mientras familias y autoridades piden mayor información y puntos de reparto. Suralis ajustó la hora en dos ocasiones ante la persistencia del corte de agua.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/suralis-ajusta-hora-de-reposicion-mientras-vecinos-siguen-sin-agua-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T22:18:08.000Z",
+    "detectado_en": "2026-12-04T22:26:20.941Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "aprobada"
+  },
+  {
+    "id": "25772b986ff45bd2",
+    "titulo": "Pronóstico de lluvia para Osorno este sábado",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Vacanudo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdkkwRFRzR1dsRDA1MHdIckl2OXg3dkVkMlUxMFRMWWhsTWpkZTA2eTlwLXpiTHhiUlZOVjJ0cEZRYUpscTdCNGxzTmZuSFlndFYyNGwxek5xRVNuQ3FRcng2aTRBWlp4QWlKWEZaTmg1N0lwXzg5UGppTURySDZ5elNSWTZWYnNwMTFtbFpEV0xibFVUYnkzNDdjWmRGVWNlbEpTUTU5V0lpbjEtdTNZUHpvR0p5UjIzVnotdmZRVDBhaXM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T22:07:30.000Z",
+    "detectado_en": "2026-12-04T22:26:20.941Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "8b279253a39fce8a",
+    "titulo": "Pronóstico de lluvia para Puerto Montt este sábado",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbTdMVkJ1M2RlT0xScjRzMGhMbk1WWG5sRi00NDZOUE5rMXl4ZGJqZlJwdDA0bm9iYWhSeURyNHpFOWU3WnIwTnNoWU9nLUxSdVNRMTh4SzhjbnZYek9ZaW5HN09SVzY0a3RlUFAyWjd2Zl9nZjVKRGNxazJRdm1kTFBaVlJrSF85SXdtVE1oc2FKTzFNRUFvd1JIYlhCVk1INEI1ZVRqY2VxaWpYNHR4OUJwYUN2enE0WW42S2NCSENReDgyNDVJ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T21:45:17.000Z",
+    "detectado_en": "2026-12-04T22:26:20.941Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "61cdbac0b8fb6960",
+    "titulo": "Dirección de Educación Pública oficia a SLEP Chiloé por despido de profesor",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Teletrece",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVFNSnhscHRKQVl1ZjZOOFVFRFY1eTBDX2NBaWU4WTgwSmtBcy1VeE8wbUxCWkJNM1AxRElyeHFtYkVQUlhuMks4WGp6RGtoVGxva2tXWDkzQXVLR0M2bERNU1BaZWlKTWpKRGp3ZmIxN05UWGxFLWRiTlNwWndDMTI5U19oLTlWaGlUdXNhSlY2cU1rUFFjT1kxQ21KaDFMaFJQQWtFNDI5VjQ1aDFFaXItZlBxOERwME9JYWU0cVFvYlk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T21:40:48.000Z",
+    "detectado_en": "2026-12-04T22:26:20.941Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "0166800a6e875046",
+    "titulo": "Gobierno proyecta habilitación de cámara hiperbárica en Quellón para 2027",
+    "resumen": "Autoridades inspeccionaron las instalaciones de la cámara hiperbárica del Hospital de Quellón. El equipo mantiene observaciones técnicas pendientes para lograr su autorización sanitaria, proyectando su funcionamiento para el primer semestre de 2027.",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/04/gobierno-busca-habilitar-camara-hiperbarica-del-hospital-de-quellon-durante-el-primer-semestre-de-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T21:39:16.000Z",
+    "detectado_en": "2026-12-04T22:26:20.941Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "05132386588ff72c",
+    "titulo": "Puerto Montt refuerza seguridad para fiestas de fin de a&ntilde;o",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmVtZkRrTGhRR3kxMXp1Tzkyb1N1eUJIc0x0Ykl1el9lbk1PZHpiNjZZckRSLUVUQWowdzBWWE9QVUs5M243ZTJqaDRNVGV5R3BJTmxxMDhyLTVaQUJXd093SXozU29aeXYyeFZqbHM3c2FQQUlWbFgyS0xET0tSZ0R4Q01Pc0RYVWx6dnl4SkpjWC0yMFphU01FdVFEZkhxbDh2d0laMEV3TnhOaWJlMi1UVFVTYl85Y0ZOcnltY2xHUUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T20:50:00.000Z",
+    "detectado_en": "2026-12-04T22:26:20.941Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "f0fbe4fd93ac9e2d",
+    "titulo": "Encuentro en Puerto Varas re&uacute;ne a artesanos y productores",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Emprende",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOHQxb1c5V0RtcXpmUHZBZFczR01CNi1yekRlODFaWTNjcXdlOUJoVTVWeVc1Z2xnY3ZrVmhJYTZmZVY2Y0ZUR2tnckZIZjZTT1JycU83VDFGRmlpWFFhY3NpQURLSTczbHh5S2tnQU5XQjVrUDJxZmhIbGJzVldVOWVuR05hS29vNXFfbmVXa0Vjbzkwai1zcm4wYmYtLUp3b1BJUVRfR1RWSWdycjlPRmRXWU4xRTUtMVN3Q3pUTGJ2WDd4eTVsekc1VWZvR2s5dzBoUXJBaw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T20:27:00.000Z",
+    "detectado_en": "2026-12-04T22:26:20.941Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "b59f01b1ab06d18c",
+    "titulo": "Encuesta Casen registra avance en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "soychile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaC0yQVhQNnFvNzUzdlNqNFIyYWxwbjRPMTRMRUxTZEFtR2g5QWxfazRoUVVjNDE2dkFtUVo4U2Q0b09qc3ZYX19NT0JNT0h5Q2cwSy0yc1J2MDRUeDFxTkgweW5KM29zenVWbnpJRVdmTTFyV2l4cldHbEVFX21ZWl9SYWpqU0tYRWlTRm1IX3F6NDFGY0ItbUJ5eXlFZUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T19:01:39.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "82249b47750bfaa2",
+    "titulo": "Caravana Navideña llega a Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tercera",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNjBONlA4UHRCTkYwTGpWNnl3dF9HUzVGdzFJY083bGNNdWRpMkJ4dFlkTjdiUWlTN3R0OTFOTmFsbUp6dGtiWTBCZjVfUHh4UnZFc282UDdPckJvOHhNNEc4Nkp1MTJIdEk1NVR1TTFaNDl3Z0JGemVvYXJrM2ZnZERXV0lsQ1V0Qk9keG9BdGRNOVFhQWx6eUduQU1BN3k1SXY4Y0Z0M3lhTW5YcDBqWDVtbjZ5V2QyWDVfUmZRT0huRG9qd1lickpZbHNtRWRwbGlweW5hQdIB-AFBVV95cUxQenBGbEw2b1dnTTAzUU4zVENVRi1EWU1XMkQxc0pzSHloNy03XzdRdXFXdzZ6eWZOMHJuR1p1bG1yeUVOd29Tc1hCS3B6QkFCSEtVaTYtNHluWTQ5Ml9JZncxYTdOT2w2ZjJzV2dvbmlpUEVER2YzLWs4SFd4aVRFNVkxc3c4YVhiZXFGb1RYX1c1MlhuYVlielNpczI1c3AyaV91N05FTExXTFlTUXpGeC1TVFBPRkVYUmdTWEo4czJDUWM5bUJaQTVVeVB3ak1GNlpVcWFCTXRrMEpzY003TjluUnR2cmpiM3ctMDhBRHEzbi15Y2otUg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T18:34:07.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "868183e1e54971f1",
+    "titulo": "Anuncian recorrido y cortes de tránsito por Caravana Navideña en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcEdMQzNnOUVVTHV5V2h5OFRZN0NXSU5ROHRfQXlRRTl3TlVRQnpOV1cyNGpGUTl3QldUenVrSWZpNnE0bElJTjFkempTUUlxTXUtRGRZbHpUWTBleXRpdDdBS25qeFEzcm0ySG1JTjlaSUc0NGpzczRjVTR4OGhJaExXdkkzTVk4Tks5QlZHNlZZLWl1V0QySmVoMzU3dXRjZE8zY0ptUzhvdG5GZVlTNWtHMUYxay1aRENtSjVDS3lRNDQ3RnFz?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T17:47:23.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "3e8b852123771510",
+    "titulo": "Alertan por proliferación de cicuta en distintos sectores de Castro",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjlORmtab0c5TlhOVF90LWFBcjJpQnBlWmQ1TVVNZWY2SHpnZElJb01wRTV6VEt0alIwY2RLZVlfQ3JPcmZ1eFE3OUk2LUQ1WjN6R0Q1SGF0cU9LYUd5TGdlZl84TklpMmlzZzVjX3FUanQtdWxWOVB5RGNDYlNqY3NYYThUYW5ibHFFN3c2SjdWdXF2T3VjLV9LYXREV1h2YWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T17:01:58.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": "e-3e8b852123771510",
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "3f965aa4a8941e47",
+    "titulo": "Corte de luz programado en Osorno para el martes 8 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Vacanudo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGF5WG80SXVPTjRmdFZyTm5Eb0ROR2VEZDhMOE9adHU3YjdYV0ZvOTlSZmRJMld6U1VYZHJxTFQwSlMwT19jRXZTMDcyNThESXcwdEF6TEpXcEVGRDN4bEZqMHlBZURHNkJhU1ByZXdkeFNBdE1lRG5jb3A2QzU0czdpNEVIcFdzLUF3N2c1Ym1CZWtUa3p6QzVlTDFadFpxWWV4RFdEalpFcklnZXVjaWVR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T16:44:19.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": "2026-12-08T00:00:00.000Z",
+    "evento_id": "e-3f965aa4a8941e47",
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "337f2a348f79fd6e",
+    "titulo": "Equipo salvavidas municipal realiza primer rescate en Frutillar",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "soychile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlJkbGllNUhXbThiaTdGOTRjRjAzTXdsWmdDbE1JRW5uWGdPaGFmR000bXk0QlFlRnVqc1YwUFh1UlBQSHRyc1FIbk9NMUIwOU9nUjdxWlJRUjBUT09WTjZrLXFQWkFSN2tfUl9CTnQ5U2JiSjhpRkQwd1AwdDJUUnZodXhwajNmWE5SOXhTOW05Q2dIQlhfZTgxV2JlZ1BaVGllM2w3OA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T16:17:11.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "cb03eb66b442349a",
+    "titulo": "Alcalde confirma que incendio forestal en Alerce está contenido",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTU9GWWo4Q3VqTmJndm5RQUtwbGkxTkkzVkttajQzaUlfSXprZWZzQXpNN25JWEE5M2ZBLU1GWWlodFNfaGwtblJJalc2RGxGRl90UzFHUzZYcWV6NVhtX1A5X1FNYkhVTFh2Z1h4TG9UVjIyb2NBdV9kcGk0Q2FpZTgtajQtc00yNDF3bEtqV2ZUWXlSaGNocXFxeDVyWUdPZVIxMUVVb2pKQWgzTUIzd3M3QVJUMlhYdFJ1Y2xWc0lNU3hVM1VyS2dwcVNiNllyTjF0SUtYRXotZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T16:13:31.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": "e-cb03eb66b442349a",
+    "validacion": "rebajada"
   }
 ]
