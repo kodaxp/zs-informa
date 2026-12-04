@@ -21,9 +21,17 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis modificó el horario estimado de reposición del suministro de agua potable que afecta a sesenta mil clientes en Osorno, tras ajustar la hora en dos ocasiones. Vecinos manifiestan malestar por la prolongación del corte y la municipalidad despliega apoyo a familias afectadas mientras se pide mayor información y puntos de reparto.",
+  "resumen_actual": "La empresa modificó el horario de reposición del servicio en Osorno mientras familias y autoridades piden mayor información y puntos de reparto. Suralis ajustó la hora en dos ocasiones ante la persistencia del corte de agua.",
   "cita_oficial": null,
   "actualizaciones": [
+    {
+      "hora": "2026-12-04T10:16:00.000Z",
+      "texto": "Cortes no programados de agua afectan a sectores de Rahue Alto",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblRfcE9hamV2Y0F2djBqb2hpdHk2SUFTckxNZV9EM1dqaXQwcDJtTFM4d2lxdU5yS0NzekZoblFMV2lTd2ZLUUF1VzJmOWRCekNDU0VSTWtZdXQ4YzF1bm00bkZUa1BDN0JKZWlIQkR1SzRaRHVwMGF6Q2xyaWN4SEVB?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
     {
       "hora": "2026-12-04T14:08:49.000Z",
       "texto": "Corte de agua afecta a 60 mil clientes en Osorno",
@@ -65,7 +73,7 @@
       "oficial": false
     }
   ],
-  "creado_en": "2026-12-04T14:08:49.000Z",
+  "creado_en": "2026-12-04T10:16:00.000Z",
   "actualizado_en": "2026-12-04T22:18:08.000Z",
   "fijado": false
 }
