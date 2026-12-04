@@ -172,7 +172,8 @@ describe('repeated news', () => {
   it('hides news marked as a duplicate on the home page and in the archive', () => {
     const items = [noticia({ id: 'n1' }), noticia({ id: 'n2', duplicada_de: 'n1' })];
     expect(buildHome({ eventos: [], noticias: items, now: NOW }).news.map((n) => n.id)).toEqual(['n1']);
-    expect(archiveByDay(items, NOW).flatMap((d) => d.items.map(itemId))).toEqual(['n1']);
+    const old = items.map((n) => ({ ...n, publicado_en: '2026-12-01T10:00:00-03:00' }));
+    expect(archiveByDay(old, NOW).flatMap((d) => d.items.map(itemId))).toEqual(['n1']);
   });
 });
 
@@ -261,20 +262,21 @@ describe('estadoLabel', () => {
 });
 
 describe('archiveByDay', () => {
-  it('groups news by Chile day, newest first, labelling today and yesterday', () => {
+  it('keeps only what left the home page (older than 48 hours or no longer in force), by Chile day, newest first', () => {
     const days = archiveByDay(
       [
-        noticia({ id: 'a', publicado_en: '2026-12-02T23:30:00-03:00' }),
+        noticia({ id: 'a', publicado_en: '2026-12-01T23:30:00-03:00' }),
         noticia({ id: 'b', publicado_en: '2026-12-04T09:00:00-03:00' }),
-        noticia({ id: 'c', publicado_en: '2026-12-03T10:00:00-03:00' }),
-        noticia({ id: 'd', publicado_en: '2026-12-04T16:00:00-03:00' }),
+        noticia({ id: 'c', publicado_en: '2026-12-02T10:00:00-03:00' }),
+        noticia({ id: 'd', publicado_en: '2026-12-02T08:00:00-03:00' }),
+        noticia({ id: 'e', publicado_en: '2026-12-04T08:00:00-03:00', vigente_hasta: '2026-12-04T12:00:00-03:00' }),
       ],
       NOW,
     );
     expect(days.map((d) => [d.label, d.items.map(itemId)])).toEqual([
-      ['Hoy', ['d', 'b']],
-      ['Ayer', ['c']],
-      ['Miércoles 2 de diciembre', ['a']],
+      ['Hoy', ['e']],
+      ['Miércoles 2 de diciembre', ['c', 'd']],
+      ['Martes 1 de diciembre', ['a']],
     ]);
   });
 });
@@ -298,18 +300,19 @@ describe('updatedLabel', () => {
 });
 
 describe('archiveByDay with events', () => {
-  it('shows an event once, on the day of its last update, instead of its news', () => {
-    const e = { ...evento(), id: 'e-1', actualizado_en: '2026-12-04T17:11:00-03:00' };
+  it('shows a finished event once, on the day of its last update, instead of its news; open events stay on the home page', () => {
+    const fin = { ...evento(), id: 'e-fin', estado: 'finalizado' as const, actualizado_en: '2026-12-02T09:00:00-03:00' };
+    const abierto = { ...evento(), id: 'e-abierto', estado: 'seguimiento' as const, actualizado_en: '2026-12-04T17:11:00-03:00' };
     const days = archiveByDay(
       [
-        noticia({ id: 'a', evento_id: 'e-1', publicado_en: '2026-12-03T11:08:00-03:00' }),
-        noticia({ id: 'b', evento_id: 'e-1', publicado_en: '2026-12-04T17:11:00-03:00' }),
-        noticia({ id: 'c', publicado_en: '2026-12-04T12:00:00-03:00' }),
-        noticia({ id: 'd', evento_id: 'e-desconocido', publicado_en: '2026-12-04T10:00:00-03:00' }),
+        noticia({ id: 'a', evento_id: 'e-fin', publicado_en: '2026-12-01T11:08:00-03:00' }),
+        noticia({ id: 'b', evento_id: 'e-fin', publicado_en: '2026-12-02T09:00:00-03:00' }),
+        noticia({ id: 'c', evento_id: 'e-abierto', publicado_en: '2026-12-01T10:00:00-03:00' }),
+        noticia({ id: 'd', evento_id: 'e-desconocido', publicado_en: '2026-12-02T08:00:00-03:00' }),
       ],
       NOW,
-      [e],
+      [fin, abierto],
     );
-    expect(days.map((d) => [d.label, d.items.map(itemId)])).toEqual([['Hoy', ['e-1', 'c', 'd']]]);
+    expect(days.map((d) => [d.label, d.items.map(itemId)])).toEqual([['Miércoles 2 de diciembre', ['e-fin', 'd']]]);
   });
 });

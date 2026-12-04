@@ -71,7 +71,7 @@ News about one incident (a fire, an alert, an unscheduled outage, a closed road)
 - When an event opens, the classification call also points out the news already published about the same incident (`relacionadas`); they join the event's timeline.
 - One AI call per run rewrites the title and the 3 or 4 lines of every event that got news, from all its updates. The card shows that summary and lists every source; tapping a step shows that update.
 - `npm run regroup` (add `-- --dry-run` to only print) asks the AI which news published in the last 48 hours are about the same story. An incident becomes one event; the same news told by several outlets but not an incident stays as one news card that lists every source, and the copies are hidden from the home page and the archive (their pages still work). Use it after a backfill or for news published before events existed.
-- The archive (`/historial/`) shows each event once, as its card, on the day of its last update; its news are not repeated.
+- The archive (`/historial/`) shows only what left the home page: news older than 48 hours or no longer in force, and finished events older than 48 hours, each once as its card on the day of its last update. Open events and their news stay on the home page.
 - Home page order: Alto and Crítico events in progress are pinned at the top; below them, the other open events and the news go in one list by level and then newest, so an Informativo never goes above a Medio.
 - Timelines show the date under the time for updates from another day.
 

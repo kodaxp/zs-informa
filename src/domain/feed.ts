@@ -183,8 +183,9 @@ export interface ArchiveDay {
 const dayLabelFmt = new Intl.DateTimeFormat('es-CL', { timeZone: TIME_ZONE, weekday: 'long', day: 'numeric', month: 'long' });
 
 /**
- * Every published story grouped by Chile day, newest first. News of a known event are shown as
- * that event's card instead; repeated copies are left out.
+ * What already left the home page, grouped by Chile day, newest first: news older than 48 hours or
+ * no longer in force, and finished events older than 48 hours (shown once, as their card, instead
+ * of their news). Open events and their news stay on the home page; repeated copies are left out.
  */
 export function archiveByDay(noticias: Noticia[], now: Date, eventos: Evento[] = []): ArchiveDay[] {
   const today = chileDate(now).key;
@@ -192,12 +193,13 @@ export function archiveByDay(noticias: Noticia[], now: Date, eventos: Evento[] =
   const byId = new Map(eventos.map((e) => [e.id, e]));
   const shown = new Set<string>();
   const entries: { item: RecentItem; fecha: string }[] = [];
+  const nowMs = now.getTime();
   for (const n of noticias) {
     if (n.duplicada_de) continue;
     const e = n.evento_id ? byId.get(n.evento_id) : undefined;
     if (!e) {
-      entries.push({ item: { tipo: 'noticia', noticia: n }, fecha: n.publicado_en });
-    } else if (!shown.has(e.id)) {
+      if (!isNewsVisible(n, nowMs)) entries.push({ item: { tipo: 'noticia', noticia: n }, fecha: n.publicado_en });
+    } else if (e.estado === 'finalizado' && nowMs - time(e.actualizado_en) > NEWS_WINDOW_MS && !shown.has(e.id)) {
       shown.add(e.id);
       entries.push({ item: { tipo: 'evento', evento: e }, fecha: e.actualizado_en });
     }
