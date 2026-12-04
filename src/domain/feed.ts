@@ -49,7 +49,8 @@ function isPinned(e: Evento): boolean {
   return e.estado === 'en_curso' && (e.nivel === 'critico' || e.nivel === 'alto');
 }
 
-function isNewsVisible(n: Noticia, now: number): boolean {
+/** A news item is shown while in force, or for 48 hours when it has no end date. */
+export function isNewsVisible(n: Pick<Noticia, 'vigente_hasta' | 'publicado_en'>, now: number): boolean {
   if (n.vigente_hasta !== null) return time(n.vigente_hasta) > now;
   return now - time(n.publicado_en) <= NEWS_WINDOW_MS;
 }
