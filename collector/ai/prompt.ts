@@ -73,7 +73,7 @@ Reglas:
 - vigente_hasta: fecha y hora ISO 8601 hasta la que la información sirve (fin de una alerta o de un corte) si el texto la dice; si no, null.
 - efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.
 - tipo_evento: si el elemento trata de un incidente que está pasando o acaba de pasar (incendio, alerta, corte de luz o de agua no programado, ruta cortada, volcán, temporal), su tipo: incendio, alerta, corte_luz, corte_agua, ruta, volcan, clima u otro. Los cortes programados, avisos, trámites y el resto: "ninguno".
-- estado_evento: si tipo_evento no es "ninguno", lo que dice la fuente: en_curso (sigue), seguimiento (controlado, reponiéndose, con restricción, alerta rebajada) o finalizado (terminó, repuesto, alerta cancelada). Si no, null.
+- estado_evento: si tipo_evento no es "ninguno", lo que dice la fuente: en_curso (sigue), seguimiento (controlado, el servicio ya está volviendo, con restricción, alerta rebajada) o finalizado (terminó, repuesto, alerta cancelada). Un corte cuya reposición se extiende, se atrasa o tiene nuevo plazo sigue en_curso: todavía no se arregla. Si no, null.
 - evento_id: si el elemento es sobre uno de los eventos abiertos (mismo incidente, mismo lugar), su id; si no, null. Si trae algo nuevo sobre ese evento (cambio de estado, nueva cifra, una instrucción, una acción de una autoridad), no la descartes como "repetida": publícala con ese evento_id. Solo es "repetida" si no agrega nada.
 - relacionadas: si tipo_evento no es "ninguno", los ids de las noticias ya publicadas que tratan del mismo incidente (mismo hecho y mismo lugar, aunque cuenten otro aspecto: la cifra de afectados, un sector, una extensión del plazo). Si no hay, [].`;
 

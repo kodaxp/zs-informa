@@ -42,16 +42,19 @@ function findEvent(eventos: Evento[], u: EventInput, now: Date): Evento | undefi
 
 /** Unscheduled water and power cuts in progress are Alto (spec levels: "corte de luz masivo" is Alto). */
 const OUTAGES: TipoEvento[] = ['corte_agua', 'corte_luz'];
+/** A scheduled cut ("corte programado", "programan un corte") keeps its validated level, usually Medio. */
+const SCHEDULED = /\bprograma(?:do|da|dos|das|n|r)?\b/i;
+const isScheduled = (e: Evento) => SCHEDULED.test(e.titulo) || e.actualizaciones.some((a) => SCHEDULED.test(a.texto));
 
 /**
  * Level, in the spec's order: the latest official update's; otherwise the fixed rules (an ongoing
- * water or power cut is at least Alto); otherwise the highest validated level of its updates.
+ * unscheduled water or power cut is at least Alto); otherwise the highest validated level of its updates.
  */
 function levelOf(e: Evento): Nivel {
   const oficiales = e.actualizaciones.filter((a) => a.oficial && a.nivel);
   if (oficiales.length) return oficiales.at(-1)!.nivel!;
   const base = e.actualizaciones.reduce<Nivel>((max, a) => (a.nivel && RANK[a.nivel] > RANK[max] ? a.nivel : max), 'informativo');
-  if (OUTAGES.includes(e.tipo) && e.estado === 'en_curso' && RANK[base] < RANK.alto) return 'alto';
+  if (OUTAGES.includes(e.tipo) && e.estado === 'en_curso' && !isScheduled(e) && RANK[base] < RANK.alto) return 'alto';
   return base;
 }
 

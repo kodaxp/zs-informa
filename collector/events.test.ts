@@ -220,6 +220,18 @@ describe('fixed rule: unscheduled water and power cuts', () => {
     }
   });
 
+  it('keeps a scheduled cut at its validated level and unpinned', () => {
+    const programado = noticia('a', { titulo: 'Corte de luz programado en Osorno para el martes 8 de diciembre' });
+    const e = run([input(programado, { tipo: 'corte_luz' })]).eventos[0]!;
+    expect([e.nivel, e.fijado]).toEqual(['medio', false]);
+  });
+
+  it('relevel brings a saved scheduled cut back from Alto', () => {
+    const e = run([input(noticia('a', { resumen: 'SAESA programa un corte de energía el martes.' }), { tipo: 'corte_luz' })]).eventos[0]!;
+    const out = relevel([{ ...e, nivel: 'alto', fijado: true }], NOW);
+    expect([out.eventos[0]!.nivel, out.eventos[0]!.fijado, out.cambiados]).toEqual(['medio', false, ['e-a']]);
+  });
+
   it('goes back to its base level and unpins when the cut is in follow-up', () => {
     const first = run([input(noticia('a', { publicado_en: ago(3) }), { tipo: 'corte_agua' })]).eventos;
     const e = run([input(noticia('b', { publicado_en: ago(1) }), { tipo: 'corte_agua', estado: 'seguimiento' })], first).eventos[0]!;
