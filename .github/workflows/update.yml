@@ -1,15 +1,19 @@
 # Every 10 minutes: read the sources, summarize with Gemini, save the new news and publish the site.
+# GitHub's cron is best-effort and often skips short intervals, so each run starts the next one
+# itself (job `next`). The cron only restarts the chain if it breaks.
 # Setup (once): Settings > Pages > Source: GitHub Actions; secret GEMINI_API_KEY.
 name: Update and publish
 
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    # Off the top of the hour, when GitHub drops the most scheduled runs.
+    - cron: '3-59/10 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
 
 permissions:
+  actions: write
   contents: write
   pages: write
   id-token: write
@@ -95,3 +99,27 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Waits until 10 minutes have passed since this run started, then starts the next run.
+  # A workflow_dispatch made with GITHUB_TOKEN does create a new run (GitHub's documented exception).
+  # Extra chains collapse on their own: the concurrency group keeps one pending run and cancels the rest,
+  # and a cancelled run never reaches this job.
+  next:
+    needs: [update, deploy]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Wait and start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          started=$(gh api "repos/$GH_REPO/actions/runs/${{ github.run_id }}" --jq .run_started_at)
+          elapsed=$(( $(date -u +%s) - $(date -u -d "$started" +%s) ))
+          wait=$(( 600 - elapsed ))
+          if [ "$wait" -gt 0 ]; then
+            echo "Waiting ${wait}s"
+            sleep "$wait"
+          fi
+          gh workflow run "${{ github.workflow }}" --ref main
