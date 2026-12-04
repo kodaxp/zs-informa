@@ -35,6 +35,9 @@ const ok = {
   resumen: 'Suralis informa un corte de agua en Frutillar hasta las 18:00.',
   cita_oficial: null,
   vigente_hasta: '2026-12-04T21:00:00.000Z',
+  tipo_evento: 'ninguno',
+  estado_evento: null,
+  evento_id: null,
 };
 
 describe('buildPrompt', () => {
@@ -97,5 +100,28 @@ describe('parseAiResponse', () => {
 
   it('returns nothing for a response that is not an object with items', () => {
     expect(parseAiResponse('hola', ['a1']).size).toBe(0);
+  });
+});
+
+describe('events in the classification call', () => {
+  it('lists the open events so updates join them instead of being discarded as repeated', () => {
+    const prompt = buildPrompt([cand()], [], [
+      { id: 'e-1', tipo: 'incendio', titulo: 'Incendio forestal en Alerce', comunas: ['puerto-montt'], estado: 'en_curso' },
+    ]);
+    expect(prompt).toContain('e-1 [incendio, en_curso] Incendio forestal en Alerce (puerto-montt)');
+    expect(SYSTEM_INSTRUCTION).toContain('no la descartes como "repetida"');
+    expect(buildPrompt([cand()], [])).toContain('No hay eventos abiertos.');
+  });
+
+  it('reads the event type, state and suggested event', () => {
+    const raw = { items: [{ ...ok, tipo_evento: 'incendio', estado_evento: 'seguimiento', evento_id: 'e-1' }] };
+    const r = parseAiResponse(raw, ['a1']).get('a1');
+    expect([r?.tipo_evento, r?.estado_evento, r?.evento_id]).toEqual(['incendio', 'seguimiento', 'e-1']);
+  });
+
+  it('treats a missing or unknown event type as no event', () => {
+    const raw = { items: [{ ...ok, tipo_evento: 'terremoto', estado_evento: 'raro', evento_id: '' }] };
+    const r = parseAiResponse(raw, ['a1']).get('a1');
+    expect([r?.tipo_evento, r?.estado_evento, r?.evento_id]).toEqual(['ninguno', null, null]);
   });
 });

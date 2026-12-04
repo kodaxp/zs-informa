@@ -41,6 +41,9 @@ const result = (id: string, over: Partial<AiResult> = {}): AiResult => ({
   resumen: `Resumen de ${id}.`,
   cita_oficial: null,
   vigente_hasta: null,
+  tipo_evento: 'ninguno',
+  estado_evento: null,
+  evento_id: null,
   ...over,
 });
 

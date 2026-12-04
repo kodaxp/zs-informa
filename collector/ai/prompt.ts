@@ -1,11 +1,13 @@
 // Prompt and response schema for the classify + summarize call (spec section 6, steps 1 and 2).
 // The prompt is in Spanish because the model must answer in Spanish for a Chilean audience.
-import type { Categoria, Nivel } from '../../src/domain/types.ts';
+import type { Categoria, EstadoEvento, Nivel, TipoEvento } from '../../src/domain/types.ts';
 import { loadComunas } from '../config.ts';
 import type { Candidato } from '../filter.ts';
 
 const CATEGORIAS = ['emergencias', 'servicios', 'clima', 'comunidad', 'seguridad'] as const;
 const NIVELES = ['critico', 'alto', 'medio', 'informativo'] as const;
+export const TIPOS_EVENTO = ['incendio', 'alerta', 'corte_luz', 'corte_agua', 'ruta', 'volcan', 'clima', 'otro'] as const;
+const ESTADOS_EVENTO = ['en_curso', 'seguimiento', 'finalizado'] as const;
 const MOTIVOS = ['farandula', 'publicidad', 'opinion', 'aniversario', 'repetida', 'sin_efecto_regional', 'deporte', 'policial', 'irrelevante'] as const;
 
 const COMUNAS = loadComunas().comunas;
@@ -38,10 +40,14 @@ export const RESPONSE_SCHEMA = {
           resumen: { type: 'string' },
           cita_oficial: { anyOf: [{ type: 'string' }, { type: 'null' }] },
           vigente_hasta: { anyOf: [{ type: 'string', format: 'date-time' }, { type: 'null' }] },
+          tipo_evento: { type: 'string', enum: [...TIPOS_EVENTO, 'ninguno'] },
+          estado_evento: { anyOf: [{ type: 'string', enum: [...ESTADOS_EVENTO] }, { type: 'null' }] },
+          evento_id: { anyOf: [{ type: 'string' }, { type: 'null' }] },
         },
         required: [
           'id', 'descartar', 'motivo', 'repetida_de', 'categoria', 'nivel', 'puntajes', 'comunas',
           'efecto_regional', 'titulo', 'resumen', 'cita_oficial', 'vigente_hasta',
+          'tipo_evento', 'estado_evento', 'evento_id',
         ],
       },
     },
@@ -64,14 +70,25 @@ Reglas:
 - Si solo_titulo es true, resumen es "" (vacío): no hay más información que el título y no se repite con otras palabras. El titulo igual se reescribe corto y sin adjetivos, sin agregar datos.
 - cita_oficial: la instrucción oficial textual (por ejemplo "Evacuar la ribera del río Lenca") si el texto la trae; si no, null.
 - vigente_hasta: fecha y hora ISO 8601 hasta la que la información sirve (fin de una alerta o de un corte) si el texto la dice; si no, null.
-- efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.`;
+- efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.
+- tipo_evento: si el elemento trata de un incidente que está pasando o acaba de pasar (incendio, alerta, corte de luz o de agua no programado, ruta cortada, volcán, temporal), su tipo: incendio, alerta, corte_luz, corte_agua, ruta, volcan, clima u otro. Los cortes programados, avisos, trámites y el resto: "ninguno".
+- estado_evento: si tipo_evento no es "ninguno", lo que dice la fuente: en_curso (sigue), seguimiento (controlado, reponiéndose, con restricción, alerta rebajada) o finalizado (terminó, repuesto, alerta cancelada). Si no, null.
+- evento_id: si el elemento es sobre uno de los eventos abiertos (mismo incidente, mismo lugar), su id; si no, null. Si trae algo nuevo sobre ese evento (cambio de estado, nueva cifra, una instrucción, una acción de una autoridad), no la descartes como "repetida": publícala con ese evento_id. Solo es "repetida" si no agrega nada.`;
+
+export interface OpenEvent {
+  id: string;
+  tipo: TipoEvento;
+  titulo: string;
+  comunas: string[];
+  estado: EstadoEvento;
+}
 
 export interface PublishedTitle {
   id: string;
   titulo: string;
 }
 
-export function buildPrompt(items: Candidato[], published: PublishedTitle[]): string {
+export function buildPrompt(items: Candidato[], published: PublishedTitle[], open: OpenEvent[] = []): string {
   const lines = items.map((c) =>
     JSON.stringify({
       id: c.id,
@@ -90,7 +107,10 @@ export function buildPrompt(items: Candidato[], published: PublishedTitle[]): st
   const already = published.length
     ? `Ya publicadas en las últimas 48 horas (para detectar repetidas):\n${published.map((p) => `${p.id}: ${p.titulo}`).join('\n')}\n`
     : 'No hay noticias publicadas en las últimas 48 horas.\n';
-  return `${already}${national}\nElementos a revisar (uno por línea, JSON):\n${lines.join('\n')}\n\nDevuelve un resultado por cada id.`;
+  const events = open.length
+    ? `Eventos abiertos:\n${open.map((e) => `${e.id} [${e.tipo}, ${e.estado}] ${e.titulo} (${e.comunas.join(', ') || 'región'})`).join('\n')}\n`
+    : 'No hay eventos abiertos.\n';
+  return `${already}${events}${national}\nElementos a revisar (uno por línea, JSON):\n${lines.join('\n')}\n\nDevuelve un resultado por cada id.`;
 }
 
 export interface AiResult {
@@ -107,6 +127,9 @@ export interface AiResult {
   resumen: string;
   cita_oficial: string | null;
   vigente_hasta: string | null;
+  tipo_evento: TipoEvento | 'ninguno';
+  estado_evento: EstadoEvento | null;
+  evento_id: string | null;
 }
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -144,6 +167,9 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
       resumen: resumen ?? '',
       cita_oficial: strOrNull(it.cita_oficial),
       vigente_hasta: vigente && !Number.isNaN(new Date(vigente).getTime()) ? new Date(vigente).toISOString() : null,
+      tipo_evento: oneOf(TIPOS_EVENTO, it.tipo_evento) ? it.tipo_evento : 'ninguno',
+      estado_evento: oneOf(ESTADOS_EVENTO, it.estado_evento) ? it.estado_evento : null,
+      evento_id: strOrNull(it.evento_id),
     });
   }
   return out;

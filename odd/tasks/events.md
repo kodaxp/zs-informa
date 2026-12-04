@@ -1,0 +1,43 @@
+# Live events and double validation (phase 4)
+
+Objective: group the news of one incident into an event with a timeline, state and level, and publish Alto and Crítico only after the double validation. Branch: `feat/events` (from `main`). Delivery: work-unit commits; push to `main` only with the user's OK. Test runner: Vitest.
+
+## Specs
+
+Source of truth: `../Noticias Zona Sur análisis de viabilidad.md`, sections 3, 4, 6 and "Eventos en vivo".
+
+- S1. "Agrupar en eventos: mismo tipo, misma zona y últimas horas se suma al evento abierto; los casos dudosos los decide la IA."
+- S2. Event model (section 4): `id, tipo (incendio | alerta | corte_luz | corte_agua | ruta | volcan | clima | otro), titulo, estado, nivel, historial_nivel, comunas, ubicacion, resumen_actual, actualizaciones [{hora, texto, fuente, url}], creado_en, actualizado_en, fijado`; one file per event in `data/eventos/{id}.json`; news carry `evento_id`.
+- S3. States: "En curso (`en_curso`): la emergencia sigue. En seguimiento (`seguimiento`): ya no avanza pero no termina (incendio controlado, servicio reponiéndose, ruta con restricción, alerta rebajada); deja de estar fijado. Finalizado (`finalizado`): terminó según la fuente oficial o tras 24 horas sin novedades."
+- S4. "Las novedades de un evento sí entran como actualización" (not discarded as repeated).
+- S5. Test case: "Incendio forestal en Alerce, Puerto Montt: en combate, luego controlado, luego querella del alcalde → Un solo evento en Emergencias, con tres actualizaciones; deja de estar fijado al controlarse".
+- S6. Double validation for Alto and Crítico: "1. Nivel leído del dato, no interpretado. 2. Vigencia y lugar. 3. Segunda lectura independiente ... responde sí o no a tres preguntas: ¿la fuente dice ese nivel?, ¿ese lugar?, ¿esa hora? Debe citar la frase exacta que lo respalda. Si no coincide, el evento baja a Medio y no notifica. 4. Segunda fuente cuando no es oficial. Un Crítico que no viene de Senapred o Conaf necesita confirmación de otra fuente distinta. 5. Aprobación manual para los casos dudosos."
+- S7. "Una alerta antigua, una de otra región o una con la comuna equivocada no se publican ni notifican."
+
+Assumptions:
+
+- A1. Grouping runs in the same AI call as classification (no extra request): the prompt lists the open events and the AI returns `tipo_evento`, `estado_evento` and `evento_id`. Rules decide first; the AI suggestion is used only among open events of the same type.
+- A2. A new event is created only for an incident (`tipo_evento` other than `ninguno`) of level Medio or higher. Scheduled cuts and notices stay as news (spec test case "Corte de luz programado ... Servicios, Medio").
+- A3. `resumen_actual` is the latest update's summary (or title); no extra AI call to rewrite it.
+- A4. Event level: the latest official update's level if there is one, otherwise the highest validated level of its updates. `finalizado` from a source counts only for official sources; any source can move it to `seguimiento`.
+- A5. Control 2: an Alto or Crítico older than 12 hours, already expired (`vigente_hasta`), or with no commune or province is lowered to Medio (`rebajada`).
+- A6. Control 5 (manual approval by Telegram) is phase 6. Until then a Crítico that is not official, even with a second source, is published as Alto with `validacion: pendiente`.
+- A7. If the second reading cannot run (quota), the item is published as Medio with `validacion: pendiente`.
+- A8. News that belong to an open event are not repeated as separate cards on the home page; the archive still lists them.
+
+## Tasks
+
+| ID | Specs | Route | Status | Commit |
+|---|---|---|---|---|
+| T1 | S1, S4, A1, A2 | inline | pending | |
+| T2 | S6, S7, A5, A6, A7 | inline | pending | |
+| T3 | S1, S2, S3, S5, A3, A4 | inline | pending | |
+| T4 | S2, S3, A8 | inline | pending | |
+
+T1: AI fields for events (schema, prompt, parser). T2: double validation (second reading, controls 2 to 4). T3: grouping and event updates. T4: wiring in summarize (load, close stale, write files), home without duplicates, docs.
+
+Route evidence: one sequential feature, each task builds on the previous one; no writer trigger, so all inline. Forecast about 600 authored lines.
+
+## Log
+
+- L1 (2026-12-04): "si subelo, luego sigue con lo de los eventos".
