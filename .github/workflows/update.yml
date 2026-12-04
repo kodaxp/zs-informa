@@ -51,15 +51,6 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-      - name: Save state
-        if: always()
-        uses: actions/cache/save@v6
-        with:
-          path: |
-            data/estado
-            data/entrada
-          key: state-${{ github.run_id }}
-
       # Only the published news archive is committed, and only when it changed.
       - name: Commit new news
         run: |
@@ -76,6 +67,16 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
+
+      # Saved only after the news are in git: state that says "published" for news that never
+      # reached the repository would keep them out for good.
+      - name: Save state
+        uses: actions/cache/save@v6
+        with:
+          path: |
+            data/estado
+            data/entrada
+          key: state-${{ github.run_id }}
 
       - run: npm run build
 
