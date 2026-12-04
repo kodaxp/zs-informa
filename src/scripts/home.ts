@@ -38,7 +38,7 @@ export function initFilters(): void {
 }
 
 /** Step line on live cards: tapping a step swaps the card text. */
-function initSteps(): void {
+export function initSteps(): void {
   for (const card of qsa('[data-card]')) {
     const steps = qsa<HTMLButtonElement>('[data-step]', card);
     const text = card.querySelector<HTMLElement>('[data-step-text]');

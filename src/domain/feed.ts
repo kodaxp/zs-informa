@@ -176,25 +176,42 @@ export function timelineSteps(updates: Actualizacion[], max = MAX_STEPS): Step[]
 export interface ArchiveDay {
   key: string;
   label: string;
-  noticias: Noticia[];
+  /** Events (once, on the day of their last update) and loose news, newest first. */
+  items: RecentItem[];
 }
 
 const dayLabelFmt = new Intl.DateTimeFormat('es-CL', { timeZone: TIME_ZONE, weekday: 'long', day: 'numeric', month: 'long' });
 
-/** All published news grouped by Chile day, newest day and newest news first. */
-export function archiveByDay(noticias: Noticia[], now: Date): ArchiveDay[] {
+/**
+ * Every published story grouped by Chile day, newest first. News of a known event are shown as
+ * that event's card instead; repeated copies are left out.
+ */
+export function archiveByDay(noticias: Noticia[], now: Date, eventos: Evento[] = []): ArchiveDay[] {
   const today = chileDate(now).key;
   const yesterday = chileDate(new Date(now.getTime() - 24 * HOUR)).key;
+  const byId = new Map(eventos.map((e) => [e.id, e]));
+  const shown = new Set<string>();
+  const entries: { item: RecentItem; fecha: string }[] = [];
+  for (const n of noticias) {
+    if (n.duplicada_de) continue;
+    const e = n.evento_id ? byId.get(n.evento_id) : undefined;
+    if (!e) {
+      entries.push({ item: { tipo: 'noticia', noticia: n }, fecha: n.publicado_en });
+    } else if (!shown.has(e.id)) {
+      shown.add(e.id);
+      entries.push({ item: { tipo: 'evento', evento: e }, fecha: e.actualizado_en });
+    }
+  }
   const days = new Map<string, ArchiveDay>();
-  for (const n of [...noticias].filter((x) => !x.duplicada_de).sort((a, b) => time(b.publicado_en) - time(a.publicado_en))) {
-    const d = new Date(n.publicado_en);
+  for (const { item, fecha } of entries.sort((a, b) => time(b.fecha) - time(a.fecha))) {
+    const d = new Date(fecha);
     const key = chileDate(d).key;
     if (!days.has(key)) {
       const long = dayLabelFmt.format(d).replace(',', '');
       const label = key === today ? 'Hoy' : key === yesterday ? 'Ayer' : long.charAt(0).toUpperCase() + long.slice(1);
-      days.set(key, { key, label, noticias: [] });
+      days.set(key, { key, label, items: [] });
     }
-    days.get(key)!.noticias.push(n);
+    days.get(key)!.items.push(item);
   }
   return [...days.values()];
 }

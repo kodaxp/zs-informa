@@ -9,9 +9,11 @@ import {
   freshness,
   relativeTime,
   timelineSteps,
+  type RecentItem,
 } from './feed';
 
 const NOW = new Date('2026-12-04T18:00:00-03:00');
+const itemId = (r: RecentItem) => (r.tipo === 'evento' ? r.evento.id : r.noticia.id);
 
 function noticia(over: Partial<Noticia> = {}): Noticia {
   return {
@@ -170,7 +172,7 @@ describe('repeated news', () => {
   it('hides news marked as a duplicate on the home page and in the archive', () => {
     const items = [noticia({ id: 'n1' }), noticia({ id: 'n2', duplicada_de: 'n1' })];
     expect(buildHome({ eventos: [], noticias: items, now: NOW }).news.map((n) => n.id)).toEqual(['n1']);
-    expect(archiveByDay(items, NOW).flatMap((d) => d.noticias.map((n) => n.id))).toEqual(['n1']);
+    expect(archiveByDay(items, NOW).flatMap((d) => d.items.map(itemId))).toEqual(['n1']);
   });
 });
 
@@ -269,7 +271,7 @@ describe('archiveByDay', () => {
       ],
       NOW,
     );
-    expect(days.map((d) => [d.label, d.noticias.map((n) => n.id)])).toEqual([
+    expect(days.map((d) => [d.label, d.items.map(itemId)])).toEqual([
       ['Hoy', ['d', 'b']],
       ['Ayer', ['c']],
       ['Miércoles 2 de diciembre', ['a']],
@@ -292,5 +294,22 @@ describe('updatedLabel', () => {
     ['2026-12-01T09:05:00-03:00', '1 dic 09:05'],
   ])('%s -> %s', (iso, expected) => {
     expect(updatedLabel(iso, NOW)).toBe(expected);
+  });
+});
+
+describe('archiveByDay with events', () => {
+  it('shows an event once, on the day of its last update, instead of its news', () => {
+    const e = { ...evento(), id: 'e-1', actualizado_en: '2026-12-04T17:11:00-03:00' };
+    const days = archiveByDay(
+      [
+        noticia({ id: 'a', evento_id: 'e-1', publicado_en: '2026-12-03T11:08:00-03:00' }),
+        noticia({ id: 'b', evento_id: 'e-1', publicado_en: '2026-12-04T17:11:00-03:00' }),
+        noticia({ id: 'c', publicado_en: '2026-12-04T12:00:00-03:00' }),
+        noticia({ id: 'd', evento_id: 'e-desconocido', publicado_en: '2026-12-04T10:00:00-03:00' }),
+      ],
+      NOW,
+      [e],
+    );
+    expect(days.map((d) => [d.label, d.items.map(itemId)])).toEqual([['Hoy', ['e-1', 'c', 'd']]]);
   });
 });

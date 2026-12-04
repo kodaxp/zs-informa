@@ -3,11 +3,12 @@ import Layout from '../layouts/Layout.astro';
 import DetailHeader from '../components/DetailHeader.astro';
 import CategoryChips from '../components/CategoryChips.astro';
 import NewsCard from '../components/NewsCard.astro';
+import EventCard from '../components/EventCard.astro';
 import { archiveByDay, clock } from '../domain/feed';
-import { allNoticias, url } from '../lib/data';
+import { allEventos, allNoticias, url } from '../lib/data';
 
 const now = new Date();
-const days = archiveByDay(allNoticias(), now);
+const days = archiveByDay(allNoticias(), now, allEventos());
 ---
 <Layout title="Noticias anteriores · ZS Informa" description="Todas las noticias publicadas por ZS Informa, por día.">
   <DetailHeader label="Noticias anteriores" shareUrl={url('historial/')} shareTitle="Noticias anteriores · ZS Informa" />
@@ -16,7 +17,9 @@ const days = archiveByDay(allNoticias(), now);
     {days.map((d) => (
       <section class="group" data-group aria-labelledby={`dia-${d.key}`}>
         <h2 id={`dia-${d.key}`} class="section-label">{d.label}</h2>
-        {d.noticias.map((n) => <NewsCard noticia={n} now={now} timeLabel={clock(n.publicado_en)} />)}
+        {d.items.map((r) =>
+          r.tipo === 'evento' ? <EventCard evento={r.evento} /> : <NewsCard noticia={r.noticia} now={now} timeLabel={clock(r.noticia.publicado_en)} />,
+        )}
       </section>
     ))}
     <p class="empty" data-empty hidden={days.length > 0}>
@@ -26,8 +29,9 @@ const days = archiveByDay(allNoticias(), now);
 </Layout>
 
 <script>
-  import { initFilters } from '../scripts/home';
+  import { initFilters, initSteps } from '../scripts/home';
   initFilters();
+  initSteps();
 </script>
 
 <style>
