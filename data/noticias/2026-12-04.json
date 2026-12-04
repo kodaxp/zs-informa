@@ -296,5 +296,418 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "32275931e32a9c36",
+    "titulo": "Realizaran operativo quirurgico infantil en tres hospitales de Chiloe",
+    "resumen": "El Servicio de Salud Chiloe y la Corporacion MATER desarrollaran un operativo quirurgico infantil el viernes 4 y sabado 5 de diciembre. La iniciativa beneficiara a pacientes de la provincia en tres establecimientos hospitalarios. Las intervenciones cuentan con el respaldo del Ministerio de Salud.",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/servicio-de-salud-chiloe-y-corporacion-mater-desplegaran-operativo-quirurgico-infantil/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T19:49:08.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": "2026-12-05T23:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "4724faed1b842be6",
+    "titulo": "CONAF prohíbe quemas agrícolas a contar del 4 de diciembre",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYVExcGRVdFlqTG9vTHVUbnV2THRHY0RaZ1lQcGc5MTBhMUFoOFRGTW9qMHFaTEx6OVhBRWg3c0lIMjJ3QXg1S3NPZ3M1bjcwc0hxRE1xd3JQSmlmZkgwVUxFalR5c2QxckhZZmpVT1l0cHd4cGpLTnNQRThpTUxrRWtZeVgyRUJqRzFDbGYwZEpiTmJFMGhLbnpDX09QN3N2MHhBTlNrQ0ZxSnhlOW1nNG0xRnRZN3ZWal9OWERrWkNhUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T19:11:34.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "cf364ac25f7c8228",
+    "titulo": "Frutillar habilita dos playas con salvavidas para la temporada estival",
+    "resumen": "Las playas Central y Maqui comenzaron a funcionar el 1 de diciembre con salvavidas y zonas delimitadas para el baño en Frutillar. La Municipalidad proyecta habilitar otros tres balnearios durante la segunda quincena de diciembre.",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Insular",
+      "tipo": "medio",
+      "url": "https://elinsular.cl/2026/12/04/frutillar-adelanta-temporada-estival-con-dos-playas-habilitadas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T19:00:00.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "b4726a8601c11775",
+    "titulo": "Puerto Varas abre postulación a subvenciones municipales para organizaciones",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBraWxqX1ZEWUlyQVBPbHkyc3Z3S3Q3UEJqNThBZk13UTNZTVlKeHJyanFRZnUzdDdmWm1IcHI0bEJPa0hiWjRfaE1sUlNiRVZjQmc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T18:41:38.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "a9e69ac2cbf5d2b6",
+    "titulo": "Maullín realizará la séptima Expo Ovina el 12 y 13 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUE9yNElKbzg4QnA4VWV2QWNyLXpxOGNxRFBGcGpMaTQ2QnBDUVdKZWNPbWRmcEY0QUI0SXRxTW94ckNxWFdFeFZBcGE2YXhLbGtxQTVJNUcwN0NlN2J4M3V5c3BUdklManZlb25vbmF6U2xBME1hMHgySS1oTEVKcGpweGRLNFBLMEU2Q0djeksxOEIyZGxxOE9hVlBPU1IwSGtOM2I2UzlDaE42cW82OEJxMExVb0ZiR0NTN2tOTDdzc2FSbnRKMmhMLUZ5M2s?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T18:32:24.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "85ff60590cf04e61",
+    "titulo": "Castro se incorpora a programa de envejecimiento saludable",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "soychile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHJ6WjhPUTU2M0Q5ckZKY0lJUXNQbjBYYjNmM1JRWTg1a1RXcTcybnowLS14dGF0NkhDRlB6dXBWVTVSNXRSLXlYOGZvLUxCVGdKUWZyTmNVR1FWUEFabk5kdndIeWJaWGtiUVdWX0VMWWN0NVBMSjdubUYwNzVSb1Bwa3RlU0lmekRZNFFPSTJ1bzllcG14cGowZ0dpWUhMOWFiNXdVLXhmT3c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T18:22:31.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "0aa55892726d0d8b",
+    "titulo": "Estudio señala alza de 39% en cuentas de luz en Osorno desde 2023",
+    "resumen": "Un informe local indicó que las cuentas de luz en Osorno aumentaron un 39,2% desde 2023. La medición atribuye la variación al incremento de la tarifa eléctrica y del cargo por energía en las boletas.",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/estudio-revela-que-cuenta-de-la-luz-en-osorno-sube-39-desde-2023/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T18:18:22.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "b6ef6ecca35446a8",
+    "titulo": "Aprueban casi $800 millones para ambulancias y camiones recolectores en Osorno",
+    "resumen": "El Consejo Regional de Los Lagos aprobó $797 millones para financiar tres iniciativas en la provincia de Osorno. La inversión permitirá renovar ambulancias y camiones recolectores de basura para fortalecer servicios municipales. La sesión plenaria del organismo fue presidida por el gobernador Alejandro Santana.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/04/core-aprueba-cerca-de-800-millones-para-renovar-ambulancias-y-camiones-recolectores-en-la-provincia-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T18:16:40.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "a8e09301455bf433",
+    "titulo": "Anuncian cortes de luz programados en Osorno entre el 5 y 11 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlJsRkRmc29jVlNpeG9JdDc5ZGpZYVJkQlZpV2R6MTc4Q3JFSEtRT3JYcGJRNWh5VVR2ZFM2UjAzZlJfcUdxVG9HYmtoTEN5akN2bUU3OWVDVnlkMHptRzdIaTliZ2Fuc3ExeUMxT2ZHMDkxRFd6T25sYzVNM0trTUd5RmxMdmpWVDktdWNOcWV5VWF6SG1KdlZ2SjVpNWlDZF9mM3o4cmhrZDktZ1ZRcUtWb2dxSnpwdmdycg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T17:54:48.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "ccfe15accf9e83e2",
+    "titulo": "Osorno abre postulaciones al Fondo de Turismo Familiar 2027",
+    "resumen": "La Municipalidad de Osorno inició las postulaciones al Fondo de Turismo Familiar 2027 para organizaciones sociales de la comuna. La iniciativa financia viajes recreativos, culturales y sociales. El objetivo municipal es fomentar la inclusión y el bienestar comunitario.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/04/municipalidad-de-osorno-abre-postulaciones-al-fondo-de-turismo-familiar-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T17:41:42.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "1635c74f1ee0741d",
+    "titulo": "Anuncian corte de luz de seis horas para este sábado en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUhzOGNHX0h1d2lYajlBckEtY3E5VGxyOW1JMy04azBpRnZSUG1wYk9LUVh0QU9xX2VuTjB4ekQ3ekVGLW5idWp5LVk3cnlQSGhpZ0ZqeTB5NWZTckp5NW9VQkRPSWoxUThIVnpPR2VvYTdPU284NHVtTDJQZ0Z1YnR5NDNZbVFfRG16WVlhVVFiUXlMZVFfVWw2eDRLMFd4WU1pVVQ1RlhlWlV0TkFoOXZqbU92c2RBUUVxaw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T17:06:12.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "65ebd8f71a01dd08",
+    "titulo": "Abren proceso de admisión 2027 para capacitación gratuita a madres jóvenes en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "soychile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMVhqakpEZGJxVVRtTkJlNldLYkVJdGJ5NV9rSVlwOVNNelNUeTRQcDZOb19Za2xHMmJGdVBpNkxUR1RvX1NRRGJXYnBLLUFYOHFOeDFYLVVNZm5BcTRDNEFtcTVuNVdwZkJ4X09YOEJleUVzaWVUdE5pclg1MGlSUmx6RFllQ1ZhcE9rWmtfaElJeVI3OVZHMG9ZODVPVW4zVnRldUNBNk8?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T15:46:59.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "461d3c338d7ba144",
+    "titulo": "Orquesta de Cámara de Puerto Montt cerrará su temporada en Teatro del Lago",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "soychile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3JPdnhrdXNwM2prVjhuamhGZmN0UTZ4T18wVTNZLWZVZ3RWUTVCUjQ0WmVfSU9LZjBUMDBvblAyamF6cGFmaTZVTEE4ZFZCbnVHaF9SejQtUG1GYXhwbkJTMndqMVNKcGlpRGEyenZSaFUtbUZ2Mm9zMzFQRm0xU2xOUS1ZU0J2N3NlU1NVb292M0pZc3M3Rl9mRHMxdVRFRkwzWmVDTmxPUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T14:12:00.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "0ba98883634a3671",
+    "titulo": "Docente denuncia no renovación de contrato en SLEP Chiloé por recortes",
+    "resumen": "El profesor Julio Veas fue notificado de la no renovación de su contrato para 2027 por parte del SLEP Chiloé. El Colegio de Profesores cuestionó la medida tras el reconocimiento internacional recibido por el docente. Desde el organismo público señalaron que evaluarán la continuidad según los requerimientos del próximo año escolar.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://miradasurtv.cl/ganador-del-global-teacher-prize-denuncia-no-renovacion-de-contrato-por-recortes-presupuestarios/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T13:53:05.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "bb9642433b7381ec",
+    "titulo": "Cortes no programados de agua afectan a sectores de Rahue Alto",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblRfcE9hamV2Y0F2djBqb2hpdHk2SUFTckxNZV9EM1dqaXQwcDJtTFM4d2lxdU5yS0NzekZoblFMV2lTd2ZLUUF1VzJmOWRCekNDU0VSTWtZdXQ4YzF1bm00bkZUa1BDN0JKZWlIQkR1SzRaRHVwMGF6Q2xyaWN4SEVB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T10:16:00.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "59cfc9761e192d94",
+    "titulo": "Autoridades evalúan homologación de cámara hiperbárica en Quellón",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU09TQURNUFhnS1FqcFdqQ1otN3ppdk5YWTZaSDBMaERyQ3F0bE1FV3QtZzlYVnBFNVJxb1dHdTRnc1ZhWHg3MzFqbS0zcUh6WjBjUlhrWUo3dlhwRFZLZWMyaTN1QVZ0c04talU2MzJNQ3JUZHN1NEItdzNsS1B1U1UxbHpna0oyaEVydG9taVMzbFp0TGw1NE51VFhmNzFhNjdfSzRMMkEzOVJyZzNoWg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T04:21:42.000Z",
+    "detectado_en": "2026-12-04T19:50:17.536Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
