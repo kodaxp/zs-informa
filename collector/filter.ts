@@ -73,19 +73,22 @@ export interface FilterDeps {
   now: Date;
   /** Keys of items already processed (this run and previous runs). Updated in place. */
   seen: Set<string>;
+  /** Age window in hours (default 48). Widened only for a one-off backfill. */
+  ventanaHoras?: number;
 }
 
 export function dedupeKeys(item: Pick<RawItem, 'url' | 'titulo'>): string[] {
   return [`u:${item.url}`, `t:${fold(item.titulo).trim()}`];
 }
 
-export function createFilter({ detectPlaces, exclusiones, now, seen }: FilterDeps) {
+export function createFilter({ detectPlaces, exclusiones, now, seen, ventanaHoras }: FilterDeps) {
+  const windowMs = ventanaHoras ? ventanaHoras * 3600_000 : WINDOW_MS;
   return function evaluate(item: SourcedItem): Resultado {
     const keys = dedupeKeys(item);
     if (keys.some((k) => seen.has(k))) return { motivo: 'duplicado' };
     for (const k of keys) seen.add(k);
 
-    if (now.getTime() - new Date(item.publicado_en).getTime() > WINDOW_MS) return { motivo: 'antiguo' };
+    if (now.getTime() - new Date(item.publicado_en).getTime() > windowMs) return { motivo: 'antiguo' };
 
     const folded = fold(`${item.titulo} ${item.texto}`);
     if (hasAny(folded, exclusiones.excluir)) return { motivo: 'exclusion' };

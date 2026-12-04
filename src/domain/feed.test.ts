@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Evento, Noticia } from './types';
 import {
+  archiveByDay,
   buildHome,
   estadoLabel,
   freshness,
@@ -212,5 +213,24 @@ describe('estadoLabel', () => {
     expect(estadoLabel('en_curso')).toBe('En curso');
     expect(estadoLabel('seguimiento')).toBe('En seguimiento');
     expect(estadoLabel('finalizado')).toBe('Finalizado');
+  });
+});
+
+describe('archiveByDay', () => {
+  it('groups news by Chile day, newest first, labelling today and yesterday', () => {
+    const days = archiveByDay(
+      [
+        noticia({ id: 'a', publicado_en: '2026-12-02T23:30:00-03:00' }),
+        noticia({ id: 'b', publicado_en: '2026-12-04T09:00:00-03:00' }),
+        noticia({ id: 'c', publicado_en: '2026-12-03T10:00:00-03:00' }),
+        noticia({ id: 'd', publicado_en: '2026-12-04T16:00:00-03:00' }),
+      ],
+      NOW,
+    );
+    expect(days.map((d) => [d.label, d.noticias.map((n) => n.id)])).toEqual([
+      ['Hoy', ['d', 'b']],
+      ['Ayer', ['c']],
+      ['Miércoles 2 de diciembre', ['a']],
+    ]);
   });
 });

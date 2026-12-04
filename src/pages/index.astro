@@ -4,8 +4,9 @@ import Logo from '../components/Logo.astro';
 import Icon from '../components/Icon.astro';
 import EventCard from '../components/EventCard.astro';
 import NewsCard from '../components/NewsCard.astro';
+import CategoryChips from '../components/CategoryChips.astro';
 import { buildHome, freshness } from '../domain/feed';
-import { activos, CATEGORIAS, url } from '../lib/data';
+import { activos, url } from '../lib/data';
 
 const now = new Date();
 const home = buildHome({ eventos: activos.eventos, noticias: activos.noticias, now });
@@ -29,15 +30,7 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
         </div>
         <a class="icon-btn" href={url('ajustes/')} aria-label="Ajustes"><Icon name="ajustes" size={22} /></a>
       </div>
-      <div class="chips" role="group" aria-label="Filtrar por categoría">
-        <button type="button" class="chip" data-cat="" aria-pressed="true">Todas</button>
-        {CATEGORIAS.map((c) => (
-          <button type="button" class="chip" data-cat={c.id} aria-pressed="false" aria-label={c.label} title={c.label}>
-            <Icon name={c.id} />
-            <span class="chip-label">{c.label}</span>
-          </button>
-        ))}
-      </div>
+      <CategoryChips />
       {critical && (
         <button type="button" class="crit-strip" data-crit-strip hidden>
           <Icon name="en-vivo" size={18} />
@@ -77,6 +70,7 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
     )}
 
     <p class="empty" data-empty hidden>Nada en esta categoría durante las últimas 48 horas.</p>
+    <a class="archive-link" href={url('historial/')}>Ver noticias anteriores</a>
     <p class="disclaimer">Ante una emergencia, sigue las instrucciones de Senapred y las autoridades.</p>
   </main>
 </Layout>
@@ -93,15 +87,6 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
   .brand-text { flex-grow: 1; display: flex; flex-direction: column; }
   .name { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
   .region { font-size: 13px; color: var(--muted); }
-  .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
-  .chip {
-    flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-    min-width: 44px; height: 40px; padding: 0 12px; border-radius: 20px; font-size: 14px; font-weight: 600;
-    border: 1px solid #d0d0cb; background: var(--surface); color: var(--ink-2);
-  }
-  .chip[aria-pressed='true'] { border-color: var(--ink); background: var(--ink); color: #fff; }
-  .chip-label { display: none; }
-  .chip[aria-pressed='true'] .chip-label { display: inline; }
   .crit-strip {
     display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 0 12px;
     border: none; border-radius: 12px; background: var(--critico); color: #fff; font-size: 14px; text-align: left;
@@ -123,5 +108,9 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
   .group + .group { margin-top: 8px; }
   .live-label { display: flex; align-items: center; gap: 6px; color: var(--critico); margin-top: 4px; }
   .empty { margin: 24px 0; text-align: center; color: var(--muted); font-size: 15px; }
+  .archive-link {
+    display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 14px;
+    background: var(--surface); border: 1px solid var(--line); font-size: 15px; font-weight: 600; color: var(--link);
+  }
   .disclaimer { margin-top: 16px; font-size: 13px; line-height: 1.45; color: var(--muted); text-align: center; }
 </style>

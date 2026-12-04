@@ -5,8 +5,13 @@ import { CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../lib/data';
 import Icon from './Icon.astro';
 import ShareButton from './ShareButton.astro';
 
-interface Props { noticia: Noticia; now: Date }
-const { noticia: n, now } = Astro.props;
+interface Props {
+  noticia: Noticia;
+  now: Date;
+  /** Fixed time label (the archive shows the clock time under each day). */
+  timeLabel?: string;
+}
+const { noticia: n, now, timeLabel } = Astro.props;
 const href = url(`noticia/${n.id}/`);
 ---
 <article class="card" data-card data-categoria={n.categoria} data-alcance={n.alcance}>
@@ -14,7 +19,9 @@ const href = url(`noticia/${n.id}/`);
     <span class={`badge badge--${n.nivel}`}>{NIVEL_LABEL[n.nivel]}</span>
     <Icon name={n.categoria} size={18} />
     <span>{CATEGORIA_LABEL[n.categoria]}</span>
-    <span class="meta-time" data-time={n.publicado_en}>{relativeTime(n.publicado_en, now)}</span>
+    {timeLabel
+      ? <span class="meta-time">{timeLabel}</span>
+      : <span class="meta-time" data-time={n.publicado_en}>{relativeTime(n.publicado_en, now)}</span>}
   </div>
   <h3><a href={href}>{n.titulo}</a></h3>
   {n.resumen && <p class="text">{n.resumen}</p>}

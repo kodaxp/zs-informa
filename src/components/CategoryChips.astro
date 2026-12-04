@@ -1,0 +1,25 @@
+---
+import Icon from './Icon.astro';
+import { CATEGORIAS } from '../lib/data';
+---
+<div class="chips" role="group" aria-label="Filtrar por categoría">
+  <button type="button" class="chip" data-cat="" aria-pressed="true">Todas</button>
+  {CATEGORIAS.map((c) => (
+    <button type="button" class="chip" data-cat={c.id} aria-pressed="false" aria-label={c.label} title={c.label}>
+      <Icon name={c.id} />
+      <span class="chip-label">{c.label}</span>
+    </button>
+  ))}
+</div>
+
+<style>
+  .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+  .chip {
+    flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-width: 44px; height: 40px; padding: 0 12px; border-radius: 20px; font-size: 14px; font-weight: 600;
+    border: 1px solid #d0d0cb; background: var(--surface); color: var(--ink-2);
+  }
+  .chip[aria-pressed='true'] { border-color: var(--ink); background: var(--ink); color: #fff; }
+  .chip-label { display: none; }
+  .chip[aria-pressed='true'] .chip-label { display: inline; }
+</style>

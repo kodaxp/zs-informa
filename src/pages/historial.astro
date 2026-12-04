@@ -1,0 +1,38 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DetailHeader from '../components/DetailHeader.astro';
+import CategoryChips from '../components/CategoryChips.astro';
+import NewsCard from '../components/NewsCard.astro';
+import { archiveByDay, clock } from '../domain/feed';
+import { allNoticias, url } from '../lib/data';
+
+const now = new Date();
+const days = archiveByDay(allNoticias(), now);
+---
+<Layout title="Noticias anteriores · ZS Informa" description="Todas las noticias publicadas por ZS Informa, por día.">
+  <DetailHeader label="Noticias anteriores" shareUrl={url('historial/')} shareTitle="Noticias anteriores · ZS Informa" />
+  <main class="container page">
+    <CategoryChips />
+    {days.map((d) => (
+      <section class="group" data-group aria-labelledby={`dia-${d.key}`}>
+        <h2 id={`dia-${d.key}`} class="section-label">{d.label}</h2>
+        {d.noticias.map((n) => <NewsCard noticia={n} now={now} timeLabel={clock(n.publicado_en)} />)}
+      </section>
+    ))}
+    <p class="empty" data-empty hidden={days.length > 0}>
+      {days.length > 0 ? 'No hay noticias guardadas en esta categoría.' : 'Todavía no hay noticias guardadas.'}
+    </p>
+  </main>
+</Layout>
+
+<script>
+  import { initFilters } from '../scripts/home';
+  initFilters();
+</script>
+
+<style>
+  .page { padding: 12px 16px 32px; display: flex; flex-direction: column; gap: 12px; }
+  .group { display: flex; flex-direction: column; gap: 12px; }
+  .group + .group { margin-top: 8px; }
+  .empty { margin: 24px 0; text-align: center; color: var(--muted); font-size: 15px; }
+</style>

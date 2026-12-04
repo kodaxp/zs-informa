@@ -35,6 +35,8 @@ export interface SummarizeInput {
   limite?: number;
   /** Candidates per AI request. */
   lote?: number;
+  /** Age window in hours (default 48). Widened only for a one-off backfill. */
+  ventanaHoras?: number;
 }
 
 export interface SummarizeReport {
@@ -105,12 +107,13 @@ export function pruneCache(cache: Record<string, CacheEntry>, now: Date): Record
 export async function runSummarize(input: SummarizeInput) {
   const { now } = input;
   const nowIso = now.toISOString();
+  const windowMs = input.ventanaHoras ? input.ventanaHoras * 3600_000 : WINDOW_MS;
   const cache: Record<string, CacheEntry> = { ...input.cache };
   // Guard for a lost cache: what is already published is never sent again.
   const publishedIds = new Set(input.publicadas.map((n) => n.id));
   const pending = input.candidatos
     .filter((c) => c.uso === 'publicar' && !publishedIds.has(c.id))
-    .filter((c) => now.getTime() - new Date(c.publicado_en).getTime() <= WINDOW_MS)
+    .filter((c) => now.getTime() - new Date(c.publicado_en).getTime() <= windowMs)
     .filter((c) => {
       const e = cache[c.id];
       return !e || (e.estado === 'sin_respuesta' && e.intentos < MAX_ATTEMPTS);

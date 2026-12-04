@@ -151,3 +151,29 @@ export function timelineSteps(updates: Actualizacion[], max = MAX_STEPS): Step[]
     .slice(-max)
     .map((u) => ({ ...u, time: clock(u.hora) }));
 }
+
+export interface ArchiveDay {
+  key: string;
+  label: string;
+  noticias: Noticia[];
+}
+
+const dayLabelFmt = new Intl.DateTimeFormat('es-CL', { timeZone: TIME_ZONE, weekday: 'long', day: 'numeric', month: 'long' });
+
+/** All published news grouped by Chile day, newest day and newest news first. */
+export function archiveByDay(noticias: Noticia[], now: Date): ArchiveDay[] {
+  const today = chileDate(now).key;
+  const yesterday = chileDate(new Date(now.getTime() - 24 * HOUR)).key;
+  const days = new Map<string, ArchiveDay>();
+  for (const n of [...noticias].sort((a, b) => time(b.publicado_en) - time(a.publicado_en))) {
+    const d = new Date(n.publicado_en);
+    const key = chileDate(d).key;
+    if (!days.has(key)) {
+      const long = dayLabelFmt.format(d).replace(',', '');
+      const label = key === today ? 'Hoy' : key === yesterday ? 'Ayer' : long.charAt(0).toUpperCase() + long.slice(1);
+      days.set(key, { key, label, noticias: [] });
+    }
+    days.get(key)!.noticias.push(n);
+  }
+  return [...days.values()];
+}

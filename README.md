@@ -33,6 +33,7 @@ Options:
 
 - `npm run collect -- --dry-run`: prints the report and the candidates; writes nothing.
 - `npm run collect -- --todas`: reads every source now, ignoring its frequency (`cada_min`).
+- `npm run collect -- --horas N`: widens the 48-hour age window, only for a one-off backfill (run `summarize -- --horas N` after it).
 
 Files it writes:
 
@@ -55,6 +56,7 @@ Sources: Senapred through its public Telegram preview, Google News (one search p
 - Levels: the official one (Senapred) wins. Until double validation exists, an Alto or Crítico suggested only by the AI is published as Medio and marked `validacion: pendiente`.
 - Google News gives only titles: those items are published with an empty summary (the site shows the title and the source link) instead of the title in other words.
 - `-- --dry-run` prints the result and writes nothing.
+- `-- --horas N` widens the 48-hour window to send older candidates, only for a one-off backfill. The home page still shows 48 hours; older news appear in **Noticias anteriores** (`/historial/`), grouped by day.
 
 Files it writes: `data/noticias/AAAA-MM-DD.json` (published news), `data/estado/ia.json`, `data/estado/ultimo-resumen.json` and `data/activos.json`, which the site reads. Running it replaces the example data; `npm run data:sample` restores it.
 

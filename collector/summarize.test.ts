@@ -161,6 +161,16 @@ describe('runSummarize', () => {
     expect(nuevas.map((n) => n.id)).toEqual(['ok']);
   });
 
+  it('sends older candidates when the window is widened for a backfill', async () => {
+    const ai = fakeAi();
+    const { nuevas } = await run(
+      [cand('old', { publicado_en: ago(100 * 60) }), cand('too-old', { publicado_en: ago(169 * 60) })],
+      ai.client,
+      { ventanaHoras: 168 },
+    );
+    expect(nuevas.map((n) => n.id)).toEqual(['old']);
+  });
+
   it('sends the published titles so the AI can spot repeated stories', async () => {
     const ai = fakeAi({ b: { descartar: true, motivo: 'repetida', repetida_de: 'a' } });
     const { reporte } = await run([cand('a'), cand('b')], ai.client, { lote: 1 });

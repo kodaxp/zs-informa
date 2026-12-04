@@ -14,12 +14,13 @@ const NACIONAL: FuenteConfig = {
 };
 const MUNI_PM: FuenteConfig = { id: 'municipios', nombre: 'Municipalidad de Puerto Montt', tipo: 'oficial', url: 'https://puertomontt.cl/', lector: 'rss', cada_min: 60, categoria: 'comunidad', feeds: [] };
 
-function setup() {
+function setup(ventanaHoras?: number) {
   return createFilter({
     detectPlaces: createPlaceDetector(loadComunas()),
     exclusiones: readConfig<Exclusiones>('exclusiones.json'),
     now: NOW,
     seen: new Set(),
+    ventanaHoras,
   });
 }
 
@@ -43,6 +44,11 @@ describe('discard without AI', () => {
 
   it('drops items older than 48 hours', () => {
     expect(setup()(item({ publicado_en: hoursAgo(49) })).motivo).toBe('antiguo');
+  });
+
+  it('accepts older items when the window is widened for a backfill', () => {
+    expect(setup(168)(item({ publicado_en: hoursAgo(100) })).motivo).toBeUndefined();
+    expect(setup(168)(item({ publicado_en: hoursAgo(169) })).motivo).toBe('antiguo');
   });
 
   it('drops items from outside the region even if they mention Ruta 5', () => {

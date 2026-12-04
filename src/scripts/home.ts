@@ -8,7 +8,7 @@ function qsa<T extends Element = HTMLElement>(sel: string, root: ParentNode = do
 }
 
 /** Category chips + national preference: hide cards that do not match. */
-function initFilters(): void {
+export function initFilters(): void {
   const chips = qsa<HTMLButtonElement>('.chip[data-cat]');
   const includeNational = getPrefs().nacional;
 

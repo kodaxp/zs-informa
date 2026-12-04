@@ -49,6 +49,8 @@ export interface RunInput {
   exclusiones: Exclusiones;
   /** Ignore each source's frequency and read everything. */
   todas?: boolean;
+  /** Age window in hours (default 48). Widened only for a one-off backfill. */
+  ventanaHoras?: number;
 }
 
 export const emptyState = (): Estado => ({ vistos: {}, fuentes: {} });
@@ -116,7 +118,13 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
     if (now.getTime() - new Date(when).getTime() <= SEEN_TTL_MS) vistos[k] = when;
   }
   const seen = new Set(Object.keys(vistos));
-  const evaluate = createFilter({ detectPlaces: input.detectPlaces, exclusiones: input.exclusiones, now, seen });
+  const evaluate = createFilter({
+    detectPlaces: input.detectPlaces,
+    exclusiones: input.exclusiones,
+    now,
+    seen,
+    ventanaHoras: input.ventanaHoras,
+  });
 
   const candidatos: Candidato[] = [];
   const descartes: Partial<Record<Motivo, number>> = {};

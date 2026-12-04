@@ -2,9 +2,11 @@
 // data/noticias/AAAA-MM-DD.json and rebuilds data/activos.json for the site.
 //
 // Needs GEMINI_API_KEY (GitHub Secret, or a local .env file that is git-ignored).
-// Options: --dry-run (print, write nothing), --limite N (max candidates sent this run).
+// Options: --dry-run (print, write nothing), --limite N (max candidates sent this run),
+// --horas N (age window, default 48; only for a one-off backfill together with `collect -- --horas N`).
 import type { Evento, Noticia } from '../src/domain/types.ts';
 import { buildActivos } from './activos.ts';
+import { positiveIntArg } from './cli.ts';
 import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
 import {
   allJsonFiles,
@@ -23,12 +25,8 @@ import { type CacheEntry, pruneCache, runSummarize } from './summarize.ts';
 
 const argv = process.argv.slice(2);
 const dryRun = argv.includes('--dry-run');
-const limitArg = argv.indexOf('--limite');
-const limite = limitArg >= 0 ? Number(argv[limitArg + 1]) : undefined;
-if (limite !== undefined && !(Number.isInteger(limite) && limite > 0)) {
-  console.error('--limite necesita un número entero mayor que 0.');
-  process.exit(1);
-}
+const limite = positiveIntArg(argv, '--limite');
+const ventanaHoras = positiveIntArg(argv, '--horas');
 
 const apiKey = process.env.GEMINI_API_KEY;
 if (!apiKey) {
@@ -38,8 +36,8 @@ if (!apiKey) {
 
 const now = new Date();
 const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
-// Three Chile days cover the 48-hour window across midnight.
-const candidatos = recentDayFiles(ENTRADA, now, 3).flatMap((f) => readJson<Candidato[]>(f, []));
+// One Chile day more than the window covers it across midnight (three days for 48 hours).
+const candidatos = recentDayFiles(ENTRADA, now, Math.ceil((ventanaHoras ?? 48) / 24) + 1).flatMap((f) => readJson<Candidato[]>(f, []));
 const noticiaFiles = recentDayFiles(NOTICIAS, now, 8);
 const publicadas = noticiaFiles.flatMap((f) => readJson<Noticia[]>(f, []));
 const cacheFile = new URL('ia.json', ESTADO);
@@ -51,6 +49,7 @@ const { nuevas, cache, reporte } = await runSummarize({
   ai: createGeminiClient(apiKey, model),
   now,
   limite,
+  ventanaHoras,
 });
 
 console.log(

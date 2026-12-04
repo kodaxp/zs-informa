@@ -1,8 +1,10 @@
 // Collector entry point: `npm run collect` (add `-- --todas` to ignore source
-// frequencies, `-- --dry-run` to print the report without writing files).
+// frequencies, `-- --dry-run` to print the report without writing files, `-- --horas N` to widen
+// the 48-hour age window for a one-off backfill).
 //
 // Reads config/*.json and data/estado/, writes the day's candidates to
 // data/entrada/AAAA-MM-DD.json (Chile date) and updates data/estado/.
+import { positiveIntArg } from './cli.ts';
 import { chileDay, ENTRADA, ESTADO, pruneDayFiles, readJson, writeJson } from './files.ts';
 import { loadComunas, loadExclusiones, loadFuentes } from './config.ts';
 import type { Candidato } from './filter.ts';
@@ -10,7 +12,9 @@ import { emptyState, runCollector, type Estado } from './pipeline.ts';
 import { createPlaceDetector } from './places.ts';
 import { fetchText } from './readers/fetch.ts';
 
-const args = new Set(process.argv.slice(2));
+const argv = process.argv.slice(2);
+const args = new Set(argv);
+const ventanaHoras = positiveIntArg(argv, '--horas');
 const dryRun = args.has('--dry-run');
 const now = new Date();
 
@@ -28,6 +32,7 @@ const result = await runCollector({
   detectPlaces: createPlaceDetector(loadComunas()),
   exclusiones: loadExclusiones(),
   todas: args.has('--todas'),
+  ventanaHoras,
 });
 
 const day = chileDay(now);
