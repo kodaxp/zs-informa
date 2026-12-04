@@ -1,0 +1,241 @@
+[
+  {
+    "id": "908369b57a627dee",
+    "titulo": "Corte de agua afecta a 60 mil clientes en Osorno",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOXFqZGpZRS1yQ1A2aVI3bTVqU05OenZhcTBPNzhVbVhTaEF3eEZ3RXRSNnV0U3RsOVZmZ3BEcktsMmNnVm1Nc3I5UkVOZzdvN3RRUlVZNzVNaDR5TGViRzI3MzVLVndIdFhjOXJNTEVvZzZNX1NHaUt5RzQ4TzdnQTFwbHJnaVY5T0c0a1FqSnlRMjFQQTczRkhfLUZrMmFYV3RJc1ZOMTRVclBWQmpxbVNKTVFDTDVxQXU3RUFIMHNBUzg4bldKODRGNHZ1MkxwcVB5RkQ2aG5UUUlhWXZiajd2TDJXWGhWY2VhS04yOEtETktxenc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T14:08:49.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "10fabc719870f8b5",
+    "titulo": "Controlan incendio en relleno sanitario La Laja de Puerto Varas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2tYVWR0NDh3dlFfVXFBSktlVmxZcjJibEFyb3pLOUotZndQTVBGNmpzVUJQVzc0ZWt6Mko0QlhfVmVMUkF4MUI4djR3bkVITWpXQWJNLXVydG5WN2o2Q01LcENRUGl6RE84OVNWaWV0V21RUE1tOHE5MU9nZ00tZGhQVnJjOHllOFFyaVE1aTVqcWhNOVVDaFJtVFFkQXVFV0hpSm43Zm5QYndyR3l3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T13:31:13.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "3815926b1b796560",
+    "titulo": "Aguinaldo de Navidad beneficiará a más de 129 mil pensionados de Los Lagos",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZGpQd0RSdzRDVXRYVmNpNDFDYVd6YU42MTBaMzlDOWl2TEFzcV9nbjBqQVdsMjc4d2s4LTQ0aEdYakFWUUJsUXJkQVE4a0Z1QzJOamFRcG1kbUhJZTFLRHlGMDMwTG9qZTFkNDFPUm5MY3ozelNYNHl6ejhRRmlDLUJHOG1LdUhsZk5mbDRCVlk4Si11Y0k2TElQZnd0VnFnWjl5RC1aYVJ1Z3RRY2RmOElJRVVYMzJnblJqWloybw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T13:20:51.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "77618b76ed46d80e",
+    "titulo": "Paralizan obras de paso sobre nivel en ruta Alerce-Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "soychile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQl9CR0RqMVowZ3oxallyeUI1OU5SUnE3bmJHajFHeXJrbko4R25OT0VMc1FWV3BVQzFVZ25IVXhUUnJMak9kNnRMYjkwSUNWZXN5TUNFYlNFN2Z1MG1aZWlZajU1TTRHbHp4VU1CdmRLbHpHYWgtV2k2YUZoemlwQWZCVk5LZml4RjRWZ2laaDdBZGVZUGlIcTNmSVJOTFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T13:16:41.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "b20582439f60ca37",
+    "titulo": "Puerto Montt lanza pasaporte para recorrer la Carretera Austral",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "soychile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTDBXdG9jZ2poMlp4ZFIzOVJTc1dFRHpBRlFYUmhKamJYMmZ2eTVmaTFfYUJCRnU3N0JXQlBtcWxMQzNucDBwbTFZRDR5V3N3aGhIQVRsMHhNVm5qVi1qb1NOalJibVJxeDAxMGtTWXFYQzEzMWpySnpSam5RZVJseXdaMVVLT09XN3hPN2RaWEl0Nl94cWxTZ0FJR3RkMUtJZnYwTXFMdHNfdWxoVWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T12:56:41.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "77cb030eb46f1aee",
+    "titulo": "MOP proyecta inicio de obras de doble vía de Chiloé para 2030",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "ancud",
+      "castro",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN3pWWUdMMkthQjRHVmlNU3F6OWlmZmJWSXdBSUxvSHNqZGtxcTYtWVVnNUpJWXRFLWtBR0JFZHk3b0pUNjY2clBSWThTVFFlRDJuLVpReUUtdzRLSzFtYVhCVVdfOGdGbEZPdV9YWF9Pc0N5SlJPMFlhQm1WLTB2dHhZXzhvWmkzaEZDeFpwdGVtWm92NXJ0ejROOGF6aUg3dWhTZng2anByZS1MTDFuRHlwbnoyUGhCY0dtN2NnZzZOcldDVGhqRTY0a0djYWlPNXhUb1g2ODVYLWgxbm9qaVhOazg3Uktod1ZF?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T12:30:01.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "d08ddb571a277748",
+    "titulo": "Fonasa Osorno habilita hora silenciosa para atención de público",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWmMtY1JZb1VGdjRPNFNzcWI0WTVQbTZ2azNWWDUyTXprZW9INjZVUFF2UG9LWnRBczIxWTNMRmt1YkxsTG5SNkp3Sm03TlltRXpYSGxHSXFEcTJPM3FvR0dCZVd4MnU3TkxvdG5FY3BVREhKR1I5UGtyVVI1NWlrUTBtTWZOTndkSHg3bDNQd2pVcDVQd3IwT2h6QQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T11:57:02.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "3dc98a7886cdfc91",
+    "titulo": "Contraloria detecta fallas y pagos sin respaldo en obras de Cesfam de Bahia Mansa",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Publimicro",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb1p5MEUxWW83akU5QVVsOEZfNzRGa3ZhYWIxVmtyNk1xWG4yUWFndzZRZGRkZDkwN3FFMFp2V0xuMzZ0bndsd2tCLWNma3Rxc2c1QjFteTFtVVJUOWY0V0F2Rl9DZkpNVTRPQnhsSk9jcm41MXJpaTdHcEp5MEk3ZjZ0WUJZSHZvSlJWWWNTMlY5Qnk3TXlEZEtRX2Q2Mmc2VFZibjlWcnZSdEE5LTlDM20yS29EUzlxU0Vn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T11:09:08.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "ab3da372329dc599",
+    "titulo": "Gobierno refuerza prevencion ante altas temperaturas y riesgo de incendios en Los Lagos",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaVlMXzBMWlJkN3M0eEN4TG1ZZVpwUkZTeUVDTkhLRGFWckUyMXdpXzhEYXJoREpqTF9kTEp4Nkg3S1ZZVjhsUUFPOFhfOEJFbDJ6U3BHcEJjcTN1SlFvbmNudlFpLWNKajN6Z1duRXROaWJ1RElqWXl3dDlGZDVXMTBxN3BhazgyUXRDZlE2d2tDSFRXOUVEWFhoMlM0eXBjUU80cTZFM0ktbHVad29SODZXU09OTU1RTWgwNDVlNTRuNlNTb1F2RDVueE5MMWhXWW5WN2hlNXdPN2lMRHAxQVBoRHRHWHdhQXNlQdIB8gFBVV95cUxOd3hwai1zbkZFM3B2RW14RUNINUlxVzFkakhEOWZsMkRPNHBiQm5uNUxYMHU1OEphN0pCdVJVaW03Y3Ywcjk3allMVC10U29SaTFUa0I0bU1ERGNvaFZzTUY1emFVaUJIcVBXUXRuWUxFcDBCN1Rac0ViNnNDamYwM3hfQ2phcWRGQVBhOVloQ05FVWdsSWpOV0VRdWNZbUYybFJkUkoyMTlvUWtYSmFWaFVic2JLZG9hYXRmS0pNTFBSbGRGekFYMmFYUFNlcmVsYkQySFFHd0gtZXBCekpLZXk2MnBaS0ZsZWpveV9idWVjUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T10:53:40.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  }
+]
