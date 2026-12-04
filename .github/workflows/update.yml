@@ -72,7 +72,8 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "chore(data): add news $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull --rebase
+            # data/activos.json is regenerated but not committed: stash it around the rebase.
+            git pull --rebase --autostash
             git push
           fi
 
