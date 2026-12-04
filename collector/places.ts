@@ -1,0 +1,68 @@
+import type { Provincia, Ubicacion } from '../src/domain/types.ts';
+import type { ComunasConfig } from './config.ts';
+import { findPhrase, fold } from './text.ts';
+
+export interface Places {
+  /** Communes mentioned, in order of appearance. */
+  comunas: string[];
+  /** Province when every match belongs to one province, else null. */
+  provincia: Provincia | null;
+  /** True when the text is about the Los Lagos region at all. */
+  enRegion: boolean;
+  /** Center of the first commune, as an approximate location. */
+  ubicacion: Ubicacion | null;
+}
+
+export interface PlaceHint {
+  /** The commune a source query was about (for example a Google News search per commune). */
+  comuna?: string;
+}
+
+interface Term {
+  phrase: string;
+  comuna: string;
+  ambigua: boolean;
+}
+
+export function createPlaceDetector(config: ComunasConfig) {
+  const terms: Term[] = config.comunas.flatMap((c) => [
+    { phrase: c.nombre, comuna: c.id, ambigua: c.ambigua === true },
+    ...c.localidades.map((l) => ({ phrase: l.nombre, comuna: c.id, ambigua: l.ambigua === true || c.ambigua === true })),
+  ]);
+  const byId = new Map(config.comunas.map((c) => [c.id, c]));
+
+  return function detectPlaces(text: string, hint: PlaceHint = {}): Places {
+    const folded = fold(text);
+    const regionMention = config.region.menciones.some((m) => findPhrase(folded, m) >= 0);
+    const provinces = config.provincias.filter((p) => p.menciones.some((m) => findPhrase(folded, m) >= 0));
+
+    const hits: { comuna: string; pos: number; ambigua: boolean }[] = [];
+    for (const t of terms) {
+      const pos = findPhrase(folded, t.phrase);
+      if (pos >= 0) hits.push({ comuna: t.comuna, pos, ambigua: t.ambigua });
+    }
+
+    // Ambiguous names (surnames, common words) need some other sign that the text is about the region.
+    const context =
+      regionMention || provinces.length > 0 || findPhrase(folded, 'Los Lagos') >= 0 || hits.some((h) => !h.ambigua);
+    const accepted = hits
+      .filter((h) => !h.ambigua || context || h.comuna === hint.comuna)
+      .sort((a, b) => a.pos - b.pos);
+
+    const comunas = [...new Set(accepted.map((h) => h.comuna))];
+    const provinceIds = new Set<Provincia>([
+      ...comunas.map((id) => byId.get(id)!.provincia),
+      ...(comunas.length === 0 ? provinces.map((p) => p.id) : []),
+    ]);
+    const first = comunas[0] ? byId.get(comunas[0]) : undefined;
+
+    return {
+      comunas,
+      provincia: provinceIds.size === 1 ? [...provinceIds][0]! : null,
+      enRegion: comunas.length > 0 || provinces.length > 0 || regionMention,
+      ubicacion: first ? { lat: first.lat, lng: first.lng } : null,
+    };
+  };
+}
+
+export type PlaceDetector = ReturnType<typeof createPlaceDetector>;

@@ -1,0 +1,567 @@
+{
+  "region": {
+    "id": "los-lagos",
+    "nombre": "Región de Los Lagos",
+    "menciones": [
+      "Región de Los Lagos"
+    ]
+  },
+  "provincias": [
+    {
+      "id": "osorno",
+      "nombre": "Osorno",
+      "menciones": [
+        "provincia de Osorno"
+      ]
+    },
+    {
+      "id": "llanquihue",
+      "nombre": "Llanquihue",
+      "menciones": [
+        "provincia de Llanquihue"
+      ]
+    },
+    {
+      "id": "chiloe",
+      "nombre": "Chiloé",
+      "menciones": [
+        "Chiloé",
+        "provincia de Chiloé"
+      ]
+    },
+    {
+      "id": "palena",
+      "nombre": "Palena",
+      "menciones": [
+        "provincia de Palena"
+      ]
+    }
+  ],
+  "comunas": [
+    {
+      "id": "osorno",
+      "nombre": "Osorno",
+      "provincia": "osorno",
+      "lat": -40.5739,
+      "lng": -73.1336,
+      "localidades": [
+        {
+          "nombre": "Rahue Alto"
+        },
+        {
+          "nombre": "Rahue Bajo"
+        },
+        {
+          "nombre": "Ovejería"
+        },
+        {
+          "nombre": "Las Quemas"
+        },
+        {
+          "nombre": "Pichil"
+        }
+      ]
+    },
+    {
+      "id": "puerto-octay",
+      "nombre": "Puerto Octay",
+      "provincia": "osorno",
+      "lat": -40.9725,
+      "lng": -72.8833,
+      "localidades": [
+        {
+          "nombre": "Las Cascadas"
+        },
+        {
+          "nombre": "Rupanco"
+        }
+      ]
+    },
+    {
+      "id": "purranque",
+      "nombre": "Purranque",
+      "provincia": "osorno",
+      "lat": -40.9128,
+      "lng": -73.1597,
+      "localidades": [
+        {
+          "nombre": "Corte Alto"
+        },
+        {
+          "nombre": "Coligual"
+        }
+      ]
+    },
+    {
+      "id": "puyehue",
+      "nombre": "Puyehue",
+      "provincia": "osorno",
+      "lat": -40.6833,
+      "lng": -72.6,
+      "localidades": [
+        {
+          "nombre": "Entre Lagos"
+        },
+        {
+          "nombre": "Aguas Calientes"
+        },
+        {
+          "nombre": "Pajaritos"
+        },
+        {
+          "nombre": "Cardenal Samoré"
+        },
+        {
+          "nombre": "Cordón Caulle"
+        }
+      ]
+    },
+    {
+      "id": "rio-negro",
+      "nombre": "Río Negro",
+      "provincia": "osorno",
+      "lat": -40.7833,
+      "lng": -73.2333,
+      "ambigua": true,
+      "localidades": [
+        {
+          "nombre": "Riachuelo"
+        },
+        {
+          "nombre": "Chahuilco"
+        }
+      ]
+    },
+    {
+      "id": "san-juan-de-la-costa",
+      "nombre": "San Juan de la Costa",
+      "provincia": "osorno",
+      "lat": -40.5167,
+      "lng": -73.4,
+      "localidades": [
+        {
+          "nombre": "Puaucho"
+        },
+        {
+          "nombre": "Bahía Mansa"
+        },
+        {
+          "nombre": "Pucatrihue"
+        },
+        {
+          "nombre": "Maicolpué"
+        }
+      ]
+    },
+    {
+      "id": "san-pablo",
+      "nombre": "San Pablo",
+      "provincia": "osorno",
+      "lat": -40.4125,
+      "lng": -73.0103,
+      "ambigua": true,
+      "localidades": [
+        {
+          "nombre": "Quilacahuín"
+        }
+      ]
+    },
+    {
+      "id": "puerto-montt",
+      "nombre": "Puerto Montt",
+      "provincia": "llanquihue",
+      "lat": -41.4693,
+      "lng": -72.9424,
+      "localidades": [
+        {
+          "nombre": "Alerce",
+          "ambigua": true
+        },
+        {
+          "nombre": "Pelluco"
+        },
+        {
+          "nombre": "Chamiza"
+        },
+        {
+          "nombre": "Lenca"
+        },
+        {
+          "nombre": "Correntoso"
+        },
+        {
+          "nombre": "Angelmó"
+        },
+        {
+          "nombre": "Chinquihue"
+        },
+        {
+          "nombre": "Isla Tenglo"
+        },
+        {
+          "nombre": "Isla Maillen"
+        },
+        {
+          "nombre": "Huelmo"
+        },
+        {
+          "nombre": "Lago Chapo"
+        },
+        {
+          "nombre": "Piedra Azul"
+        },
+        {
+          "nombre": "Caleta La Arena"
+        }
+      ]
+    },
+    {
+      "id": "calbuco",
+      "nombre": "Calbuco",
+      "provincia": "llanquihue",
+      "lat": -41.7733,
+      "lng": -73.13,
+      "localidades": [
+        {
+          "nombre": "Pargua"
+        },
+        {
+          "nombre": "Isla Puluqui"
+        },
+        {
+          "nombre": "Isla Huar"
+        }
+      ]
+    },
+    {
+      "id": "cochamo",
+      "nombre": "Cochamó",
+      "provincia": "llanquihue",
+      "lat": -41.4933,
+      "lng": -72.3053,
+      "localidades": [
+        {
+          "nombre": "Ralún"
+        },
+        {
+          "nombre": "Río Puelo"
+        },
+        {
+          "nombre": "Llanada Grande"
+        },
+        {
+          "nombre": "Sotomó"
+        }
+      ]
+    },
+    {
+      "id": "fresia",
+      "nombre": "Fresia",
+      "provincia": "llanquihue",
+      "lat": -41.1531,
+      "lng": -73.4222,
+      "localidades": [
+        {
+          "nombre": "Parga"
+        },
+        {
+          "nombre": "Tegualda"
+        }
+      ]
+    },
+    {
+      "id": "frutillar",
+      "nombre": "Frutillar",
+      "provincia": "llanquihue",
+      "lat": -41.1258,
+      "lng": -73.0604,
+      "localidades": [
+        {
+          "nombre": "Casma"
+        }
+      ]
+    },
+    {
+      "id": "los-muermos",
+      "nombre": "Los Muermos",
+      "provincia": "llanquihue",
+      "lat": -41.3975,
+      "lng": -73.4653,
+      "localidades": [
+        {
+          "nombre": "Cañitas"
+        },
+        {
+          "nombre": "Estaquilla"
+        }
+      ]
+    },
+    {
+      "id": "llanquihue",
+      "nombre": "Llanquihue",
+      "provincia": "llanquihue",
+      "lat": -41.2581,
+      "lng": -73.0056,
+      "ambigua": true,
+      "localidades": [
+        {
+          "nombre": "Loncotoro"
+        }
+      ]
+    },
+    {
+      "id": "maullin",
+      "nombre": "Maullín",
+      "provincia": "llanquihue",
+      "lat": -41.6167,
+      "lng": -73.6,
+      "localidades": [
+        {
+          "nombre": "Carelmapu"
+        },
+        {
+          "nombre": "Quenuir"
+        }
+      ]
+    },
+    {
+      "id": "puerto-varas",
+      "nombre": "Puerto Varas",
+      "provincia": "llanquihue",
+      "lat": -41.3195,
+      "lng": -72.9854,
+      "localidades": [
+        {
+          "nombre": "Ensenada",
+          "ambigua": true
+        },
+        {
+          "nombre": "Nueva Braunau"
+        },
+        {
+          "nombre": "Petrohué"
+        },
+        {
+          "nombre": "Peulla"
+        },
+        {
+          "nombre": "La Laja",
+          "ambigua": true
+        },
+        {
+          "nombre": "Colonia Río Sur"
+        }
+      ]
+    },
+    {
+      "id": "castro",
+      "nombre": "Castro",
+      "provincia": "chiloe",
+      "lat": -42.4721,
+      "lng": -73.7732,
+      "ambigua": true,
+      "localidades": [
+        {
+          "nombre": "Nercón"
+        },
+        {
+          "nombre": "Rilán"
+        },
+        {
+          "nombre": "Llau Llao"
+        }
+      ]
+    },
+    {
+      "id": "ancud",
+      "nombre": "Ancud",
+      "provincia": "chiloe",
+      "lat": -41.8697,
+      "lng": -73.8203,
+      "localidades": [
+        {
+          "nombre": "Chacao"
+        },
+        {
+          "nombre": "Pupelde"
+        },
+        {
+          "nombre": "Caulín"
+        },
+        {
+          "nombre": "Pumillahue"
+        },
+        {
+          "nombre": "Chepu"
+        }
+      ]
+    },
+    {
+      "id": "chonchi",
+      "nombre": "Chonchi",
+      "provincia": "chiloe",
+      "lat": -42.6236,
+      "lng": -73.7728,
+      "localidades": [
+        {
+          "nombre": "Huillinco"
+        },
+        {
+          "nombre": "Cucao"
+        },
+        {
+          "nombre": "Teupa"
+        }
+      ]
+    },
+    {
+      "id": "curaco-de-velez",
+      "nombre": "Curaco de Vélez",
+      "provincia": "chiloe",
+      "lat": -42.4386,
+      "lng": -73.6033,
+      "localidades": [
+        {
+          "nombre": "Huyar"
+        }
+      ]
+    },
+    {
+      "id": "dalcahue",
+      "nombre": "Dalcahue",
+      "provincia": "chiloe",
+      "lat": -42.3783,
+      "lng": -73.65,
+      "localidades": [
+        {
+          "nombre": "Tenaún"
+        }
+      ]
+    },
+    {
+      "id": "puqueldon",
+      "nombre": "Puqueldón",
+      "provincia": "chiloe",
+      "lat": -42.6,
+      "lng": -73.6667,
+      "localidades": [
+        {
+          "nombre": "Aldachildo"
+        },
+        {
+          "nombre": "Ichuac"
+        }
+      ]
+    },
+    {
+      "id": "queilen",
+      "nombre": "Queilén",
+      "provincia": "chiloe",
+      "lat": -42.8994,
+      "lng": -73.4831,
+      "localidades": [
+        {
+          "nombre": "Aituy"
+        }
+      ]
+    },
+    {
+      "id": "quellon",
+      "nombre": "Quellón",
+      "provincia": "chiloe",
+      "lat": -43.1167,
+      "lng": -73.6167,
+      "localidades": [
+        {
+          "nombre": "Compu"
+        },
+        {
+          "nombre": "Yaldad"
+        }
+      ]
+    },
+    {
+      "id": "quemchi",
+      "nombre": "Quemchi",
+      "provincia": "chiloe",
+      "lat": -42.1419,
+      "lng": -73.4769,
+      "localidades": [
+        {
+          "nombre": "Aucar"
+        }
+      ]
+    },
+    {
+      "id": "quinchao",
+      "nombre": "Quinchao",
+      "provincia": "chiloe",
+      "lat": -42.4708,
+      "lng": -73.4911,
+      "localidades": [
+        {
+          "nombre": "Achao"
+        },
+        {
+          "nombre": "Isla Quinchao"
+        }
+      ]
+    },
+    {
+      "id": "chaiten",
+      "nombre": "Chaitén",
+      "provincia": "palena",
+      "lat": -42.9167,
+      "lng": -72.7167,
+      "localidades": [
+        {
+          "nombre": "Villa Santa Lucía"
+        },
+        {
+          "nombre": "Ayacara"
+        },
+        {
+          "nombre": "Michinmahuida"
+        }
+      ]
+    },
+    {
+      "id": "futaleufu",
+      "nombre": "Futaleufú",
+      "provincia": "palena",
+      "lat": -43.1847,
+      "lng": -71.8667,
+      "localidades": []
+    },
+    {
+      "id": "hualaihue",
+      "nombre": "Hualaihué",
+      "provincia": "palena",
+      "lat": -41.9667,
+      "lng": -72.4667,
+      "localidades": [
+        {
+          "nombre": "Hornopirén"
+        },
+        {
+          "nombre": "Contao"
+        },
+        {
+          "nombre": "Rolecha"
+        },
+        {
+          "nombre": "Pichicolo"
+        }
+      ]
+    },
+    {
+      "id": "palena",
+      "nombre": "Palena",
+      "provincia": "palena",
+      "lat": -43.6167,
+      "lng": -71.8,
+      "ambigua": true,
+      "localidades": []
+    }
+  ]
+}

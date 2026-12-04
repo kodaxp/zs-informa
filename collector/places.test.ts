@@ -1,0 +1,69 @@
+import { describe, expect, it } from 'vitest';
+import { loadComunas } from './config.ts';
+import { createPlaceDetector } from './places.ts';
+
+const detect = createPlaceDetector(loadComunas());
+
+describe('detectPlaces', () => {
+  it('finds a commune through one of its localities', () => {
+    expect(detect('Osorno: cortes de agua no programados en Rahue Alto')).toMatchObject({
+      comunas: ['osorno'],
+      provincia: 'osorno',
+      enRegion: true,
+    });
+    expect(detect('Incendio estructural en Entre Lagos').comunas).toEqual(['puyehue']);
+  });
+
+  it('ignores accents and case', () => {
+    expect(detect('Alerta en PUERTO MONTT y Quellon').comunas).toEqual(['puerto-montt', 'quellon']);
+  });
+
+  it('rejects places outside the region even when the road is the same', () => {
+    expect(detect('Choque de Carabineros en la Ruta 5, km 22, en Lampa')).toMatchObject({
+      comunas: [],
+      enRegion: false,
+    });
+  });
+
+  it('does not take the Los Lagos commune of Los Ríos as the region', () => {
+    expect(detect('Corte de luz en la comuna de Los Lagos, Región de Los Ríos').enRegion).toBe(false);
+  });
+
+  it('accepts a region-wide mention with no commune', () => {
+    expect(detect('Alerta Temprana Preventiva para la Región de Los Lagos por calor extremo')).toEqual({
+      comunas: [],
+      provincia: null,
+      enRegion: true,
+      ubicacion: null,
+    });
+  });
+
+  it('accepts a province mention with no commune', () => {
+    expect(detect('Cortes de luz en Chiloé por el temporal')).toMatchObject({
+      comunas: [],
+      provincia: 'chiloe',
+      enRegion: true,
+    });
+  });
+
+  it('needs regional context for names that are also common words or surnames', () => {
+    expect(detect('El diputado Juan Castro presentó un proyecto').enRegion).toBe(false);
+    expect(detect('Corte de luz en Castro, Chiloé').comunas).toEqual(['castro']);
+  });
+
+  it('accepts an ambiguous name when the source query is about that commune', () => {
+    expect(detect('Incendio forestal en Alerce').enRegion).toBe(false);
+    expect(detect('Incendio forestal en Alerce', { comuna: 'puerto-montt' }).comunas).toEqual(['puerto-montt']);
+  });
+
+  it('leaves the province empty when communes span several provinces', () => {
+    expect(detect('Lluvias en Osorno y Puerto Montt')).toMatchObject({
+      comunas: ['osorno', 'puerto-montt'],
+      provincia: null,
+    });
+  });
+
+  it('returns the first commune center as the location', () => {
+    expect(detect('Corte de agua en Frutillar').ubicacion).toEqual({ lat: -41.1258, lng: -73.0604 });
+  });
+});
