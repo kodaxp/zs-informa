@@ -15,7 +15,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "data:sample": "node scripts/sample-data.ts",
-    "data:sample:critico": "node scripts/sample-data.ts --critico"
+    "data:sample:critico": "node scripts/sample-data.ts --critico",
+    "icons": "pwa-assets-generator"
   },
   "dependencies": {
     "astro": "^7.4.14",
@@ -25,6 +26,7 @@
     "@astrojs/check": "^0.9.12",
     "@types/leaflet": "^1.9.23",
     "@types/node": "^24.19.4",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "@vite-pwa/astro": "^2.0.5",
     "typescript": "^6.0.3",
     "vite-plugin-pwa": "^2.0.0",
