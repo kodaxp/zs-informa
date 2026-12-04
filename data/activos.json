@@ -1,0 +1,223 @@
+{
+  "generado_en": "2026-12-04T18:23:22.860Z",
+  "region": "los-lagos",
+  "eventos": [
+    {
+      "id": "incendio-alerce-puerto-montt",
+      "tipo": "incendio",
+      "categoria": "emergencias",
+      "titulo": "Incendio forestal en Alerce, Puerto Montt",
+      "estado": "en_curso",
+      "nivel": "alto",
+      "historial_nivel": [
+        {
+          "nivel": "alto",
+          "desde": "2026-12-04T16:06:22.860Z"
+        }
+      ],
+      "comunas": [
+        "puerto-montt"
+      ],
+      "region": "los-lagos",
+      "alcance": "regional",
+      "ubicacion": {
+        "lat": -41.398,
+        "lng": -72.903
+      },
+      "resumen_actual": "Conaf mantiene el incendio en combate en el sector de Alerce. Trabajan brigadas, bomberos y apoyo aéreo. Se pide no acercarse y dejar libres los accesos.",
+      "cita_oficial": null,
+      "actualizaciones": [
+        {
+          "hora": "2026-12-04T16:06:22.860Z",
+          "texto": "Primer aviso: incendio forestal en el sector de Alerce.",
+          "fuente": "Conaf",
+          "url": "https://www.conaf.cl/incendios/situacion-actual-y-pronostico-de-incendios/"
+        },
+        {
+          "hora": "2026-12-04T16:41:22.860Z",
+          "texto": "Bomberos se suma por la cercanía de viviendas.",
+          "fuente": "Radio Bío-Bío",
+          "url": "https://www.biobiochile.cl/"
+        },
+        {
+          "hora": "2026-12-04T17:51:22.860Z",
+          "texto": "Sigue en curso, con brigadas y apoyo aéreo. Se pide no acercarse al sector.",
+          "fuente": "Conaf",
+          "url": "https://www.conaf.cl/incendios/situacion-actual-y-pronostico-de-incendios/"
+        }
+      ],
+      "creado_en": "2026-12-04T16:06:22.860Z",
+      "actualizado_en": "2026-12-04T17:51:22.860Z",
+      "fijado": true
+    },
+    {
+      "id": "paro-nacional-camioneros",
+      "tipo": "otro",
+      "categoria": "servicios",
+      "titulo": "[Ejemplo] Paro nacional de camioneros desde el lunes",
+      "estado": "en_curso",
+      "nivel": "alto",
+      "historial_nivel": [
+        {
+          "nivel": "alto",
+          "desde": "2026-12-04T15:36:22.860Z"
+        }
+      ],
+      "comunas": [],
+      "region": "los-lagos",
+      "alcance": "nacional",
+      "ubicacion": null,
+      "resumen_actual": "Gremios anuncian un paro con posibles cortes en la Ruta 5. Podría afectar el abastecimiento de combustible y alimentos en la región.",
+      "cita_oficial": null,
+      "actualizaciones": [
+        {
+          "hora": "2026-12-04T15:36:22.860Z",
+          "texto": "Posibles cortes en la Ruta 5; podría afectar el abastecimiento de combustible en la región.",
+          "fuente": "Radio Bío-Bío",
+          "url": "https://www.biobiochile.cl/"
+        }
+      ],
+      "creado_en": "2026-12-04T15:36:22.860Z",
+      "actualizado_en": "2026-12-04T15:36:22.860Z",
+      "fijado": true
+    }
+  ],
+  "noticias": [
+    {
+      "region": "los-lagos",
+      "alcance": "regional",
+      "cita_oficial": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "id": "alerta-calor-extremo",
+      "titulo": "Alerta por calor extremo hasta esta tarde",
+      "resumen": "La Dirección Meteorológica mantiene la alerta por calor extremo. Evita exponerte al sol en las horas de más calor.",
+      "categoria": "clima",
+      "nivel": "medio",
+      "comunas": [],
+      "provincia": null,
+      "fuente": {
+        "id": "dmc",
+        "nombre": "Dirección Meteorológica",
+        "tipo": "oficial",
+        "url": "https://www.meteochile.gob.cl/"
+      },
+      "ubicacion": null,
+      "publicado_en": "2026-12-04T16:26:22.860Z",
+      "detectado_en": "2026-12-04T16:28:22.860Z",
+      "vigente_hasta": "2026-12-04T22:26:22.860Z"
+    },
+    {
+      "region": "los-lagos",
+      "alcance": "regional",
+      "cita_oficial": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "id": "corte-luz-saesa-puerto-montt",
+      "titulo": "Corte de luz programado en Puerto Montt",
+      "resumen": "SAESA programó una desconexión por trabajos en la red eléctrica. Revisa en la fuente si tu sector está incluido y el horario.",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "puerto-montt"
+      ],
+      "provincia": "llanquihue",
+      "fuente": {
+        "id": "saesa",
+        "nombre": "SAESA",
+        "tipo": "oficial",
+        "url": "https://web.gruposaesa.cl/web/saesa/desconexiones-programadas"
+      },
+      "ubicacion": null,
+      "publicado_en": "2026-12-04T15:26:22.860Z",
+      "detectado_en": "2026-12-04T15:31:22.860Z",
+      "vigente_hasta": null,
+      "datos": [
+        {
+          "etiqueta": "Cuándo",
+          "valor": "[Fecha y horario según SAESA]"
+        },
+        {
+          "etiqueta": "Sectores",
+          "valor": "[Sectores según SAESA]"
+        }
+      ]
+    },
+    {
+      "region": "los-lagos",
+      "alcance": "regional",
+      "cita_oficial": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "id": "incendio-relleno-la-laja",
+      "titulo": "Controlado incendio en relleno sanitario La Laja",
+      "resumen": "El fuego en el relleno de Puerto Varas quedó controlado y sin heridos. La recolección de basura sigue normal.",
+      "categoria": "emergencias",
+      "nivel": "medio",
+      "comunas": [
+        "puerto-varas"
+      ],
+      "provincia": "llanquihue",
+      "fuente": {
+        "id": "municipios",
+        "nombre": "Municipalidad de Puerto Varas",
+        "tipo": "oficial",
+        "url": "https://www.ptovaras.cl/"
+      },
+      "ubicacion": null,
+      "publicado_en": "2026-12-04T13:26:22.860Z",
+      "detectado_en": "2026-12-04T13:31:22.860Z",
+      "vigente_hasta": null
+    },
+    {
+      "region": "los-lagos",
+      "alcance": "regional",
+      "cita_oficial": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "id": "luces-navidad-osorno",
+      "titulo": "Encendido de luces de Navidad en Osorno",
+      "resumen": "La municipalidad invita al encendido en la Plaza de Armas. Habrá cortes de tránsito en el centro durante el evento.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "fuente": {
+        "id": "municipios",
+        "nombre": "Municipalidad de Osorno",
+        "tipo": "oficial",
+        "url": "https://www.imo.cl/"
+      },
+      "ubicacion": null,
+      "publicado_en": "2026-12-04T10:26:22.860Z",
+      "detectado_en": "2026-12-04T10:36:22.860Z",
+      "vigente_hasta": null
+    },
+    {
+      "region": "los-lagos",
+      "alcance": "regional",
+      "cita_oficial": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "id": "resumen-semanal-seguridad",
+      "titulo": "Resumen semanal de seguridad",
+      "resumen": "Osorno: 4 robos a viviendas en Rahue Alto. Puerto Montt y Castro: [cifras por tipo y sector].",
+      "categoria": "seguridad",
+      "nivel": "informativo",
+      "comunas": [],
+      "provincia": null,
+      "fuente": {
+        "id": "resumen",
+        "nombre": "Carabineros y medios",
+        "tipo": "medio",
+        "url": "https://www.carabineros.cl/"
+      },
+      "ubicacion": null,
+      "publicado_en": "2026-11-30T18:26:22.860Z",
+      "detectado_en": "2026-11-30T18:26:22.860Z",
+      "vigente_hasta": "2026-12-07T18:26:22.860Z"
+    }
+  ]
+}

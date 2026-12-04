@@ -1,0 +1,152 @@
+import type { Actualizacion, Categoria, EstadoEvento, Evento, Nivel, Noticia } from './types';
+
+export const TIME_ZONE = 'America/Santiago';
+const HOUR = 60 * 60 * 1000;
+const NEWS_WINDOW_MS = 48 * HOUR;
+const STALE_AFTER_MIN = 30;
+const MAX_STEPS = 5;
+
+const LEVEL_RANK: Record<Nivel, number> = { critico: 0, alto: 1, medio: 2, informativo: 3 };
+
+const ESTADO_LABEL: Record<EstadoEvento, string> = {
+  en_curso: 'En curso',
+  seguimiento: 'En seguimiento',
+  finalizado: 'Finalizado',
+};
+
+export function estadoLabel(estado: EstadoEvento): string {
+  return ESTADO_LABEL[estado];
+}
+
+const time = (iso: string): number => new Date(iso).getTime();
+
+function byLevelThenNewest<T extends { nivel: Nivel }>(dateOf: (x: T) => string) {
+  return (a: T, b: T): number =>
+    LEVEL_RANK[a.nivel] - LEVEL_RANK[b.nivel] || time(dateOf(b)) - time(dateOf(a));
+}
+
+export interface HomeInput {
+  eventos: Evento[];
+  noticias: Noticia[];
+  now: Date;
+  /** User preference from Settings; national items are shown by default. */
+  includeNational?: boolean;
+  /** Active category chip; null or undefined means "Todas". */
+  categoria?: Categoria | null;
+}
+
+export interface Home {
+  /** In-progress Crítico and Alto events, pinned at the top. */
+  pinned: Evento[];
+  /** Events still open but not pinned (in follow-up, or Medio and below). */
+  followUp: Evento[];
+  news: Noticia[];
+  /** True when a Crítico event is in progress, regardless of the category filter. */
+  hasCritical: boolean;
+}
+
+function isPinned(e: Evento): boolean {
+  return e.estado === 'en_curso' && (e.nivel === 'critico' || e.nivel === 'alto');
+}
+
+function isNewsVisible(n: Noticia, now: number): boolean {
+  if (n.vigente_hasta !== null) return time(n.vigente_hasta) > now;
+  return now - time(n.publicado_en) <= NEWS_WINDOW_MS;
+}
+
+export function buildHome(input: HomeInput): Home {
+  const now = input.now.getTime();
+  const national = input.includeNational ?? true;
+  const cat = input.categoria ?? null;
+  const allowed = (x: { alcance: string }) => national || x.alcance !== 'nacional';
+  const inCategory = (x: { categoria: Categoria }) => cat === null || x.categoria === cat;
+
+  const open = input.eventos.filter((e) => e.estado !== 'finalizado' && allowed(e));
+  const hasCritical = open.some((e) => isPinned(e) && e.nivel === 'critico');
+  const byEventDate = byLevelThenNewest<Evento>((e) => e.actualizado_en);
+
+  return {
+    pinned: open.filter((e) => isPinned(e) && inCategory(e)).sort(byEventDate),
+    followUp: open.filter((e) => !isPinned(e) && inCategory(e)).sort(byEventDate),
+    news: input.noticias
+      .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now))
+      .sort(byLevelThenNewest<Noticia>((n) => n.publicado_en)),
+    hasCritical,
+  };
+}
+
+// ---- Time formatting (always in Chile time) ----
+
+const clockFmt = new Intl.DateTimeFormat('es-CL', {
+  timeZone: TIME_ZONE,
+  hour: '2-digit',
+  minute: '2-digit',
+  hourCycle: 'h23',
+});
+
+const partsFmt = new Intl.DateTimeFormat('en-US', {
+  timeZone: TIME_ZONE,
+  year: 'numeric',
+  month: 'numeric',
+  day: 'numeric',
+  weekday: 'short',
+});
+
+const WEEKDAYS: Record<string, string> = {
+  Sun: 'dom.', Mon: 'lun.', Tue: 'mar.', Wed: 'mié.', Thu: 'jue.', Fri: 'vie.', Sat: 'sáb.',
+};
+const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+
+function chileDate(d: Date): { key: string; weekday: string; day: number; month: number } {
+  const p = Object.fromEntries(partsFmt.formatToParts(d).map((x) => [x.type, x.value]));
+  return {
+    key: `${p.year}-${p.month}-${p.day}`,
+    weekday: WEEKDAYS[p.weekday ?? ''] ?? '',
+    day: Number(p.day),
+    month: Number(p.month),
+  };
+}
+
+export function clock(iso: string): string {
+  return clockFmt.format(new Date(iso));
+}
+
+export function relativeTime(iso: string, now: Date): string {
+  const diff = now.getTime() - time(iso);
+  const minutes = Math.floor(diff / 60000);
+  if (minutes < 1) return 'recién';
+  if (minutes < 60) return `hace ${minutes} min`;
+  if (diff < 24 * HOUR) return `hace ${Math.floor(diff / HOUR)} h`;
+  const then = chileDate(new Date(iso));
+  const yesterday = chileDate(new Date(now.getTime() - 24 * HOUR));
+  if (then.key === yesterday.key) return 'ayer';
+  return `${then.weekday} ${then.day} ${MONTHS[then.month - 1]}`;
+}
+
+export interface Freshness {
+  minutes: number;
+  label: string;
+  stale: boolean;
+}
+
+export function freshness(generadoEn: string, now: Date): Freshness {
+  const minutes = Math.max(0, Math.floor((now.getTime() - time(generadoEn)) / 60000));
+  const rel = relativeTime(generadoEn, now);
+  return {
+    minutes,
+    label: rel === 'recién' ? 'Actualizado recién' : `Actualizado ${rel}`,
+    stale: minutes > STALE_AFTER_MIN,
+  };
+}
+
+export interface Step extends Actualizacion {
+  time: string;
+}
+
+/** The most recent updates (max 5), oldest first, for the card step line. */
+export function timelineSteps(updates: Actualizacion[], max = MAX_STEPS): Step[] {
+  return [...updates]
+    .sort((a, b) => time(a.hora) - time(b.hora))
+    .slice(-max)
+    .map((u) => ({ ...u, time: clock(u.hora) }));
+}

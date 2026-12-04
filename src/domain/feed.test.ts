@@ -1,0 +1,216 @@
+import { describe, expect, it } from 'vitest';
+import type { Evento, Noticia } from './types';
+import {
+  buildHome,
+  estadoLabel,
+  freshness,
+  relativeTime,
+  timelineSteps,
+} from './feed';
+
+const NOW = new Date('2026-12-04T18:00:00-03:00');
+
+function noticia(over: Partial<Noticia> = {}): Noticia {
+  return {
+    id: 'n1',
+    titulo: 'Corte de luz programado en Puerto Montt',
+    resumen: 'SAESA programó una desconexión.',
+    categoria: 'servicios',
+    nivel: 'medio',
+    comunas: ['puerto-montt'],
+    provincia: 'llanquihue',
+    region: 'los-lagos',
+    alcance: 'regional',
+    fuente: { id: 'saesa', nombre: 'SAESA', tipo: 'oficial', url: 'https://example.cl' },
+    cita_oficial: null,
+    ubicacion: null,
+    publicado_en: '2026-12-04T15:00:00-03:00',
+    detectado_en: '2026-12-04T15:05:00-03:00',
+    vigente_hasta: null,
+    evento_id: null,
+    validacion: 'no_aplica',
+    ...over,
+  };
+}
+
+function evento(over: Partial<Evento> = {}): Evento {
+  return {
+    id: 'e1',
+    tipo: 'incendio',
+    categoria: 'emergencias',
+    titulo: 'Incendio forestal en Alerce, Puerto Montt',
+    estado: 'en_curso',
+    nivel: 'alto',
+    historial_nivel: [{ nivel: 'alto', desde: '2026-12-04T12:35:00-03:00' }],
+    comunas: ['puerto-montt'],
+    region: 'los-lagos',
+    alcance: 'regional',
+    ubicacion: null,
+    resumen_actual: 'Sigue en curso.',
+    cita_oficial: null,
+    actualizaciones: [
+      { hora: '2026-12-04T12:35:00-03:00', texto: 'Primer aviso.', fuente: 'Conaf', url: 'https://example.cl' },
+    ],
+    creado_en: '2026-12-04T12:35:00-03:00',
+    actualizado_en: '2026-12-04T14:20:00-03:00',
+    fijado: true,
+    ...over,
+  };
+}
+
+describe('buildHome', () => {
+  it('pins in-progress Crítico and Alto events, Crítico first', () => {
+    const home = buildHome({
+      eventos: [evento({ id: 'alto' }), evento({ id: 'crit', nivel: 'critico' })],
+      noticias: [],
+      now: NOW,
+    });
+    expect(home.pinned.map((e) => e.id)).toEqual(['crit', 'alto']);
+    expect(home.hasCritical).toBe(true);
+  });
+
+  it('does not pin events in seguimiento or finalizado, and hides finalizado', () => {
+    const home = buildHome({
+      eventos: [
+        evento({ id: 'seg', estado: 'seguimiento' }),
+        evento({ id: 'fin', estado: 'finalizado' }),
+      ],
+      noticias: [],
+      now: NOW,
+    });
+    expect(home.pinned).toEqual([]);
+    expect(home.hasCritical).toBe(false);
+  });
+
+  it('orders news by level, then newest first', () => {
+    const home = buildHome({
+      eventos: [],
+      noticias: [
+        noticia({ id: 'info', nivel: 'informativo', publicado_en: '2026-12-04T17:00:00-03:00' }),
+        noticia({ id: 'medio-old', nivel: 'medio', publicado_en: '2026-12-04T10:00:00-03:00' }),
+        noticia({ id: 'medio-new', nivel: 'medio', publicado_en: '2026-12-04T16:00:00-03:00' }),
+      ],
+      now: NOW,
+    });
+    expect(home.news.map((n) => n.id)).toEqual(['medio-new', 'medio-old', 'info']);
+  });
+
+  it('hides news older than 48 hours unless still in force', () => {
+    const home = buildHome({
+      eventos: [],
+      noticias: [
+        noticia({ id: 'old', publicado_en: '2026-12-01T10:00:00-03:00' }),
+        noticia({
+          id: 'weekly',
+          publicado_en: '2026-11-30T08:00:00-03:00',
+          vigente_hasta: '2026-12-07T08:00:00-03:00',
+        }),
+      ],
+      now: NOW,
+    });
+    expect(home.news.map((n) => n.id)).toEqual(['weekly']);
+  });
+
+  it('hides news whose validity already expired', () => {
+    const home = buildHome({
+      eventos: [],
+      noticias: [noticia({ id: 'heat', vigente_hasta: '2026-12-04T17:00:00-03:00' })],
+      now: NOW,
+    });
+    expect(home.news).toEqual([]);
+  });
+
+  it('drops national items when the user turned them off', () => {
+    const input = {
+      eventos: [evento({ id: 'paro', alcance: 'nacional' as const })],
+      noticias: [noticia({ id: 'feriado', alcance: 'nacional' as const })],
+      now: NOW,
+    };
+    expect(buildHome({ ...input, includeNational: false }).pinned).toEqual([]);
+    expect(buildHome({ ...input, includeNational: false }).news).toEqual([]);
+    expect(buildHome(input).pinned).toHaveLength(1);
+    expect(buildHome(input).news).toHaveLength(1);
+  });
+
+  it('filters by category', () => {
+    const home = buildHome({
+      eventos: [evento()],
+      noticias: [noticia({ id: 'serv' }), noticia({ id: 'clima', categoria: 'clima' })],
+      now: NOW,
+      categoria: 'clima',
+    });
+    expect(home.pinned).toEqual([]);
+    expect(home.news.map((n) => n.id)).toEqual(['clima']);
+  });
+
+  it('keeps hasCritical true even when a filter hides the Crítico event', () => {
+    const home = buildHome({
+      eventos: [evento({ nivel: 'critico' })],
+      noticias: [],
+      now: NOW,
+      categoria: 'clima',
+    });
+    expect(home.hasCritical).toBe(true);
+  });
+});
+
+describe('timelineSteps', () => {
+  const ups = Array.from({ length: 7 }, (_, i) => ({
+    hora: `2026-12-04T1${i}:00:00-03:00`,
+    texto: `Paso ${i}`,
+    fuente: 'Conaf',
+    url: 'https://example.cl',
+  }));
+
+  it('keeps the 5 most recent updates in chronological order', () => {
+    const steps = timelineSteps(ups);
+    expect(steps.map((s) => s.texto)).toEqual(['Paso 2', 'Paso 3', 'Paso 4', 'Paso 5', 'Paso 6']);
+  });
+
+  it('formats the time in Chile time', () => {
+    expect(timelineSteps(ups.slice(0, 1))[0]?.time).toBe('10:00');
+  });
+
+  it('sorts unordered updates', () => {
+    const steps = timelineSteps([ups[3]!, ups[1]!]);
+    expect(steps.map((s) => s.texto)).toEqual(['Paso 1', 'Paso 3']);
+  });
+});
+
+describe('freshness', () => {
+  it('reports minutes and is fresh up to 30 minutes', () => {
+    expect(freshness('2026-12-04T17:57:00-03:00', NOW)).toEqual({
+      minutes: 3,
+      label: 'Actualizado hace 3 min',
+      stale: false,
+    });
+  });
+
+  it('is stale after 30 minutes', () => {
+    expect(freshness('2026-12-04T17:29:00-03:00', NOW).stale).toBe(true);
+  });
+
+  it('says "recién" under a minute', () => {
+    expect(freshness('2026-12-04T17:59:40-03:00', NOW).label).toBe('Actualizado recién');
+  });
+});
+
+describe('relativeTime', () => {
+  it.each([
+    ['2026-12-04T17:59:40-03:00', 'recién'],
+    ['2026-12-04T17:45:00-03:00', 'hace 15 min'],
+    ['2026-12-04T15:00:00-03:00', 'hace 3 h'],
+    ['2026-12-03T10:00:00-03:00', 'ayer'],
+    ['2026-11-30T08:00:00-03:00', 'lun. 30 nov'],
+  ])('%s -> %s', (iso, expected) => {
+    expect(relativeTime(iso, NOW)).toBe(expected);
+  });
+});
+
+describe('estadoLabel', () => {
+  it('maps every state to a general label', () => {
+    expect(estadoLabel('en_curso')).toBe('En curso');
+    expect(estadoLabel('seguimiento')).toBe('En seguimiento');
+    expect(estadoLabel('finalizado')).toBe('Finalizado');
+  });
+});
