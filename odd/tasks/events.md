@@ -29,6 +29,8 @@ Assumptions:
 - S9. User (L4): "tengo una duda por noticias repetidas ... son lo mismo no? como podemos hacer que la IA los identifique?" and "si, revisa lo que tenemos y que se identifiquen las que son iguales y se agrupen solo en una".
 - S10. User (L5): "si se agrupan varias noticias en una sola card que en fuente se coloquen todos los lados de donde sale"; "sale que ese evento esta en curso, pero no sale diferenciado ni con el tag de en vivo".
 
+- S11. User (L7): "el borde no me gusta"; the non-incident groups "no las veo lo suficiente importantes como para estar aqui"; "las horas estan como al reves no?"; "un informativo no puede ser mas importante que un medio no? no deberia quedar arriba".
+
 ## Tasks
 
 | ID | Specs | Route | Status | Commit |
@@ -38,7 +40,8 @@ Assumptions:
 | T3 | S1, S2, S3, S5, A3, A4 | inline | done | 8b722ee |
 | T4 | S2, S3, A8 | inline | done | 48b1d06 |
 | T5 | S10 | inline | done | 5c7316d |
-| T6 | S8, S9 | inline | done | (this commit) |
+| T6 | S8, S9 | inline | done | 5e01f6a |
+| T7 | S11 | inline | done | (this commit) |
 
 T1: AI fields for events (schema, prompt, parser). T2: double validation (second reading, controls 2 to 4). T3: grouping and event updates. T4: wiring in summarize (load, close stale, write files), home without duplicates, docs.
 
@@ -53,3 +56,4 @@ Route evidence: one sequential feature, each task builds on the previous one; no
 - L4 (2026-12-04): "tengo una duda por noticias repetidas, quizas de lugares diferentes ... son lo mismo no? como podemos hacer que la IA los identifique?" then "si, revisa lo que tenemos y que se identifiquen las que son iguales y se agrupen solo en una".
 - L5 (2026-12-04): "ademas sale que ese evento esta en curso, pero no sale diferenciado ni con el tag de en vivo"; "si se agrupan varias noticias en una sola card que en fuente se coloquen todos los lados de donde sale"; "reagrupar me refiero a que solo se vea una card, un resumen de la descripción de todas las noticias y eventos si aplica se entiende? como lo habiamos definido".
 - L6 (2026-12-04): T5 and T6 done. Event cards show the state tag, a side border for ongoing Medio events and every source. The classification call returns `relacionadas` (published news of the same incident) and they join the event; `npm run regroup` groups what is already published; one call per run rewrites the title and summary of changed events, and the card opens on that summary. vitest 131/131, astro check clean. RED observed for absorb/applyGroups, relacionadas, rewriteNews, eventSources; the rewrite module tests were written together with the code. Real regroup dry run: 3 groups (Osorno water cut with 3 news, Quellón hyperbaric chamber, Chiloé teacher). Missed: "Cortes no programados de agua afectan a sectores de Rahue Alto" was not put in the water group.
+- L7 (2026-12-04): "antes de [imagen] el borde no me gusta.... y estas [imagen] no las veo lo suficiente importantes como para estar aqui... ademas las horas estan como al reves no? por que quedaron ahi?" and "de todas formas un informativo no puede ser mas importante que un medio no? no deberia quedar arriba...". Done: side border removed; timeline steps from another day show the date (times crossed midnight); repeated news that are not an incident become one news card with every source (`duplicada_de`, `otras_fuentes`) instead of an event of type otro, and the two existing ones were converted without an AI call; follow-up events and news are ordered together by level then newest. vitest 137/137, astro check clean, build ok.

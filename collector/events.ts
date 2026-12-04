@@ -182,9 +182,9 @@ export function applyGroups(
       if (!members.length) continue;
       evento = absorb(target, members);
     } else {
-      if (members.length < 2) continue;
-      const tipo = g.tipo === 'ninguno' ? 'otro' : g.tipo;
-      evento = absorb(create({ noticia: members[0]!, tipo, estado: g.estado, sugerido: null }), members.slice(1));
+      // Repeated news that are not an incident become one news card (applyDuplicates), not an event.
+      if (members.length < 2 || g.tipo === 'ninguno') continue;
+      evento = absorb(create({ noticia: members[0]!, tipo: g.tipo, estado: g.estado, sugerido: null }), members.slice(1));
     }
     out = target ? out.map((e) => (e.id === evento.id ? evento : e)) : [...out, evento];
     for (const n of members) link.set(n.id, evento.id);
@@ -195,4 +195,26 @@ export function applyGroups(
     noticias: noticias.map((n) => (link.has(n.id) ? { ...n, evento_id: link.get(n.id)! } : n)),
     cambiados: [...cambiados],
   };
+}
+
+/**
+ * Repeated news that are not an incident: one card stays (the one with the longest summary, then
+ * the oldest) and lists every source; the others are marked as duplicates and hidden from lists.
+ */
+export function applyDuplicates(noticias: Noticia[], groups: Group[]): Noticia[] {
+  const updates = new Map<string, Noticia>();
+  for (const g of groups) {
+    if (g.tipo !== 'ninguno' || g.evento_id !== null) continue;
+    const members = noticias.filter(
+      (n) => g.ids.includes(n.id) && n.evento_id === null && !n.duplicada_de && !updates.has(n.id),
+    );
+    if (members.length < 2) continue;
+    const [keep, ...rest] = [...members].sort(
+      (a, b) => b.resumen.length - a.resumen.length || time(a.publicado_en) - time(b.publicado_en),
+    );
+    const otras = [...(keep!.otras_fuentes ?? []), ...rest.map((n) => n.fuente)];
+    updates.set(keep!.id, { ...keep!, otras_fuentes: otras.filter((f, i) => otras.findIndex((x) => x.url === f.url) === i) });
+    for (const n of rest) updates.set(n.id, { ...n, duplicada_de: keep!.id });
+  }
+  return noticias.map((n) => updates.get(n.id) ?? n);
 }

@@ -46,6 +46,10 @@ export interface Noticia {
   vigente_hasta: string | null;
   evento_id: string | null;
   validacion: 'no_aplica' | 'aprobada' | 'rebajada' | 'pendiente';
+  /** Id of the news kept in its place: the same story told by another source (hidden from lists). */
+  duplicada_de?: string;
+  /** Other sources that told the same story (shown next to the source). */
+  otras_fuentes?: Fuente[];
   /** Optional key facts shown on the news page (label -> value). */
   datos?: { etiqueta: string; valor: string }[];
 }

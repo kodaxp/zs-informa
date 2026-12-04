@@ -13,6 +13,7 @@ interface Props {
 }
 const { noticia: n, now, timeLabel } = Astro.props;
 const href = url(`noticia/${n.id}/`);
+const sources = [n.fuente, ...(n.otras_fuentes ?? [])].map((f) => f.nombre);
 ---
 <article class="card" data-card data-categoria={n.categoria} data-alcance={n.alcance}>
   <div class="meta">
@@ -28,7 +29,7 @@ const href = url(`noticia/${n.id}/`);
   <div class="foot">
     <span class:list={[{ 'place--nacional': n.alcance === 'nacional', place: n.alcance !== 'nacional' }]}>{placeLabel(n)}</span>
     <span aria-hidden="true">·</span>
-    <span class="source">Fuente: {n.fuente.nombre}</span>
+    <span class="source" title={sources.join(', ')}>{sources.length > 1 ? 'Fuentes' : 'Fuente'}: {sources.join(', ')}</span>
     <ShareButton url={href} title={n.titulo} />
   </div>
 </article>
@@ -44,5 +45,5 @@ const href = url(`noticia/${n.id}/`);
   .text { font-size: 15px; line-height: 1.45; color: var(--ink-2); }
   .foot { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
   .place { font-weight: 600; color: var(--ink-2); }
-  .source { flex-grow: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .source { flex-grow: 1; min-width: 0; line-height: 1.35; }
 </style>

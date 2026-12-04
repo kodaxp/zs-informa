@@ -47,13 +47,13 @@ const summaryInfo = `Resumen de ${e.actualizaciones.length} ${e.actualizaciones.
           type="button"
           class="step"
           aria-pressed="false"
-          aria-label={`${s.time}: ${s.texto}`}
+          aria-label={`${s.day ? `${s.day} ` : ''}${s.time}: ${s.texto}`}
           data-step
           data-text={s.texto}
           data-info={stepInfo(i)}
         >
           <span class="dot-row"><span class="dot"></span></span>
-          <span class="time">{s.time}</span>
+          <span class="time">{s.time}{s.day && <span class="day">{s.day}</span>}</span>
         </button>
       ))}
     </div>
@@ -81,8 +81,6 @@ const summaryInfo = `Resumen de ${e.actualizaciones.length} ${e.actualizaciones.
   .card--medio { --lvl: var(--medio); }
   .card--critico { --lvl: var(--critico); --ring: var(--critico-bg); background: var(--critico-bg); border: 2px solid var(--critico); }
   .card--pinned.card--alto { border: 1.5px solid var(--alto); }
-  /* Ongoing events below the pinned ones (Medio) still stand out from plain news. */
-  .card--pinned.card--medio, .card--pinned.card--informativo { border-left: 4px solid var(--lvl); }
   .estado {
     display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 10px;
     border: 1px solid var(--line); font-size: 12px; font-weight: 700; color: var(--muted);
@@ -110,6 +108,7 @@ const summaryInfo = `Resumen de ${e.actualizaciones.length} ${e.actualizaciones.
   }
   .time { text-align: center; font-size: 12px; font-weight: 500; color: var(--muted); }
   .step[aria-pressed='true'] .time { font-weight: 700; color: var(--ink); }
+  .day { display: block; font-size: 11px; font-weight: 400; }
   .step-footer { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
   .step-footer > span { flex-grow: 1; }
   .more { display: flex; align-items: center; min-height: 32px; font-weight: 700; color: var(--link); }

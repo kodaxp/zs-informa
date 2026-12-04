@@ -5,7 +5,7 @@ import Layout from '../../layouts/Layout.astro';
 import DetailHeader from '../../components/DetailHeader.astro';
 import MapBlock from '../../components/MapBlock.astro';
 import Icon from '../../components/Icon.astro';
-import { clock, estadoLabel } from '../../domain/feed';
+import { clock, estadoLabel, timelineSteps } from '../../domain/feed';
 import { allEventos, CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../../lib/data';
 
 export const getStaticPaths = (() =>
@@ -14,7 +14,8 @@ export const getStaticPaths = (() =>
 interface Props { evento: Evento }
 const { evento: e } = Astro.props;
 const href = url(`evento/${e.id}/`);
-const timeline = [...e.actualizaciones].sort((a, b) => b.hora.localeCompare(a.hora));
+// Newest first; steps not on the same day as the last update carry their date.
+const timeline = timelineSteps(e.actualizaciones, Infinity).reverse();
 const officialSource = timeline.find((u) => u.url)?.fuente;
 ---
 <Layout title={e.titulo} description={e.resumen_actual}>
@@ -50,7 +51,7 @@ const officialSource = timeline.find((u) => u.url)?.fuente;
       <ol class="timeline">
         {timeline.map((u, i) => (
           <li class:list={['tl-item', { current: i === 0 }]}>
-            <span class="tl-time">{clock(u.hora)}</span>
+            <span class="tl-time">{u.time}{u.day && <span class="tl-day">{u.day}</span>}</span>
             <span class="tl-rail" aria-hidden="true"><span class="tl-dot"></span><span class="tl-line"></span></span>
             <span class="tl-body">
               <span class="tl-text">{u.texto}</span>
@@ -87,6 +88,7 @@ const officialSource = timeline.find((u) => u.url)?.fuente;
   .timeline { list-style: none; margin: 0; padding: 0; }
   .tl-item { display: grid; grid-template-columns: 52px 16px minmax(0, 1fr); gap: 8px; }
   .tl-time { font-size: 14px; font-weight: 700; padding-top: 1px; }
+  .tl-day { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
   .tl-rail { display: flex; flex-direction: column; align-items: center; }
   .tl-dot { width: 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: #8a8d94; flex-shrink: 0; }
   .current .tl-dot {

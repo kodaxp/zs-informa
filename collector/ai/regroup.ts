@@ -31,7 +31,7 @@ Agrupa las noticias que tratan del mismo incidente: el mismo hecho en el mismo l
 Respondes solo con el JSON pedido:
 - grupos: uno por incidente con al menos dos noticias, o con una noticia que pertenece a un evento abierto.
 - evento_id: el id del evento abierto si el grupo es de ese incidente; si no, null.
-- tipo_evento: incendio, alerta, corte_luz, corte_agua, ruta, volcan, clima u otro.
+- tipo_evento: si el grupo es un incidente que está pasando o acaba de pasar (incendio, alerta, corte de luz o de agua no programado, ruta cortada, volcán, temporal): incendio, alerta, corte_luz, corte_agua, ruta, volcan, clima u otro. Si son la misma noticia contada por varios medios pero no es un incidente (una decisión, un anuncio, una obra, un trámite): "ninguno".
 - estado_evento: lo que dice la noticia más reciente del grupo: en_curso, seguimiento o finalizado.
 - ids: los ids de las noticias del grupo.
 No agrupes hechos distintos solo porque son del mismo tipo o de la misma comuna (dos cortes de luz programados en días distintos son dos hechos). Una noticia que no se parece a ninguna otra no va en ningún grupo.`;

@@ -655,8 +655,16 @@
     "publicado_en": "2026-12-04T13:53:05.000Z",
     "detectado_en": "2026-12-04T19:50:17.536Z",
     "vigente_hasta": null,
-    "evento_id": "e-faa27ee1f9bb8b65",
-    "validacion": "no_aplica"
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "The Clinic",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbGl3aXQyM3VrNkRES0t1YVN2ZG1pX19xX0l1dFVyQjNxTC02b09vVkk5TEw1Y2tNTTlWQjEyYzIzS0lqbnlKR1dwWHFLQmktbks1cjBQY25Sbk02cDE0OXIyNEJlV0hkR3lzaEdjMklnUGlaeDY2aUh3Qk9wR2xGcnljQ2s3MjJ3VC01VWlqT0EwclRja21KSy1fQVpnLXR2OVNkNmNJSEJqLUpfcEc3akRlcmQtaDV5R3VXOVZKY0FnSFlzdmlzWjVuVHNwMDU0dnUxSUpjaGlGMDhvMVMzcGlpU0ZNV1BiekpzZk9yMC1Ld2plNU5SaGpHVkg?oc=5"
+      }
+    ]
   },
   {
     "id": "bb9642433b7381ec",
@@ -707,8 +715,9 @@
     "publicado_en": "2026-12-04T04:21:42.000Z",
     "detectado_en": "2026-12-04T19:50:17.536Z",
     "vigente_hasta": null,
-    "evento_id": "e-a6866d951d228be8",
-    "validacion": "no_aplica"
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "duplicada_de": "a6866d951d228be8"
   },
   {
     "id": "e32045d95f112f4b",
@@ -785,8 +794,16 @@
     "publicado_en": "2026-12-03T23:15:59.000Z",
     "detectado_en": "2026-12-04T19:29:40.445Z",
     "vigente_hasta": null,
-    "evento_id": "e-a6866d951d228be8",
-    "validacion": "no_aplica"
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU09TQURNUFhnS1FqcFdqQ1otN3ppdk5YWTZaSDBMaERyQ3F0bE1FV3QtZzlYVnBFNVJxb1dHdTRnc1ZhWHg3MzFqbS0zcUh6WjBjUlhrWUo3dlhwRFZLZWMyaTN1QVZ0c04talU2MzJNQ3JUZHN1NEItdzNsS1B1U1UxbHpna0oyaEVydG9taVMzbFp0TGw1NE51VFhmNzFhNjdfSzRMMkEzOVJyZzNoWg?oc=5"
+      }
+    ]
   },
   {
     "id": "642fa36dea0034f9",
@@ -899,7 +916,8 @@
     "publicado_en": "2026-12-03T21:59:08.000Z",
     "detectado_en": "2026-12-04T19:29:40.445Z",
     "vigente_hasta": null,
-    "evento_id": "e-faa27ee1f9bb8b65",
-    "validacion": "no_aplica"
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "duplicada_de": "0ba98883634a3671"
   }
 ]

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Evento, Noticia } from '../src/domain/types.ts';
-import { absorb, applyGroups, applyToEvents, closeStale, type EventInput } from './events.ts';
+import { absorb, applyDuplicates, applyGroups, applyToEvents, closeStale, type EventInput } from './events.ts';
 
 const NOW = new Date('2026-12-04T15:00:00Z');
 const ago = (h: number) => new Date(NOW.getTime() - h * 3600_000).toISOString();
@@ -171,6 +171,12 @@ describe('applyGroups (regroup what is already published)', () => {
     expect(out.noticias.find((n) => n.id === 'a')!.evento_id).toBe('e-d');
   });
 
+  it('does not open an event for repeated news that are not an incident', () => {
+    const out = applyGroups([], [water('a', 6), water('b', 4)], [{ evento_id: null, tipo: 'ninguno', estado: null, ids: ['a', 'b'] }], NOW);
+    expect(out.eventos).toEqual([]);
+    expect(out.noticias.map((n) => n.evento_id)).toEqual([null, null]);
+  });
+
   it('ignores single news, unknown ids and news already in an event', () => {
     const linked = water('b', 4);
     linked.evento_id = 'e-otro';
@@ -180,5 +186,28 @@ describe('applyGroups (regroup what is already published)', () => {
     ], NOW);
     expect(out.eventos).toEqual([]);
     expect(out.cambiados).toEqual([]);
+  });
+});
+
+describe('applyDuplicates (one card for repeated news that are not an incident)', () => {
+  it('keeps the news with the longest summary, hides the others and lists every source on it', () => {
+    const a = noticia('a', { resumen: '', fuente: { id: 'g', nombre: 'The Clinic', tipo: 'medio', url: 'https://a' }, publicado_en: ago(20) });
+    const b = noticia('b', { resumen: 'El profesor fue notificado.', fuente: { id: 'm', nombre: 'MiradaSurTV', tipo: 'medio', url: 'https://b' } });
+    const c = noticia('c');
+    const out = applyDuplicates([a, b, c], [{ evento_id: null, tipo: 'ninguno', estado: null, ids: ['a', 'b'] }]);
+    expect(out.map((n) => [n.id, n.duplicada_de ?? null, (n.otras_fuentes ?? []).map((f) => f.nombre)])).toEqual([
+      ['a', 'b', []],
+      ['b', null, ['The Clinic']],
+      ['c', null, []],
+    ]);
+  });
+
+  it('ignores incident groups, single news and news already in an event or already hidden', () => {
+    const linked = noticia('b', { evento_id: 'e-1' });
+    const out = applyDuplicates([noticia('a'), linked], [
+      { evento_id: null, tipo: 'corte_agua', estado: null, ids: ['a', 'b'] },
+      { evento_id: null, tipo: 'ninguno', estado: null, ids: ['a', 'b'] },
+    ]);
+    expect(out.some((n) => n.duplicada_de)).toBe(false);
   });
 });

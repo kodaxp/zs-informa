@@ -54,6 +54,12 @@ if (n.vigente_hasta) datos.push({ etiqueta: 'Vigente hasta', valor: when(n.vigen
       Ver fuente original: {n.fuente.nombre}
       <Icon name="externo" size={18} />
     </a>
+    {(n.otras_fuentes ?? []).map((f) => (
+      <a class="source" href={f.url} target="_blank" rel="noopener">
+        También en: {f.nombre}
+        <Icon name="externo" size={18} />
+      </a>
+    ))}
     <p class="note">Resumen automático de la fuente citada. Ante una emergencia, sigue las instrucciones de Senapred y las autoridades.</p>
   </main>
 </Layout>

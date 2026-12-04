@@ -156,6 +156,23 @@ describe('buildHome', () => {
   });
 });
 
+describe('recent list order', () => {
+  it('orders open events that are not pinned together with the news, by level and then newest', () => {
+    const info = { ...evento(), id: 'e-info', nivel: 'informativo' as const, estado: 'seguimiento' as const, actualizado_en: '2026-12-04T17:00:00-03:00' };
+    const medio = noticia({ id: 'n-medio', nivel: 'medio', publicado_en: '2026-12-04T10:00:00-03:00' });
+    const home = buildHome({ eventos: [info], noticias: [medio], now: NOW });
+    expect(home.recent.map((r) => (r.tipo === 'evento' ? r.evento.id : r.noticia.id))).toEqual(['n-medio', 'e-info']);
+  });
+});
+
+describe('repeated news', () => {
+  it('hides news marked as a duplicate on the home page and in the archive', () => {
+    const items = [noticia({ id: 'n1' }), noticia({ id: 'n2', duplicada_de: 'n1' })];
+    expect(buildHome({ eventos: [], noticias: items, now: NOW }).news.map((n) => n.id)).toEqual(['n1']);
+    expect(archiveByDay(items, NOW).flatMap((d) => d.noticias.map((n) => n.id))).toEqual(['n1']);
+  });
+});
+
 describe('buildHome and events', () => {
   it('does not repeat as a card the news of an open event', () => {
     const e = { ...evento(), id: 'e-1', estado: 'en_curso' as const };
@@ -165,6 +182,17 @@ describe('buildHome and events', () => {
       now: NOW,
     });
     expect(home.news.map((n) => n.id).sort()).toEqual(['n2', 'n3']);
+  });
+});
+
+describe('timelineSteps across midnight', () => {
+  it('labels the day of the steps that are not on the same day as the last one', () => {
+    const u = (hora: string) => ({ hora, texto: '', fuente: '', url: '' });
+    const steps = timelineSteps([u('2026-12-03T18:59:00-03:00'), u('2026-12-04T10:53:00-03:00')]);
+    expect(steps.map((s) => [s.time, s.day])).toEqual([
+      ['18:59', '3 dic'],
+      ['10:53', null],
+    ]);
   });
 });
 

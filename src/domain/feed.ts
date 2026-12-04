@@ -35,12 +35,16 @@ export interface HomeInput {
   categoria?: Categoria | null;
 }
 
+export type RecentItem = { tipo: 'evento'; evento: Evento } | { tipo: 'noticia'; noticia: Noticia };
+
 export interface Home {
   /** In-progress Crítico and Alto events, pinned at the top. */
   pinned: Evento[];
   /** Events still open but not pinned (in follow-up, or Medio and below). */
   followUp: Evento[];
   news: Noticia[];
+  /** Follow-up events and news in one list, by level and then newest (an Informativo never goes above a Medio). */
+  recent: RecentItem[];
   /** True when a Crítico event is in progress, regardless of the category filter. */
   hasCritical: boolean;
 }
@@ -69,12 +73,22 @@ export function buildHome(input: HomeInput): Home {
   // The news of an open event are already in its card and timeline.
   const inOpenEvent = new Set(open.map((e) => e.id));
 
+  const followUp = open.filter((e) => !isPinned(e) && inCategory(e)).sort(byEventDate);
+  const news = input.noticias
+      .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now) && !n.duplicada_de && !(n.evento_id && inOpenEvent.has(n.evento_id)))
+      .sort(byLevelThenNewest<Noticia>((n) => n.publicado_en));
+  const recent: RecentItem[] = [
+    ...followUp.map((evento) => ({ tipo: 'evento' as const, evento, nivel: evento.nivel, fecha: evento.actualizado_en })),
+    ...news.map((noticia) => ({ tipo: 'noticia' as const, noticia, nivel: noticia.nivel, fecha: noticia.publicado_en })),
+  ]
+    .sort(byLevelThenNewest((x) => x.fecha))
+    .map((x) => (x.tipo === 'evento' ? { tipo: 'evento', evento: x.evento } : { tipo: 'noticia', noticia: x.noticia }));
+
   return {
     pinned: open.filter((e) => isPinned(e) && inCategory(e)).sort(byEventDate),
-    followUp: open.filter((e) => !isPinned(e) && inCategory(e)).sort(byEventDate),
-    news: input.noticias
-      .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now) && !(n.evento_id && inOpenEvent.has(n.evento_id)))
-      .sort(byLevelThenNewest<Noticia>((n) => n.publicado_en)),
+    followUp,
+    news,
+    recent,
     hasCritical,
   };
 }
@@ -145,14 +159,18 @@ export function freshness(generadoEn: string, now: Date): Freshness {
 
 export interface Step extends Actualizacion {
   time: string;
+  /** Short date ("3 dic") when the step is not on the same day as the last one, so times across midnight read right. */
+  day: string | null;
 }
 
 /** The most recent updates (max 5), oldest first, for the card step line. */
 export function timelineSteps(updates: Actualizacion[], max = MAX_STEPS): Step[] {
-  return [...updates]
-    .sort((a, b) => time(a.hora) - time(b.hora))
-    .slice(-max)
-    .map((u) => ({ ...u, time: clock(u.hora) }));
+  const recent = [...updates].sort((a, b) => time(a.hora) - time(b.hora)).slice(-max);
+  const lastDay = recent.length ? chileDate(new Date(recent.at(-1)!.hora)).key : '';
+  return recent.map((u) => {
+    const d = chileDate(new Date(u.hora));
+    return { ...u, time: clock(u.hora), day: d.key === lastDay ? null : `${d.day} ${MONTHS[d.month - 1]}` };
+  });
 }
 
 export interface ArchiveDay {
@@ -168,7 +186,7 @@ export function archiveByDay(noticias: Noticia[], now: Date): ArchiveDay[] {
   const today = chileDate(now).key;
   const yesterday = chileDate(new Date(now.getTime() - 24 * HOUR)).key;
   const days = new Map<string, ArchiveDay>();
-  for (const n of [...noticias].sort((a, b) => time(b.publicado_en) - time(a.publicado_en))) {
+  for (const n of [...noticias].filter((x) => !x.duplicada_de).sort((a, b) => time(b.publicado_en) - time(a.publicado_en))) {
     const d = new Date(n.publicado_en);
     const key = chileDate(d).key;
     if (!days.has(key)) {

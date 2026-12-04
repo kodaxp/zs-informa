@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Noticia } from '../../src/domain/types.ts';
-import { buildRegroupPrompt, parseGroups } from './regroup.ts';
+import { buildRegroupPrompt, parseGroups, REGROUP_SYSTEM } from './regroup.ts';
 
 const n = (id: string, titulo: string, over: Partial<Noticia> = {}) =>
   ({ id, titulo, resumen: '', comunas: ['osorno'], publicado_en: '2026-12-04T14:00:00.000Z', ...over }) as Noticia;
@@ -13,6 +13,7 @@ describe('buildRegroupPrompt', () => {
     );
     expect(prompt).toContain('a | 2026-12-04T14:00:00.000Z | osorno | Corte de agua afecta a 60 mil clientes en Osorno | Essal informa.');
     expect(prompt).toContain('e-1 [corte_agua, en_curso] Prolongación de corte de agua en Osorno (osorno)');
+    expect(REGROUP_SYSTEM).toContain('"ninguno"');
   });
 });
 

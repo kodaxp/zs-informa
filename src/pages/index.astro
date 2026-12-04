@@ -67,8 +67,7 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
           <h2 id="recientes" class="section-label">Últimas 48 horas</h2>
           <a class="archive-link" href={url('historial/')}>Anteriores ›</a>
         </div>
-        {home.followUp.map((e) => <EventCard evento={e} />)}
-        {home.news.map((n) => <NewsCard noticia={n} now={now} />)}
+        {home.recent.map((r) => (r.tipo === 'evento' ? <EventCard evento={r.evento} /> : <NewsCard noticia={r.noticia} now={now} />))}
       </section>
     )}
 
