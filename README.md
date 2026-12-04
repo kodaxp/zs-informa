@@ -47,9 +47,9 @@ Sources: Senapred through its public Telegram preview, Google News (one search p
 
 ## AI summary
 
-`npm run summarize` sends the collector candidates of the last 48 hours to Gemini, in batches, to classify, summarize and discard (farándula, opinion, repeated stories, national news with no effect in the region, crime news that asks nothing of people). It needs `GEMINI_API_KEY`: put it in a local `.env` file (git-ignored) or in a GitHub Actions secret. `GEMINI_MODEL` changes the model (default `gemini-3.8-flash`).
+`npm run summarize` sends the collector candidates of the last 48 hours to Gemini, in batches, to classify, summarize and discard (farándula, opinion, repeated stories, national news with no effect in the region, crime news that asks nothing of people). It needs `GEMINI_API_KEY`: put it in a local `.env` file (git-ignored) or in a GitHub Actions secret. `GEMINI_MODEL` changes the model (default `gemini-3.5-flash`; 3.7 and 3.8 were overloaded on 4 Dec 2026).
 
-- Official sources go first, then the newest, up to 40 candidates per run (`-- --limite N` changes it). A rate-limit error stops the run; the rest waits for the next one.
+- Official sources go first, then the newest, up to 40 candidates per run (`-- --limite N` changes it). A quota or overload error (429 or 503) stops the run without spending the retries; the rest waits for the next one.
 - Every outcome is cached in `data/estado/ia.json`, so nothing is sent twice. Items without a valid answer are retried up to three times.
 - Levels: the official one (Senapred) wins. Until double validation exists, an Alto or Crítico suggested only by the AI is published as Medio and marked `validacion: pendiente`.
 - `-- --dry-run` prints the result and writes nothing.

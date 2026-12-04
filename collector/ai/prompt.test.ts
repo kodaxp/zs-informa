@@ -46,6 +46,12 @@ describe('buildPrompt', () => {
     expect(prompt).toContain('p9: Alerta por calor extremo');
   });
 
+  it('marks title-only items so the summary adds nothing beyond the title', () => {
+    const prompt = buildPrompt([cand({ texto: '' })], []);
+    expect(prompt).toContain('"solo_titulo":true');
+    expect(buildPrompt([cand()], [])).toContain('"solo_titulo":false');
+  });
+
   it('asks the national question only for national items', () => {
     expect(buildPrompt([cand()], [])).not.toContain('efecto_regional: responde');
     expect(buildPrompt([cand({ alcance: 'nacional', comunas: [] })], [])).toContain('efecto_regional: responde');

@@ -1,7 +1,16 @@
 import { GoogleGenAI } from '@google/genai';
-import { type AiClient, RateLimitError } from './client.ts';
+import { type AiClient, RetryLaterError } from './client.ts';
 
-export const DEFAULT_MODEL = 'gemini-3.8-flash';
+// Verified on 4 Dec 2026 with a free-tier key: 3.7 and 3.8 flash answered 503 (high demand),
+// 2.5 flash is no longer available to new users.
+export const DEFAULT_MODEL = 'gemini-3.5-flash';
+
+/** Quota (429) and overload (503) mean "try later", not "this item failed". */
+export function toAiError(err: unknown): unknown {
+  const status = (err as { status?: number }).status;
+  if (status === 429 || status === 503) return new RetryLaterError((err as Error).message);
+  return err;
+}
 
 /** Gemini adapter (Gemini Developer API, free tier). The key comes from GEMINI_API_KEY. */
 export function createGeminiClient(apiKey: string, model = DEFAULT_MODEL): AiClient {
@@ -21,9 +30,7 @@ export function createGeminiClient(apiKey: string, model = DEFAULT_MODEL): AiCli
         });
         return JSON.parse(res.text ?? '');
       } catch (err) {
-        const status = (err as { status?: number }).status;
-        if (status === 429) throw new RateLimitError((err as Error).message);
-        throw err;
+        throw toAiError(err);
       }
     },
   };

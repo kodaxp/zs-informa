@@ -60,7 +60,8 @@ Reglas:
 - puntajes de 1 a 5: urgencia, alcance (cuánta gente afecta), cercania (a la Región de Los Lagos), novedad.
 - comunas: ids de esta lista que la noticia menciona: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
 - titulo: corto, informativo, sin adjetivos ni signos de exclamación.
-- resumen: 3 a 4 líneas con qué pasó, dónde, qué hacer y quién lo dijo. Sin adjetivos. No inventes cifras, horas ni lugares que no estén en el texto.
+- resumen: 3 a 4 líneas con qué pasó, dónde, qué hacer y quién lo dijo. Sin adjetivos. Usa solo lo que dicen el título y el texto: no inventes cifras, horas, lugares, causas, recomendaciones ni declaraciones.
+- Si solo_titulo es true, no hay más información que el título: el resumen es una sola oración que reformula el título, sin agregar nada (ni causas, ni objetivos, ni llamados de las autoridades).
 - cita_oficial: la instrucción oficial textual (por ejemplo "Evacuar la ribera del río Lenca") si el texto la trae; si no, null.
 - vigente_hasta: fecha y hora ISO 8601 hasta la que la información sirve (fin de una alerta o de un corte) si el texto la dice; si no, null.
 - efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.`;
@@ -80,6 +81,7 @@ export function buildPrompt(items: Candidato[], published: PublishedTitle[]): st
       publicado_en: c.publicado_en,
       titulo: c.titulo,
       texto: c.texto,
+      solo_titulo: c.texto.trim() === '',
     }),
   );
   const national = items.some((c) => c.alcance === 'nacional')

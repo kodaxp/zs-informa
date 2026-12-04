@@ -22,7 +22,8 @@ Assumptions:
 - A3. Repeated stories (the same fact from several outlets) are detected by the AI against the titles already published in the last 48 hours and discarded as `repetida`.
 - A4. Crime items marked `resumen_seguridad` by the collector are not sent to the AI in this phase; the weekly security summary is a later task.
 - A5. Each run processes at most a configurable number of candidates (default 40), official sources first, then newest. A rate-limit error stops the run and leaves the rest for the next one.
-- A6. The model is configurable with `GEMINI_MODEL`; the default is the one the SDK docs use as example (`gemini-3.8-flash`). Not verified against the free tier yet (no key available in this session).
+- A6. The model is configurable with `GEMINI_MODEL`; the default is `gemini-3.5-flash`, verified with the user's free-tier key (see L4).
+- A7. Google News gives only titles. When an item has no text, the summary is one sentence that rephrases the title and adds nothing; 3 to 4 lines need the article text.
 
 ## Tasks
 
@@ -42,3 +43,4 @@ Route evidence: one sequential feature; no writer trigger, so all inline.
 - L1 (2026-12-04): "no sigue nomas" (continue without review; next phase after the collector).
 - L2 (2026-12-04): `.env` cannot be read in this session (deny rule), so the real Gemini call is not verified; tests use a fake client.
 - L3 (2026-12-04): T1-T4 done. Checks: vitest 80/80 (prompt/response validation, summarize, activos, chileDay each RED then GREEN; existing home tests still pass with the exported visibility rule), tsc clean, `npm run summarize` without key exits 1 with the message, `npm run collect -- --dry-run` unchanged after extracting files.ts. Not verified: a real Gemini call (no key in this session) and the default model name on the free tier.
+- L4 (2026-12-04): User added GEMINI_API_KEY to .env. Real dry run: gemini-3.8-flash and 3.7-flash answered 503 (high demand); gemini-2.5-flash is 404 for new users; gemini-3.5-flash works. First output invented context from title-only items (for example "ante las condiciones meteorológicas desfavorables" for a CONAF title). Fix: items carry `solo_titulo` and the prompt forbids adding anything beyond the title; 429 and 503 now stop the run without spending item retries (RetryLaterError). Re-run: 6 published, 2 discarded (deporte, irrelevante), summaries only rephrase the titles.

@@ -8,13 +8,14 @@ export interface AiRequest {
 }
 
 export interface AiClient {
-  /** Returns the parsed JSON answer. Throws RateLimitError when the quota is exhausted. */
+  /** Returns the parsed JSON answer. Throws RetryLaterError when the quota is exhausted or the model is overloaded. */
   json(request: AiRequest): Promise<unknown>;
 }
 
-export class RateLimitError extends Error {
-  constructor(message = 'AI rate limit reached') {
+/** The AI cannot answer now (quota or overload); the run stops and the items wait for the next one. */
+export class RetryLaterError extends Error {
+  constructor(message = 'AI unavailable, retry later') {
     super(message);
-    this.name = 'RateLimitError';
+    this.name = 'RetryLaterError';
   }
 }

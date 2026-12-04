@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Noticia } from '../src/domain/types.ts';
-import { type AiClient, type AiRequest, RateLimitError } from './ai/client.ts';
+import { type AiClient, type AiRequest, RetryLaterError } from './ai/client.ts';
 import type { AiResult } from './ai/prompt.ts';
 import type { Candidato } from './filter.ts';
 import { runSummarize } from './summarize.ts';
@@ -50,7 +50,7 @@ function fakeAi(over: Record<string, Partial<AiResult>> = {}, opts: { failAfter?
   const client: AiClient = {
     async json(req) {
       calls.push(req);
-      if (opts.failAfter !== undefined && calls.length > opts.failAfter) throw new RateLimitError();
+      if (opts.failAfter !== undefined && calls.length > opts.failAfter) throw new RetryLaterError();
       const ids = [...req.prompt.matchAll(/"id":"([^"]+)"/g)].map((m) => m[1]!);
       return { items: ids.map((id) => result(id, over[id])) };
     },
@@ -138,12 +138,13 @@ describe('runSummarize', () => {
     expect(reporte.descartes).toEqual({ repetida: 1 });
   });
 
-  it('stops at the rate limit and leaves the rest for the next run', async () => {
+  it('stops when the AI asks to retry later (quota or overload) and leaves the rest untouched', async () => {
     const ai = fakeAi({}, { failAfter: 1 });
     const { nuevas, cache, reporte } = await run([cand('a', { publicado_en: ago(5) }), cand('b')], ai.client, { lote: 1 });
     expect(nuevas.map((n) => n.id)).toEqual(['a']);
     expect(cache.b).toBeUndefined();
     expect(reporte.detenido_por_limite).toBe(true);
+    expect(reporte.enviados).toBe(1);
   });
 
   it('retries items without a valid answer, at most three times', async () => {

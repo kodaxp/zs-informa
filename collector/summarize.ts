@@ -1,7 +1,7 @@
 // Step 6 (and the AI part of steps 3 and 4): send candidates to the AI in batches, keep what it
 // publishes as Noticia, and remember every outcome so nothing is sent twice (spec section 6).
 import type { Nivel, Noticia, Provincia } from '../src/domain/types.ts';
-import { type AiClient, RateLimitError } from './ai/client.ts';
+import { type AiClient, RetryLaterError } from './ai/client.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
 import { loadComunas } from './config.ts';
 import type { Candidato } from './filter.ts';
@@ -126,7 +126,7 @@ export async function runSummarize(input: SummarizeInput) {
       });
       results = parseAiResponse(raw, batch.map((c) => c.id));
     } catch (err) {
-      if (err instanceof RateLimitError) {
+      if (err instanceof RetryLaterError) {
         reporte.detenido_por_limite = true;
         break;
       }
