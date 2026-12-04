@@ -1,6 +1,6 @@
 ---
 import type { Evento } from '../domain/types';
-import { clock, timelineSteps } from '../domain/feed';
+import { clock, estadoLabel, eventSources, timelineSteps } from '../domain/feed';
 import { CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../lib/data';
 import Icon from './Icon.astro';
 import ShareButton from './ShareButton.astro';
@@ -12,6 +12,7 @@ const steps = timelineSteps(e.actualizaciones);
 const last = steps.at(-1);
 const href = url(`evento/${e.id}/`);
 const place = placeLabel(e);
+const sources = eventSources(e.actualizaciones);
 const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : 'Actualización anterior'} · ${steps[i]?.fuente ?? ''}`;
 ---
 <article
@@ -25,6 +26,10 @@ const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : '
     <span class={`badge badge--${e.nivel}`}>{NIVEL_LABEL[e.nivel]}</span>
     <Icon name={e.categoria} size={18} />
     <span>{CATEGORIA_LABEL[e.categoria]}</span>
+    <span class:list={['estado', `estado--${e.estado}`]}>
+      {e.estado === 'en_curso' && <Icon name="en-vivo" size={14} />}
+      {e.estado === 'en_curso' ? 'En vivo' : estadoLabel(e.estado)}
+    </span>
     <span class="meta-time">act. {clock(e.actualizado_en)}</span>
   </div>
   <h3><a href={href}>{e.titulo}</a></h3>
@@ -60,7 +65,7 @@ const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : '
   <div class="foot">
     <span class:list={[{ 'place--nacional': e.alcance === 'nacional', place: e.alcance !== 'nacional' }]}>{place}</span>
     <span aria-hidden="true">·</span>
-    <span class="source">Fuente: {last?.fuente ?? ''}</span>
+    <span class="source" title={sources.join(', ')}>{sources.length > 1 ? 'Fuentes' : 'Fuente'}: {sources.join(', ')}</span>
     <ShareButton url={href} title={e.titulo} />
   </div>
 </article>
@@ -74,6 +79,13 @@ const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : '
   .card--medio { --lvl: var(--medio); }
   .card--critico { --lvl: var(--critico); --ring: var(--critico-bg); background: var(--critico-bg); border: 2px solid var(--critico); }
   .card--pinned.card--alto { border: 1.5px solid var(--alto); }
+  /* Ongoing events below the pinned ones (Medio) still stand out from plain news. */
+  .card--pinned.card--medio, .card--pinned.card--informativo { border-left: 4px solid var(--lvl); }
+  .estado {
+    display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 10px;
+    border: 1px solid var(--line); font-size: 12px; font-weight: 700; color: var(--muted);
+  }
+  .estado--en_curso { color: var(--critico); border-color: var(--critico-line); }
   .meta { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
   .meta-time { margin-left: auto; }
   h3 { font-size: 17px; line-height: 1.3; }
@@ -101,5 +113,5 @@ const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : '
   .more { display: flex; align-items: center; min-height: 32px; font-weight: 700; color: var(--link); }
   .foot { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
   .place { font-weight: 600; color: var(--ink-2); }
-  .source { flex-grow: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .source { flex-grow: 1; min-width: 0; line-height: 1.35; }
 </style>

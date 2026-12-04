@@ -180,3 +180,8 @@ export function archiveByDay(noticias: Noticia[], now: Date): ArchiveDay[] {
   }
   return [...days.values()];
 }
+
+/** Every source that reported on an event, once each, newest first. */
+export function eventSources(updates: Actualizacion[]): string[] {
+  return [...new Set([...updates].sort((a, b) => time(b.hora) - time(a.hora)).map((u) => u.fuente))];
+}
