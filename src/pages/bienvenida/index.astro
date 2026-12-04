@@ -1,0 +1,130 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Logo from '../../components/Logo.astro';
+import Icon from '../../components/Icon.astro';
+import { url } from '../../lib/data';
+---
+<Layout title="Bienvenida">
+  <main class="container welcome" data-welcome>
+    <div class="dots" aria-hidden="true">
+      <span class="dot" data-dot></span><span class="dot" data-dot></span><span class="dot" data-dot></span>
+    </div>
+    <p class="sr-only" data-progress role="status">Paso 1 de 3</p>
+
+    <section class="step" data-step-panel>
+      <div class="body">
+        <div class="hero">
+          <Logo size={88} />
+          <h1>ZS Informa</h1>
+          <p class="lead">Lo importante de la Región de Los Lagos en 3 o 4 líneas, con la fuente siempre a la vista.</p>
+        </div>
+        <ul class="features">
+          <li><span class="f-icon"><Icon name="escudo" /></span><span><b>Verificado</b><span>Solo fuentes oficiales y medios establecidos. Nunca rumores.</span></span></li>
+          <li><span class="f-icon"><Icon name="en-vivo" /></span><span><b>En vivo</b><span>Incendios, alertas y cortes con su línea de tiempo.</span></span></li>
+          <li><span class="f-icon"><Icon name="texto" /></span><span><b>Sin relleno</b><span>Qué pasó, dónde, qué hacer y quién lo dijo.</span></span></li>
+        </ul>
+      </div>
+      <button type="button" class="primary" data-next>Continuar</button>
+    </section>
+
+    <section class="step" data-step-panel hidden>
+      <div class="body">
+        <span class="badge-icon"><Icon name="campana" size={32} /></span>
+        <h1>Avisos solo cuando importa</h1>
+        <p class="lead">Te avisamos únicamente de alertas <b>críticas</b> en Los Lagos: alerta roja, evacuaciones o volcanes en alerta. Pocas veces al año.</p>
+        <div class="ios" data-ios hidden>
+          <b>En iPhone, primero instala la app:</b>
+          <ol>
+            <li><span class="n">1</span><span>Toca <b>Compartir</b> en la barra de Safari.</span></li>
+            <li><span class="n">2</span><span>Elige <b>Agregar a pantalla de inicio</b>.</span></li>
+            <li><span class="n">3</span><span>Abre ZS Informa desde el nuevo ícono y activa los avisos.</span></li>
+          </ol>
+        </div>
+        <p class="muted">Puedes cambiarlo cuando quieras en Ajustes.</p>
+      </div>
+      <div class="actions">
+        <button type="button" class="primary" data-enable>Activar avisos</button>
+        <button type="button" class="secondary" data-next>Ahora no</button>
+      </div>
+    </section>
+
+    <section class="step" data-step-panel hidden>
+      <div class="body center">
+        <span class="badge-icon ok"><Icon name="check" size={36} /></span>
+        <h1>Todo listo</h1>
+        <p class="lead">Ya estás viendo Los Lagos. Las noticias nacionales que te afectan también aparecen, marcadas como Nacional.</p>
+      </div>
+      <a class="primary" href={url('')} data-finish>Ver noticias</a>
+    </section>
+  </main>
+</Layout>
+
+<script>
+  import { markWelcomeSeen, needsInstallForPush } from '../../scripts/platform';
+
+  const panels = [...document.querySelectorAll<HTMLElement>('[data-step-panel]')];
+  const dots = [...document.querySelectorAll<HTMLElement>('[data-dot]')];
+  const progress = document.querySelector<HTMLElement>('[data-progress]');
+  let current = 0;
+
+  const show = (i: number): void => {
+    current = Math.min(i, panels.length - 1);
+    panels.forEach((p, idx) => (p.hidden = idx !== current));
+    dots.forEach((d, idx) => d.classList.toggle('active', idx === current));
+    if (progress) progress.textContent = `Paso ${current + 1} de ${panels.length}`;
+    if (current === panels.length - 1) markWelcomeSeen();
+  };
+
+  const iosBlock = document.querySelector<HTMLElement>('[data-ios]');
+  const enable = document.querySelector<HTMLButtonElement>('[data-enable]');
+  if (needsInstallForPush()) {
+    if (iosBlock) iosBlock.hidden = false;
+    if (enable) enable.textContent = 'Entendido';
+  }
+
+  for (const btn of document.querySelectorAll('[data-next]')) btn.addEventListener('click', () => show(current + 1));
+  enable?.addEventListener('click', async () => {
+    if (!needsInstallForPush() && 'Notification' in window) {
+      try {
+        await Notification.requestPermission();
+      } catch {
+        // Ignore: the user can retry from Settings.
+      }
+    }
+    show(current + 1);
+  });
+  document.querySelector('[data-finish]')?.addEventListener('click', markWelcomeSeen);
+  show(0);
+</script>
+
+<style>
+  .welcome { min-height: 100dvh; padding: 24px 24px 28px; display: flex; flex-direction: column; gap: 24px; }
+  .dots { display: flex; justify-content: center; gap: 6px; padding-top: 8px; }
+  .dot { display: block; width: 8px; height: 8px; border-radius: 4px; background: #c9ccd1; transition: width 0.2s; }
+  .dot.active { width: 24px; background: var(--brand); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .step { flex-grow: 1; display: flex; flex-direction: column; gap: 16px; }
+  .body { flex-grow: 1; display: flex; flex-direction: column; gap: 20px; padding-top: 24px; }
+  .body.center { align-items: center; justify-content: center; text-align: center; padding-top: 0; }
+  .hero { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+  h1 { font-size: 26px; line-height: 1.2; letter-spacing: -0.02em; }
+  .lead { font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+  .muted { font-size: 14px; color: var(--muted); }
+  .features { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
+  .features li { display: flex; gap: 14px; align-items: flex-start; }
+  .features li > span:last-child { display: flex; flex-direction: column; gap: 2px; font-size: 14px; line-height: 1.4; color: var(--muted); }
+  .features b { font-size: 16px; color: var(--ink); }
+  .f-icon { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; background: #e5ecf3; color: var(--brand); flex-shrink: 0; }
+  .badge-icon { display: flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 20px; background: #fee4e2; color: var(--critico); }
+  .badge-icon.ok { width: 72px; height: 72px; border-radius: 36px; background: var(--ok-bg); color: var(--ok); }
+  .ios { display: flex; flex-direction: column; gap: 12px; padding: 16px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); font-size: 15px; }
+  .ios ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+  .ios li { display: flex; gap: 12px; align-items: center; line-height: 1.4; }
+  .n { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 14px; background: var(--brand); color: #fff; font-size: 14px; font-weight: 700; flex-shrink: 0; }
+  .actions { display: flex; flex-direction: column; gap: 4px; }
+  .primary {
+    display: flex; align-items: center; justify-content: center; height: 52px; border-radius: 14px; border: none;
+    background: var(--ink); color: #fff; font-size: 16px; font-weight: 600;
+  }
+  .secondary { height: 48px; border: none; border-radius: 14px; background: transparent; color: var(--ink-2); font-size: 15px; font-weight: 600; }
+</style>

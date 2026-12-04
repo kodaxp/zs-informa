@@ -13,6 +13,12 @@ const fresh = freshness(activos.generado_en, now);
 const critical = home.pinned.find((e) => e.nivel === 'critico');
 ---
 <Layout title="ZS Informa">
+  <script is:inline slot="head" define:vars={{ welcomeUrl: url('bienvenida/') }}>
+    // First visit to the home page on this device: show the welcome before painting.
+    try {
+      if (localStorage.getItem('zs:bienvenida') !== '1') location.replace(welcomeUrl);
+    } catch (_) {}
+  </script>
   <header class="top">
     <div class="container top-inner">
       <div class="brand">

@@ -1,0 +1,149 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import { url } from '../../lib/data';
+---
+<Layout title="Ajustes">
+  <header class="top">
+    <div class="container inner">
+      <a class="icon-btn" href={url('')} aria-label="Volver al inicio"><Icon name="volver" size={22} strokeWidth={2.2} /></a>
+      <h1>Ajustes</h1>
+    </div>
+  </header>
+  <main class="container page">
+    <section>
+      <h2 class="section-label">Región</h2>
+      <div class="panel">
+        <div class="row">
+          <span class="row-text">
+            <span class="row-title">Los Lagos</span>
+            <span class="row-sub">30 comunas · Osorno, Llanquihue, Chiloé y Palena</span>
+          </span>
+          <Icon name="check" size={20} strokeWidth={2.5} class="ok" />
+        </div>
+        <p class="panel-note">Más regiones próximamente.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-label">Contenido</h2>
+      <div class="panel">
+        <div class="row">
+          <span class="row-text">
+            <span class="row-title" id="nac-label">Noticias nacionales</span>
+            <span class="row-sub">Solo las que cambian algo en tu región: paros, feriados, leyes con efecto directo.</span>
+          </span>
+          <button type="button" class="switch" role="switch" aria-checked="true" aria-labelledby="nac-label" data-pref="nacional"><span></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-label">Notificaciones</h2>
+      <div class="panel">
+        <div class="row">
+          <span class="row-text">
+            <span class="row-title">Crítico <span class="always">Siempre</span></span>
+            <span class="row-sub">Alerta roja, evacuación, volcán EAV 3 o más.</span>
+          </span>
+        </div>
+        <div class="row">
+          <span class="row-text">
+            <span class="row-title" id="alto-label">También Alto</span>
+            <span class="row-sub">Alerta amarilla, incendio en combate, Ruta 5 cortada. Puede sonar varias veces al día en verano.</span>
+          </span>
+          <button type="button" class="switch" role="switch" aria-checked="false" aria-labelledby="alto-label" data-pref="alto"><span></span></button>
+        </div>
+        <div class="panel-foot">
+          <button type="button" class="primary" data-enable-push>Activar notificaciones</button>
+          <p class="push-status" data-push-status role="status"></p>
+          <div class="hint" data-ios-hint hidden>
+            <Icon name="info" size={18} />
+            <span><b>En iPhone:</b> primero toca Compartir y luego "Agregar a pantalla de inicio". Abre ZS Informa desde ese ícono y activa aquí.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-label">Acerca de</h2>
+      <p class="about">ZS Informa resume fuentes oficiales y medios con ayuda de IA. Ante una emergencia, sigue las instrucciones de Senapred y las autoridades.</p>
+    </section>
+  </main>
+</Layout>
+
+<script>
+  import { getPrefs, setPrefs, type Prefs } from '../../scripts/prefs';
+  import { needsInstallForPush } from '../../scripts/platform';
+
+  const prefs = getPrefs();
+  for (const sw of document.querySelectorAll<HTMLButtonElement>('[data-pref]')) {
+    const key = sw.dataset.pref as keyof Prefs;
+    sw.setAttribute('aria-checked', String(prefs[key]));
+    sw.addEventListener('click', () => {
+      const next = sw.getAttribute('aria-checked') !== 'true';
+      sw.setAttribute('aria-checked', String(next));
+      setPrefs({ [key]: next });
+    });
+  }
+
+  const iosHint = document.querySelector<HTMLElement>('[data-ios-hint]');
+  if (iosHint) iosHint.hidden = !needsInstallForPush();
+
+  // Push delivery (Firebase) arrives in phase 5; for now only the browser permission is requested.
+  const status = document.querySelector<HTMLElement>('[data-push-status]');
+  const enable = document.querySelector<HTMLButtonElement>('[data-enable-push]');
+  const showStatus = (text: string): void => {
+    if (status) status.textContent = text;
+  };
+  if (!('Notification' in window)) {
+    if (enable) enable.disabled = true;
+    showStatus(needsInstallForPush() ? 'Instala la app para activar las notificaciones.' : 'Este navegador no admite notificaciones.');
+  } else if (Notification.permission === 'granted') {
+    showStatus('Permiso concedido. El envío de avisos llega en la próxima versión.');
+  }
+  enable?.addEventListener('click', async () => {
+    if (!('Notification' in window)) return;
+    const result = await Notification.requestPermission();
+    showStatus(
+      result === 'granted'
+        ? 'Permiso concedido. El envío de avisos llega en la próxima versión.'
+        : 'Las notificaciones están bloqueadas. Puedes activarlas en los ajustes del navegador.',
+    );
+  });
+</script>
+
+<style>
+  .top { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .inner { display: flex; align-items: center; gap: 4px; padding: 8px 8px 8px 4px; }
+  h1 { font-size: 18px; }
+  .page { padding: 16px; display: flex; flex-direction: column; gap: 22px; }
+  section { display: flex; flex-direction: column; gap: 8px; }
+  section > .section-label { margin: 0 4px; }
+  .panel { border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
+  .row { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 8px 14px; }
+  .row + .row { border-top: 1px solid var(--line-2); }
+  .row-text { flex-grow: 1; display: flex; flex-direction: column; gap: 2px; }
+  .row-title { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 16px; }
+  .row-sub { font-size: 13px; line-height: 1.4; color: var(--muted); }
+  .always { font-size: 12px; font-weight: 700; color: var(--critico); background: #fee4e2; padding: 1px 8px; border-radius: 10px; }
+  :global(.ok) { color: var(--ok); }
+  .panel-note { padding: 10px 14px 12px; border-top: 1px solid var(--line-2); font-size: 13px; color: var(--muted); }
+  .switch {
+    flex-shrink: 0; position: relative; width: 52px; height: 32px; border-radius: 16px; border: none; padding: 0; background: #b8b8b2;
+  }
+  .switch span {
+    position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 13px; background: #fff;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25); transition: left 0.15s;
+  }
+  .switch[aria-checked='true'] { background: var(--ok); }
+  .switch[aria-checked='true'] span { left: 23px; }
+  .panel-foot { padding: 12px 14px 14px; border-top: 1px solid var(--line-2); display: flex; flex-direction: column; gap: 10px; }
+  .primary { height: 48px; border-radius: 12px; border: none; background: var(--ink); color: #fff; font-size: 16px; font-weight: 600; }
+  .primary:disabled { opacity: 0.5; cursor: not-allowed; }
+  .push-status:empty { display: none; }
+  .push-status { font-size: 13px; color: var(--muted); }
+  .hint { display: flex; gap: 10px; padding: 10px 12px; border-radius: 10px; background: #f1f4fa; font-size: 13px; line-height: 1.45; color: #23262c; }
+  .hint :global(svg) { flex-shrink: 0; margin-top: 1px; color: var(--link); }
+  .about { margin: 0 4px; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+</style>
