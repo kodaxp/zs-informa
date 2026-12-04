@@ -1420,5 +1420,107 @@
     "vigente_hasta": null,
     "evento_id": "e-cb03eb66b442349a",
     "validacion": "rebajada"
+  },
+  {
+    "id": "0b0c1ed5419531a0",
+    "titulo": "Clausuran centro de acopio de le\u0011a en Alerce e infraccionan aserraderos ilegales",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWpCX1lDWjFFQy1IMEFDdTZKMGdvTmVVZmliZjJ6LWJsaTJUdnk3c3VJQ3lxc2V6M18xalFJNmNURDNuT1dSRUVjY3A0N2pWcld3WXJRTXNjOEgxZ2c0WjB6REVFb2FQTE5QdUlxYl9NSnJJSjZlRDNlNllpcFc3MldhcjM2QzJpZ1oxNFQ5SmZiUkhNay1BamlCMXU0eTFTNVdYaXdnUzRqREh6MzdaVA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T15:48:04.000Z",
+    "detectado_en": "2026-12-04T19:48:09.255Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "e5e0dc0dc43cd625",
+    "titulo": "Asume nuevo director del Servicio de Salud Chiloé",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkhtQjRCaWpRYzJ3bk0tc2ZKSUhhQlhGejBuYXJfckVkR0RCZXN1SzZoQmFlRlhDQ0N6d0M4bGR1dTlWS0RsUUxiQk53NThFUThTYVV0YTM3WWJHMURSd0FNSGxmZERtck1Sek5qZ2puSDBuM0FsNUxKMmdYYXpfbzFQSlZFZ2ZwOWFEa2ZCcDBULW1WeURJcVJDb19CUTB1cFlhMjNiUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T15:02:02.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "ebbd4222b0ffe7a5",
+    "titulo": "Documental retrata desafíos de vivir con discapacidad en la región",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkk4Tl9LTEZESVpUcnhNdl9rdXVYY1pPZ2ZTSExONFV2U2hwc3ZrRXBJVUZXSHJGWXp3MnJxS2s4LXJucXRjSnQ2d2Z6YTg3V3pyN3dUaUVyOG9EdXNJLUNLVkt1R21OR3pVSU5GYTlqb0o4Rk85Mm9rWnpVbEdGR1lxVXp4T0pYYkZoNnJCa1gtVEpCd01BRWY0alJrYWJiZ2Y2TGdCNTM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T14:34:00.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "4f43fe0c8c0ad3ed",
+    "titulo": "Delegan acciones preventivas ante altas temperaturas en Osorno",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR2pfMURMNmlyc1RkdGw3UHVVQjliVVVtREJFal9ZdXJJXzdicVpBckpuTnBZUXpFNV9VOHRsQVk2YkFZdF9fUlpQRF9Yb3drQm1NTUxXaFFCcHZodHg5Nkc5WlFxTUk5c3FTVEZtOTJXV01qc1p3Q0RKY3c0aXNrWmpmcllxLTNwWUNEZUhxbGFMend1ZlhOanJSNy04UFBzT0J0T1VyZ2lwTGlZanZvUVNSMlUyQ0lsbmRvMnFaRGYzSlRsVGw3QVFEN1BMOEpBd2ZQRXozc2l4aXBjUEVLcUsxVmpmUk9WUjFWaFdn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T14:07:00.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": "e-4f43fe0c8c0ad3ed",
+    "validacion": "no_aplica"
   }
 ]

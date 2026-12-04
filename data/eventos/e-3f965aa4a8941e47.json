@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Programan corte de luz en Osorno",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,5 @@
   ],
   "creado_en": "2026-12-03T16:44:19.000Z",
   "actualizado_en": "2026-12-03T16:44:19.000Z",
-  "fijado": true
+  "fijado": false
 }
