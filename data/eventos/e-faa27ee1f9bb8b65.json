@@ -1,0 +1,52 @@
+{
+  "id": "e-faa27ee1f9bb8b65",
+  "tipo": "otro",
+  "categoria": "comunidad",
+  "titulo": "SLEP Chiloé no renueva contrato a profesor premiado",
+  "estado": "seguimiento",
+  "nivel": "informativo",
+  "historial_nivel": [
+    {
+      "nivel": "informativo",
+      "desde": "2026-12-03T21:59:08.000Z"
+    }
+  ],
+  "comunas": [
+    "castro",
+    "ancud",
+    "chonchi",
+    "curaco-de-velez",
+    "dalcahue",
+    "puqueldon",
+    "queilen",
+    "quellon",
+    "quemchi",
+    "quinchao"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El profesor Julio Veas fue notificado de la no renovación de su contrato para el año 2027 por parte del SLEP Chiloé, medida cuestionada por el Colegio de Profesores tras el reconocimiento internacional del docente. Desde el organismo público señalaron que evaluarán la continuidad según los requerimientos del próximo año escolar, según informaron The Clinic y MiradaSurTV.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-03T21:59:08.000Z",
+      "texto": "SLEP de Chiloe desvincula a profesor premiado",
+      "fuente": "The Clinic",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbGl3aXQyM3VrNkRES0t1YVN2ZG1pX19xX0l1dFVyQjNxTC02b09vVkk5TEw1Y2tNTTlWQjEyYzIzS0lqbnlKR1dwWHFLQmktbks1cjBQY25Sbk02cDE0OXIyNEJlV0hkR3lzaEdjMklnUGlaeDY2aUh3Qk9wR2xGcnljQ2s3MjJ3VC01VWlqT0EwclRja21KSy1fQVpnLXR2OVNkNmNJSEJqLUpfcEc3akRlcmQtaDV5R3VXOVZKY0FnSFlzdmlzWjVuVHNwMDU0dnUxSUpjaGlGMDhvMVMzcGlpU0ZNV1BiekpzZk9yMC1Ld2plNU5SaGpHVkg?oc=5",
+      "nivel": "informativo",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-04T13:53:05.000Z",
+      "texto": "El profesor Julio Veas fue notificado de la no renovación de su contrato para 2027 por parte del SLEP Chiloé. El Colegio de Profesores cuestionó la medida tras el reconocimiento internacional recibido por el docente. Desde el organismo público señalaron que evaluarán la continuidad según los requerimientos del próximo año escolar.",
+      "fuente": "MiradaSurTV",
+      "url": "https://miradasurtv.cl/ganador-del-global-teacher-prize-denuncia-no-renovacion-de-contrato-por-recortes-presupuestarios/",
+      "nivel": "informativo",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-03T21:59:08.000Z",
+  "actualizado_en": "2026-12-04T13:53:05.000Z",
+  "fijado": false
+}

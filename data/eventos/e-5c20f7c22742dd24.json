@@ -2,7 +2,7 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Prolongacion de corte de agua potable en Osorno",
+  "titulo": "Extienden horario de reposición de corte de agua potable en Osorno",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,9 +17,25 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Vecinos de Osorno manifiestan malestar por la prolongacion del corte de agua potable y la nueva postergacion de la reposicion del suministro. La empresa Suralis modifico el horario estimado de reposicion previamente anunciado para este viernes.",
+  "resumen_actual": "La empresa Suralis modificó el horario de reposición del suministro de agua potable en Osorno, afectando a sesenta mil clientes en el sector Rahue y generando malestar entre los vecinos por las postergaciones. El hecho fue informado por BioBioChile, Radio Sago y MiradaSurTV.",
   "cita_oficial": null,
   "actualizaciones": [
+    {
+      "hora": "2026-12-04T14:08:49.000Z",
+      "texto": "Corte de agua afecta a 60 mil clientes en Osorno",
+      "fuente": "BioBioChile",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOXFqZGpZRS1yQ1A2aVI3bTVqU05OenZhcTBPNzhVbVhTaEF3eEZ3RXRSNnV0U3RsOVZmZ3BEcktsMmNnVm1Nc3I5UkVOZzdvN3RRUlVZNzVNaDR5TGViRzI3MzVLVndIdFhjOXJNTEVvZzZNX1NHaUt5RzQ4TzdnQTFwbHJnaVY5T0c0a1FqSnlRMjFQQTczRkhfLUZrMmFYV3RJc1ZOMTRVclBWQmpxbVNKTVFDTDVxQXU3RUFIMHNBUzg4bldKODRGNHZ1MkxwcVB5RkQ2aG5UUUlhWXZiajd2TDJXWGhWY2VhS04yOEtETktxenc?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-04T19:46:49.000Z",
+      "texto": "Extienden horario de reposición de agua potable en sector Rahue de Osorno",
+      "fuente": "Radio Sago",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeFFqQTNwSURYbGlUR0VKbFJHT2dKZXVpdlM0ZHJIekdzaXpCSXlZWl9HNDR4TWxmWU1pc2M4SlBEVGJJMjMwY3ptd3JMTExVN2VXd2hUcFJ3UE9jZFNoaFB1ZWVGNmNSQVBOczhaZjJUNjM1WXlKanBoSTJnRzFRV3RzTldLaHlSQTVmWEdDSVEwTXBaVFZUcmlvLWNFeFBjQUNrekg1bzZUb1Vqdkw4RnRsLVVWOHh5a2ROZEVjaWRhNS1PLVVyc3VBMFBYTTl5RWdJ?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
     {
       "hora": "2026-12-04T20:11:49.000Z",
       "texto": "Vecinos de Osorno manifiestan malestar por la prolongacion del corte de agua potable y la nueva postergacion de la reposicion del suministro. La empresa Suralis modifico el horario estimado de reposicion previamente anunciado para este viernes.",
@@ -29,7 +45,7 @@
       "oficial": false
     }
   ],
-  "creado_en": "2026-12-04T20:11:49.000Z",
+  "creado_en": "2026-12-04T14:08:49.000Z",
   "actualizado_en": "2026-12-04T20:11:49.000Z",
   "fijado": false
 }

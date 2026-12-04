@@ -22,7 +22,7 @@
     "publicado_en": "2026-12-04T14:08:49.000Z",
     "detectado_en": "2026-12-04T19:29:40.445Z",
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-5c20f7c22742dd24",
     "validacion": "no_aplica"
   },
   {
@@ -655,7 +655,7 @@
     "publicado_en": "2026-12-04T13:53:05.000Z",
     "detectado_en": "2026-12-04T19:50:17.536Z",
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-faa27ee1f9bb8b65",
     "validacion": "no_aplica"
   },
   {
@@ -707,7 +707,7 @@
     "publicado_en": "2026-12-04T04:21:42.000Z",
     "detectado_en": "2026-12-04T19:50:17.536Z",
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-a6866d951d228be8",
     "validacion": "no_aplica"
   },
   {
@@ -759,7 +759,7 @@
     "publicado_en": "2026-12-04T19:46:49.000Z",
     "detectado_en": "2026-12-04T20:02:38.226Z",
     "vigente_hasta": "2026-12-04T23:55:00.000Z",
-    "evento_id": null,
+    "evento_id": "e-5c20f7c22742dd24",
     "validacion": "no_aplica"
   },
   {
@@ -785,7 +785,7 @@
     "publicado_en": "2026-12-03T23:15:59.000Z",
     "detectado_en": "2026-12-04T19:29:40.445Z",
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-a6866d951d228be8",
     "validacion": "no_aplica"
   },
   {
@@ -899,7 +899,7 @@
     "publicado_en": "2026-12-03T21:59:08.000Z",
     "detectado_en": "2026-12-04T19:29:40.445Z",
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-faa27ee1f9bb8b65",
     "validacion": "no_aplica"
   }
 ]

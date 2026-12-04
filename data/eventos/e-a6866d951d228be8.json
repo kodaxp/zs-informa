@@ -1,0 +1,43 @@
+{
+  "id": "e-a6866d951d228be8",
+  "tipo": "otro",
+  "categoria": "servicios",
+  "titulo": "Autoridades evalúan homologación de cámara hiperbárica en Quellón",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-03T23:15:59.000Z"
+    }
+  ],
+  "comunas": [
+    "quellon"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Autoridades evalúan la homologación de una cámara hiperbárica en Quellón tras determinarse que una norma frena su funcionamiento. La situación fue informada por los medios MiradaSurTV y CLG Medios.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-03T23:15:59.000Z",
+      "texto": "Norma frena cámara hiperbárica en Quellón",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGpUUG5ZYXJUdDN3Mnh6cS1UOS1fcDlHZWdvWVM5MHFfc2kwQkpYZTUwSmJGdzNST3dFWmczQ3pTUS13Rmt0VzU2RVprTVptMVVPT3pBMWk3N21GVm1EMXV6OXhoLXhVbnhteUE1aTg2TVdFUW9mWndtbmhYYWo2alctcG1MWGRQVzgyZ3BFOUhoRlpGemhTQlF1eG5IVmhrSkJoMQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-04T04:21:42.000Z",
+      "texto": "Autoridades evalúan homologación de cámara hiperbárica en Quellón",
+      "fuente": "CLG Medios",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU09TQURNUFhnS1FqcFdqQ1otN3ppdk5YWTZaSDBMaERyQ3F0bE1FV3QtZzlYVnBFNVJxb1dHdTRnc1ZhWHg3MzFqbS0zcUh6WjBjUlhrWUo3dlhwRFZLZWMyaTN1QVZ0c04talU2MzJNQ3JUZHN1NEItdzNsS1B1U1UxbHpna0oyaEVydG9taVMzbFp0TGw1NE51VFhmNzFhNjdfSzRMMkEzOVJyZzNoWg?oc=5",
+      "nivel": "informativo",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-03T23:15:59.000Z",
+  "actualizado_en": "2026-12-04T04:21:42.000Z",
+  "fijado": false
+}
