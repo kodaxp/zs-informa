@@ -63,14 +63,19 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
 
     {(home.followUp.length > 0 || home.news.length > 0) && (
       <section class="group" data-group aria-labelledby="recientes">
-        <h2 id="recientes" class="section-label">Últimas 48 horas</h2>
+        <div class="section-head">
+          <h2 id="recientes" class="section-label">Últimas 48 horas</h2>
+          <a class="archive-link" href={url('historial/')}>Anteriores ›</a>
+        </div>
         {home.followUp.map((e) => <EventCard evento={e} />)}
         {home.news.map((n) => <NewsCard noticia={n} now={now} />)}
       </section>
     )}
 
     <p class="empty" data-empty hidden>Nada en esta categoría durante las últimas 48 horas.</p>
-    <a class="archive-link" href={url('historial/')}>Ver noticias anteriores</a>
+    {home.followUp.length === 0 && home.news.length === 0 && (
+      <a class="archive-link archive-link--block" href={url('historial/')}>Ver noticias anteriores</a>
+    )}
     <p class="disclaimer">Ante una emergencia, sigue las instrucciones de Senapred y las autoridades.</p>
   </main>
 </Layout>
@@ -108,9 +113,11 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
   .group + .group { margin-top: 8px; }
   .live-label { display: flex; align-items: center; gap: 6px; color: var(--critico); margin-top: 4px; }
   .empty { margin: 24px 0; text-align: center; color: var(--muted); font-size: 15px; }
-  .archive-link {
-    display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 14px;
-    background: var(--surface); border: 1px solid var(--line); font-size: 15px; font-weight: 600; color: var(--link);
+  .section-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .archive-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; font-size: 14px; font-weight: 600; color: var(--link); }
+  .archive-link--block {
+    display: flex; justify-content: center; min-height: 48px; border-radius: 14px;
+    background: var(--surface); border: 1px solid var(--line); font-size: 15px;
   }
   .disclaimer { margin-top: 16px; font-size: 13px; line-height: 1.45; color: var(--muted); text-align: center; }
 </style>
