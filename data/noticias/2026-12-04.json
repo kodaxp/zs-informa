@@ -237,5 +237,64 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "ef8bc39ab0f655cd",
+    "titulo": "Chiloé alcanza 91,8% de cobertura en vacunación escolar de primero básico",
+    "resumen": "La provincia de Chiloé alcanzó un 91,8% de cobertura en la vacunación contra difteria, tétanos y coqueluche en primero básico. Los equipos de salud refuerzan las atenciones para inmunizar a los estudiantes pendientes de cuarto y octavo básico.",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "ancud",
+      "castro",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Insular",
+      "tipo": "medio",
+      "url": "https://elinsular.cl/2026/12/04/chiloe-meta-vacunacion-escolar-primero-basico/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T19:43:56.000Z",
+    "detectado_en": "2026-12-04T19:48:09.255Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "8f53b5d20982d07f",
+    "titulo": "Conaf reporta aumento de hectáreas afectadas por incendios en Los Lagos",
+    "resumen": "La Corporación Nacional Forestal registró 46 incendios forestales y 72,85 hectáreas afectadas en la Región de Los Lagos durante la actual temporada. La superficie quemada superó las 25,09 hectáreas contabilizadas a la misma fecha del periodo anterior, según el balance entregado el 4 de diciembre.",
+    "categoria": "emergencias",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Insular",
+      "tipo": "medio",
+      "url": "https://elinsular.cl/2026/12/04/incendios-superficie-quemada-region-de-los-lagos-diciembre-2026/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T19:26:36.000Z",
+    "detectado_en": "2026-12-04T19:48:09.255Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
