@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Noticia } from '../src/domain/types.ts';
 import { type AiClient, type AiRequest, RetryLaterError } from './ai/client.ts';
 import type { AiResult } from './ai/prompt.ts';
+import { SECOND_READING_SCHEMA } from './validate.ts';
 import type { Candidato } from './filter.ts';
 import { pruneCache, runSummarize } from './summarize.ts';
 
@@ -48,12 +49,16 @@ const result = (id: string, over: Partial<AiResult> = {}): AiResult => ({
 });
 
 /** Fake AI: answers each requested id with the given overrides and records the requests. */
-function fakeAi(over: Record<string, Partial<AiResult>> = {}, opts: { failAfter?: number } = {}) {
+function fakeAi(
+  over: Record<string, Partial<AiResult>> = {},
+  opts: { failAfter?: number; reading?: (prompt: string) => Record<string, unknown> } = {},
+) {
   const calls: AiRequest[] = [];
   const client: AiClient = {
     async json(req) {
       calls.push(req);
       if (opts.failAfter !== undefined && calls.length > opts.failAfter) throw new RetryLaterError();
+      if (req.schema === SECOND_READING_SCHEMA) return opts.reading?.(req.prompt) ?? { nivel_ok: false, lugar_ok: false, hora_ok: false, cita: '' };
       const ids = [...req.prompt.matchAll(/"id":"([^"]+)"/g)].map((m) => m[1]!);
       return { items: ids.map((id) => result(id, over[id])) };
     },
@@ -119,18 +124,26 @@ describe('runSummarize', () => {
     expect(reporte.descartes).toEqual({ farandula: 1, sin_efecto_regional: 1 });
   });
 
-  it('keeps the official level and caps AI-only Alto or Crítico at Medio pending validation', async () => {
-    const ai = fakeAi({ s: { nivel: 'medio' }, x: { nivel: 'critico' } });
+  it('keeps the official level and runs the double validation on Alto and Crítico', async () => {
+    const quote = 'evacuar el sector Alerce';
+    // The second reading confirms only the items whose text has the quote.
+    const ai = fakeAi(
+      { s: { nivel: 'medio' }, x: { nivel: 'critico' }, y: { nivel: 'alto' } },
+      { reading: (p) => ({ nivel_ok: true, lugar_ok: true, hora_ok: true, cita: p.includes(quote) ? quote : 'otra frase' }) },
+    );
+    const texto = `Senapred pide ${quote} por incendio forestal.`;
     const senapred = cand('s', {
       fuente: { id: 'senapred', nombre: 'Senapred', tipo: 'oficial', url: 'https://t.me/SenapredChile/1' },
       medio: null,
+      texto,
       nivel_oficial: 'critico',
       categoria_sugerida: 'emergencias',
     });
-    const { nuevas } = await run([senapred, cand('x')], ai.client);
+    const { nuevas } = await run([senapred, cand('x', { texto }), cand('y', { texto: 'Sin la frase.' })], ai.client);
     expect(nuevas.map((n) => [n.id, n.nivel, n.validacion, n.categoria, n.fuente.nombre])).toEqual([
-      ['s', 'critico', 'pendiente', 'emergencias', 'Senapred'],
-      ['x', 'medio', 'pendiente', 'servicios', 'El Llanquihue'],
+      ['s', 'critico', 'aprobada', 'emergencias', 'Senapred'],
+      ['x', 'alto', 'pendiente', 'servicios', 'El Llanquihue'],
+      ['y', 'medio', 'rebajada', 'servicios', 'El Llanquihue'],
     ]);
   });
 

@@ -5,14 +5,16 @@ import { type AiClient, RetryLaterError } from './ai/client.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
 import { loadComunas } from './config.ts';
 import type { Candidato } from './filter.ts';
+import { type Validation, validateLevel } from './validate.ts';
 
 const WINDOW_MS = 48 * 3600_000;
 const MAX_ATTEMPTS = 3;
 const DEFAULT_LIMIT = 40;
 const DEFAULT_BATCH = 8;
 
-const PROVINCIA_DE = new Map(loadComunas().comunas.map((c) => [c.id, c.provincia]));
-const HIGH: Nivel[] = ['critico', 'alto'];
+const COMUNAS = loadComunas().comunas;
+const PROVINCIA_DE = new Map(COMUNAS.map((c) => [c.id, c.provincia]));
+const NOMBRE_DE = new Map(COMUNAS.map((c) => [c.id, c.nombre]));
 /** Informativo items need at least this urgency or reach, so the home page stays short. */
 const MIN_INFORMATIVO_SCORE = 3;
 
@@ -57,12 +59,30 @@ function provinciaDe(comunas: string[], fallback: Provincia | null): Provincia |
 /** Google News gives only titles: then there is nothing to summarize. */
 const isTitleOnly = (c: Candidato): boolean => c.texto.trim() === '';
 
-function toNoticia(c: Candidato, r: AiResult): Noticia {
-  // Levels: official first, then the AI. Until double validation exists (phase 4), an Alto or
-  // Crítico that only the AI suggests is published as Medio and marked pending.
-  const nivel: Nivel = c.nivel_oficial ?? (HIGH.includes(r.nivel) ? 'medio' : r.nivel);
-  const pendiente = HIGH.includes(c.nivel_oficial ?? r.nivel) || HIGH.includes(r.nivel);
-  const comunas = c.alcance === 'nacional' ? [] : r.comunas.length ? r.comunas : c.comunas;
+const comunasDe = (c: Candidato, r: AiResult): string[] =>
+  c.alcance === 'nacional' ? [] : r.comunas.length ? r.comunas : c.comunas;
+
+/** Levels: the official one is read from the data (control 1); Alto and Crítico go through the double validation. */
+function validate(c: Candidato, r: AiResult, ai: AiClient, now: Date): Promise<Validation> {
+  const comunas = comunasDe(c, r);
+  const nivel: Nivel = c.nivel_oficial ?? r.nivel;
+  return validateLevel({
+    nivel,
+    oficial: c.fuente.tipo === 'oficial',
+    titulo: c.titulo,
+    texto: c.texto,
+    resumen: r.resumen,
+    lugar: comunas.map((id) => NOMBRE_DE.get(id) ?? id).join(', ') || 'Región de Los Lagos',
+    publicado_en: c.publicado_en,
+    vigente_hasta: r.vigente_hasta,
+    alcance: c.alcance,
+    now,
+    ai,
+  });
+}
+
+function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
+  const comunas = comunasDe(c, r);
   return {
     id: c.id,
     titulo: r.titulo,
@@ -70,7 +90,7 @@ function toNoticia(c: Candidato, r: AiResult): Noticia {
     resumen: isTitleOnly(c) ? '' : r.resumen,
     // Category: the official source's rule first, then the AI.
     categoria: c.fuente.tipo === 'oficial' && c.categoria_sugerida ? c.categoria_sugerida : r.categoria,
-    nivel,
+    nivel: v.nivel,
     comunas,
     provincia: c.alcance === 'nacional' ? null : provinciaDe(comunas, c.provincia),
     region: c.region,
@@ -83,7 +103,7 @@ function toNoticia(c: Candidato, r: AiResult): Noticia {
     detectado_en: c.detectado_en,
     vigente_hasta: r.vigente_hasta,
     evento_id: null,
-    validacion: pendiente ? 'pendiente' : 'no_aplica',
+    validacion: v.validacion,
   };
 }
 
@@ -173,7 +193,7 @@ export async function runSummarize(input: SummarizeInput) {
         reporte.descartes[motivo] = (reporte.descartes[motivo] ?? 0) + 1;
         continue;
       }
-      const noticia = toNoticia(c, r);
+      const noticia = toNoticia(c, r, await validate(c, r, input.ai, now));
       nuevas.push(noticia);
       published.push({ id: noticia.id, titulo: noticia.titulo });
       cache[c.id] = { estado: 'publicada', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso };
