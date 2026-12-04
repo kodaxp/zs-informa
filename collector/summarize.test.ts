@@ -63,7 +63,7 @@ const run = (candidatos: Candidato[], ai: AiClient, extra: Partial<Parameters<ty
 
 describe('runSummarize', () => {
   it('maps a kept result to a published news item', async () => {
-    const { nuevas } = await run([cand('a')], fakeAi().client);
+    const { nuevas } = await run([cand('a', { texto: 'Texto de la nota.' })], fakeAi().client);
     expect(nuevas).toEqual<Noticia[]>([
       {
         id: 'a',
@@ -84,6 +84,15 @@ describe('runSummarize', () => {
         evento_id: null,
         validacion: 'no_aplica',
       },
+    ]);
+  });
+
+  it('publishes title-only items without a summary, whatever the AI wrote', async () => {
+    const ai = fakeAi({ t: { resumen: 'El título con otras palabras.' } });
+    const { nuevas } = await run([cand('t', { texto: '' }), cand('x', { texto: 'Texto de la nota.' })], ai.client);
+    expect(nuevas.map((n) => [n.id, n.resumen])).toEqual([
+      ['t', ''],
+      ['x', 'Resumen de x.'],
     ]);
   });
 

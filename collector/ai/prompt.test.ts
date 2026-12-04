@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Candidato } from '../filter.ts';
-import { buildPrompt, parseAiResponse, RESPONSE_SCHEMA } from './prompt.ts';
+import { buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './prompt.ts';
 
 const cand = (over: Partial<Candidato> = {}): Candidato => ({
   id: 'a1',
@@ -49,6 +49,7 @@ describe('buildPrompt', () => {
   it('marks title-only items so the summary adds nothing beyond the title', () => {
     const prompt = buildPrompt([cand({ texto: '' })], []);
     expect(prompt).toContain('"solo_titulo":true');
+    expect(SYSTEM_INSTRUCTION).toContain('Si solo_titulo es true, resumen es ""');
     expect(buildPrompt([cand()], [])).toContain('"solo_titulo":false');
   });
 
@@ -83,6 +84,11 @@ describe('parseAiResponse', () => {
 
   it('rejects a kept item without title or summary', () => {
     expect(parseAiResponse({ items: [{ ...ok, resumen: '  ' }] }, ['a1']).size).toBe(0);
+    expect(parseAiResponse({ items: [{ ...ok, titulo: '' }] }, ['a1'], new Set(['a1'])).size).toBe(0);
+  });
+
+  it('accepts an empty summary for title-only items', () => {
+    expect(parseAiResponse({ items: [{ ...ok, resumen: '' }] }, ['a1'], new Set(['a1'])).get('a1')?.resumen).toBe('');
   });
 
   it('rejects an invalid date for vigente_hasta by setting it to null', () => {

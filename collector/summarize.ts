@@ -50,6 +50,9 @@ function provinciaDe(comunas: string[], fallback: Provincia | null): Provincia |
   return set.size === 1 ? ([...set][0] ?? null) : null;
 }
 
+/** Google News gives only titles: then there is nothing to summarize. */
+const isTitleOnly = (c: Candidato): boolean => c.texto.trim() === '';
+
 function toNoticia(c: Candidato, r: AiResult): Noticia {
   // Levels: official first, then the AI. Until double validation exists (phase 4), an Alto or
   // Crítico that only the AI suggests is published as Medio and marked pending.
@@ -59,7 +62,8 @@ function toNoticia(c: Candidato, r: AiResult): Noticia {
   return {
     id: c.id,
     titulo: r.titulo,
-    resumen: r.resumen,
+    // No text, no summary: repeating the title in other words adds nothing.
+    resumen: isTitleOnly(c) ? '' : r.resumen,
     // Category: the official source's rule first, then the AI.
     categoria: c.fuente.tipo === 'oficial' && c.categoria_sugerida ? c.categoria_sugerida : r.categoria,
     nivel,
@@ -124,7 +128,11 @@ export async function runSummarize(input: SummarizeInput) {
         prompt: buildPrompt(batch, published),
         schema: RESPONSE_SCHEMA,
       });
-      results = parseAiResponse(raw, batch.map((c) => c.id));
+      results = parseAiResponse(
+        raw,
+        batch.map((c) => c.id),
+        new Set(batch.filter(isTitleOnly).map((c) => c.id)),
+      );
     } catch (err) {
       if (err instanceof RetryLaterError) {
         reporte.detenido_por_limite = true;

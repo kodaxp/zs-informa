@@ -17,7 +17,7 @@ const href = url(`noticia/${n.id}/`);
     <span class="meta-time" data-time={n.publicado_en}>{relativeTime(n.publicado_en, now)}</span>
   </div>
   <h3><a href={href}>{n.titulo}</a></h3>
-  <p class="text">{n.resumen}</p>
+  {n.resumen && <p class="text">{n.resumen}</p>}
   <div class="foot">
     <span class:list={[{ 'place--nacional': n.alcance === 'nacional', place: n.alcance !== 'nacional' }]}>{placeLabel(n)}</span>
     <span aria-hidden="true">·</span>

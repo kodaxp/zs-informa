@@ -61,7 +61,7 @@ Reglas:
 - comunas: ids de esta lista que la noticia menciona: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
 - titulo: corto, informativo, sin adjetivos ni signos de exclamación.
 - resumen: 3 a 4 líneas con qué pasó, dónde, qué hacer y quién lo dijo. Sin adjetivos. Usa solo lo que dicen el título y el texto: no inventes cifras, horas, lugares, causas, recomendaciones ni declaraciones.
-- Si solo_titulo es true, no hay más información que el título: el resumen es una sola oración que reformula el título, sin agregar nada (ni causas, ni objetivos, ni llamados de las autoridades).
+- Si solo_titulo es true, resumen es "" (vacío): no hay más información que el título y no se repite con otras palabras. El titulo igual se reescribe corto y sin adjetivos, sin agregar datos.
 - cita_oficial: la instrucción oficial textual (por ejemplo "Evacuar la ribera del río Lenca") si el texto la trae; si no, null.
 - vigente_hasta: fecha y hora ISO 8601 hasta la que la información sirve (fin de una alerta o de un corte) si el texto la dice; si no, null.
 - efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.`;
@@ -114,8 +114,11 @@ const oneOf = <T extends string>(list: readonly T[], v: unknown): v is T => type
 const strOrNull = (v: unknown): string | null => (typeof v === 'string' && v.trim() ? v.trim() : null);
 const clamp = (v: unknown): number => Math.min(5, Math.max(1, Math.round(typeof v === 'number' ? v : 1)));
 
-/** Validates the model output. Anything malformed is dropped, so the candidate is retried next run. */
-export function parseAiResponse(raw: unknown, ids: string[]): Map<string, AiResult> {
+/**
+ * Validates the model output. Anything malformed is dropped, so the candidate is retried next run.
+ * `soloTitulo` lists the ids sent without text: for them an empty summary is valid.
+ */
+export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<string> = new Set()): Map<string, AiResult> {
   const out = new Map<string, AiResult>();
   if (!isObj(raw) || !Array.isArray(raw.items)) return out;
   const wanted = new Set(ids);
@@ -124,7 +127,7 @@ export function parseAiResponse(raw: unknown, ids: string[]): Map<string, AiResu
     if (typeof it.descartar !== 'boolean' || !oneOf(CATEGORIAS, it.categoria) || !oneOf(NIVELES, it.nivel)) continue;
     const titulo = strOrNull(it.titulo);
     const resumen = strOrNull(it.resumen);
-    if (!it.descartar && (!titulo || !resumen)) continue;
+    if (!it.descartar && (!titulo || (!resumen && !soloTitulo.has(it.id)))) continue;
     const p = isObj(it.puntajes) ? it.puntajes : {};
     const vigente = strOrNull(it.vigente_hasta);
     out.set(it.id, {
