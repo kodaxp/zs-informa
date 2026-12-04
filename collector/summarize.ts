@@ -13,6 +13,8 @@ const DEFAULT_BATCH = 8;
 
 const PROVINCIA_DE = new Map(loadComunas().comunas.map((c) => [c.id, c.provincia]));
 const HIGH: Nivel[] = ['critico', 'alto'];
+/** Informativo items need at least this urgency or reach, so the home page stays short. */
+const MIN_INFORMATIVO_SCORE = 3;
 
 export interface CacheEntry {
   estado: 'publicada' | 'descartada' | 'sin_respuesta';
@@ -86,6 +88,8 @@ function toNoticia(c: Candidato, r: AiResult): Noticia {
 function discardReason(c: Candidato, r: AiResult): string | null {
   if (r.descartar) return r.motivo ?? 'irrelevante';
   if (c.alcance === 'nacional' && r.efecto_regional !== true) return 'sin_efecto_regional';
+  const informativo = (c.nivel_oficial ?? r.nivel) === 'informativo';
+  if (informativo && Math.max(r.puntajes.urgencia, r.puntajes.alcance) < MIN_INFORMATIVO_SCORE) return 'poco_relevante';
   return null;
 }
 

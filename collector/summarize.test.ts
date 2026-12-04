@@ -96,6 +96,19 @@ describe('runSummarize', () => {
     ]);
   });
 
+  it('publishes Informativo only with urgency or reach of at least 3', async () => {
+    const low = { nivel: 'informativo' as const, puntajes: { urgencia: 2, alcance: 2, cercania: 5, novedad: 5 } };
+    const ai = fakeAi({
+      low,
+      reach: { ...low, puntajes: { ...low.puntajes, alcance: 3 } },
+      urgent: { ...low, puntajes: { ...low.puntajes, urgencia: 3 } },
+      medio: { nivel: 'medio', puntajes: low.puntajes },
+    });
+    const { nuevas, reporte } = await run([cand('low'), cand('reach'), cand('urgent'), cand('medio')], ai.client);
+    expect(nuevas.map((n) => n.id).sort()).toEqual(['medio', 'reach', 'urgent']);
+    expect(reporte.descartes).toEqual({ poco_relevante: 1 });
+  });
+
   it('discards what the AI discards and national items without regional effect', async () => {
     const ai = fakeAi({ a: { descartar: true, motivo: 'farandula' }, n: { efecto_regional: false } });
     const { nuevas, reporte } = await run([cand('a'), cand('n', { alcance: 'nacional', comunas: [] })], ai.client);
