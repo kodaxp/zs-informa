@@ -8,6 +8,7 @@ import type { Evento, Noticia } from '../src/domain/types.ts';
 import { buildActivos } from './activos.ts';
 import { positiveIntArg } from './cli.ts';
 import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
+import { joinLooseNews } from './ai/regroup.ts';
 import { refreshSummaries } from './ai/rewrite.ts';
 import { closeStale, relevel } from './events.ts';
 import {
@@ -64,9 +65,20 @@ const run = await runSummarize({
   ventanaHoras,
   eventos: stale.eventos,
 });
-const { nuevas, cache, reporte, cambiados, reagrupadas } = run;
+const { nuevas, cache, reporte } = run;
+// News published before their event existed join it once the event changes (one AI call, only when needed).
+const antes = new Map(run.reagrupadas.map((n) => [n.id, n]));
+const joined = await joinLooseNews({
+  eventos: run.eventos,
+  noticias: publicadas.map((n) => antes.get(n.id) ?? n),
+  cambiados: run.cambiados,
+  ai,
+  now,
+});
+const cambiados = [...new Set([...run.cambiados, ...joined.cambiados])];
+const reagrupadas = [...run.reagrupadas, ...joined.movidas];
 // One call rewrites the title and summary of every event that got news, from all its updates.
-const eventos = await refreshSummaries(run.eventos, cambiados, ai);
+const eventos = await refreshSummaries(joined.eventos, cambiados, ai);
 
 console.log(
   `Modelo ${model} | enviados ${reporte.enviados} | publicadas ${reporte.publicadas} | ` +

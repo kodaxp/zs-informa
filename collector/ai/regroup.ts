@@ -1,7 +1,8 @@
 // One-off (or occasional) regrouping of news already published: the AI points out the news that
 // are about the same incident, so they end up in one event instead of several loose cards.
-import type { Noticia } from '../../src/domain/types.ts';
-import type { Group } from '../events.ts';
+import type { Evento, Noticia } from '../../src/domain/types.ts';
+import { applyGroups, type Group, isOpen } from '../events.ts';
+import type { AiClient } from './client.ts';
 import { type OpenEvent, TIPOS_EVENTO } from './prompt.ts';
 
 const ESTADOS = ['en_curso', 'seguimiento', 'finalizado'] as const;
@@ -61,4 +62,54 @@ export function parseGroups(raw: unknown, newsIds: Set<string>, eventIds: Set<st
     out.push({ evento_id, tipo: tipo as Group['tipo'], estado, ids });
   }
   return out;
+}
+
+const WINDOW_MS = 48 * 3600_000;
+
+export interface JoinInput {
+  eventos: Evento[];
+  /** Published news (the ones already in an event are skipped). */
+  noticias: Noticia[];
+  /** Events created or updated in this run. */
+  cambiados: string[];
+  ai: AiClient;
+  now: Date;
+}
+
+/**
+ * Runs after events change: news published before their event existed (for example the first
+ * report of a water cut, hours before the event opened) join it. Only loose news of the last 48
+ * hours that share a commune with a changed event are checked, and they only join existing events.
+ * When the AI fails nothing changes; the next update of the event tries again.
+ */
+export async function joinLooseNews(input: JoinInput): Promise<{ eventos: Evento[]; movidas: Noticia[]; cambiados: string[] }> {
+  const unchanged = { eventos: input.eventos, movidas: [], cambiados: [] };
+  const targets = input.eventos.filter((e) => input.cambiados.includes(e.id) && isOpen(e, input.now));
+  const comunas = new Set(targets.flatMap((e) => e.comunas));
+  const loose = input.noticias.filter(
+    (n) =>
+      n.evento_id === null &&
+      !n.duplicada_de &&
+      input.now.getTime() - new Date(n.publicado_en).getTime() <= WINDOW_MS &&
+      n.comunas.some((c) => comunas.has(c)),
+  );
+  if (!loose.length) return unchanged;
+  let raw: unknown;
+  try {
+    raw = await input.ai.json({
+      system: REGROUP_SYSTEM,
+      prompt: buildRegroupPrompt(
+        loose,
+        targets.map((e) => ({ id: e.id, tipo: e.tipo, titulo: e.titulo, comunas: e.comunas, estado: e.estado })),
+      ),
+      schema: REGROUP_SCHEMA,
+    });
+  } catch {
+    return unchanged;
+  }
+  const groups = parseGroups(raw, new Set(loose.map((n) => n.id)), new Set(targets.map((e) => e.id))).filter(
+    (g) => g.evento_id !== null,
+  );
+  const out = applyGroups(input.eventos, loose, groups, input.now);
+  return { eventos: out.eventos, movidas: out.noticias.filter((n) => n.evento_id !== null), cambiados: out.cambiados };
 }
