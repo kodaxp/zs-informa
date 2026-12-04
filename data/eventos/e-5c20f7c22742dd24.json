@@ -4,11 +4,15 @@
   "categoria": "servicios",
   "titulo": "Extienden horario de reposición de corte de agua potable en Osorno",
   "estado": "en_curso",
-  "nivel": "medio",
+  "nivel": "alto",
   "historial_nivel": [
     {
       "nivel": "medio",
       "desde": "2026-12-04T20:11:49.000Z"
+    },
+    {
+      "nivel": "alto",
+      "desde": "2026-12-04T20:44:33.190Z"
     }
   ],
   "comunas": [
@@ -47,5 +51,5 @@
   ],
   "creado_en": "2026-12-04T14:08:49.000Z",
   "actualizado_en": "2026-12-04T20:11:49.000Z",
-  "fijado": false
+  "fijado": true
 }

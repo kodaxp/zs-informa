@@ -48,7 +48,7 @@
     "publicado_en": "2026-12-04T13:31:13.000Z",
     "detectado_en": "2026-12-04T19:29:40.445Z",
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-54c04c724e66aee0",
     "validacion": "no_aplica"
   },
   {
@@ -919,5 +919,57 @@
     "evento_id": null,
     "validacion": "no_aplica",
     "duplicada_de": "0ba98883634a3671"
+  },
+  {
+    "id": "54c04c724e66aee0",
+    "titulo": "Autoridades inspeccionan relleno La Laja tras incendio",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "24horas",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWVyOS01UlI1UENVTzdnR2VlODlSbVVjbnczdUpsakE0T1JXZnItRkhTN3VQOGRjc2UwUnRRWDQ2aXdxVnBDeDlDMW4ySG1fSkNNTGxtVGVvN0pNQjhTTlNQaUtveFM1U01pNW1mTzU4YnpUVXRBR2hOa1g0bHk2WTB1YmM3MzBkNjFPNGhvQ2tVUEM4?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T20:10:00.000Z",
+    "detectado_en": "2026-12-04T20:32:43.396Z",
+    "vigente_hasta": null,
+    "evento_id": "e-54c04c724e66aee0",
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "3074e5c5783ccdfd",
+    "titulo": "Puerto Montt inicia celebraciones navideñas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "G5noticias",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNaHF5bFowY2ZPWjJUQkg2ZVF1X0x3clN1Q1UzcGk1ckwtZ1A1alhlQWMtM251UngyNWgyR0FhalZBZXhXcWhEUWx6LTVHckxMb0RfdHpTT0xmaUFRTTBIejhJQngzWXctc0JFRDZIaDBvZGNLUmFnOXNVZlBoMVFIX3dwd2lBdlVURUlKQ1lCUFFnN0RRTWhlbzVPM1huRTdwYmtEcGVjT05xT1RjWS1WY3NPR0p1cFN6VkVWQlVpZmxnSnBVejQ1UU44VUtieG1nRDVYOVVmaTVkdFoxQTN6Q2xVWGtnZTVneGFlRnl2c2pxcTFJOTB2VS1wbFFRU2h2d0FrTA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T20:49:47.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
