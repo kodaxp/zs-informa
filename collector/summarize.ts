@@ -1,9 +1,10 @@
 // Step 6 (and the AI part of steps 3 and 4): send candidates to the AI in batches, keep what it
 // publishes as Noticia, and remember every outcome so nothing is sent twice (spec section 6).
-import type { Nivel, Noticia, Provincia } from '../src/domain/types.ts';
+import type { Evento, Nivel, Noticia, Provincia } from '../src/domain/types.ts';
 import { type AiClient, RetryLaterError } from './ai/client.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
 import { loadComunas } from './config.ts';
+import { applyToEvents, isOpen } from './events.ts';
 import type { Candidato } from './filter.ts';
 import { type Validation, validateLevel } from './validate.ts';
 
@@ -39,6 +40,8 @@ export interface SummarizeInput {
   lote?: number;
   /** Age window in hours (default 48). Widened only for a one-off backfill. */
   ventanaHoras?: number;
+  /** Known events; open ones get the updates and are listed to the AI. */
+  eventos?: Evento[];
 }
 
 export interface SummarizeReport {
@@ -156,6 +159,8 @@ export async function runSummarize(input: SummarizeInput) {
     errores: [],
   };
   const size = input.lote ?? DEFAULT_BATCH;
+  let eventos = input.eventos ?? [];
+  const cambiados = new Set<string>();
 
   for (let i = 0; i < pending.length; i += size) {
     const batch = pending.slice(i, i + size);
@@ -163,7 +168,11 @@ export async function runSummarize(input: SummarizeInput) {
     try {
       const raw = await input.ai.json({
         system: SYSTEM_INSTRUCTION,
-        prompt: buildPrompt(batch, published),
+        prompt: buildPrompt(
+          batch,
+          published,
+          eventos.filter((e) => isOpen(e, now)).map((e) => ({ id: e.id, tipo: e.tipo, titulo: e.titulo, comunas: e.comunas, estado: e.estado })),
+        ),
         schema: RESPONSE_SCHEMA,
       });
       results = parseAiResponse(
@@ -194,6 +203,12 @@ export async function runSummarize(input: SummarizeInput) {
         continue;
       }
       const noticia = toNoticia(c, r, await validate(c, r, input.ai, now));
+      const grouped = applyToEvents(eventos, { noticia, tipo: r.tipo_evento, estado: r.estado_evento, sugerido: r.evento_id }, now);
+      eventos = grouped.eventos;
+      if (grouped.evento) {
+        noticia.evento_id = grouped.evento.id;
+        cambiados.add(grouped.evento.id);
+      }
       nuevas.push(noticia);
       published.push({ id: noticia.id, titulo: noticia.titulo });
       cache[c.id] = { estado: 'publicada', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso };
@@ -201,5 +216,5 @@ export async function runSummarize(input: SummarizeInput) {
     }
   }
 
-  return { nuevas, cache, reporte };
+  return { nuevas, cache, reporte, eventos, cambiados: [...cambiados] };
 }

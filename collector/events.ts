@@ -17,7 +17,7 @@ export interface EventInput {
 }
 
 const time = (iso: string) => new Date(iso).getTime();
-const isOpen = (e: Evento, now: Date) => e.estado !== 'finalizado' && now.getTime() - time(e.actualizado_en) <= STALE_MS;
+export const isOpen = (e: Evento, now: Date) => e.estado !== 'finalizado' && now.getTime() - time(e.actualizado_en) <= STALE_MS;
 const isPinned = (e: Pick<Evento, 'estado' | 'nivel'>) => e.estado === 'en_curso' && RANK[e.nivel] >= RANK.alto;
 const sameZone = (e: Evento, n: Noticia) =>
   (e.comunas.length === 0 && n.comunas.length === 0) || n.comunas.some((c) => e.comunas.includes(c));

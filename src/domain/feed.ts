@@ -66,11 +66,14 @@ export function buildHome(input: HomeInput): Home {
   const hasCritical = open.some((e) => isPinned(e) && e.nivel === 'critico');
   const byEventDate = byLevelThenNewest<Evento>((e) => e.actualizado_en);
 
+  // The news of an open event are already in its card and timeline.
+  const inOpenEvent = new Set(open.map((e) => e.id));
+
   return {
     pinned: open.filter((e) => isPinned(e) && inCategory(e)).sort(byEventDate),
     followUp: open.filter((e) => !isPinned(e) && inCategory(e)).sort(byEventDate),
     news: input.noticias
-      .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now))
+      .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now) && !(n.evento_id && inOpenEvent.has(n.evento_id)))
       .sort(byLevelThenNewest<Noticia>((n) => n.publicado_en)),
     hasCritical,
   };

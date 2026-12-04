@@ -58,7 +58,21 @@ Sources: Senapred through its public Telegram preview, Google News (one search p
 - `-- --dry-run` prints the result and writes nothing.
 - `-- --horas N` widens the 48-hour window to send older candidates, only for a one-off backfill. The home page still shows 48 hours; older news appear in **Noticias anteriores** (`/historial/`), grouped by day.
 
-Files it writes: `data/noticias/AAAA-MM-DD.json` (published news), `data/estado/ia.json`, `data/estado/ultimo-resumen.json` and `data/activos.json`, which the site reads. Running it replaces the example data; `npm run data:sample` restores it.
+### Live events
+
+News about one incident (a fire, an alert, an unscheduled outage, a closed road) are grouped into an event with a timeline, a state and a level, in `data/eventos/{id}.json`.
+
+- Grouping: an open event of the same type that shares a commune gets the update. The classification call also lists the open events, and the AI settles doubtful cases and attaches follow-ups (for example a complaint about a fire). News that add something to an event are kept as updates, not discarded as repeated.
+- New events open only for incidents of level Medio or higher; scheduled outages and notices stay as news.
+- State: `en_curso`, `seguimiento` (controlled, restoring) or `finalizado`. Only an official source finishes an event; with no news for 24 hours it is finished automatically. An event is pinned while it is `en_curso` and Alto or Crítico.
+- Level: the latest official update's, otherwise the highest of its updates.
+- The home page does not repeat the news of an open event as separate cards; the archive lists them.
+
+### Double validation (Alto and Crítico)
+
+Before a news item is published as Alto or Crítico: it must be at most 12 hours old, still in force and in the region; then a second, independent AI call gets only the source text and the proposal and must confirm level, place and time with a quote that is found in the source. If not, it is published as Medio (`validacion: rebajada`). A Crítico that is not official is published as Alto with `validacion: pendiente` until manual approval exists (phase 6). If the check cannot run, the item is published as Medio, pending.
+
+Files it writes: `data/noticias/AAAA-MM-DD.json` (published news), `data/eventos/{id}.json` (events with news or just finished), `data/estado/ia.json`, `data/estado/ultimo-resumen.json` and `data/activos.json`, which the site reads. Running it replaces the example data; `npm run data:sample` restores it.
 
 ## Publishing (GitHub Actions)
 

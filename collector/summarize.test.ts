@@ -233,3 +233,30 @@ describe('pruneCache', () => {
     expect(Object.keys(pruneCache(cache, NOW))).toEqual(['fresh']);
   });
 });
+
+describe('runSummarize with events', () => {
+  it('opens an event for an incident, then adds the next news as an update', async () => {
+    const ai = fakeAi({
+      a: { categoria: 'emergencias', tipo_evento: 'incendio', estado_evento: 'en_curso' },
+      b: { categoria: 'emergencias', tipo_evento: 'incendio', estado_evento: 'seguimiento', evento_id: 'e-a' },
+    });
+    const first = await run([cand('a', { publicado_en: ago(90) })], ai.client);
+    expect(first.nuevas[0]!.evento_id).toBe('e-a');
+    expect(first.eventos.map((e) => [e.id, e.estado])).toEqual([['e-a', 'en_curso']]);
+    expect(first.cambiados).toEqual(['e-a']);
+
+    const second = await run([cand('b', { publicado_en: ago(30) })], ai.client, { eventos: first.eventos });
+    expect(ai.calls.at(-1)!.prompt).toContain('e-a [incendio, en_curso]');
+    expect(second.nuevas[0]!.evento_id).toBe('e-a');
+    expect(second.eventos).toHaveLength(1);
+    expect(second.eventos[0]!.estado).toBe('seguimiento');
+    expect(second.eventos[0]!.actualizaciones).toHaveLength(2);
+  });
+
+  it('keeps news that are not about an incident out of events', async () => {
+    const { nuevas, eventos, cambiados } = await run([cand('a')], fakeAi().client);
+    expect(nuevas[0]!.evento_id).toBeNull();
+    expect(eventos).toEqual([]);
+    expect(cambiados).toEqual([]);
+  });
+});

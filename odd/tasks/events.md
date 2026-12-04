@@ -29,10 +29,10 @@ Assumptions:
 
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
-| T1 | S1, S4, A1, A2 | inline | pending | |
-| T2 | S6, S7, A5, A6, A7 | inline | pending | |
-| T3 | S1, S2, S3, S5, A3, A4 | inline | pending | |
-| T4 | S2, S3, A8 | inline | pending | |
+| T1 | S1, S4, A1, A2 | inline | done | 2ede09e |
+| T2 | S6, S7, A5, A6, A7 | inline | done | 47650e4 |
+| T3 | S1, S2, S3, S5, A3, A4 | inline | done | 8b722ee |
+| T4 | S2, S3, A8 | inline | done | (this commit) |
 
 T1: AI fields for events (schema, prompt, parser). T2: double validation (second reading, controls 2 to 4). T3: grouping and event updates. T4: wiring in summarize (load, close stale, write files), home without duplicates, docs.
 
@@ -41,3 +41,4 @@ Route evidence: one sequential feature, each task builds on the previous one; no
 ## Log
 
 - L1 (2026-12-04): "si subelo, luego sigue con lo de los eventos".
+- L2 (2026-12-04): T1-T4 done. Checks: vitest 115/115 (prompt event fields, validation controls 2 to 5, grouping including the spec's Alerce case, summarize wiring, home without duplicates; each RED then GREEN), tsc and astro check clean, build ok. Real dry run with gemini-3.5-flash-lite: 40 sent, 5 published, one event opened (structural fire in Osorno). Not verified with real data: an update joining an existing event and a real Alto/Crítico second reading (none in today's candidates).

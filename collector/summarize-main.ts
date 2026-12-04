@@ -8,6 +8,7 @@ import type { Evento, Noticia } from '../src/domain/types.ts';
 import { buildActivos } from './activos.ts';
 import { positiveIntArg } from './cli.ts';
 import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
+import { closeStale } from './events.ts';
 import {
   allJsonFiles,
   chileDay,
@@ -41,8 +42,13 @@ const candidatos = recentDayFiles(ENTRADA, now, Math.ceil((ventanaHoras ?? 48) /
 const noticiaFiles = recentDayFiles(NOTICIAS, now, 8);
 const publicadas = noticiaFiles.flatMap((f) => readJson<Noticia[]>(f, []));
 const cacheFile = new URL('ia.json', ESTADO);
+// Events with no news for 24 hours are finished before the new news are grouped.
+const stale = closeStale(
+  allJsonFiles(EVENTOS).map((f) => readJson<Evento>(f, {} as Evento)),
+  now,
+);
 
-const { nuevas, cache, reporte } = await runSummarize({
+const { nuevas, cache, reporte, eventos, cambiados } = await runSummarize({
   candidatos,
   cache: readJson<Record<string, CacheEntry>>(cacheFile, {}),
   publicadas,
@@ -50,6 +56,7 @@ const { nuevas, cache, reporte } = await runSummarize({
   now,
   limite,
   ventanaHoras,
+  eventos: stale.eventos,
 });
 
 console.log(
@@ -58,9 +65,17 @@ console.log(
     (reporte.detenido_por_limite ? ' | detenido por límite de la API' : ''),
 );
 for (const e of reporte.errores) console.log(`  error: ${e}`);
+if (cambiados.length || stale.cerrados.length) {
+  console.log(`Eventos: ${cambiados.length} con novedades, ${stale.cerrados.length} finalizados por 24 h sin novedades`);
+}
 
 if (dryRun) {
-  for (const n of nuevas) console.log(`  + [${n.categoria}/${n.nivel}] ${n.titulo}\n    ${n.resumen}`);
+  for (const n of nuevas) {
+    console.log(`  + [${n.categoria}/${n.nivel}${n.evento_id ? ` ${n.evento_id}` : ''}] ${n.titulo}\n    ${n.resumen}`);
+  }
+  for (const e of eventos.filter((x) => cambiados.includes(x.id))) {
+    console.log(`  evento ${e.id} [${e.tipo}/${e.nivel}/${e.estado}] ${e.titulo} (${e.actualizaciones.length} actualizaciones)`);
+  }
 } else {
   if (nuevas.length) {
     const dayFile = new URL(`${chileDay(now)}.json`, NOTICIAS);
@@ -68,6 +83,8 @@ if (dryRun) {
   }
   writeJson(cacheFile, pruneCache(cache, now));
   writeJson(new URL('ultimo-resumen.json', ESTADO), { en: now.toISOString(), modelo: model, ...reporte });
-  const eventos = allJsonFiles(EVENTOS).map((f) => readJson<Evento>(f, {} as Evento));
+  for (const e of eventos.filter((x) => cambiados.includes(x.id) || stale.cerrados.includes(x.id))) {
+    writeJson(new URL(`${e.id}.json`, EVENTOS), e);
+  }
   writeJson(new URL('activos.json', DATA), buildActivos({ noticias: [...publicadas, ...nuevas], eventos, now }));
 }

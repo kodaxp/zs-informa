@@ -155,6 +155,18 @@ describe('buildHome', () => {
   });
 });
 
+describe('buildHome and events', () => {
+  it('does not repeat as a card the news of an open event', () => {
+    const e = { ...evento(), id: 'e-1', estado: 'en_curso' as const };
+    const home = buildHome({
+      eventos: [e],
+      noticias: [noticia({ id: 'n1', evento_id: 'e-1' }), noticia({ id: 'n2', evento_id: 'e-viejo' }), noticia({ id: 'n3' })],
+      now: NOW,
+    });
+    expect(home.news.map((n) => n.id).sort()).toEqual(['n2', 'n3']);
+  });
+});
+
 describe('timelineSteps', () => {
   const ups = Array.from({ length: 7 }, (_, i) => ({
     hora: `2026-12-04T1${i}:00:00-03:00`,
