@@ -3,7 +3,7 @@
 //
 // Reads config/*.json and data/estado/, writes the day's candidates to
 // data/entrada/AAAA-MM-DD.json (Chile date) and updates data/estado/.
-import { chileDay, ENTRADA, ESTADO, readJson, writeJson } from './files.ts';
+import { chileDay, ENTRADA, ESTADO, pruneDayFiles, readJson, writeJson } from './files.ts';
 import { loadComunas, loadExclusiones, loadFuentes } from './config.ts';
 import type { Candidato } from './filter.ts';
 import { emptyState, runCollector, type Estado } from './pipeline.ts';
@@ -48,4 +48,6 @@ if (dryRun) {
   writeJson(new URL('vistos.json', ESTADO), result.estado.vistos);
   writeJson(new URL('fuentes.json', ESTADO), result.estado.fuentes);
   writeJson(new URL('ultima-ejecucion.json', ESTADO), r);
+  // The AI step reads only the last 48 hours; three Chile days cover it across midnight.
+  pruneDayFiles(ENTRADA, now, 3);
 }

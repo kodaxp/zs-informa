@@ -1,5 +1,5 @@
 // File helpers shared by the collector and summarize commands.
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { TIME_ZONE } from '../src/domain/feed.ts';
 
 export const DATA = new URL('../data/', import.meta.url);
@@ -35,4 +35,21 @@ export function allJsonFiles(dir: URL): URL[] {
   return readdirSync(dir)
     .filter((f) => f.endsWith('.json'))
     .map((f) => new URL(f, dir));
+}
+
+const DAY_FILE = /^\d{4}-\d{2}-\d{2}\.json$/;
+
+/** True for a daily file (AAAA-MM-DD.json) older than the last `keepDays` Chile days. */
+export function isOlderDayFile(name: string, now: Date, keepDays: number): boolean {
+  if (!DAY_FILE.test(name)) return false;
+  const oldestKept = chileDay(new Date(now.getTime() - (keepDays - 1) * 86_400_000));
+  return name.slice(0, 10) < oldestKept;
+}
+
+/** Deletes daily files older than the last `keepDays` Chile days. Returns the deleted names. */
+export function pruneDayFiles(dir: URL, now: Date, keepDays: number): string[] {
+  if (!existsSync(dir)) return [];
+  const old = readdirSync(dir).filter((f) => isOlderDayFile(f, now, keepDays));
+  for (const f of old) rmSync(new URL(f, dir));
+  return old;
 }

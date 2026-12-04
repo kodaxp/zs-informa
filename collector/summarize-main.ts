@@ -19,7 +19,7 @@ import {
   writeJson,
 } from './files.ts';
 import type { Candidato } from './filter.ts';
-import { type CacheEntry, runSummarize } from './summarize.ts';
+import { type CacheEntry, pruneCache, runSummarize } from './summarize.ts';
 
 const argv = process.argv.slice(2);
 const dryRun = argv.includes('--dry-run');
@@ -67,7 +67,7 @@ if (dryRun) {
     const dayFile = new URL(`${chileDay(now)}.json`, NOTICIAS);
     writeJson(dayFile, [...readJson<Noticia[]>(dayFile, []), ...nuevas]);
   }
-  writeJson(cacheFile, cache);
+  writeJson(cacheFile, pruneCache(cache, now));
   writeJson(new URL('ultimo-resumen.json', ESTADO), { en: now.toISOString(), modelo: model, ...reporte });
   const eventos = allJsonFiles(EVENTOS).map((f) => readJson<Evento>(f, {} as Evento));
   writeJson(new URL('activos.json', DATA), buildActivos({ noticias: [...publicadas, ...nuevas], eventos, now }));

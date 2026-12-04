@@ -3,7 +3,7 @@ import type { Noticia } from '../src/domain/types.ts';
 import { type AiClient, type AiRequest, RetryLaterError } from './ai/client.ts';
 import type { AiResult } from './ai/prompt.ts';
 import type { Candidato } from './filter.ts';
-import { runSummarize } from './summarize.ts';
+import { pruneCache, runSummarize } from './summarize.ts';
 
 const NOW = new Date('2026-12-04T15:00:00Z');
 const ago = (min: number) => new Date(NOW.getTime() - min * 60_000).toISOString();
@@ -143,6 +143,14 @@ describe('runSummarize', () => {
     expect(nuevas.map((n) => n.id)).toEqual(['off', 'new']);
   });
 
+  it('never sends again a candidate that is already published, even with an empty cache', async () => {
+    const ai = fakeAi();
+    const published = { id: 'dup', titulo: 'Ya publicada' } as Noticia;
+    const { nuevas } = await run([cand('dup'), cand('new')], ai.client, { publicadas: [published] });
+    expect(nuevas.map((n) => n.id)).toEqual(['new']);
+    expect(ai.calls[0]!.prompt).not.toContain('"id":"dup"');
+  });
+
   it('skips cached, crime-only and expired candidates', async () => {
     const ai = fakeAi();
     const { nuevas } = await run(
@@ -187,5 +195,15 @@ describe('runSummarize', () => {
     const { nuevas, reporte } = await run([cand('a', { publicado_en: ago(5) }), cand('b')], flaky, { lote: 1 });
     expect(nuevas.map((x) => x.id)).toEqual(['b']);
     expect(reporte.errores).toEqual(['Unexpected token']);
+  });
+});
+
+describe('pruneCache', () => {
+  it('forgets outcomes older than 7 days', () => {
+    const cache = {
+      fresh: { estado: 'publicada' as const, intentos: 1, en: ago(6 * 24 * 60) },
+      old: { estado: 'descartada' as const, intentos: 1, en: ago(8 * 24 * 60) },
+    };
+    expect(Object.keys(pruneCache(cache, NOW))).toEqual(['fresh']);
   });
 });

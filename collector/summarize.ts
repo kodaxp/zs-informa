@@ -93,12 +93,23 @@ function discardReason(c: Candidato, r: AiResult): string | null {
   return null;
 }
 
+const CACHE_TTL_MS = 7 * 24 * 3600_000;
+
+/** Drops outcomes older than 7 days: by then the candidate is long out of the 48-hour window. */
+export function pruneCache(cache: Record<string, CacheEntry>, now: Date): Record<string, CacheEntry> {
+  return Object.fromEntries(
+    Object.entries(cache).filter(([, e]) => now.getTime() - new Date(e.en).getTime() <= CACHE_TTL_MS),
+  );
+}
+
 export async function runSummarize(input: SummarizeInput) {
   const { now } = input;
   const nowIso = now.toISOString();
   const cache: Record<string, CacheEntry> = { ...input.cache };
+  // Guard for a lost cache: what is already published is never sent again.
+  const publishedIds = new Set(input.publicadas.map((n) => n.id));
   const pending = input.candidatos
-    .filter((c) => c.uso === 'publicar')
+    .filter((c) => c.uso === 'publicar' && !publishedIds.has(c.id))
     .filter((c) => now.getTime() - new Date(c.publicado_en).getTime() <= WINDOW_MS)
     .filter((c) => {
       const e = cache[c.id];
