@@ -1,0 +1,33 @@
+{
+  "name": "zs-informa",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ZS Informa: verified local news for the Los Lagos region, as a PWA.",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "data:sample": "node scripts/sample-data.ts",
+    "data:sample:critico": "node scripts/sample-data.ts --critico"
+  },
+  "dependencies": {
+    "astro": "^7.4.14",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^24.19.4",
+    "@vite-pwa/astro": "^2.0.5",
+    "typescript": "^6.0.3",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
