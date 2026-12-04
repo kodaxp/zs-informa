@@ -53,6 +53,8 @@ export interface FeedConfig {
   comuna?: string;
   /** The query itself requires regional context, so it also vouches for an ambiguous commune name. */
   contexto?: boolean;
+  /** Outlet name shown as the source, for a source that groups several outlets' feeds. */
+  medio?: string;
 }
 
 export interface FuenteConfig {

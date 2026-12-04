@@ -15,6 +15,40 @@
       ]
     },
     {
+      "id": "medios",
+      "nombre": "Medios locales",
+      "tipo": "medio",
+      "url": "https://elinsular.cl/",
+      "lector": "rss",
+      "cada_min": 10,
+      "feeds": [
+        {
+          "url": "https://elinsular.cl/feed/",
+          "medio": "El Insular"
+        },
+        {
+          "url": "https://soydeosorno.cl/feed/",
+          "medio": "Soy de Osorno"
+        },
+        {
+          "url": "https://www.elcalbucano.cl/feed/",
+          "medio": "El Calbucano"
+        },
+        {
+          "url": "https://clgmedios.cl/feed/",
+          "medio": "CLG Medios"
+        },
+        {
+          "url": "https://miradasurtv.cl/feed/",
+          "medio": "MiradaSurTV"
+        },
+        {
+          "url": "https://enfoquedigital.cl/feed/",
+          "medio": "Enfoque Digital"
+        }
+      ]
+    },
+    {
       "id": "google-news",
       "nombre": "Google Noticias",
       "tipo": "medio",

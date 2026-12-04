@@ -108,3 +108,24 @@ describe('runCollector', () => {
     expect(reporte.sin_datos_24h).toEqual(['municipios']);
   });
 });
+
+describe('source order', () => {
+  it('keeps the version from the source listed first when two bring the same story', async () => {
+    const MEDIO: FuenteConfig = {
+      id: 'medios', nombre: 'Medios locales', tipo: 'medio', url: 'https://medio.cl/', lector: 'rss', cada_min: 10,
+      feeds: [{ url: 'https://medio.cl/feed/', medio: 'El Medio' }],
+    };
+    const withText = `<rss><channel><item><title>Corte de agua en Frutillar</title><link>https://medio.cl/1</link><pubDate>${ago(30)}</pubDate><description>Suralis corta el agua hasta las 18:00.</description></item></channel></rss>`;
+    const titleOnly = rss(['Corte de agua en Frutillar', 'https://news.google.com/x', ago(30)]);
+    const fetchBoth = async (url: string) => (url.includes('medio.cl') ? withText : titleOnly);
+    const GN_ONE: FuenteConfig = { ...GN, feeds: [{ url: 'https://news.google.com/rss/one' }] };
+    const { candidatos, reporte } = await runCollector({
+      fuentes: [MEDIO, GN_ONE], fetchText: fetchBoth, now: NOW, estado: emptyState(),
+      detectPlaces: createPlaceDetector(loadComunas()), exclusiones: loadExclusiones(),
+    });
+    expect(candidatos.map((c) => [c.fuente.id, c.medio, c.texto])).toEqual([
+      ['medios', 'El Medio', 'Suralis corta el agua hasta las 18:00.'],
+    ]);
+    expect(reporte.descartes).toEqual({ duplicado: 1 });
+  });
+});

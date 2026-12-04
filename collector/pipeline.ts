@@ -83,6 +83,7 @@ type FeedResult = {
   url: string;
   pista?: string;
   contexto?: boolean;
+  medio?: string;
   items: RawItem[];
   error?: string;
 };
@@ -93,7 +94,13 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
   const due = input.fuentes.filter((f) => input.todas || isDue(f, input.estado.fuentes[f.id], now));
 
   const jobs = due.flatMap((fuente) =>
-    fuente.feeds.map((feed) => ({ fuente, url: feedUrl(feed), pista: feed.comuna, contexto: feed.contexto })),
+    fuente.feeds.map((feed) => ({
+      fuente,
+      url: feedUrl(feed),
+      pista: feed.comuna,
+      contexto: feed.contexto,
+      medio: feed.medio,
+    })),
   );
   const results = await pool(jobs, CONCURRENCY, async (job): Promise<FeedResult> => {
     try {
@@ -119,6 +126,7 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
       leidos++;
       const item: SourcedItem = {
         ...raw,
+        medio: raw.medio ?? r.medio ?? null,
         fuente: r.fuente,
         pista: r.pista,
         pistaConContexto: r.contexto,
