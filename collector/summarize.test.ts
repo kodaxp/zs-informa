@@ -1,0 +1,168 @@
+import { describe, expect, it } from 'vitest';
+import type { Noticia } from '../src/domain/types.ts';
+import { type AiClient, type AiRequest, RateLimitError } from './ai/client.ts';
+import type { AiResult } from './ai/prompt.ts';
+import type { Candidato } from './filter.ts';
+import { runSummarize } from './summarize.ts';
+
+const NOW = new Date('2026-12-04T15:00:00Z');
+const ago = (min: number) => new Date(NOW.getTime() - min * 60_000).toISOString();
+
+const cand = (id: string, over: Partial<Candidato> = {}): Candidato => ({
+  id,
+  fuente: { id: 'google-news', nombre: 'Google Noticias', tipo: 'medio', url: `https://example.cl/${id}` },
+  medio: 'El Llanquihue',
+  titulo: `Título ${id}`,
+  texto: '',
+  publicado_en: ago(60),
+  detectado_en: ago(55),
+  comunas: ['frutillar'],
+  provincia: 'llanquihue',
+  region: 'los-lagos',
+  alcance: 'regional',
+  ubicacion: { lat: -41.1258, lng: -73.0604 },
+  categoria_sugerida: null,
+  nivel_oficial: null,
+  uso: 'publicar',
+  ...over,
+});
+
+const result = (id: string, over: Partial<AiResult> = {}): AiResult => ({
+  id,
+  descartar: false,
+  motivo: null,
+  repetida_de: null,
+  categoria: 'servicios',
+  nivel: 'medio',
+  puntajes: { urgencia: 3, alcance: 3, cercania: 5, novedad: 4 },
+  comunas: ['frutillar'],
+  efecto_regional: null,
+  titulo: `Resumen título ${id}`,
+  resumen: `Resumen de ${id}.`,
+  cita_oficial: null,
+  vigente_hasta: null,
+  ...over,
+});
+
+/** Fake AI: answers each requested id with the given overrides and records the requests. */
+function fakeAi(over: Record<string, Partial<AiResult>> = {}, opts: { failAfter?: number } = {}) {
+  const calls: AiRequest[] = [];
+  const client: AiClient = {
+    async json(req) {
+      calls.push(req);
+      if (opts.failAfter !== undefined && calls.length > opts.failAfter) throw new RateLimitError();
+      const ids = [...req.prompt.matchAll(/"id":"([^"]+)"/g)].map((m) => m[1]!);
+      return { items: ids.map((id) => result(id, over[id])) };
+    },
+  };
+  return { client, calls };
+}
+
+const run = (candidatos: Candidato[], ai: AiClient, extra: Partial<Parameters<typeof runSummarize>[0]> = {}) =>
+  runSummarize({ candidatos, cache: {}, publicadas: [], ai, now: NOW, ...extra });
+
+describe('runSummarize', () => {
+  it('maps a kept result to a published news item', async () => {
+    const { nuevas } = await run([cand('a')], fakeAi().client);
+    expect(nuevas).toEqual<Noticia[]>([
+      {
+        id: 'a',
+        titulo: 'Resumen título a',
+        resumen: 'Resumen de a.',
+        categoria: 'servicios',
+        nivel: 'medio',
+        comunas: ['frutillar'],
+        provincia: 'llanquihue',
+        region: 'los-lagos',
+        alcance: 'regional',
+        fuente: { id: 'google-news', nombre: 'El Llanquihue', tipo: 'medio', url: 'https://example.cl/a' },
+        cita_oficial: null,
+        ubicacion: null,
+        publicado_en: ago(60),
+        detectado_en: ago(55),
+        vigente_hasta: null,
+        evento_id: null,
+        validacion: 'no_aplica',
+      },
+    ]);
+  });
+
+  it('discards what the AI discards and national items without regional effect', async () => {
+    const ai = fakeAi({ a: { descartar: true, motivo: 'farandula' }, n: { efecto_regional: false } });
+    const { nuevas, reporte } = await run([cand('a'), cand('n', { alcance: 'nacional', comunas: [] })], ai.client);
+    expect(nuevas).toEqual([]);
+    expect(reporte.descartes).toEqual({ farandula: 1, sin_efecto_regional: 1 });
+  });
+
+  it('keeps the official level and caps AI-only Alto or Crítico at Medio pending validation', async () => {
+    const ai = fakeAi({ s: { nivel: 'medio' }, x: { nivel: 'critico' } });
+    const senapred = cand('s', {
+      fuente: { id: 'senapred', nombre: 'Senapred', tipo: 'oficial', url: 'https://t.me/SenapredChile/1' },
+      medio: null,
+      nivel_oficial: 'critico',
+      categoria_sugerida: 'emergencias',
+    });
+    const { nuevas } = await run([senapred, cand('x')], ai.client);
+    expect(nuevas.map((n) => [n.id, n.nivel, n.validacion, n.categoria, n.fuente.nombre])).toEqual([
+      ['s', 'critico', 'pendiente', 'emergencias', 'Senapred'],
+      ['x', 'medio', 'pendiente', 'servicios', 'El Llanquihue'],
+    ]);
+  });
+
+  it('sends official sources first, then the newest, up to the limit, in batches', async () => {
+    const ai = fakeAi();
+    const cands = [
+      cand('old', { publicado_en: ago(300) }),
+      cand('new', { publicado_en: ago(10) }),
+      cand('off', { publicado_en: ago(500), fuente: { id: 'senapred', nombre: 'Senapred', tipo: 'oficial', url: 'u' } }),
+    ];
+    const { nuevas } = await run(cands, ai.client, { limite: 2, lote: 1 });
+    expect(ai.calls).toHaveLength(2);
+    expect(nuevas.map((n) => n.id)).toEqual(['off', 'new']);
+  });
+
+  it('skips cached, crime-only and expired candidates', async () => {
+    const ai = fakeAi();
+    const { nuevas } = await run(
+      [cand('c'), cand('p', { uso: 'resumen_seguridad' }), cand('e', { publicado_en: ago(49 * 60) }), cand('ok')],
+      ai.client,
+      { cache: { c: { estado: 'publicada', intentos: 1, en: ago(30) } } },
+    );
+    expect(nuevas.map((n) => n.id)).toEqual(['ok']);
+  });
+
+  it('sends the published titles so the AI can spot repeated stories', async () => {
+    const ai = fakeAi({ b: { descartar: true, motivo: 'repetida', repetida_de: 'a' } });
+    const { reporte } = await run([cand('a'), cand('b')], ai.client, { lote: 1 });
+    expect(ai.calls[1]!.prompt).toContain('a: Resumen título a');
+    expect(reporte.descartes).toEqual({ repetida: 1 });
+  });
+
+  it('stops at the rate limit and leaves the rest for the next run', async () => {
+    const ai = fakeAi({}, { failAfter: 1 });
+    const { nuevas, cache, reporte } = await run([cand('a', { publicado_en: ago(5) }), cand('b')], ai.client, { lote: 1 });
+    expect(nuevas.map((n) => n.id)).toEqual(['a']);
+    expect(cache.b).toBeUndefined();
+    expect(reporte.detenido_por_limite).toBe(true);
+  });
+
+  it('retries items without a valid answer, at most three times', async () => {
+    const broken: AiClient = { json: async () => ({ items: [] }) };
+    let cache = {};
+    for (let i = 0; i < 4; i++) cache = (await run([cand('a')], broken, { cache })).cache;
+    expect(cache).toEqual({ a: { estado: 'sin_respuesta', intentos: 3, en: NOW.toISOString() } });
+  });
+
+  it('records errors from a batch and goes on with the next one', async () => {
+    let n = 0;
+    const flaky: AiClient = {
+      json: async (req) => {
+        if (n++ === 0) throw new SyntaxError('Unexpected token');
+        return { items: [result('b')] };
+      },
+    };
+    const { nuevas, reporte } = await run([cand('a', { publicado_en: ago(5) }), cand('b')], flaky, { lote: 1 });
+    expect(nuevas.map((x) => x.id)).toEqual(['b']);
+    expect(reporte.errores).toEqual(['Unexpected token']);
+  });
+});

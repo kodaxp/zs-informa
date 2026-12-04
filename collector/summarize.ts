@@ -1,0 +1,159 @@
+// Step 6 (and the AI part of steps 3 and 4): send candidates to the AI in batches, keep what it
+// publishes as Noticia, and remember every outcome so nothing is sent twice (spec section 6).
+import type { Nivel, Noticia, Provincia } from '../src/domain/types.ts';
+import { type AiClient, RateLimitError } from './ai/client.ts';
+import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
+import { loadComunas } from './config.ts';
+import type { Candidato } from './filter.ts';
+
+const WINDOW_MS = 48 * 3600_000;
+const MAX_ATTEMPTS = 3;
+const DEFAULT_LIMIT = 40;
+const DEFAULT_BATCH = 8;
+
+const PROVINCIA_DE = new Map(loadComunas().comunas.map((c) => [c.id, c.provincia]));
+const HIGH: Nivel[] = ['critico', 'alto'];
+
+export interface CacheEntry {
+  estado: 'publicada' | 'descartada' | 'sin_respuesta';
+  intentos: number;
+  en: string;
+  motivo?: string;
+}
+
+export interface SummarizeInput {
+  candidatos: Candidato[];
+  /** By candidate id. Persisted in data/estado/ia.json. */
+  cache: Record<string, CacheEntry>;
+  /** News already published in the last 48 hours (to spot repeated stories). */
+  publicadas: Noticia[];
+  ai: AiClient;
+  now: Date;
+  /** Max candidates sent per run. */
+  limite?: number;
+  /** Candidates per AI request. */
+  lote?: number;
+}
+
+export interface SummarizeReport {
+  enviados: number;
+  publicadas: number;
+  descartes: Record<string, number>;
+  sin_respuesta: number;
+  detenido_por_limite: boolean;
+  errores: string[];
+}
+
+function provinciaDe(comunas: string[], fallback: Provincia | null): Provincia | null {
+  if (comunas.length === 0) return fallback;
+  const set = new Set(comunas.map((c) => PROVINCIA_DE.get(c)));
+  return set.size === 1 ? ([...set][0] ?? null) : null;
+}
+
+function toNoticia(c: Candidato, r: AiResult): Noticia {
+  // Levels: official first, then the AI. Until double validation exists (phase 4), an Alto or
+  // Crítico that only the AI suggests is published as Medio and marked pending.
+  const nivel: Nivel = c.nivel_oficial ?? (HIGH.includes(r.nivel) ? 'medio' : r.nivel);
+  const pendiente = HIGH.includes(c.nivel_oficial ?? r.nivel) || HIGH.includes(r.nivel);
+  const comunas = c.alcance === 'nacional' ? [] : r.comunas.length ? r.comunas : c.comunas;
+  return {
+    id: c.id,
+    titulo: r.titulo,
+    resumen: r.resumen,
+    // Category: the official source's rule first, then the AI.
+    categoria: c.fuente.tipo === 'oficial' && c.categoria_sugerida ? c.categoria_sugerida : r.categoria,
+    nivel,
+    comunas,
+    provincia: c.alcance === 'nacional' ? null : provinciaDe(comunas, c.provincia),
+    region: c.region,
+    alcance: c.alcance,
+    fuente: { ...c.fuente, nombre: c.medio ?? c.fuente.nombre },
+    cita_oficial: r.cita_oficial,
+    // A commune center is not the place of the news; maps are for events with a real location.
+    ubicacion: null,
+    publicado_en: c.publicado_en,
+    detectado_en: c.detectado_en,
+    vigente_hasta: r.vigente_hasta,
+    evento_id: null,
+    validacion: pendiente ? 'pendiente' : 'no_aplica',
+  };
+}
+
+function discardReason(c: Candidato, r: AiResult): string | null {
+  if (r.descartar) return r.motivo ?? 'irrelevante';
+  if (c.alcance === 'nacional' && r.efecto_regional !== true) return 'sin_efecto_regional';
+  return null;
+}
+
+export async function runSummarize(input: SummarizeInput) {
+  const { now } = input;
+  const nowIso = now.toISOString();
+  const cache: Record<string, CacheEntry> = { ...input.cache };
+  const pending = input.candidatos
+    .filter((c) => c.uso === 'publicar')
+    .filter((c) => now.getTime() - new Date(c.publicado_en).getTime() <= WINDOW_MS)
+    .filter((c) => {
+      const e = cache[c.id];
+      return !e || (e.estado === 'sin_respuesta' && e.intentos < MAX_ATTEMPTS);
+    })
+    .sort(
+      (a, b) =>
+        Number(b.fuente.tipo === 'oficial') - Number(a.fuente.tipo === 'oficial') ||
+        b.publicado_en.localeCompare(a.publicado_en),
+    )
+    .slice(0, input.limite ?? DEFAULT_LIMIT);
+
+  const published = input.publicadas.map((n) => ({ id: n.id, titulo: n.titulo }));
+  const nuevas: Noticia[] = [];
+  const reporte: SummarizeReport = {
+    enviados: 0,
+    publicadas: 0,
+    descartes: {},
+    sin_respuesta: 0,
+    detenido_por_limite: false,
+    errores: [],
+  };
+  const size = input.lote ?? DEFAULT_BATCH;
+
+  for (let i = 0; i < pending.length; i += size) {
+    const batch = pending.slice(i, i + size);
+    let results = new Map<string, AiResult>();
+    try {
+      const raw = await input.ai.json({
+        system: SYSTEM_INSTRUCTION,
+        prompt: buildPrompt(batch, published),
+        schema: RESPONSE_SCHEMA,
+      });
+      results = parseAiResponse(raw, batch.map((c) => c.id));
+    } catch (err) {
+      if (err instanceof RateLimitError) {
+        reporte.detenido_por_limite = true;
+        break;
+      }
+      reporte.errores.push(err instanceof Error ? err.message : String(err));
+    }
+    reporte.enviados += batch.length;
+
+    for (const c of batch) {
+      const r = results.get(c.id);
+      if (!r) {
+        cache[c.id] = { estado: 'sin_respuesta', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso };
+        reporte.sin_respuesta++;
+        continue;
+      }
+      const motivo = discardReason(c, r);
+      if (motivo) {
+        cache[c.id] = { estado: 'descartada', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso, motivo };
+        reporte.descartes[motivo] = (reporte.descartes[motivo] ?? 0) + 1;
+        continue;
+      }
+      const noticia = toNoticia(c, r);
+      nuevas.push(noticia);
+      published.push({ id: noticia.id, titulo: noticia.titulo });
+      cache[c.id] = { estado: 'publicada', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso };
+      reporte.publicadas++;
+    }
+  }
+
+  return { nuevas, cache, reporte };
+}
