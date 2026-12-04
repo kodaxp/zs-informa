@@ -61,8 +61,15 @@ describe('validateLevel (double validation for Alto and Crítico)', () => {
     expect(await validateLevel({ ...input('alto'), ai: ai.client })).toEqual({ nivel: 'medio', validacion: 'rebajada' });
   });
 
-  it('lowers old, expired or national items without asking the AI', async () => {
-    for (const over of [{ publicado_en: ago(13) }, { vigente_hasta: ago(1) }, { alcance: 'nacional' as const }]) {
+  it('validates national items too, checking the national place', async () => {
+    const ai = fakeAi(confirms);
+    const nacional = input('alto', { alcance: 'nacional', lugar: 'Todo Chile' });
+    expect(await validateLevel({ ...nacional, ai: ai.client })).toEqual({ nivel: 'alto', validacion: 'aprobada' });
+    expect(ai.calls[0]!.prompt).toContain('Lugar: Todo Chile (alcance nacional)');
+  });
+
+  it('lowers old or expired items without asking the AI', async () => {
+    for (const over of [{ publicado_en: ago(13) }, { vigente_hasta: ago(1) }]) {
       const ai = fakeAi(confirms);
       expect(await validateLevel({ ...input('critico', over), ai: ai.client })).toEqual({ nivel: 'medio', validacion: 'rebajada' });
       expect(ai.calls).toHaveLength(0);

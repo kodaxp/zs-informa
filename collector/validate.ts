@@ -16,7 +16,7 @@ export interface ValidationInput {
   titulo: string;
   texto: string;
   resumen: string;
-  /** Place proposed for the news, in words ("Puerto Montt", "Región de Los Lagos"). */
+  /** Place proposed for the news, in words ("Puerto Montt", "Región de Los Lagos", "Todo Chile"). */
   lugar: string;
   publicado_en: string;
   vigente_hasta: string | null;
@@ -59,7 +59,7 @@ function secondReadingPrompt(v: ValidationInput): string {
     'Lo que se va a publicar:',
     `Resumen: ${v.resumen || v.titulo}`,
     `Nivel propuesto: ${v.nivel}`,
-    `Lugar: ${v.lugar}`,
+    `Lugar: ${v.lugar} (alcance ${v.alcance})`,
     `Hora de publicación: ${v.publicado_en}`,
   ].join('\n');
 }
@@ -76,11 +76,12 @@ function confirmed(raw: unknown, original: string): boolean {
 export async function validateLevel(v: ValidationInput): Promise<Validation> {
   if (!HIGH.includes(v.nivel)) return { nivel: v.nivel, validacion: 'no_aplica' };
 
-  // Control 2: recent, still in force and in the region.
+  // Control 2: recent and still in force. The place (a commune of the region, or the whole country
+  // for national news with an effect here) is checked by the second reading.
   const now = v.now.getTime();
   const old = now - new Date(v.publicado_en).getTime() > MAX_AGE_MS;
   const expired = v.vigente_hasta !== null && new Date(v.vigente_hasta).getTime() <= now;
-  if (old || expired || v.alcance !== 'regional') return { nivel: 'medio', validacion: 'rebajada' };
+  if (old || expired) return { nivel: 'medio', validacion: 'rebajada' };
 
   // Control 3: independent second reading with only the original text and the proposal.
   let raw: unknown;

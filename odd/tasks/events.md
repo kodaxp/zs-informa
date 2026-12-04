@@ -20,7 +20,7 @@ Assumptions:
 - A2. A new event is created only for an incident (`tipo_evento` other than `ninguno`) of level Medio or higher. Scheduled cuts and notices stay as news (spec test case "Corte de luz programado ... Servicios, Medio").
 - A3. `resumen_actual` is the latest update's summary (or title); no extra AI call to rewrite it.
 - A4. Event level: the latest official update's level if there is one, otherwise the highest validated level of its updates. `finalizado` from a source counts only for official sources; any source can move it to `seguimiento`.
-- A5. Control 2: an Alto or Crítico older than 12 hours, already expired (`vigente_hasta`), or with no commune or province is lowered to Medio (`rebajada`).
+- A5. Control 2: an Alto or Crítico older than 12 hours or already expired (`vigente_hasta`) is lowered to Medio (`rebajada`). The place is checked by the second reading, for regional and national news alike (L3).
 - A6. Control 5 (manual approval by Telegram) is phase 6. Until then a Crítico that is not official, even with a second source, is published as Alto with `validacion: pendiente`.
 - A7. If the second reading cannot run (quota), the item is published as Medio with `validacion: pendiente`.
 - A8. News that belong to an open event are not repeated as separate cards on the home page; the archive still lists them.
@@ -42,3 +42,4 @@ Route evidence: one sequential feature, each task builds on the previous one; no
 
 - L1 (2026-12-04): "si subelo, luego sigue con lo de los eventos".
 - L2 (2026-12-04): T1-T4 done. Checks: vitest 115/115 (prompt event fields, validation controls 2 to 5, grouping including the spec's Alerce case, summarize wiring, home without duplicates; each RED then GREEN), tsc and astro check clean, build ok. Real dry run with gemini-3.5-flash-lite: 40 sent, 5 published, one event opened (structural fire in Osorno). Not verified with real data: an update joining an existing event and a real Alto/Crítico second reading (none in today's candidates).
+- L3 (2026-12-04): "si, esa doble validación aplica para region y nacional no? recuerda que ahora nos regimos por hambas". Fixed: national news were lowered to Medio without a check; now they go through the second reading with the place "Todo Chile". National and region-wide events no longer merge. vitest 117/117.

@@ -20,7 +20,8 @@ const time = (iso: string) => new Date(iso).getTime();
 export const isOpen = (e: Evento, now: Date) => e.estado !== 'finalizado' && now.getTime() - time(e.actualizado_en) <= STALE_MS;
 const isPinned = (e: Pick<Evento, 'estado' | 'nivel'>) => e.estado === 'en_curso' && RANK[e.nivel] >= RANK.alto;
 const sameZone = (e: Evento, n: Noticia) =>
-  (e.comunas.length === 0 && n.comunas.length === 0) || n.comunas.some((c) => e.comunas.includes(c));
+  e.alcance === n.alcance &&
+  ((e.comunas.length === 0 && n.comunas.length === 0) || n.comunas.some((c) => e.comunas.includes(c)));
 
 /** Only an official source can declare an event finished; a medium saying so moves it to follow-up. */
 const stateFrom = (estado: EstadoEvento, oficial: boolean): EstadoEvento =>

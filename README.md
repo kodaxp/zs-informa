@@ -70,7 +70,7 @@ News about one incident (a fire, an alert, an unscheduled outage, a closed road)
 
 ### Double validation (Alto and Crítico)
 
-Before a news item is published as Alto or Crítico: it must be at most 12 hours old, still in force and in the region; then a second, independent AI call gets only the source text and the proposal and must confirm level, place and time with a quote that is found in the source. If not, it is published as Medio (`validacion: rebajada`). A Crítico that is not official is published as Alto with `validacion: pendiente` until manual approval exists (phase 6). If the check cannot run, the item is published as Medio, pending.
+Before a news item is published as Alto or Crítico, regional or national: it must be at most 12 hours old and still in force; then a second, independent AI call gets only the source text and the proposal and must confirm level, place (the communes, or the whole country for national news) and time with a quote that is found in the source. If not, it is published as Medio (`validacion: rebajada`). A Crítico that is not official is published as Alto with `validacion: pendiente` until manual approval exists (phase 6). If the check cannot run, the item is published as Medio, pending.
 
 Files it writes: `data/noticias/AAAA-MM-DD.json` (published news), `data/eventos/{id}.json` (events with news or just finished), `data/estado/ia.json`, `data/estado/ultimo-resumen.json` and `data/activos.json`, which the site reads. Running it replaces the example data; `npm run data:sample` restores it.
 

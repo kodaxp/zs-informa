@@ -84,6 +84,16 @@ describe('applyToEvents', () => {
     expect(run([input(noticia('b', { comunas: ['osorno'] }), { sugerido: 'e-a' })], first).eventos).toHaveLength(1);
   });
 
+  it('keeps national and region-wide events apart, even without communes', () => {
+    const region = run([input(noticia('a', { comunas: [] }))]).eventos;
+    const nacional = noticia('b', { comunas: [], provincia: null, alcance: 'nacional' });
+    const { eventos } = run([input(nacional, { tipo: 'incendio' })], region);
+    expect(eventos.map((e) => [e.id, e.alcance])).toEqual([
+      ['e-a', 'regional'],
+      ['e-b', 'nacional'],
+    ]);
+  });
+
   it('ignores an AI suggestion of another type or of a closed event', () => {
     const first = run([input(noticia('a'))]).eventos;
     expect(run([input(noticia('b', { comunas: ['osorno'] }), { tipo: 'corte_luz', sugerido: 'e-a' })], first).eventos).toHaveLength(2);

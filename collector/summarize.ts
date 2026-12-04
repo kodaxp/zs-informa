@@ -75,7 +75,10 @@ function validate(c: Candidato, r: AiResult, ai: AiClient, now: Date): Promise<V
     titulo: c.titulo,
     texto: c.texto,
     resumen: r.resumen,
-    lugar: comunas.map((id) => NOMBRE_DE.get(id) ?? id).join(', ') || 'Región de Los Lagos',
+    lugar:
+      c.alcance === 'nacional'
+        ? 'Todo Chile, incluida la Región de Los Lagos'
+        : comunas.map((id) => NOMBRE_DE.get(id) ?? id).join(', ') || 'Región de Los Lagos',
     publicado_en: c.publicado_en,
     vigente_hasta: r.vigente_hasta,
     alcance: c.alcance,
