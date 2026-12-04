@@ -1,0 +1,105 @@
+---
+import type { Evento } from '../domain/types';
+import { clock, timelineSteps } from '../domain/feed';
+import { CATEGORIA_LABEL, NIVEL_LABEL, placeLabel, url } from '../lib/data';
+import Icon from './Icon.astro';
+import ShareButton from './ShareButton.astro';
+
+interface Props { evento: Evento }
+const { evento: e } = Astro.props;
+
+const steps = timelineSteps(e.actualizaciones);
+const last = steps.at(-1);
+const href = url(`evento/${e.id}/`);
+const place = placeLabel(e);
+const stepInfo = (i: number) => `${i === steps.length - 1 ? 'Último estado' : 'Actualización anterior'} · ${steps[i]?.fuente ?? ''}`;
+---
+<article
+  class:list={['card', `card--${e.nivel}`, { 'card--pinned': e.estado === 'en_curso' }]}
+  data-card
+  data-categoria={e.categoria}
+  data-alcance={e.alcance}
+  data-critico={e.nivel === 'critico' ? '' : undefined}
+>
+  <div class="meta">
+    <span class={`badge badge--${e.nivel}`}>{NIVEL_LABEL[e.nivel]}</span>
+    <Icon name={e.categoria} size={18} />
+    <span>{CATEGORIA_LABEL[e.categoria]}</span>
+    <span class="meta-time">act. {clock(e.actualizado_en)}</span>
+  </div>
+  <h3><a href={href}>{e.titulo}</a></h3>
+  <p class="text" data-step-text>{last?.texto ?? e.resumen_actual}</p>
+  {e.cita_oficial && (
+    <div class="cita"><b>Instrucción oficial:</b> «{e.cita_oficial}»</div>
+  )}
+  {steps.length > 1 && (
+    <div class="steps" role="group" aria-label="Línea de tiempo">
+      <span class="track" aria-hidden="true"></span>
+      {steps.map((s, i) => (
+        <button
+          type="button"
+          class="step"
+          aria-pressed={i === steps.length - 1 ? 'true' : 'false'}
+          aria-label={`${s.time}: ${s.texto}`}
+          data-step
+          data-text={s.texto}
+          data-info={stepInfo(i)}
+        >
+          <span class="dot-row"><span class="dot"></span></span>
+          <span class="time">{s.time}</span>
+        </button>
+      ))}
+    </div>
+  )}
+  {last && (
+    <div class="step-footer">
+      <span data-step-info>{stepInfo(steps.length - 1)}</span>
+      <a class="more" href={href}>Ver evento ›</a>
+    </div>
+  )}
+  <div class="foot">
+    <span class:list={[{ 'place--nacional': e.alcance === 'nacional', place: e.alcance !== 'nacional' }]}>{place}</span>
+    <span aria-hidden="true">·</span>
+    <span class="source">Fuente: {last?.fuente ?? ''}</span>
+    <ShareButton url={href} title={e.titulo} />
+  </div>
+</article>
+
+<style>
+  .card {
+    display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: var(--radius);
+    background: var(--surface); border: 1px solid var(--line); --lvl: var(--info); --ring: var(--surface);
+  }
+  .card--alto { --lvl: var(--alto); }
+  .card--medio { --lvl: var(--medio); }
+  .card--critico { --lvl: var(--critico); --ring: var(--critico-bg); background: var(--critico-bg); border: 2px solid var(--critico); }
+  .card--pinned.card--alto { border: 1.5px solid var(--alto); }
+  .meta { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+  .meta-time { margin-left: auto; }
+  h3 { font-size: 17px; line-height: 1.3; }
+  .text { font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+  .cita {
+    padding: 10px 12px; border-radius: 10px; background: var(--surface); border: 1px solid var(--critico-line);
+    font-size: 14px; line-height: 1.4;
+  }
+  .steps { position: relative; display: flex; justify-content: space-between; align-items: flex-start; }
+  .track { position: absolute; top: 11px; left: 24px; right: 24px; height: 2px; background: #d0d0cb; }
+  .step {
+    flex: 0 0 48px; min-height: 44px; display: flex; flex-direction: column; gap: 6px;
+    padding: 4px 0; border: none; background: transparent;
+  }
+  .dot-row { display: flex; align-items: center; justify-content: center; height: 16px; }
+  .dot { position: relative; z-index: 1; width: 10px; height: 10px; border-radius: 50%; background: #8a8d94; }
+  .step:last-child .dot { background: var(--lvl); }
+  .step[aria-pressed='true'] .dot {
+    width: 14px; height: 14px; background: var(--lvl); box-shadow: 0 0 0 3px var(--ring), 0 0 0 5px var(--lvl);
+  }
+  .time { text-align: center; font-size: 12px; font-weight: 500; color: var(--muted); }
+  .step[aria-pressed='true'] .time { font-weight: 700; color: var(--ink); }
+  .step-footer { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+  .step-footer > span { flex-grow: 1; }
+  .more { display: flex; align-items: center; min-height: 32px; font-weight: 700; color: var(--link); }
+  .foot { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+  .place { font-weight: 600; color: var(--ink-2); }
+  .source { flex-grow: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+</style>

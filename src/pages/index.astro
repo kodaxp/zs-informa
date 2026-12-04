@@ -1,7 +1,121 @@
 ---
+import Layout from '../layouts/Layout.astro';
+import Logo from '../components/Logo.astro';
+import Icon from '../components/Icon.astro';
+import EventCard from '../components/EventCard.astro';
+import NewsCard from '../components/NewsCard.astro';
+import { buildHome, freshness } from '../domain/feed';
+import { activos, CATEGORIAS, url } from '../lib/data';
+
+const now = new Date();
+const home = buildHome({ eventos: activos.eventos, noticias: activos.noticias, now });
+const fresh = freshness(activos.generado_en, now);
+const critical = home.pinned.find((e) => e.nivel === 'critico');
 ---
-<!doctype html>
-<html lang="es">
-  <head><meta charset="utf-8" /><title>ZS Informa</title></head>
-  <body><h1>ZS Informa</h1></body>
-</html>
+<Layout title="ZS Informa">
+  <header class="top">
+    <div class="container top-inner">
+      <div class="brand">
+        <Logo size={36} />
+        <div class="brand-text">
+          <span class="name">ZS Informa</span>
+          <span class="region">Región de Los Lagos</span>
+        </div>
+        <a class="icon-btn" href={url('ajustes/')} aria-label="Ajustes"><Icon name="ajustes" size={22} /></a>
+      </div>
+      <div class="chips" role="group" aria-label="Filtrar por categoría">
+        <button type="button" class="chip" data-cat="" aria-pressed="true">Todas</button>
+        {CATEGORIAS.map((c) => (
+          <button type="button" class="chip" data-cat={c.id} aria-pressed="false" aria-label={c.label} title={c.label}>
+            <Icon name={c.id} />
+            <span class="chip-label">{c.label}</span>
+          </button>
+        ))}
+      </div>
+      {critical && (
+        <button type="button" class="crit-strip" data-crit-strip hidden>
+          <Icon name="en-vivo" size={18} />
+          <span class="crit-text"><b>1 alerta crítica</b> · {critical.titulo}</span>
+          <span class="crit-cta">Ver ↑</span>
+        </button>
+      )}
+    </div>
+  </header>
+
+  <main class="container feed" data-generado={activos.generado_en}>
+    {!home.hasCritical && (
+      <div class="status">
+        <Icon name="check" size={18} strokeWidth={2.5} />
+        <span class="status-text">Sin alertas críticas en Los Lagos</span>
+        <span class="status-time" data-fresh>{fresh.label.replace('Actualizado ', '')}</span>
+      </div>
+    )}
+    <div class="stale" data-stale hidden={!fresh.stale} role="status">
+      <Icon name="alerta" size={18} />
+      <span>Los datos pueden estar atrasados. <span data-fresh-full>{fresh.label}</span>.</span>
+    </div>
+
+    {home.pinned.length > 0 && (
+      <section class="group" data-group aria-labelledby="en-vivo">
+        <h2 id="en-vivo" class="section-label live-label"><Icon name="en-vivo" size={16} />En vivo</h2>
+        {home.pinned.map((e) => <EventCard evento={e} />)}
+      </section>
+    )}
+
+    {(home.followUp.length > 0 || home.news.length > 0) && (
+      <section class="group" data-group aria-labelledby="recientes">
+        <h2 id="recientes" class="section-label">Últimas 48 horas</h2>
+        {home.followUp.map((e) => <EventCard evento={e} />)}
+        {home.news.map((n) => <NewsCard noticia={n} now={now} />)}
+      </section>
+    )}
+
+    <p class="empty" data-empty hidden>Nada en esta categoría durante las últimas 48 horas.</p>
+    <p class="disclaimer">Ante una emergencia, sigue las instrucciones de Senapred y las autoridades.</p>
+  </main>
+</Layout>
+
+<script>
+  import { initHome } from '../scripts/home';
+  initHome();
+</script>
+
+<style>
+  .top { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .top-inner { padding: 12px 16px 10px; display: flex; flex-direction: column; gap: 10px; }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand-text { flex-grow: 1; display: flex; flex-direction: column; }
+  .name { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
+  .region { font-size: 13px; color: var(--muted); }
+  .chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+  .chip {
+    flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-width: 44px; height: 40px; padding: 0 12px; border-radius: 20px; font-size: 14px; font-weight: 600;
+    border: 1px solid #d0d0cb; background: var(--surface); color: var(--ink-2);
+  }
+  .chip[aria-pressed='true'] { border-color: var(--ink); background: var(--ink); color: #fff; }
+  .chip-label { display: none; }
+  .chip[aria-pressed='true'] .chip-label { display: inline; }
+  .crit-strip {
+    display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 0 12px;
+    border: none; border-radius: 12px; background: var(--critico); color: #fff; font-size: 14px; text-align: left;
+  }
+  .crit-text { flex-grow: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .crit-cta { font-weight: 700; flex-shrink: 0; }
+  .feed { padding: 12px 16px 32px; display: flex; flex-direction: column; gap: 12px; }
+  .status {
+    display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 12px;
+    background: var(--ok-bg); color: var(--ok); font-size: 14px; font-weight: 600;
+  }
+  .status-text { flex-grow: 1; }
+  .status-time { font-weight: 400; color: #2f6b45; }
+  .stale {
+    display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 12px;
+    background: var(--medio-bg); color: var(--medio); font-size: 14px;
+  }
+  .group { display: flex; flex-direction: column; gap: 12px; }
+  .group + .group { margin-top: 8px; }
+  .live-label { display: flex; align-items: center; gap: 6px; color: var(--critico); margin-top: 4px; }
+  .empty { margin: 24px 0; text-align: center; color: var(--muted); font-size: 15px; }
+  .disclaimer { margin-top: 16px; font-size: 13px; line-height: 1.45; color: var(--muted); text-align: center; }
+</style>

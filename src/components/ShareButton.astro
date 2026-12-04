@@ -1,0 +1,22 @@
+---
+import Icon from './Icon.astro';
+
+interface Props { url: string; title: string; variant?: 'icon' | 'pill' }
+const { url, title, variant = 'icon' } = Astro.props;
+---
+{variant === 'pill' ? (
+  <button type="button" class="share-pill" data-share data-share-url={url} data-share-title={title}>
+    <Icon name="compartir" size={18} />Compartir
+  </button>
+) : (
+  <button type="button" class="icon-btn share-icon" aria-label="Compartir" title="Compartir" data-share data-share-url={url} data-share-title={title}>
+    <Icon name="compartir" />
+  </button>
+)}
+<style>
+  .share-pill {
+    display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px;
+    border: none; border-radius: 20px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600;
+  }
+  .share-icon { width: 40px; height: 40px; margin: -8px -8px -8px 0; color: var(--ink-2); }
+</style>
