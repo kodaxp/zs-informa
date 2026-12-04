@@ -1522,5 +1522,107 @@
     "vigente_hasta": null,
     "evento_id": "e-4f43fe0c8c0ad3ed",
     "validacion": "no_aplica"
+  },
+  {
+    "id": "d9649bf990e69da0",
+    "titulo": "Gobierno Regional anuncia inversión para empleo en la región",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMUNTMkhiWGRSYURsTE5JbHhPcG5iT2YtbDY3enJLLXlYNW01T0xjNzFUNndMQzJPbjlqWFptcmowaDZDdDdUZ3JmeFh5dFJsc1pkb1Jndi01d08tejRTemMtN2FPN0NOSU0zOERkUERuMmgxdmJHX3pjWXNBcHV6Skp1THNLWW5oWHRUQUpGN2VOOE5QUFczMllZcjNNTXl6b3NsTU9mOGd4ZWVQbDAxQVR0VDM1QnZiM0lBNnR3b25pMmYzS0VqaHRkOVBJYTZNV29PUg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T12:34:27.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "5914e61fa9442102",
+    "titulo": "Alcalde de Puerto Montt evalúa querella por incendio en Alerce",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZ3Fpa19XMHU5YzVBQXNDb3Q3djM1MmxmQThENHNBVko4TUprcXRTbkRYcDVoVXZ3XzkyMmFHZktDOGlQVnBpMkY4bzcyczJPRTVCN0ZyZUJBY2t6T09RbVl4ZEpoaVZpWHdSbXRoMFJrWmYyNWxiTDFPUE1oekpUSWp4X1NHcTlKeVdnY0RHbmJIR0RzU1JFRFBUSmJpV0N2OGNmSHVyRmRPRkhEbjFMRGlnVkN4RHZZWW9oRU96VEwzblRodmRoQi11bVBXc1czcTM3bHpkcmJpS3NFZlJHZEl4SVQwVzlJbHlMRmxrenp3cjdLOV82c2NuelRJUzY0eFJEZEg1WDFTVFVDVEpCaw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T11:10:09.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5914e61fa9442102",
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "e46927e9b6b90b92",
+    "titulo": "Caravana Coca Cola en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Meganoticias",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOazhYVmNoQ3FXOENmd0dlTHhMOEY3MU93WTF1MWY0MGRmbmlBTGtWdmd0ajlEVmFCZHlIRUZLYndkN1FtenhYT1ZlbFRMVzlvWXcwZmQtQ3ByNnA5N0dtR0ZkNGIzM2sxM3ZpSmE0VVhMOUJPMWlNbnpXdUVLc3V5TUVWOHdLdUZsU2ZUREtpVG5VSkw1T0hIR1RFcXRMM1pDdnJwTUV3Y1BzSEpZUlhIQkVSRnYtQdIBuwFBVV95cUxQUHM5U1FsTjZOdzE0R25DN3FjQVJPU296SVRtWVNkTHBOdzBMZ3dDcWIxN1RnYmtzUXNiWnMzcnZoS3VuaWhmOVhCaHY2UlY4WDNiYi1Gc2ZsMHRFcHd5LXdoc3ZPUVhDTUV4UlduXzdUSlg5ejl1NXBaODIzTVNzMXJnMTRURUpST1UwcHI3Y1QyaVdidUZia0FmYVgtZnJjN1lWc0hoZ0hPLWRIVU1uVUR0aWkxRUdEWmJn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T11:10:00.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "213b2d93f1a7da1f",
+    "titulo": "Sindicato de trabajadores del Colegio Felmer Niklitschek inicia huelga legal",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS09yMkhCTWpnYnhOOGpPTnpDWHdnOUptd2RQRk4yM1MtMmQ0MFdfTmNuMFJ3OXoxSnNtSWl5VG5zRWpyZzI2LS1lWWsteEFlY0RadnVVRlhsQmFYbEhDMmQ2cUxJTGZYRTc2R0xKZVhLTEdRc3ktOTl3aVhKXzBYNjhuS0lTU29wZHdsNnhkNHdraWdSTi15N2JJYkhaRllWcjZJZkkyUEZKQjJRNHE2U1Q5bzBnWkRhM3lMX2hMb1VMdGvSAcgBQVVfeXFMUG85a3lDWlA1VEpTYTZhOEExbjZDc1lVWDlvZm0xbW1qQkVvSFpoc0hVTUJRSjlPQkZRNmtLNXZYUUswaUlMQkFmMTljZ0d3cTJyMHZvczctRldjVzhOUXQzTVJ2WWVNRUlINmVMTVQ3QkNjRTk4a3hlUnV1ZTJRZXZMcFAyTHhCWjliVTY4RmJLT1ZKSjl5dHZLckZUa09kTXhGcEFJSkRIRFRhR0JYQXdKTUg4OTRMRWNodnAxeHdFdG1CVmVrYks?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T11:04:06.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]

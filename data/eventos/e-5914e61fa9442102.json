@@ -1,0 +1,35 @@
+{
+  "id": "e-5914e61fa9442102",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Alcalde de Puerto Montt evalúa querella por incendio en Alerce",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-03T11:10:09.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El alcalde de Puerto Montt evalúa presentar una querella tras un incendio registrado en el sector de Alerce. La información fue dada a conocer por BioBioChile. No se han reportado más antecedentes sobre las causas del siniestro ni sobre personas afectadas.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-03T11:10:09.000Z",
+      "texto": "Alcalde de Puerto Montt evalúa querella por incendio en Alerce",
+      "fuente": "BioBioChile",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZ3Fpa19XMHU5YzVBQXNDb3Q3djM1MmxmQThENHNBVko4TUprcXRTbkRYcDVoVXZ3XzkyMmFHZktDOGlQVnBpMkY4bzcyczJPRTVCN0ZyZUJBY2t6T09RbVl4ZEpoaVZpWHdSbXRoMFJrWmYyNWxiTDFPUE1oekpUSWp4X1NHcTlKeVdnY0RHbmJIR0RzU1JFRFBUSmJpV0N2OGNmSHVyRmRPRkhEbjFMRGlnVkN4RHZZWW9oRU96VEwzblRodmRoQi11bVBXc1czcTM3bHpkcmJpS3NFZlJHZEl4SVQwVzlJbHlMRmxrenp3cjdLOV82c2NuelRJUzY0eFJEZEg1WDFTVFVDVEpCaw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-03T11:10:09.000Z",
+  "actualizado_en": "2026-12-03T11:10:09.000Z",
+  "fijado": false
+}
