@@ -709,5 +709,109 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "e32045d95f112f4b",
+    "titulo": "Obras de reposición del Liceo Carmela Carvajal registran avance de 39 por ciento en Osorno",
+    "resumen": "La reposición del Liceo Carmela Carvajal de Prat en Osorno presenta un 39 por ciento de avance, ubicándose tres puntos porcentuales por sobre lo programado. En las faenas de construcción trabajan aproximadamente 140 personas.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://miradasurtv.cl/obras-del-liceo-carmela-carvajal-de-osorno-llegan-al-39-y-van-adelantadas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T20:01:59.000Z",
+    "detectado_en": "2026-12-04T20:02:38.226Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "07cf53cc7112142f",
+    "titulo": "Extienden horario de reposición de agua potable en sector Rahue de Osorno",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeFFqQTNwSURYbGlUR0VKbFJHT2dKZXVpdlM0ZHJIekdzaXpCSXlZWl9HNDR4TWxmWU1pc2M4SlBEVGJJMjMwY3ptd3JMTExVN2VXd2hUcFJ3UE9jZFNoaFB1ZWVGNmNSQVBOczhaZjJUNjM1WXlKanBoSTJnRzFRV3RzTldLaHlSQTVmWEdDSVEwTXBaVFZUcmlvLWNFeFBjQUNrekg1bzZUb1Vqdkw4RnRsLVVWOHh5a2ROZEVjaWRhNS1PLVVyc3VBMFBYTTl5RWdJ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T19:46:49.000Z",
+    "detectado_en": "2026-12-04T20:02:38.226Z",
+    "vigente_hasta": "2026-12-04T23:55:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "a6866d951d228be8",
+    "titulo": "Norma frena cámara hiperbárica en Quellón",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGpUUG5ZYXJUdDN3Mnh6cS1UOS1fcDlHZWdvWVM5MHFfc2kwQkpYZTUwSmJGdzNST3dFWmczQ3pTUS13Rmt0VzU2RVprTVptMVVPT3pBMWk3N21GVm1EMXV6OXhoLXhVbnhteUE1aTg2TVdFUW9mWndtbmhYYWo2alctcG1MWGRQVzgyZ3BFOUhoRlpGemhTQlF1eG5IVmhrSkJoMQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T23:15:59.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "642fa36dea0034f9",
+    "titulo": "Incendio estructural moviliza a ocho carros en Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOElyT1BtLUVfWUQ5VG9wdHhJUm9RRTJ6ekNjVmVHT1p2bV96N1hDdTZSVzlfWW9iWTFZY1RsUzdNYWR0OGJQZm4wQ2piTGtDMm9uUGZzLWc5MkdUZ2xVVnl4Yzh1V0d0SEFYdzZldW05UXJycGY4V3hpc3J0dUJiT0tGNVkzdVZ2RlRfeU12Wndta0FfdUFVNzl5SVB0V1JicFQ2V3ZxbkVVTGVu?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-03T23:08:00.000Z",
+    "detectado_en": "2026-12-04T19:29:40.445Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "pendiente"
   }
 ]
