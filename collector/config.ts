@@ -45,9 +45,14 @@ export interface Exclusiones {
 }
 
 export interface FeedConfig {
-  url: string;
-  /** Commune the query is about; lets ambiguous names count (see places.ts). */
+  /** Full feed URL. */
+  url?: string;
+  /** Google News search query (spanish, Chile edition); used when there is no url. */
+  consulta?: string;
+  /** Commune the query is about; lets ambiguous localities count (see places.ts). */
   comuna?: string;
+  /** The query itself requires regional context, so it also vouches for an ambiguous commune name. */
+  contexto?: boolean;
 }
 
 export interface FuenteConfig {
@@ -67,6 +72,12 @@ export interface FuenteConfig {
   /** Fixed commune for a municipal feed. */
   comuna?: string;
   feeds: FeedConfig[];
+}
+
+export function feedUrl(feed: FeedConfig): string {
+  if (feed.url) return feed.url;
+  const q = encodeURIComponent(feed.consulta ?? '');
+  return `https://news.google.com/rss/search?q=${q}&hl=es-419&gl=CL&ceid=CL:es-419`;
 }
 
 export function loadFuentes(): FuenteConfig[] {

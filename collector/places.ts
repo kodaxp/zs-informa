@@ -16,6 +16,8 @@ export interface Places {
 export interface PlaceHint {
   /** The commune a source query was about (for example a Google News search per commune). */
   comuna?: string;
+  /** The search already required regional context, so even an ambiguous commune name counts. */
+  contexto?: boolean;
   /** Fixed commune of the source (a municipal feed): used when the text names no place. */
   fija?: string;
 }
@@ -24,12 +26,19 @@ interface Term {
   phrase: string;
   comuna: string;
   ambigua: boolean;
+  /** A locality (not the commune name itself): the query hint can vouch for it. */
+  localidad: boolean;
 }
 
 export function createPlaceDetector(config: ComunasConfig) {
   const terms: Term[] = config.comunas.flatMap((c) => [
-    { phrase: c.nombre, comuna: c.id, ambigua: c.ambigua === true },
-    ...c.localidades.map((l) => ({ phrase: l.nombre, comuna: c.id, ambigua: l.ambigua === true || c.ambigua === true })),
+    { phrase: c.nombre, comuna: c.id, ambigua: c.ambigua === true, localidad: false },
+    ...c.localidades.map((l) => ({
+      phrase: l.nombre,
+      comuna: c.id,
+      ambigua: l.ambigua === true || c.ambigua === true,
+      localidad: true,
+    })),
   ]);
   const byId = new Map(config.comunas.map((c) => [c.id, c]));
 
@@ -38,17 +47,18 @@ export function createPlaceDetector(config: ComunasConfig) {
     const regionMention = config.region.menciones.some((m) => findPhrase(folded, m) >= 0);
     const provinces = config.provincias.filter((p) => p.menciones.some((m) => findPhrase(folded, m) >= 0));
 
-    const hits: { comuna: string; pos: number; ambigua: boolean }[] = [];
+    const hits: { comuna: string; pos: number; ambigua: boolean; localidad: boolean }[] = [];
     for (const t of terms) {
       const pos = findPhrase(folded, t.phrase);
-      if (pos >= 0) hits.push({ comuna: t.comuna, pos, ambigua: t.ambigua });
+      if (pos >= 0) hits.push({ comuna: t.comuna, pos, ambigua: t.ambigua, localidad: t.localidad });
     }
 
     // Ambiguous names (surnames, common words) need some other sign that the text is about the region.
+    // A query hint vouches only for localities: a search for "Castro" also returns the surname.
     const context =
       regionMention || provinces.length > 0 || findPhrase(folded, 'Los Lagos') >= 0 || hits.some((h) => !h.ambigua);
     const accepted = hits
-      .filter((h) => !h.ambigua || context || h.comuna === hint.comuna)
+      .filter((h) => !h.ambigua || context || (h.comuna === hint.comuna && (h.localidad || hint.contexto === true)))
       .sort((a, b) => a.pos - b.pos);
 
     const comunas = [...new Set(accepted.map((h) => h.comuna))];

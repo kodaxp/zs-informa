@@ -21,16 +21,18 @@ Assumptions:
 - A1. Output goes to `data/entrada/AAAA-MM-DD.json` (Chile date), not to `data/activos.json`: without the AI summary (phase 3) nothing is published. `data/activos.json` keeps the example data until then.
 - A2. "Los Lagos" alone is not a region mention, because Los Lagos is also a commune of the Los Ríos region. Only "Región de Los Lagos" (or "región de Los Lagos") counts as a region-wide mention, with empty `comunas`.
 - A3. Commune names that are common words or surnames (Castro, San Pablo, Río Negro, Llanquihue, Palena) only count when the text also has a regional context (another commune, a locality, a province or "Los Lagos"/"Chiloé").
+- A5. A province mention ("Chiloé", "provincia de Osorno") with no commune counts as in the region, with `provincia` set and empty `comunas`.
+- A6. National keywords also accept the plurals (paros, feriados, leyes, bonos, alzas) and "elección".
 - A4. Run state lives in `data/estado/` (seen items for 7 days, per-source last run and health, last run report with discard counts per reason).
 
 ## Tasks
 
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
-| T1 | S3, S8, A2, A3 | inline | pending | |
-| T2 | S1, S2 | inline | pending | |
-| T3 | S4, S5, S6, S7 | inline | pending | |
-| T4 | S1, S2, S9, A1, A4 | inline | pending | |
+| T1 | S3, S8, A2, A3 | inline | done | b4bac59 |
+| T2 | S1, S2 | inline | done | dab9f4f |
+| T3 | S4, S5, S6, S7 | inline | done | fa08e00 |
+| T4 | S1, S2, S9, A1, A4 | inline | done | (this commit) |
 
 T1: commune config and place detection. T2: RSS and Telegram readers. T3: discard and rule classification. T4: pipeline, CLI (`npm run collect`), state and outputs.
 
@@ -40,3 +42,5 @@ Route evidence: one sequential feature; each task builds on the previous one; no
 
 - L1 (2026-12-04): "si usala, como lo hariamos con las otras?" then, after the proposal (Senapred via its public Telegram, Google News, Bío-Bío, municipal feeds; Conaf and SAESA direct later): "me parece, dale nomas".
 - L2 (2026-12-04): Source probe. Google News RSS and puertomontt.cl/feed/ work. imo.cl and ptovaras.cl have no /feed/. Senapred GraphQL needs Cognito guest credentials and SigV4; the guest call was blocked by the Claude Code auto-mode classifier, so we use the Telegram preview instead. Conaf data is Power BI; SAESA loads data with JS. Bío-Bío feedburner last item is 11 Nov 2026.
+- L3 (2026-12-04): First real dry run: 1,151 items read, 450 candidates, 0 errors. Found false positives from per-commune queries ("Río Negro" in Argentina, "Nicolás Castro"). Fix: a query hint vouches only for localities; the five ambiguous communes use queries with regional context (for example `"Castro" Chiloé`) marked `contexto: true`. Second run: 874 read, 281 candidates, no foreign or surname matches in a manual check. National feeds work; few items match the keywords.
+- L4 (2026-12-04): T1-T4 done. Checks: vitest 58/58 (places, readers, filter, pipeline each RED then GREEN), tsc clean, `npm run collect -- --dry-run` against real sources. Not done: writing mode was not run (it would create data/entrada and data/estado; phase 7 decides how Actions commits them). Engram mirror pending.

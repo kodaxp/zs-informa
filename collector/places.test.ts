@@ -74,3 +74,18 @@ describe('fixed commune of a source', () => {
     expect(detect('Operativo en Frutillar', { fija: 'puerto-montt' }).comunas).toEqual(['frutillar']);
   });
 });
+
+describe('query hint and ambiguous commune names', () => {
+  it('does not accept an ambiguous commune name just because the query was about it', () => {
+    expect(detect('Arrancó la cosecha de cerezas en Río Negro, Argentina', { comuna: 'rio-negro' }).enRegion).toBe(false);
+    expect(detect('Los goles fueron del argentino Nicolás Castro', { comuna: 'castro' }).enRegion).toBe(false);
+  });
+});
+
+describe('query with regional context', () => {
+  it('vouches for an ambiguous commune name when the search itself had regional context', () => {
+    expect(detect('Alertan por cicuta en distintos sectores de Castro', { comuna: 'castro', contexto: true }).comunas).toEqual([
+      'castro',
+    ]);
+  });
+});

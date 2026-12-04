@@ -1,0 +1,110 @@
+import { describe, expect, it } from 'vitest';
+import { feedUrl, type FuenteConfig, loadComunas, loadExclusiones } from './config.ts';
+import { createPlaceDetector } from './places.ts';
+import { emptyState, runCollector, type Estado } from './pipeline.ts';
+
+const NOW = new Date('2026-12-04T15:00:00Z');
+const ago = (min: number) => new Date(NOW.getTime() - min * 60_000).toISOString();
+
+const rss = (...items: [string, string, string][]) =>
+  `<rss><channel>${items
+    .map(([t, link, date]) => `<item><title>${t}</title><link>${link}</link><pubDate>${date}</pubDate></item>`)
+    .join('')}</channel></rss>`;
+
+const GN: FuenteConfig = {
+  id: 'google-news', nombre: 'Google Noticias', tipo: 'medio', url: 'https://news.google.com/', lector: 'rss', cada_min: 10,
+  feeds: [{ consulta: '"Puerto Montt"', comuna: 'puerto-montt' }, { url: 'https://broken.example/feed' }],
+};
+const MUNI: FuenteConfig = {
+  id: 'municipios', nombre: 'Municipalidad de Puerto Montt', tipo: 'oficial', url: 'https://puertomontt.cl/', lector: 'rss', cada_min: 60,
+  categoria: 'comunidad', comuna: 'puerto-montt', feeds: [{ url: 'https://puertomontt.cl/feed/' }],
+};
+
+const PAGES: Record<string, string> = {
+  [feedUrl(GN.feeds[0]!)]: rss(
+    ['Incendio forestal en Alerce', 'https://n/1', ago(30)],
+    ['Choque en la Ruta 5 en Lampa', 'https://n/2', ago(30)],
+    ['Corte de agua en Frutillar', 'https://n/3', ago(60 * 50)],
+  ),
+  'https://puertomontt.cl/feed/': rss(['Convocatoria Foodtrucks', 'https://pm/1', ago(120)]),
+};
+
+const fakeFetch = async (url: string) => {
+  const page = PAGES[url];
+  if (page === undefined) throw new Error('HTTP 503');
+  return page;
+};
+
+function run(estado: Estado = emptyState(), opts: { todas?: boolean; now?: Date } = {}) {
+  return runCollector({
+    fuentes: [GN, MUNI],
+    fetchText: fakeFetch,
+    now: opts.now ?? NOW,
+    estado,
+    detectPlaces: createPlaceDetector(loadComunas()),
+    exclusiones: loadExclusiones(),
+    todas: opts.todas,
+  });
+}
+
+describe('runCollector', () => {
+  it('reads every feed, keeps candidates and counts discards by reason', async () => {
+    const { candidatos, reporte } = await run();
+    expect(candidatos.map((c) => [c.titulo, c.comunas])).toEqual([
+      ['Incendio forestal en Alerce', ['puerto-montt']],
+      ['Convocatoria Foodtrucks', ['puerto-montt']],
+    ]);
+    expect(reporte).toMatchObject({
+      fuentes_leidas: ['google-news', 'municipios'],
+      leidos: 4,
+      candidatos: 2,
+      descartes: { fuera_de_region: 1, antiguo: 1 },
+      errores: [{ fuente: 'google-news', feed: 'https://broken.example/feed', mensaje: 'HTTP 503' }],
+    });
+  });
+
+  it('records source health, including the last error', async () => {
+    const { estado } = await run();
+    expect(estado.fuentes['google-news']).toEqual({
+      primera_lectura: NOW.toISOString(),
+      ultima_lectura: NOW.toISOString(),
+      ultimo_con_datos: NOW.toISOString(),
+      ultimo_error: { en: NOW.toISOString(), mensaje: 'https://broken.example/feed: HTTP 503' },
+    });
+  });
+
+  it('skips sources that are not due unless asked to read all', async () => {
+    const first = await run();
+    const later = new Date(NOW.getTime() + 20 * 60_000);
+    const second = await run(first.estado, { now: later });
+    expect(second.reporte.fuentes_leidas).toEqual(['google-news']);
+    const forced = await run(first.estado, { now: later, todas: true });
+    expect(forced.reporte.fuentes_leidas).toEqual(['google-news', 'municipios']);
+  });
+
+  it('remembers seen items across runs and forgets them after 7 days', async () => {
+    const first = await run();
+    const again = await run(first.estado, { todas: true });
+    expect(again.candidatos).toEqual([]);
+    expect(again.reporte.descartes.duplicado).toBe(4);
+
+    const old = { ...first.estado, vistos: { 'u:https://viejo': ago(8 * 24 * 60) } };
+    const pruned = await run(old);
+    expect(pruned.estado.vistos['u:https://viejo']).toBeUndefined();
+  });
+
+  it('lists sources that brought no items for more than a day', async () => {
+    const estado: Estado = {
+      vistos: {},
+      fuentes: {
+        municipios: { primera_lectura: ago(3 * 24 * 60), ultima_lectura: ago(120), ultimo_con_datos: ago(25 * 60), ultimo_error: null },
+      },
+    };
+    const emptyFeed = async (url: string) => (url.includes('puertomontt') ? rss() : fakeFetch(url));
+    const { reporte } = await runCollector({
+      fuentes: [MUNI], fetchText: emptyFeed, now: NOW, estado,
+      detectPlaces: createPlaceDetector(loadComunas()), exclusiones: loadExclusiones(),
+    });
+    expect(reporte.sin_datos_24h).toEqual(['municipios']);
+  });
+});

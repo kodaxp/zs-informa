@@ -12,6 +12,8 @@ export interface SourcedItem extends RawItem {
   fuente: FuenteConfig;
   /** Commune the feed query is about (Google News per commune). */
   pista?: string;
+  /** The feed query had regional context (see FeedConfig.contexto). */
+  pistaConContexto?: boolean;
   /** Fixed commune of a municipal feed. */
   comuna?: string;
 }
@@ -89,7 +91,7 @@ export function createFilter({ detectPlaces, exclusiones, now, seen }: FilterDep
     if (hasAny(folded, exclusiones.excluir)) return { motivo: 'exclusion' };
     if (hasAny(folded, exclusiones.deporte)) return { motivo: 'deporte' };
 
-    const places = detectPlaces(`${item.titulo} ${item.texto}`, { comuna: item.pista, fija: item.comuna });
+    const places = detectPlaces(`${item.titulo} ${item.texto}`, { comuna: item.pista, contexto: item.pistaConContexto, fija: item.comuna });
     let alcance: Alcance = 'regional';
     if (!places.enRegion) {
       if (item.fuente.alcance !== 'nacional') return { motivo: 'fuera_de_region' };

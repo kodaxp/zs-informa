@@ -1,0 +1,238 @@
+{
+  "fuentes": [
+    {
+      "id": "senapred",
+      "nombre": "Senapred",
+      "tipo": "oficial",
+      "url": "https://senapred.cl/",
+      "lector": "telegram",
+      "cada_min": 10,
+      "categoria": "emergencias",
+      "feeds": [
+        {
+          "url": "https://t.me/s/SenapredChile"
+        }
+      ]
+    },
+    {
+      "id": "google-news",
+      "nombre": "Google Noticias",
+      "tipo": "medio",
+      "url": "https://news.google.com/",
+      "lector": "rss",
+      "cada_min": 10,
+      "feeds": [
+        {
+          "consulta": "\"Osorno\" when:2d",
+          "comuna": "osorno"
+        },
+        {
+          "consulta": "\"Puerto Octay\" when:2d",
+          "comuna": "puerto-octay"
+        },
+        {
+          "consulta": "\"Purranque\" when:2d",
+          "comuna": "purranque"
+        },
+        {
+          "consulta": "\"Puyehue\" when:2d",
+          "comuna": "puyehue"
+        },
+        {
+          "consulta": "\"Río Negro\" (Osorno OR \"Los Lagos\") -Argentina when:2d",
+          "comuna": "rio-negro",
+          "contexto": true
+        },
+        {
+          "consulta": "\"San Juan de la Costa\" when:2d",
+          "comuna": "san-juan-de-la-costa"
+        },
+        {
+          "consulta": "\"San Pablo\" (Osorno OR \"Los Lagos\") when:2d",
+          "comuna": "san-pablo",
+          "contexto": true
+        },
+        {
+          "consulta": "\"Puerto Montt\" when:2d",
+          "comuna": "puerto-montt"
+        },
+        {
+          "consulta": "\"Calbuco\" when:2d",
+          "comuna": "calbuco"
+        },
+        {
+          "consulta": "\"Cochamó\" when:2d",
+          "comuna": "cochamo"
+        },
+        {
+          "consulta": "\"Fresia\" when:2d",
+          "comuna": "fresia"
+        },
+        {
+          "consulta": "\"Frutillar\" when:2d",
+          "comuna": "frutillar"
+        },
+        {
+          "consulta": "\"Los Muermos\" when:2d",
+          "comuna": "los-muermos"
+        },
+        {
+          "consulta": "\"Llanquihue\" (\"Los Lagos\" OR \"Puerto Varas\" OR Frutillar) when:2d",
+          "comuna": "llanquihue",
+          "contexto": true
+        },
+        {
+          "consulta": "\"Maullín\" when:2d",
+          "comuna": "maullin"
+        },
+        {
+          "consulta": "\"Puerto Varas\" when:2d",
+          "comuna": "puerto-varas"
+        },
+        {
+          "consulta": "\"Castro\" Chiloé when:2d",
+          "comuna": "castro",
+          "contexto": true
+        },
+        {
+          "consulta": "\"Ancud\" when:2d",
+          "comuna": "ancud"
+        },
+        {
+          "consulta": "\"Chonchi\" when:2d",
+          "comuna": "chonchi"
+        },
+        {
+          "consulta": "\"Curaco de Vélez\" when:2d",
+          "comuna": "curaco-de-velez"
+        },
+        {
+          "consulta": "\"Dalcahue\" when:2d",
+          "comuna": "dalcahue"
+        },
+        {
+          "consulta": "\"Puqueldón\" when:2d",
+          "comuna": "puqueldon"
+        },
+        {
+          "consulta": "\"Queilén\" when:2d",
+          "comuna": "queilen"
+        },
+        {
+          "consulta": "\"Quellón\" when:2d",
+          "comuna": "quellon"
+        },
+        {
+          "consulta": "\"Quemchi\" when:2d",
+          "comuna": "quemchi"
+        },
+        {
+          "consulta": "\"Quinchao\" when:2d",
+          "comuna": "quinchao"
+        },
+        {
+          "consulta": "\"Chaitén\" when:2d",
+          "comuna": "chaiten"
+        },
+        {
+          "consulta": "\"Futaleufú\" when:2d",
+          "comuna": "futaleufu"
+        },
+        {
+          "consulta": "\"Hualaihué\" when:2d",
+          "comuna": "hualaihue"
+        },
+        {
+          "consulta": "\"Palena\" (\"Los Lagos\" OR Futaleufú OR Chaitén) when:2d",
+          "comuna": "palena",
+          "contexto": true
+        },
+        {
+          "consulta": "\"Chiloé\" when:2d"
+        },
+        {
+          "consulta": "\"provincia de Osorno\" when:2d"
+        },
+        {
+          "consulta": "\"provincia de Llanquihue\" when:2d"
+        },
+        {
+          "consulta": "\"provincia de Palena\" when:2d"
+        },
+        {
+          "consulta": "\"Región de Los Lagos\" when:2d"
+        },
+        {
+          "consulta": "incendio \"Los Lagos\" when:2d"
+        },
+        {
+          "consulta": "\"corte de luz\" \"Los Lagos\" when:2d"
+        },
+        {
+          "consulta": "\"Ruta 5\" \"Los Lagos\" when:2d"
+        }
+      ]
+    },
+    {
+      "id": "biobio",
+      "nombre": "Radio Bío-Bío",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/",
+      "lector": "rss",
+      "cada_min": 10,
+      "feeds": [
+        {
+          "consulta": "site:biobiochile.cl (\"Los Lagos\" OR Osorno OR \"Puerto Montt\" OR Chiloé) when:2d"
+        }
+      ]
+    },
+    {
+      "id": "municipios",
+      "nombre": "Municipalidad de Puerto Montt",
+      "tipo": "oficial",
+      "url": "https://www.puertomontt.cl/",
+      "lector": "rss",
+      "cada_min": 60,
+      "categoria": "comunidad",
+      "comuna": "puerto-montt",
+      "feeds": [
+        {
+          "url": "https://www.puertomontt.cl/feed/"
+        }
+      ]
+    },
+    {
+      "id": "nacional",
+      "nombre": "Noticias nacionales",
+      "tipo": "medio",
+      "url": "https://news.google.com/",
+      "lector": "rss",
+      "cada_min": 30,
+      "alcance": "nacional",
+      "palabras_clave": [
+        "paro",
+        "paros",
+        "feriado",
+        "feriados",
+        "ley",
+        "leyes",
+        "bono",
+        "bonos",
+        "alza",
+        "alzas",
+        "cambio de horario",
+        "elecciones",
+        "elección",
+        "alerta nacional"
+      ],
+      "feeds": [
+        {
+          "url": "https://news.google.com/rss?hl=es-419&gl=CL&ceid=CL:es-419"
+        },
+        {
+          "consulta": "site:biobiochile.cl/noticias/nacional when:1d"
+        }
+      ]
+    }
+  ]
+}
