@@ -25,12 +25,12 @@ Assumption (A1): events also carry `categoria`, `alcance`, `region` and optional
 
 | ID | Specs | Route | Status | Commit |
 |---|---|---|---|---|
-| T1 | S1 | inline | pending | |
-| T2 | S2, S10 | inline | pending | |
-| T3 | S3, S4, S7 | inline | pending | |
-| T4 | S5, S6, S7 | inline | pending | |
-| T5 | S8, S9 | inline | pending | |
-| T6 | S11, S12 | inline | pending | |
+| T1 | S1 | inline | done | 6051137 |
+| T2 | S2, S10 | inline | done | 7693e22 |
+| T3 | S3, S4, S7 | inline | done | 48c83f3 |
+| T4 | S5, S6, S7 | inline | done | fc0dddd |
+| T5 | S8, S9 | inline | done | a9beddf |
+| T6 | S11, S12 | inline | done | 093d9c4 |
 
 Route evidence: one sequential feature in a single repo; no writer trigger (no parallel independent units), so all tasks run inline.
 
@@ -39,3 +39,4 @@ Route evidence: one sequential feature in a single repo; no writer trigger (no p
 - L1 (2026-12-04, user): "te parece si partimos con el desarrollo?, que necesitas?" then "dale nomas comienza".
 - L2: Phase 0 done: spec doc updated with the UX/UI decisions (backup in scratchpad).
 - L3: Engram mirror pending: memory writes were blocked by the auto-mode classifier earlier in this session.
+- L4 (2026-12-04): T1-T6 done. Checks: vitest 24/24 (feed RED->GREEN, geo RED->GREEN), astro check 0 errors/0 warnings, build 10 pages, local preview smoke test 200 on /, evento, noticia, ajustes, bienvenida, manifest, sw.js, og.png, data/activos.json. Not verified on a real phone yet (install, iOS push hint, offline). Push permission only; FCM delivery is phase 5. Engram mirror still pending.
