@@ -287,5 +287,31 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "254261ba57b1fe20",
+    "titulo": "Suralis restablece suministro de agua en Rahue Bajo",
+    "resumen": "Suralis restableció el suministro de agua potable en Rahue Bajo a las 3:30 de la madrugada, tras completar los trabajos de reparación en la red que afectaron a 15.800 clientes. La empresa informó la normalización del servicio después de la interrupción.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/suralis-restablece-suministro-en-rahue-bajo-tras-corte-que-afecto-a-60-mil-personas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T16:18:07.000Z",
+    "detectado_en": "2026-12-05T16:18:53.409Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "rebajada"
   }
 ]

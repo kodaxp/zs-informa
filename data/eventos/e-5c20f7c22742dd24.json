@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis informó la normalización del suministro de agua potable en Rahue Bajo y Rahue Alto, tras un corte no programado que afectó a sesenta mil clientes en Osorno y provocó la modificación de horarios de reposición y apoyo municipal. La empresa recomendó dejar correr el agua antes de consumirla.",
+  "resumen_actual": "La empresa Suralis restableció el suministro de agua potable en Rahue Bajo a las 3:30 de la madrugada y normalizó el servicio en Rahue Alto, tras completar los trabajos de reparación. El corte no programado afectó a 60 mil clientes y personas en Osorno, generando modificaciones en los horarios de reposición y malestar en los vecinos. La Municipalidad de Osorno desplegó apoyo a las familias afectadas. La empresa recomendó dejar correr el agua antes de consumirla según lo informado por Suralis, Radio Sago, CLG Medios, MiradaSurTV, El Reporte Diario, BioBioChile y Paislobo Prensa.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -95,9 +95,17 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEVLMkZmV3VZYlFPSjRjSUJGTkRSVTk4Mm1wYm5LalN1dTZ5WmVrQ0tiV0ZRVUEydkRCUGdUZWc3Q09jMjhvRjlkWjlaYWFOb2lrREMtdDdVSEJKNVA5dDBWSnN2UTZSY3Z4bElrQV9jQnFRSm5STVdlTHZZeUh3SmJ4UGhVWGdGakE2UWd2dEJfc0VxUHQwWlRkQXhZdFU?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-05T16:18:07.000Z",
+      "texto": "Suralis restableció el suministro de agua potable en Rahue Bajo a las 3:30 de la madrugada, tras completar los trabajos de reparación en la red que afectaron a 15.800 clientes. La empresa informó la normalización del servicio después de la interrupción.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/suralis-restablece-suministro-en-rahue-bajo-tras-corte-que-afecto-a-60-mil-personas/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T10:16:00.000Z",
-  "actualizado_en": "2026-12-05T14:11:07.000Z",
+  "actualizado_en": "2026-12-05T16:18:07.000Z",
   "fijado": false
 }
