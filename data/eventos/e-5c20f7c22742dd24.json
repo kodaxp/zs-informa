@@ -2,7 +2,7 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Modifican horario de reposición por corte no programado de agua en Osorno",
+  "titulo": "Restablecimiento parcial del suministro tras corte de agua en Osorno",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis modificó en dos ocasiones el horario de reposición del suministro de agua potable tras un corte no programado que afecta a miles de clientes en Osorno, incluyendo sectores de Rahue Alto. Vecinos y autoridades locales manifestaron malestar por la prolongación de la interrupción y solicitaron mayor información y puntos de reparto. En respuesta, la Municipalidad desplegó apoyo a las familias afectadas mientras se espera la restitución del servicio.",
+  "resumen_actual": "Suralis informó que el suministro de agua potable volvió a Rahue Bajo a las 3:30 de este sábado tras el masivo corte que afectó a 60 mil clientes en Osorno. La emergencia generó extensión en los horarios de reposición, reclamos de vecinos por la postergación y despliegue de apoyo municipal. La empresa recomendó dejar correr el agua antes de consumirla.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -79,9 +79,17 @@
       "url": "https://clgmedios.cl/regional/suralis-ajusta-hora-de-reposicion-mientras-vecinos-siguen-sin-agua-en-osorno/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-05T12:43:16.000Z",
+      "texto": "Suralis informó que el suministro de agua potable volvió a Rahue Bajo a las 3:30 de este sábado tras el masivo corte. La empresa recomendó dejar correr el agua antes de consumirla.",
+      "fuente": "MiradaSurTV",
+      "url": "https://miradasurtv.cl/agua-volvio-a-rahue-bajo-recien-a-las-330-tras-masivo-corte-en-osorno/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T10:16:00.000Z",
-  "actualizado_en": "2026-12-04T22:18:08.000Z",
+  "actualizado_en": "2026-12-05T12:43:16.000Z",
   "fijado": false
 }

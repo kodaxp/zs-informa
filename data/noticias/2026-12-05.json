@@ -128,5 +128,31 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "6f47ef0483015a76",
+    "titulo": "Reposición total de agua en Rahue Bajo",
+    "resumen": "Suralis informó que el suministro de agua potable volvió a Rahue Bajo a las 3:30 de este sábado tras el masivo corte. La empresa recomendó dejar correr el agua antes de consumirla.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://miradasurtv.cl/agua-volvio-a-rahue-bajo-recien-a-las-330-tras-masivo-corte-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T12:43:16.000Z",
+    "detectado_en": "2026-12-05T12:48:11.547Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "pendiente"
   }
 ]
