@@ -2,7 +2,7 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Extienden horario de reposición por corte de agua en Osorno",
+  "titulo": "Modifican horario de reposición por corte no programado de agua en Osorno",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa modificó el horario de reposición del servicio en Osorno mientras familias y autoridades piden mayor información y puntos de reparto. Suralis ajustó la hora en dos ocasiones ante la persistencia del corte de agua.",
+  "resumen_actual": "La empresa Suralis modificó en dos ocasiones el horario de reposición del suministro de agua potable tras un corte no programado que afecta a miles de clientes en Osorno, incluyendo sectores de Rahue Alto. Vecinos y autoridades locales manifestaron malestar por la prolongación de la interrupción y solicitaron mayor información y puntos de reparto. En respuesta, la Municipalidad desplegó apoyo a las familias afectadas mientras se espera la restitución del servicio.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -37,6 +37,14 @@
       "texto": "Corte de agua afecta a 60 mil clientes en Osorno",
       "fuente": "BioBioChile",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOXFqZGpZRS1yQ1A2aVI3bTVqU05OenZhcTBPNzhVbVhTaEF3eEZ3RXRSNnV0U3RsOVZmZ3BEcktsMmNnVm1Nc3I5UkVOZzdvN3RRUlVZNzVNaDR5TGViRzI3MzVLVndIdFhjOXJNTEVvZzZNX1NHaUt5RzQ4TzdnQTFwbHJnaVY5T0c0a1FqSnlRMjFQQTczRkhfLUZrMmFYV3RJc1ZOMTRVclBWQmpxbVNKTVFDTDVxQXU3RUFIMHNBUzg4bldKODRGNHZ1MkxwcVB5RkQ2aG5UUUlhWXZiajd2TDJXWGhWY2VhS04yOEtETktxenc?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-04T16:35:57.000Z",
+      "texto": "Corte de agua en Osorno afecta a 60 mil personas",
+      "fuente": "El Reporte Diario",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnE3ekV0TXJITDBZZE9RbXE5ZVF2Q2xQU2llRkJOVE0ySThBNmpxUnBFOHVaWGRUa3dxZ1ZYM1VFQ0QxUUF5UHBjRGZDcnBvNDl1RnM5cEZieGV2ZTV3X196ZWdXWjRXeG5LTFF5ZUpmc2R4T2h2OXlObHdSbFZmaU8yVkNJNFVEbWk4ekUtb243eXJidVR5YUYybWliMVMyeDJUdXJ5QzgyTlRH?oc=5",
       "nivel": "medio",
       "oficial": false
     },
