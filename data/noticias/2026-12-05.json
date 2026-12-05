@@ -365,5 +365,64 @@
     "vigente_hasta": null,
     "evento_id": "e-5c20f7c22742dd24",
     "validacion": "aprobada"
+  },
+  {
+    "id": "7e9fa4762f9060b8",
+    "titulo": "Servicio de Salud Chiloé fortalece coordinación de red hospitalaria",
+    "resumen": "El Servicio de Salud Chiloé realizó una coordinación para articular la red asistencial provincial y revisar desafíos sanitarios. La actividad fue encabezada por el director del servicio, José Cárdenas, para avanzar en una gestión conjunta entre los establecimientos.",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/servicio-de-salud-chiloe-fortalece-la-coordinacion-de-su-red-hospitalaria-y-define-prioridades/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T18:15:53.000Z",
+    "detectado_en": "2026-12-05T18:18:57.247Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "7ed65f9431663e77",
+    "titulo": "Seleccionan 42 emprendimientos para impulsar turismo gastronómico circular",
+    "resumen": "Un total de 42 emprendimientos fueron seleccionados en la Región de Los Lagos para participar en la Escuela de Turismo Gastronómico Circular. La iniciativa busca impulsar el turismo con un enfoque de economía circular y alta participación territorial.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/en-la-region-de-los-lagos-se-seleccionaron-42-emprendimientos-para-impulsar-el-turismo/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T18:10:33.000Z",
+    "detectado_en": "2026-12-05T18:18:57.247Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
