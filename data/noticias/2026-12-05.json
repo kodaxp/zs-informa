@@ -450,5 +450,31 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "9ec26e669651461a",
+    "titulo": "Entregan obras viales y peatonales en Maicolpué",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOGNXZHN2dDEtWUpjVXpDR3Q5MFFyNmxVSlM4dW1vUzQ2TlNZcWZHUGRCaHpGSzF2RzBfdUxjd3VpaEtHMUpKQm9BOTRqZ1NGay1mTVBNbWVldXR1Z2FHaC1QaW1FZ1hwOTdKQkxWb0FXejZLcVhncEJzSXhSLTBBZFhEaEVyVXlGWm12R2IycDhSaXY3WmV0VzRCNjVsMWFyTGZJVm1PeGE0S2xmQ2wwMnF2Z2hmMDA1UkE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T15:55:00.000Z",
+    "detectado_en": "2026-12-05T20:29:12.786Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
