@@ -1235,7 +1235,8 @@
     "detectado_en": "2026-12-04T22:26:20.941Z",
     "vigente_hasta": null,
     "evento_id": null,
-    "validacion": "no_aplica"
+    "validacion": "no_aplica",
+    "duplicada_de": "12b328465774e639"
   },
   {
     "id": "f0fbe4fd93ac9e2d",
@@ -1663,5 +1664,39 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "12b328465774e639",
+    "titulo": "Puerto Montt refuerza coordinación de seguridad para fiestas de fin de año",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHdFFMeUpRbExraWE2aG1tWURoSHlieXg1RFhISHpMMDQ5dWRCNTZEYUdKcm9QZkl5QUdSNW1aWDdycE1oSDYzbDdWRWloX1J3U29ZLXFtSU1qc1piQ24tbFpFbldmdGtMbFdubklENkQyVlF3dk41WGpBVlBqUkU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T18:28:00.000Z",
+    "detectado_en": "2026-12-05T00:36:45.158Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmVtZkRrTGhRR3kxMXp1Tzkyb1N1eUJIc0x0Ykl1el9lbk1PZHpiNjZZckRSLUVUQWowdzBWWE9QVUs5M243ZTJqaDRNVGV5R3BJTmxxMDhyLTVaQUJXd093SXozU29aeXYyeFZqbHM3c2FQQUlWbFgyS0xET0tSZ0R4Q01Pc0RYVWx6dnl4SkpjWC0yMFphU01FdVFEZkhxbDh2d0laMEV3TnhOaWJlMi1UVFVTYl85Y0ZOcnltY2xHUUE?oc=5"
+      }
+    ]
   }
 ]
