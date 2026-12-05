@@ -424,5 +424,31 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "5b5fb6e2205e1336",
+    "titulo": "Estudio detecta huellas de bacteria asociada a cáncer gástrico en pacientes de Puerto Montt y Curicó",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Razon.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU0lkcWhmOWptZXBPaE5TS2RRQllTa3FDbTM4b3dwSGZ2UGlmdVhfRll5alBwcEdTYndEU21mWXJpRE16aXZ5NUE1QnVYY1VkMnhORkQ5NEt6THUzZnVWY2EtdlVuYV9lQm5ndzkzZTFFSXVEamZWVERGU1dXRHFGRlJCeFdxeWFaT2RfRGc5N3ptZ21XbjNvcVNDVnhNWjYzY3FKVjNVRUFxWXhRZTJxOGtBY1Z5MlRaRThOZGhIUzVhMXZqeGNNUDBKcE5BT3Y0Nm51SnZTVXJCXzJBMlJFNkNTQ1VpQW1GT0lOWGE1NXJHeXhw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T19:39:52.000Z",
+    "detectado_en": "2026-12-05T19:49:07.625Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
