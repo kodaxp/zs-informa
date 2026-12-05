@@ -181,5 +181,31 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "8dc4c1a62a25ec84",
+    "titulo": "Normalizan suministro de agua potable en Rahue Alto",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEVLMkZmV3VZYlFPSjRjSUJGTkRSVTk4Mm1wYm5LalN1dTZ5WmVrQ0tiV0ZRVUEydkRCUGdUZWc3Q09jMjhvRjlkWjlaYWFOb2lrREMtdDdVSEJKNVA5dDBWSnN2UTZSY3Z4bElrQV9jQnFRSm5STVdlTHZZeUh3SmJ4UGhVWGdGakE2UWd2dEJfc0VxUHQwWlRkQXhZdFU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T14:11:07.000Z",
+    "detectado_en": "2026-12-05T14:18:23.642Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "no_aplica"
   }
 ]
