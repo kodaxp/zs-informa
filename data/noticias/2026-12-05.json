@@ -154,5 +154,32 @@
     "vigente_hasta": null,
     "evento_id": "e-5c20f7c22742dd24",
     "validacion": "pendiente"
+  },
+  {
+    "id": "630242047099d69b",
+    "titulo": "Vigilarán suministro eléctrico en el sur de Chiloé durante el verano",
+    "resumen": "El Coordinador Eléctrico Nacional supervisará la disponibilidad y reservas de combustible de dos centrales en Quellón hasta febrero para prevenir restricciones de consumo en Chonchi y Quellón ante altas temperaturas y mayor demanda.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "quellon",
+      "chonchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Insular",
+      "tipo": "medio",
+      "url": "https://elinsular.cl/2026/12/05/suministro-electrico-chiloe-monitoreo-verano/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T13:00:00.000Z",
+    "detectado_en": "2026-12-05T13:08:12.050Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
