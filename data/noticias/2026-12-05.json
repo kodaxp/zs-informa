@@ -50,5 +50,31 @@
     "vigente_hasta": null,
     "evento_id": "e-54c04c724e66aee0",
     "validacion": "rebajada"
+  },
+  {
+    "id": "92f425bf9d29ec1f",
+    "titulo": "Hospital de Osorno inicia obras de Ruka intercultural",
+    "resumen": "Entregaron el terreno para levantar la ruka intercultural en el Hospital Base San José de Osorno. El proyecto incluye una sala de acogida para usuarios rurales y de pueblos originarios con financiamiento FNDR. La habilitación está proyectada para junio de 2027 según informó la fuente.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://miradasurtv.cl/hospital-de-osorno-inicia-obras-de-ruka-intercultural-con-fondos-fndr/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T11:46:19.000Z",
+    "detectado_en": "2026-12-05T11:48:05.743Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
