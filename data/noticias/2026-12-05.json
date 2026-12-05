@@ -207,5 +207,85 @@
     "vigente_hasta": null,
     "evento_id": "e-5c20f7c22742dd24",
     "validacion": "no_aplica"
+  },
+  {
+    "id": "5ff377cf318dc576",
+    "titulo": "San Juan de la Costa recibe nuevo camion recolector y mejora espacios publicos",
+    "resumen": "Se entrego un nuevo camion recolector de residuos domiciliarios y se inauguraron obras de mejoramiento en el sector de Maicolpue. La entrega busca optimizar los servicios en la comuna. Informacion entregada por el Consejo Regional de Los Lagos.",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/05/san-juan-de-la-costa-recibe-nuevo-camion-recolector-e-inaugura-mejoramiento-de-espacios-publicos-en-maicolpue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T15:00:05.000Z",
+    "detectado_en": "2026-12-05T15:08:29.200Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "248d3bc5f3424189",
+    "titulo": "Proyectan precipitaciones bajo lo normal para el trimestre en la region",
+    "resumen": "La direccion meteorologica indico que entre diciembre y febrero se esperan menos precipitaciones de lo habitual en Quellon, Puerto Montt y Futaleufu. El escenario responde a proyecciones climaticas estacionales para el territorio regional.",
+    "categoria": "clima",
+    "nivel": "informativo",
+    "comunas": [
+      "quellon",
+      "puerto-montt",
+      "futaleufu"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Insular",
+      "tipo": "medio",
+      "url": "https://elinsular.cl/2026/12/05/pronostico-lluvias-region-de-los-lagos-verano-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T15:00:00.000Z",
+    "detectado_en": "2026-12-05T15:08:29.200Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
+  },
+  {
+    "id": "50d935574bacf6fb",
+    "titulo": "Invitan a viajeros a evaluar servicios del paso Cardenal Samore",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "informativo",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSmF6X0dZWEFUWGZsTTBSRlU2UENzZWMwQ182cFFrX1pGc2N2SkFmTkJnNkhwNXRpWkpYWGt2bU9aakttQ1BuMGMzNEdZYnZCbl9zQXlRd0hwVUN0c24zTEFDamtDQlZNWElndkp0VnU1SGVHcnJodVc3N0JkUUhDRUI1ZnozV3pnNVZIMzUxblJ3TnlHN0RLRXdiTnFZSFhMUFNiMV9oaUJ2V0I0cnd6aC14X0NHYW4xN09jLWlPdElSSWpwUHJYdjBGZGlHbGFaTHM0?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T14:40:00.000Z",
+    "detectado_en": "2026-12-05T15:08:29.200Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
