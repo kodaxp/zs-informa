@@ -1698,5 +1698,40 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmVtZkRrTGhRR3kxMXp1Tzkyb1N1eUJIc0x0Ykl1el9lbk1PZHpiNjZZckRSLUVUQWowdzBWWE9QVUs5M243ZTJqaDRNVGV5R3BJTmxxMDhyLTVaQUJXd093SXozU29aeXYyeFZqbHM3c2FQQUlWbFgyS0xET0tSZ0R4Q01Pc0RYVWx6dnl4SkpjWC0yMFphU01FdVFEZkhxbDh2d0laMEV3TnhOaWJlMi1UVFVTYl85Y0ZOcnltY2xHUUE?oc=5"
       }
     ]
+  },
+  {
+    "id": "c380fb1921d93366",
+    "titulo": "Revierten desvinculación de profesor de Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Página 7",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaEtmam5tcjN0NUpZWkI1d3BNckJodk1KS1RkQ2k0dkdMVmZock5QLU94cFJMSFZnckkxSUF1eHV0N09lQXpCQ2tMSEZvMnZFZk9SMmVBQjVRNGhiVnNMSlRtN3M2azd5NmdSU0dhWm5pOEJkLU05NHBmbkozMFVFTGRBZ2JmamFWR2FDVjFsRUJGcVVqQzl0emNUWEhvdW5rRmxIWER5WEhJMV9IX1IweXk3R0FPS2o3LUFvS3ZOVGPSAcYBQVVfeXFMTWhGMmppdVZyS3FWTHJ6bFlSSGM0ckJVQ0hyOTFoTGZZeURUUUFBQWx0Vm1mWHdQSkpjcGZrdlJNR1h1VEVyQTVuY3hvU0h5SGN1Q2hkTDJDN1dSSFM5Z0ZIWUdld2o5TlVQWUFuSUtQSmRzOWx2QW1uemJ3UkpTWG1tTFlzNERCZWtGVWRrUzE0Y3RMS18tQmNJcnNUSEw5NmdPNEhfMUVEejRMV25JN0pTV3I0Zkl0OUJkWUJKNTk4aTJscVBn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T02:12:57.000Z",
+    "detectado_en": "2026-12-05T02:37:03.238Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
