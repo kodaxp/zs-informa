@@ -1,0 +1,35 @@
+{
+  "id": "e-5f4736674ba5b6e7",
+  "tipo": "clima",
+  "categoria": "clima",
+  "titulo": "Pronostican más lluvias para Puerto Montt hasta el miércoles",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-05T17:37:00.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Megatiempo informó que se pronostican más lluvias para la comuna de Puerto Montt. El evento meteorológico se mantendrá activo hasta este miércoles. Las actualizaciones indican la continuidad de las precipitaciones en la zona.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-05T17:37:00.000Z",
+      "texto": "Pronostican más lluvias para Puerto Montt hasta este miércoles",
+      "fuente": "Megatiempo",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3ZXUGYweUxOdVlENXdNQWdSM0swS2xXelAwbk9KNU1FNUw3c0czRDJBdVU3Q2tqS2JDVDdfVWxadVJPRUh4aXh3bTR5WHhGMk9FUllBVlJnT2F4WVVvemQ0d24yQXhXbkF1N0JxZ2Y5QVA3Rk1DNGxYM3Jta0kzV0FwVFAxRjNpU2w5UA?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-05T17:37:00.000Z",
+  "actualizado_en": "2026-12-05T17:37:00.000Z",
+  "fijado": false
+}
