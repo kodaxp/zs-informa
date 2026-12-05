@@ -2,7 +2,7 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Restablecen el suministro de agua potable tras corte en Osorno",
+  "titulo": "Normalizan suministro de agua potable en Rahue Alto y Rahue Bajo en Osorno",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis restableció el suministro de agua potable tras un masivo corte que afectó a 60 mil personas en Osorno y sectores de Rahue Alto y Rahue Bajo. La compañía informó la normalización del servicio después de completar las reparaciones y recomendó dejar correr el agua antes de consumirla. Municipalidad de Osorno y vecinos desplegaron apoyo y evaluaron compensaciones por la interrupción.",
+  "resumen_actual": "La empresa Suralis informó la normalización del servicio de agua potable en Rahue Bajo y Rahue Alto tras el corte no programado que afectó a 60 mil clientes en Osorno. La interrupción generó la postergación de la reposición, el despliegue de apoyo y estanques por parte de la Municipalidad de Osorno, y la evaluación de compensaciones. Suralis recomendó dejar correr el agua antes de consumirla tras completar los trabajos de reparación.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -111,9 +111,17 @@
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOXzAyVHJUWG4tNlVEeE1UcHk2Q2EySTlDTjA2RFpEd1kzSXN2WWI2bU10NDJadkRVXzVoUVdoaExJQllUaHB2THpqRzlRMEhPUUtmY0RTX2haLW9sS0ZHZjdtdXVMYWQ0TFpwTklmeUNIQVYwRzlMSHNYUmtKVjlKdlEyZE1PeWNxTjl3Q2QyUkdoNTFVWWZIQ0dFWXR1WmZRNlVRb1VUMEpZQVBoNkVwbF9Gelg5SFBMYjdmTktFemxuWUR1YW9hS184aVRNMW9ISjN1ajhZR2stMzBGU1ZpUXJFWktMbEdiT2JrWUdsdmgwMk9IMC1HYWVOcm8xM2YwQnNTTnF0cXVTNDlBVWZB?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-05T22:40:01.000Z",
+      "texto": "Municipio de Osorno instala estanques para vecinos sin agua potable",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOFBONERvd3lRWE9CSDdtbmRxdXItcTdpVVJFaTVrZ2Voc0V4QjZZMU5VWVVqLVQ5aHl3dF9zU0c0SG5rZnNlVTgwNDMyeDhhZFFoMkFIUHlrZ2FrRkE4ZFhIenhQYTZObkxrZVdBT3FxQTZtQ2dWSGJKZW9KZ1pYbkZLM2hyTVhCejBGYXpicHdvVVVlWmVkNDRPWkFtdFRzMldZVkFQMHJqb1V4THFtZXd3Rk5aQ01iay1sd3M4emY4WGtwZFM5ZmEwRVBacGhhV1FSN19JYXFIeVB6bHdQa1o1aUJsTmJSRWJKTEZERnY?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T10:16:00.000Z",
-  "actualizado_en": "2026-12-05T17:56:09.000Z",
+  "actualizado_en": "2026-12-05T22:40:01.000Z",
   "fijado": true
 }

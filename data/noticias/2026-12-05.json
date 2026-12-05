@@ -476,5 +476,31 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "4d4945313de3ccee",
+    "titulo": "Municipio de Osorno instala estanques para vecinos sin agua potable",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOFBONERvd3lRWE9CSDdtbmRxdXItcTdpVVJFaTVrZ2Voc0V4QjZZMU5VWVVqLVQ5aHl3dF9zU0c0SG5rZnNlVTgwNDMyeDhhZFFoMkFIUHlrZ2FrRkE4ZFhIenhQYTZObkxrZVdBT3FxQTZtQ2dWSGJKZW9KZ1pYbkZLM2hyTVhCejBGYXpicHdvVVVlWmVkNDRPWkFtdFRzMldZVkFQMHJqb1V4THFtZXd3Rk5aQ01iay1sd3M4emY4WGtwZFM5ZmEwRVBacGhhV1FSN19JYXFIeVB6bHdQa1o1aUJsTmJSRWJKTEZERnY?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T22:40:01.000Z",
+    "detectado_en": "2026-12-05T22:49:30.435Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "aprobada"
   }
 ]
