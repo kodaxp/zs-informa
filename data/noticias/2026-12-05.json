@@ -76,5 +76,57 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "b686468deb0161ee",
+    "titulo": "Llega avión AT de CONAF para combatir incendios forestales en la región",
+    "resumen": "Un avión AT de CONAF arribó a Puerto Montt para apoyar el combate de cuatro incendios forestales activos en la Región de Los Lagos. Desde el 4 de diciembre rige la prohibición de quemas controladas en la zona.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://miradasurtv.cl/conaf-suma-avion-de-2-300-litros-para-combatir-incendios-forestales-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T12:18:02.000Z",
+    "detectado_en": "2026-12-05T12:18:09.576Z",
+    "vigente_hasta": null,
+    "evento_id": "e-b686468deb0161ee",
+    "validacion": "rebajada"
+  },
+  {
+    "id": "8591c9f1851a6ef5",
+    "titulo": "CORE financia diseño de conectividad en Punta Gruesa para Chaitén",
+    "resumen": "El CORE Los Lagos aprobó 107 millones de pesos para diseñar una nueva infraestructura de conectividad en Punta Gruesa, Chaitén. El proyecto beneficiará a 982 habitantes de la península de Huequi.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "chaiten"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://miradasurtv.cl/core-financia-diseno-de-conectividad-en-punta-gruesa-para-acercar-huequi-a-la-ruta-7/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T12:13:45.000Z",
+    "detectado_en": "2026-12-05T12:18:09.576Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
