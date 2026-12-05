@@ -2,8 +2,8 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Normalizan suministro de agua potable en Osorno tras corte masivo",
-  "estado": "seguimiento",
+  "titulo": "Restablecen el suministro de agua potable tras corte en Osorno",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis restableció el suministro de agua potable en Rahue Bajo a las 3:30 de la madrugada y normalizó el servicio en Rahue Alto, tras completar los trabajos de reparación. El corte no programado afectó a 60 mil clientes y personas en Osorno, generando modificaciones en los horarios de reposición y malestar en los vecinos. La Municipalidad de Osorno desplegó apoyo a las familias afectadas. La empresa recomendó dejar correr el agua antes de consumirla según lo informado por Suralis, Radio Sago, CLG Medios, MiradaSurTV, El Reporte Diario, BioBioChile y Paislobo Prensa.",
+  "resumen_actual": "La empresa Suralis restableció el suministro de agua potable tras un masivo corte que afectó a 60 mil personas en Osorno y sectores de Rahue Alto y Rahue Bajo. La compañía informó la normalización del servicio después de completar las reparaciones y recomendó dejar correr el agua antes de consumirla. Municipalidad de Osorno y vecinos desplegaron apoyo y evaluaron compensaciones por la interrupción.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -103,9 +103,17 @@
       "url": "https://clgmedios.cl/regional/suralis-restablece-suministro-en-rahue-bajo-tras-corte-que-afecto-a-60-mil-personas/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-05T17:56:09.000Z",
+      "texto": "Evalúan compensaciones por corte de agua en Osorno",
+      "fuente": "BioBioChile",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOXzAyVHJUWG4tNlVEeE1UcHk2Q2EySTlDTjA2RFpEd1kzSXN2WWI2bU10NDJadkRVXzVoUVdoaExJQllUaHB2THpqRzlRMEhPUUtmY0RTX2haLW9sS0ZHZjdtdXVMYWQ0TFpwTklmeUNIQVYwRzlMSHNYUmtKVjlKdlEyZE1PeWNxTjl3Q2QyUkdoNTFVWWZIQ0dFWXR1WmZRNlVRb1VUMEpZQVBoNkVwbF9Gelg5SFBMYjdmTktFemxuWUR1YW9hS184aVRNMW9ISjN1ajhZR2stMzBGU1ZpUXJFWktMbEdiT2JrWUdsdmgwMk9IMC1HYWVOcm8xM2YwQnNTTnF0cXVTNDlBVWZB?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T10:16:00.000Z",
-  "actualizado_en": "2026-12-05T16:18:07.000Z",
-  "fijado": false
+  "actualizado_en": "2026-12-05T17:56:09.000Z",
+  "fijado": true
 }

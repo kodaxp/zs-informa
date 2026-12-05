@@ -339,5 +339,31 @@
     "vigente_hasta": null,
     "evento_id": "e-5f4736674ba5b6e7",
     "validacion": "no_aplica"
+  },
+  {
+    "id": "5a2b2356c5df7cb6",
+    "titulo": "Evalúan compensaciones por corte de agua en Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOXzAyVHJUWG4tNlVEeE1UcHk2Q2EySTlDTjA2RFpEd1kzSXN2WWI2bU10NDJadkRVXzVoUVdoaExJQllUaHB2THpqRzlRMEhPUUtmY0RTX2haLW9sS0ZHZjdtdXVMYWQ0TFpwTklmeUNIQVYwRzlMSHNYUmtKVjlKdlEyZE1PeWNxTjl3Q2QyUkdoNTFVWWZIQ0dFWXR1WmZRNlVRb1VUMEpZQVBoNkVwbF9Gelg5SFBMYjdmTktFemxuWUR1YW9hS184aVRNMW9ISjN1ajhZR2stMzBGU1ZpUXJFWktMbEdiT2JrWUdsdmgwMk9IMC1HYWVOcm8xM2YwQnNTTnF0cXVTNDlBVWZB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T17:56:09.000Z",
+    "detectado_en": "2026-12-05T17:58:56.637Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "aprobada"
   }
 ]
