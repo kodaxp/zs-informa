@@ -2,7 +2,7 @@
   "id": "e-54c04c724e66aee0",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Inspeccionan relleno sanitario La Laja tras incendio controlado en Puerto Varas",
+  "titulo": "Controlan y realizan inspección en relleno sanitario La Laja de Puerto Varas tras incendio",
   "estado": "seguimiento",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Autoridades inspeccionan el relleno sanitario La Laja tras ser controlado el incendio en Puerto Varas. El hecho afectó al recinto y fue informado por MiradaSurTV y 24horas.",
+  "resumen_actual": "Autoridades inspeccionan el relleno sanitario La Laja en Puerto Varas luego de que se controlara el incendio registrado en el lugar. La operación del recinto se mantiene mientras se realizan las revisiones correspondientes. La información fue reportada por MiradaSurTV, Paislobo Prensa y 24horas.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -25,6 +25,14 @@
       "texto": "Controlan incendio en relleno sanitario La Laja de Puerto Varas",
       "fuente": "MiradaSurTV",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2tYVWR0NDh3dlFfVXFBSktlVmxZcjJibEFyb3pLOUotZndQTVBGNmpzVUJQVzc0ZWt6Mko0QlhfVmVMUkF4MUI4djR3bkVITWpXQWJNLXVydG5WN2o2Q01LcENRUGl6RE84OVNWaWV0V21RUE1tOHE5MU9nZ00tZGhQVnJjOHllOFFyaVE1aTVqcWhNOVVDaFJtVFFkQXVFV0hpSm43Zm5QYndyR3l3?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-04T18:25:00.000Z",
+      "texto": "Inspeccionan relleno sanitario La Laja tras incendio y mantienen operación",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pzbVNmZ1VnMUdZMEYyTTZXd1VkODVPSnJhTXBsUDlxalB6czcwc3BRWHlpLVo4c1lmWmptcUVOQjRYQ1l2SncyVFZPLXNia2VMdFhFYlJEb09UNWdadkg2VnA1OWU1WlhCQjM2T01jMmxOZVVxVXpoWEdBUVdFaw?oc=5",
       "nivel": "medio",
       "oficial": false
     },

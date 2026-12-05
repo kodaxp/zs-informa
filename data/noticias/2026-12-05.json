@@ -24,5 +24,31 @@
     "vigente_hasta": null,
     "evento_id": "e-5c20f7c22742dd24",
     "validacion": "rebajada"
+  },
+  {
+    "id": "9b3a89caaccc60de",
+    "titulo": "Inspeccionan relleno sanitario La Laja tras incendio y mantienen operación",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1pzbVNmZ1VnMUdZMEYyTTZXd1VkODVPSnJhTXBsUDlxalB6czcwc3BRWHlpLVo4c1lmWmptcUVOQjRYQ1l2SncyVFZPLXNia2VMdFhFYlJEb09UNWdadkg2VnA1OWU1WlhCQjM2T01jMmxOZVVxVXpoWEdBUVdFaw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-04T18:25:00.000Z",
+    "detectado_en": "2026-12-05T06:37:33.050Z",
+    "vigente_hasta": null,
+    "evento_id": "e-54c04c724e66aee0",
+    "validacion": "rebajada"
   }
 ]
