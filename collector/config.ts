@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import type { Categoria, Fuente, Provincia } from '../src/domain/types.ts';
+import type { BodySource } from './bodies.ts';
 
 export interface Localidad {
   nombre: string;
@@ -92,4 +93,9 @@ export function loadFuentes(): FuenteConfig[] {
 
 export function loadExclusiones(): Exclusiones {
   return readConfig<Exclusiones>('exclusiones.json');
+}
+
+/** Clean routes to the article body of title-only items, per outlet (see bodies.ts). */
+export function loadCuerpos(): BodySource[] {
+  return readConfig<{ fuentes: BodySource[] }>('cuerpos.json').fuentes;
 }

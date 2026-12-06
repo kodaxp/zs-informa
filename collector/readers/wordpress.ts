@@ -9,8 +9,8 @@ interface Post {
 }
 
 /** URL of the public WordPress REST API with the latest posts and only the fields the reader uses. */
-export const wordpressPostsUrl = (site: string, query = ''): string =>
-  `${site.replace(/\/$/, '')}/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content${query}`;
+export const wordpressPostsUrl = (site: string, perPage = 30): string =>
+  `${site.replace(/\/$/, '')}/wp-json/wp/v2/posts?per_page=${perPage}&_fields=date_gmt,link,title,content`;
 
 /** WordPress REST API post list (`/wp-json/wp/v2/posts`): the full body, not the RSS excerpt. */
 export function parseWordpress(json: string): RawItem[] {

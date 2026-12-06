@@ -30,6 +30,8 @@ Node 22.23 or newer (Node runs the TypeScript scripts directly) and npm.
 
 Crime news is kept only for the weekly security summary. Each candidate gets a suggested category and, for Senapred, the official level.
 
+Article bodies: local WordPress outlets are read through their public REST API (`/wp-json/wp/v2/posts`), which carries the full body. Google News items arrive with the title only, so for the outlets listed in `config/cuerpos.json` the collector looks up the article (WordPress search, or the outlet's public sitemap matched by title) and keeps its body and real link. Bodies are capped at 2000 characters. Outlets without a clean route (SoyChile, El Vacanudo, El Repuertero) stay title-only. The report prints `con texto N/M` to follow the coverage.
+
 Options:
 
 - `npm run collect -- --dry-run`: prints the report and the candidates; writes nothing.

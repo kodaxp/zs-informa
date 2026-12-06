@@ -6,7 +6,8 @@
 // data/entrada/AAAA-MM-DD.json (Chile date) and updates data/estado/.
 import { positiveIntArg } from './cli.ts';
 import { chileDay, ENTRADA, ESTADO, pruneDayFiles, readJson, writeJson } from './files.ts';
-import { loadComunas, loadExclusiones, loadFuentes } from './config.ts';
+import { createBodyFinder } from './bodies.ts';
+import { loadComunas, loadCuerpos, loadExclusiones, loadFuentes } from './config.ts';
 import type { Candidato } from './filter.ts';
 import { emptyState, runCollector, type Estado } from './pipeline.ts';
 import { createPlaceDetector } from './places.ts';
@@ -33,6 +34,7 @@ const result = await runCollector({
   exclusiones: loadExclusiones(),
   todas: args.has('--todas'),
   ventanaHoras,
+  buscarCuerpo: createBodyFinder(loadCuerpos(), fetchText),
 });
 
 const day = chileDay(now);
@@ -40,6 +42,9 @@ const r = result.reporte;
 console.log(
   `Fuentes leídas: ${r.fuentes_leidas.join(', ') || 'ninguna'} | leídos ${r.leidos} | candidatos ${r.candidatos} | ` +
     `descartes ${JSON.stringify(r.descartes)} | errores ${r.errores.length}`,
+);
+console.log(
+  `  con texto ${r.con_texto}/${r.candidatos} | cuerpos encontrados ${r.cuerpos.encontrados}/${r.cuerpos.buscados}`,
 );
 for (const e of r.errores) console.log(`  error ${e.fuente}: ${e.feed} → ${e.mensaje}`);
 if (r.sin_datos_24h.length) console.log(`  sin datos hace más de 24 h: ${r.sin_datos_24h.join(', ')}`);

@@ -156,3 +156,45 @@ describe('feed readers', () => {
     expect(reporte.errores).toEqual([]);
   });
 });
+
+describe('article bodies', () => {
+  it('looks up the body of title-only candidates, links the article and reports text coverage', async () => {
+    const GN_ONE: FuenteConfig = { ...GN, feeds: [{ url: 'https://news.google.com/rss/one' }] };
+    const feed = `<rss><channel>${[
+      ['Corte de agua en Frutillar', 'Diario de Osorno', 'https://news.google.com/a'],
+      ['Corte de luz en Frutillar', 'SoyChile.cl', 'https://news.google.com/b'],
+      ['Incendio en Frutillar', 'Diario de Osorno', 'https://news.google.com/c'],
+    ]
+      .map(([t, m, l]) => `<item><title>${t} - ${m}</title><link>${l}</link><pubDate>${ago(30)}</pubDate><source url="https://x">${m}</source></item>`)
+      .join('')}</channel></rss>`;
+    const asked: string[] = [];
+    const { candidatos, reporte } = await runCollector({
+      fuentes: [GN_ONE], fetchText: async () => feed, now: NOW, estado: emptyState(),
+      detectPlaces: createPlaceDetector(loadComunas()), exclusiones: loadExclusiones(),
+      buscarCuerpo: async ({ titulo, medio }) => {
+        asked.push(`${medio}: ${titulo}`);
+        if (titulo.startsWith('Incendio')) throw new Error('boom');
+        return titulo.startsWith('Corte de agua') ? { texto: 'Suralis corta el agua hasta las 18:00.', url: 'https://dos.cl/corte' } : null;
+      },
+    });
+    expect(candidatos.map((c) => [c.titulo, c.texto, c.fuente.url])).toEqual([
+      ['Corte de agua en Frutillar', 'Suralis corta el agua hasta las 18:00.', 'https://dos.cl/corte'],
+      ['Corte de luz en Frutillar', '', 'https://news.google.com/b'],
+      ['Incendio en Frutillar', '', 'https://news.google.com/c'],
+    ]);
+    expect(asked).toHaveLength(3);
+    expect(reporte).toMatchObject({ candidatos: 3, con_texto: 1, cuerpos: { buscados: 3, encontrados: 1 } });
+  });
+
+  it('does not look up candidates that already have text', async () => {
+    let asked = 0;
+    const { reporte } = await runCollector({
+      fuentes: [MUNI], now: NOW, estado: emptyState(),
+      fetchText: async () => `<rss><channel><item><title>Convocatoria Foodtrucks</title><link>https://pm/1</link><pubDate>${ago(30)}</pubDate><description>Postulaciones hasta el viernes.</description></item></channel></rss>`,
+      detectPlaces: createPlaceDetector(loadComunas()), exclusiones: loadExclusiones(),
+      buscarCuerpo: async () => { asked++; return null; },
+    });
+    expect(asked).toBe(0);
+    expect(reporte).toMatchObject({ con_texto: 1, cuerpos: { buscados: 0, encontrados: 0 } });
+  });
+});

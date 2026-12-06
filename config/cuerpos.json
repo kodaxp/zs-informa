@@ -1,0 +1,13 @@
+{
+  "fuentes": [
+    { "medios": ["Periódico El Insular", "El Insular"], "wordpress": "https://elinsular.cl" },
+    { "medios": ["Soy de Osorno"], "wordpress": "https://soydeosorno.cl" },
+    { "medios": ["El Calbucano"], "wordpress": "https://www.elcalbucano.cl" },
+    { "medios": ["CLG Medios"], "wordpress": "https://clgmedios.cl" },
+    { "medios": ["MiradaSurTV"], "wordpress": "https://miradasurtv.cl" },
+    { "medios": ["Radio Sago"], "indice": { "url": "https://www.radiosago.cl/wp-sitemap.xml", "incluye": "posts-post" } },
+    { "medios": ["Diario de Osorno"], "sitemap": "https://www.diariodeosorno.cl/sitemap/{yyyy}/{mm}/sitemap-pt-post.xml" },
+    { "medios": ["Diario de Puerto Montt"], "sitemap": "https://www.diariodepuertomontt.cl/sitemap/{yyyy}/{mm}/sitemap-pt-post.xml" },
+    { "medios": ["BioBioChile"], "sitemap": "https://www.biobiochile.cl/static/google-news-sitemap.xml" }
+  ]
+}

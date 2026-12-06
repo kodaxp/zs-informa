@@ -19,8 +19,8 @@ Assumptions:
 ## Tasks
 
 - [x] T1 (S3, S5, A1, A2) WordPress REST reader for the local outlets. Route: inline. Evidence: RED/GREEN in readers and pipeline tests; live run 76/76 local candidates with body (1055-1996 chars avg). Commit: see L4.
-- [ ] T2 (S1, S4, S5, A1) Body lookup for title-only candidates (WordPress search, sitemap + article HTML). Route: inline.
-- [ ] T3 (S2, S6) Text coverage in the run report, live measurement against the target. Route: inline.
+- [x] T2 (S1, S4, S5, A1) Body lookup for title-only candidates (WordPress search, sitemap + article HTML). Route: inline. Evidence: bodies and pipeline tests; live lookups Diario de Osorno 15/15, Radio Sago 7/7, BioBio 4/4. Commit: see L5.
+- [x] T3 (S2, S6) Text coverage in the run report, live measurement against the target. Route: inline. Evidence: report `con_texto` and `cuerpos`; measurement in L5.
 
 ## Log
 
@@ -28,3 +28,4 @@ Assumptions:
 - L2 (2026-12-06): probe evidence in memory note `source-probe-2026-12-04` (WordPress REST works for 4 local outlets; Radio Sago, Diario de Osorno, Diario de Puerto Montt and BioBio have sitemaps and server-rendered articles; SoyChile, El Vacanudo, El Repuertero and Paislobo have no clean route). Commit f264a8d holds the earlier focus work on this branch.
 - L3: routes are inline: one behavior chain, no parallel units.
 - L4 (2026-12-06): T1 done. Also fixed `decodeEntities` for named accented entities (`re&uacute;ne` reached a published title).
+- L5 (2026-12-06): T2 and T3 done. Article text = largest run of consecutive paragraphs (gap measured in visible text), promotion cut ("Recibe nuestras noticias", "Suscríbete", ©). BioBio uses `static/google-news-sitemap.xml` (its `news-sitemap.xml` is stale). Measurement on the 45 news published on 4 Dec that have their candidate locally: with text 8 (18 %) before, 19 (42 %) now; retroactive lookups undercount BioBio and Radio Sago, whose sitemaps keep only recent days. Below S2: SoyChile alone is 10 of 45 (22 %). Next: investigate SoyChile (S2).

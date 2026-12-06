@@ -1,5 +1,6 @@
 import { type Exclusiones, feedUrl, type FuenteConfig, type Lector } from './config.ts';
 import { type Candidato, createFilter, type Motivo, type SourcedItem } from './filter.ts';
+import type { BodyFinder } from './bodies.ts';
 import type { PlaceDetector } from './places.ts';
 import type { FetchText } from './readers/fetch.ts';
 import { parseRss } from './readers/rss.ts';
@@ -39,6 +40,10 @@ export interface Reporte {
   errores: { fuente: string; feed: string; mensaje: string }[];
   /** Sources with no items for more than a day (spec section 8: alert the admin). */
   sin_datos_24h: string[];
+  /** Candidates that reach the AI with text, not only a title. */
+  con_texto: number;
+  /** Body lookups for title-only candidates. */
+  cuerpos: { buscados: number; encontrados: number };
 }
 
 export interface RunInput {
@@ -52,7 +57,12 @@ export interface RunInput {
   todas?: boolean;
   /** Age window in hours (default 48). Widened only for a one-off backfill. */
   ventanaHoras?: number;
+  /** Finds the article body of a title-only candidate (see bodies.ts). */
+  buscarCuerpo?: BodyFinder;
 }
+
+/** Body lookups per run: a first run or a backfill finds hundreds of title-only items. */
+export const MAX_BODY_LOOKUPS = 60;
 
 export const emptyState = (): Estado => ({ vistos: {}, fuentes: {} });
 
@@ -151,6 +161,20 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
   }
   for (const k of seen) vistos[k] ??= nowIso;
 
+  const cuerpos = { buscados: 0, encontrados: 0 };
+  const buscar = input.buscarCuerpo;
+  if (buscar) {
+    const sinTexto = candidatos.filter((c) => !c.texto.trim()).slice(0, MAX_BODY_LOOKUPS);
+    cuerpos.buscados = sinTexto.length;
+    await pool(sinTexto, CONCURRENCY, async (c) => {
+      const body = await buscar(c).catch(() => null);
+      if (!body) return;
+      c.texto = body.texto;
+      c.fuente = { ...c.fuente, url: body.url };
+      cuerpos.encontrados++;
+    });
+  }
+
   const fuentes: Record<string, SaludFuente> = { ...input.estado.fuentes };
   for (const f of due) {
     const own = results.filter((r) => r.fuente === f);
@@ -186,6 +210,8 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
       descartes,
       errores: results.filter((r) => r.error).map((r) => ({ fuente: r.fuente.id, feed: r.url, mensaje: r.error! })),
       sin_datos_24h: sinDatos,
+      con_texto: candidatos.filter((c) => c.texto.trim()).length,
+      cuerpos,
     },
   };
 }
