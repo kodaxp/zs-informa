@@ -3,6 +3,7 @@
 // told, so a detail that only one outlet gave (a schedule, who it applies to) is not lost.
 import type { Noticia } from '../../src/domain/types.ts';
 import type { AiClient } from './client.ts';
+import { TITLE_RULE } from './title.ts';
 
 /** What another outlet told about a published news item. */
 export interface Aporte {
@@ -49,7 +50,7 @@ export const COVERAGE_SCHEMA = {
 
 export const COVERAGE_SYSTEM = `Eres el editor de ZS Informa (Región de Los Lagos, Chile). Cada noticia fue contada por varios medios.
 Para cada noticia escribe, en español de Chile neutro:
-- titulo: corto, informativo, sin adjetivos ni signos de exclamación.
+- titulo: ${TITLE_RULE}
 - resumen: 3 a 4 líneas que junten lo que dicen todos los medios: qué pasó, dónde, a quiénes afecta, qué hacer y quién lo informó. Si un medio trae un dato que los otros no traen (un horario, un plazo, a quiénes aplica), inclúyelo. Sin adjetivos. Usa solo lo que dicen los medios: no inventes cifras, horas, lugares, causas ni recomendaciones.
 Respondes solo con el JSON pedido, un resultado por noticia.`;
 

@@ -2,6 +2,7 @@
 // title and its 3 or 4 lines from all its updates. One call per run covers every changed event.
 import type { Evento } from '../../src/domain/types.ts';
 import type { AiClient } from './client.ts';
+import { TITLE_RULE } from './title.ts';
 
 export const REWRITE_SCHEMA = {
   type: 'object',
@@ -20,7 +21,7 @@ export const REWRITE_SCHEMA = {
 
 export const REWRITE_SYSTEM = `Eres el editor de ZS Informa (Región de Los Lagos, Chile). Cada evento junta varias noticias sobre el mismo hecho.
 Para cada evento escribe, en español de Chile neutro:
-- titulo: corto, informativo, con el estado más reciente, sin adjetivos ni signos de exclamación.
+- titulo: ${TITLE_RULE} Incluye el estado más reciente (controlado, repuesto, alerta rebajada).
 - resumen: 3 a 4 líneas que junten lo que dicen todas las actualizaciones: primero el estado más reciente, después qué pasó, dónde, a quiénes afecta, qué hacer y quién lo informó. Sin adjetivos. Usa solo lo que dicen las actualizaciones: no inventes cifras, horas, lugares, causas ni recomendaciones. Si solo hay títulos, el resumen solo puede juntar lo que dicen esos títulos.
 Respondes solo con el JSON pedido, un resultado por evento.`;
 

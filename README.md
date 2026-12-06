@@ -72,6 +72,7 @@ A provider out of quota (429, 5xx or no answer in 60 seconds) is skipped for the
 - A controversy, a political story or an anniversary is published only when it brings something practical (an activity with place and time, a closed street, a deadline), and then the title and summary lead with that practical part.
 - Informativo items are published only when the AI gives them at least 3 of 5 in urgency or reach (discard reason `poco_relevante`).
 - Levels: the official one (Senapred) wins. Until double validation exists, an Alto or Crítico suggested only by the AI is published as Medio and marked `validacion: pendiente`.
+- Titles (the same rule in every call that writes one, `collector/ai/title.ts`): at most 80 characters, leading with what happens to people, where (commune or sector) and until when; no adjectives, exclamations, questions or outlet name.
 - Google News gives only titles: those items are published with an empty summary (the site shows the title and the source link) instead of the title in other words.
 - `-- --dry-run` prints the result and writes nothing.
 - `-- --horas N` widens the 48-hour window to send older candidates, only for a one-off backfill. The home page still shows 48 hours; older news appear in **Noticias anteriores** (`/historial/`), grouped by day.
