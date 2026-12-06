@@ -845,7 +845,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTE9LbWZoX21LbXRZQmY2djJUa2htV1NYUU5sckFqS0RtLS1xMXV0d1NPYzVEZW00MDFrMlBXS09XV2Y4bTc4c1l4Y3RYREZlekdIRXB6a1BNeFBTQjJyZjBtcVpqVlNNdkpGdDJlTTlzYkczY3Y4aGRqLTFkYVlEeHM5ZTBRYUU5VlA1Ml9aNWg1UW02cUlyU2hFbXM0UzV6ekZpZUlsdGZ6bDFj?oc=5",
+        "titulo": "CORE financia diseño de conectividad en Punta Gruesa para acercar Huequi a la Ruta 7"
+      }
+    ]
   },
   {
     "id": "6ec5a9bd315cf6de",
@@ -1527,7 +1536,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMVhqakpEZGJxVVRtTkJlNldLYkVJdGJ5NV9rSVlwOVNNelNUeTRQcDZOb19Za2xHMmJGdVBpNkxUR1RvX1NRRGJXYnBLLUFYOHFOeDFYLVVNZm5BcTRDNEFtcTVuNVdwZkJ4X09YOEJleUVzaWVUdE5pclg1MGlSUmx6RFllQ1ZhcE9rWmtfaElJeVI3OVZHMG9ZODVPVW4zVnRldUNBNk8?oc=5",
+        "titulo": "Abren proceso de admisión 2027 en Puerto Montt para capacitar gratis a madres jóvenes"
+      }
+    ]
   },
   {
     "id": "21073a74c8fc05ba",
@@ -1658,6 +1676,38 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
+    }
+  },
+  {
+    "id": "d731d575091f4b02",
+    "titulo": "Inician temporada de cruceros 2026-2027 en Puerto Montt y Castro con proyección de 76 mil visitantes",
+    "resumen": "La programación contempla 40 recaladas en Puerto Montt y 15 en Castro hasta fines de marzo de 2027. Las autoridades destacaron el impacto positivo para el comercio, la gastronomía, el transporte y el empleo local.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "castro"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/gobierno-destaca-proyeccion-economica-y-turistica-de-la-temporada-de-cruceros-2026-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T23:28:04.000Z",
+    "detectado_en": "2026-12-06T23:32:37.366Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
     }
   }
 ]
