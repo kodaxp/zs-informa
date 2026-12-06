@@ -129,3 +129,30 @@ describe('source order', () => {
     expect(reporte.descartes).toEqual({ duplicado: 1 });
   });
 });
+
+describe('feed readers', () => {
+  it('reads a feed with its own reader when it declares one, and the rest with the source reader', async () => {
+    const MEDIOS: FuenteConfig = {
+      id: 'medios', nombre: 'Medios locales', tipo: 'medio', url: 'https://medio.cl/', lector: 'rss', cada_min: 10,
+      feeds: [
+        { url: 'https://wp.cl/wp-json/wp/v2/posts', lector: 'wordpress', medio: 'El WP' },
+        { url: 'https://rss.cl/feed/', medio: 'El RSS' },
+      ],
+    };
+    const pages: Record<string, string> = {
+      'https://wp.cl/wp-json/wp/v2/posts': JSON.stringify([
+        { date_gmt: ago(30).slice(0, 19), link: 'https://wp.cl/1', title: { rendered: 'Corte de luz en Frutillar' }, content: { rendered: '<p>Saesa corta la luz hasta las 18:00.</p>' } },
+      ]),
+      'https://rss.cl/feed/': rss(['Corte de agua en Frutillar', 'https://rss.cl/1', ago(30)]),
+    };
+    const { candidatos, reporte } = await runCollector({
+      fuentes: [MEDIOS], fetchText: async (url) => pages[url]!, now: NOW, estado: emptyState(),
+      detectPlaces: createPlaceDetector(loadComunas()), exclusiones: loadExclusiones(),
+    });
+    expect(candidatos.map((c) => [c.medio, c.titulo, c.texto])).toEqual([
+      ['El WP', 'Corte de luz en Frutillar', 'Saesa corta la luz hasta las 18:00.'],
+      ['El RSS', 'Corte de agua en Frutillar', ''],
+    ]);
+    expect(reporte.errores).toEqual([]);
+  });
+});

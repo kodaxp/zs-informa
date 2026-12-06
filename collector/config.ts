@@ -55,7 +55,11 @@ export interface FeedConfig {
   contexto?: boolean;
   /** Outlet name shown as the source, for a source that groups several outlets' feeds. */
   medio?: string;
+  /** Reader for this feed when it differs from the source's (a WordPress outlet in a source of RSS feeds). */
+  lector?: Lector;
 }
+
+export type Lector = 'rss' | 'telegram' | 'wordpress';
 
 export interface FuenteConfig {
   id: string;
@@ -63,7 +67,7 @@ export interface FuenteConfig {
   tipo: Fuente['tipo'];
   /** Home page of the source. */
   url: string;
-  lector: 'rss' | 'telegram';
+  lector: Lector;
   /** Minimum minutes between reads. */
   cada_min: number;
   /** Category by source rule (spec section 3, step 4). */

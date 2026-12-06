@@ -1,9 +1,10 @@
-import { type Exclusiones, feedUrl, type FuenteConfig } from './config.ts';
+import { type Exclusiones, feedUrl, type FuenteConfig, type Lector } from './config.ts';
 import { type Candidato, createFilter, type Motivo, type SourcedItem } from './filter.ts';
 import type { PlaceDetector } from './places.ts';
 import type { FetchText } from './readers/fetch.ts';
 import { parseRss } from './readers/rss.ts';
 import { parseTelegram } from './readers/telegram.ts';
+import { parseWordpress } from './readers/wordpress.ts';
 import type { RawItem } from './readers/types.ts';
 
 const MINUTE = 60_000;
@@ -55,9 +56,10 @@ export interface RunInput {
 
 export const emptyState = (): Estado => ({ vistos: {}, fuentes: {} });
 
-const READERS: Record<FuenteConfig['lector'], (body: string) => RawItem[]> = {
+const READERS: Record<Lector, (body: string) => RawItem[]> = {
   rss: parseRss,
   telegram: parseTelegram,
+  wordpress: parseWordpress,
 };
 
 function isDue(f: FuenteConfig, salud: SaludFuente | undefined, now: Date): boolean {
@@ -82,6 +84,7 @@ async function pool<T, R>(items: T[], limit: number, task: (item: T) => Promise<
 
 type FeedResult = {
   fuente: FuenteConfig;
+  lector: Lector;
   url: string;
   pista?: string;
   contexto?: boolean;
@@ -98,6 +101,7 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
   const jobs = due.flatMap((fuente) =>
     fuente.feeds.map((feed) => ({
       fuente,
+      lector: feed.lector ?? fuente.lector,
       url: feedUrl(feed),
       pista: feed.comuna,
       contexto: feed.contexto,
@@ -106,7 +110,7 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
   );
   const results = await pool(jobs, CONCURRENCY, async (job): Promise<FeedResult> => {
     try {
-      return { ...job, items: READERS[job.fuente.lector](await input.fetchText(job.url)) };
+      return { ...job, items: READERS[job.lector](await input.fetchText(job.url)) };
     } catch (err) {
       return { ...job, items: [], error: err instanceof Error ? err.message : String(err) };
     }

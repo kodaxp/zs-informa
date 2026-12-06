@@ -23,23 +23,23 @@
       "cada_min": 10,
       "feeds": [
         {
-          "url": "https://elinsular.cl/feed/",
+          "url": "https://elinsular.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
           "medio": "El Insular"
         },
         {
-          "url": "https://soydeosorno.cl/feed/",
+          "url": "https://soydeosorno.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
           "medio": "Soy de Osorno"
         },
         {
-          "url": "https://www.elcalbucano.cl/feed/",
+          "url": "https://www.elcalbucano.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
           "medio": "El Calbucano"
         },
         {
-          "url": "https://clgmedios.cl/feed/",
+          "url": "https://clgmedios.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
           "medio": "CLG Medios"
         },
         {
-          "url": "https://miradasurtv.cl/feed/",
+          "url": "https://miradasurtv.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
           "medio": "MiradaSurTV"
         },
         {

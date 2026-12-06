@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { parseRss } from './rss.ts';
 import { parseTelegram } from './telegram.ts';
+import { parseWordpress } from './wordpress.ts';
+import { BODY_MAX, bodyText, decodeEntities } from '../text.ts';
 
 const GOOGLE_NEWS = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>"Osorno" - Google Noticias</title>
 <item><title>Osorno: Cortes de agua no programados en sectores de Rahue Alto - Paislobo Prensa</title><link>https://news.google.com/rss/articles/ABC?oc=5</link><guid isPermaLink="false">ABC</guid><pubDate>Fri, 04 Dec 2026 10:16:00 GMT</pubDate><description>&lt;a href="https://news.google.com/rss/articles/ABC?oc=5" target="_blank"&gt;Osorno: Cortes de agua no programados en sectores de Rahue Alto&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;Paislobo Prensa&lt;/font&gt;</description><source url="https://www.paislobo.cl">Paislobo Prensa</source></item>
@@ -64,5 +66,54 @@ describe('parseTelegram', () => {
         medio: null,
       },
     ]);
+  });
+});
+
+describe('parseWordpress', () => {
+  const post = (over: Record<string, unknown> = {}) => ({
+    date_gmt: '2026-12-06T16:00:00',
+    link: 'https://elinsular.cl/2026/12/06/punta-gruesa/',
+    title: { rendered: 'Aprueban $107 millones para Punta Gruesa &#8211; Chilo&eacute;' },
+    content: { rendered: '<p class="wp-block-paragraph">La iniciativa contempla <strong>$536 millones</strong>.</p>\n<p>Obras desde marzo.</p>' },
+    ...over,
+  });
+
+  it('reads the REST API posts with their full body', () => {
+    expect(parseWordpress(JSON.stringify([post()]))).toEqual([
+      {
+        titulo: 'Aprueban $107 millones para Punta Gruesa – Chiloé',
+        texto: 'La iniciativa contempla $536 millones. Obras desde marzo.',
+        url: 'https://elinsular.cl/2026/12/06/punta-gruesa/',
+        publicado_en: '2026-12-06T16:00:00.000Z',
+        medio: null,
+      },
+    ]);
+  });
+
+  it('skips posts without link or date and returns nothing for a response that is not a post list', () => {
+    expect(parseWordpress(JSON.stringify([post({ link: '' }), post({ date_gmt: 'x' })]))).toEqual([]);
+    expect(parseWordpress('{"code":"rest_forbidden"}')).toEqual([]);
+    expect(parseWordpress('<html>Error</html>')).toEqual([]);
+  });
+});
+
+describe('bodyText', () => {
+  it('removes the WordPress "La entrada … se publicó primero en …" line', () => {
+    expect(bodyText('<p>Corte de agua en Rahue.</p><p>La entrada Corte de agua se publicó primero en Periódico El Insular .</p>')).toBe(
+      'Corte de agua en Rahue.',
+    );
+  });
+
+  it('caps a long body at a word boundary, ending with an ellipsis', () => {
+    const long = `<p>${'palabra '.repeat(1000)}</p>`;
+    const text = bodyText(long);
+    expect(text.length).toBeLessThanOrEqual(BODY_MAX + 1);
+    expect(text.endsWith('palabra…')).toBe(true);
+  });
+});
+
+describe('decodeEntities', () => {
+  it('decodes named accented letters and Spanish punctuation', () => {
+    expect(decodeEntities('re&uacute;ne a&ntilde;o &Aacute;rea &iexcl;Ya! &laquo;cita&raquo; ping&uuml;ino &foo;')).toBe('reúne año Área ¡Ya! «cita» pingüino &foo;');
   });
 });

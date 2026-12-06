@@ -1,5 +1,5 @@
 import { XMLParser } from 'fast-xml-parser';
-import { htmlToText } from '../text.ts';
+import { bodyText, htmlToText } from '../text.ts';
 import { toIso, type RawItem } from './types.ts';
 
 const parser = new XMLParser({
@@ -35,7 +35,7 @@ export function parseRss(xml: string): RawItem[] {
     out.push({
       titulo,
       // Google News descriptions only repeat the title and outlet.
-      texto: medio ? '' : htmlToText(str(it.description)),
+      texto: medio ? '' : bodyText(str(it.description)),
       url,
       publicado_en: publicado,
       medio,
