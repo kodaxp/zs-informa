@@ -167,6 +167,34 @@ describe('closeStale', () => {
     ]);
     expect(cerrados).toEqual(['e-a']);
   });
+
+  it('finishes a water or power cut once the time it was announced to end has passed, at that time', () => {
+    const corte = (id: string, hasta: string, comunas = ['osorno']) =>
+      input(noticia(id, { comunas, vigente_hasta: hasta, publicado_en: ago(5) }), { tipo: 'corte_agua' });
+    const { eventos } = run([corte('a', ago(1)), corte('b', ago(-2), ['frutillar'])]);
+    const { eventos: out, cerrados } = closeStale(eventos, NOW);
+    expect(out.map((e) => [e.id, e.estado, e.finalizado_en ?? null])).toEqual([
+      ['e-a', 'finalizado', ago(1)],
+      ['e-b', 'en_curso', null],
+    ]);
+    expect(cerrados).toEqual(['e-a']);
+  });
+
+  it('takes the new end time when a later note extends the cut', () => {
+    const first = input(noticia('a', { comunas: ['osorno'], vigente_hasta: ago(1), publicado_en: ago(5) }), { tipo: 'corte_agua' });
+    const later = input(noticia('b', { comunas: ['osorno'], vigente_hasta: ago(-3), publicado_en: ago(2) }), { tipo: 'corte_agua', sugerido: 'e-a' });
+    const { eventos } = run([first, later]);
+    expect(closeStale(eventos, NOW).cerrados).toEqual([]);
+  });
+});
+
+describe('applyToEvents with a lowered level', () => {
+  it('does not open an event from a news whose high level the second reading did not confirm, but it still joins one', () => {
+    const avion = noticia('a', { titulo: 'Llega avión de Conaf', validacion: 'rebajada' });
+    expect(run([input(avion)]).eventos).toEqual([]);
+    const { eventos } = run([input(noticia('b')), input(avion, { sugerido: 'e-b' })]);
+    expect(eventos.map((e) => [e.id, e.actualizaciones.length])).toEqual([['e-b', 2]]);
+  });
 });
 
 describe('absorb', () => {

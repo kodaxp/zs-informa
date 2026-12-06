@@ -87,10 +87,20 @@ const lugarDe = (alcance: Candidato['alcance'], comunas: string[]): string =>
     ? 'Todo Chile, incluida la Región de Los Lagos'
     : comunas.map((id) => NOMBRE_DE.get(id) ?? id).join(', ') || 'Región de Los Lagos';
 
-/** Levels: the official one is read from the data (control 1); Alto and Crítico go through the double validation. */
+/**
+ * Proposed level: the official one is read from the data (control 1). A news saying the incident ended
+ * (a route reopened, the water restored) is never above Medio: the list of high cases names the incident
+ * ("Samoré cortado"), and the verifier confirmed a reopening as Alto.
+ */
+function proposedLevel(c: Candidato, r: AiResult): Nivel {
+  if (c.nivel_oficial) return c.nivel_oficial;
+  return r.estado_evento === 'finalizado' && (r.nivel === 'alto' || r.nivel === 'critico') ? 'medio' : r.nivel;
+}
+
+/** Levels: Alto and Crítico go through the double validation. */
 function validate(c: Candidato, r: AiResult, ai: AiClient, now: Date): Promise<Validation> {
   const comunas = comunasDe(c, r);
-  const nivel: Nivel = c.nivel_oficial ?? r.nivel;
+  const nivel = proposedLevel(c, r);
   return validateLevel({
     nivel,
     oficial: c.fuente.tipo === 'oficial',
@@ -144,7 +154,7 @@ function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
     vigente_hasta: r.vigente_hasta,
     evento_id: null,
     validacion: v.validacion,
-    ...(v.validacion === 'sin_verificar' ? { nivel_propuesto: c.nivel_oficial ?? r.nivel } : {}),
+    ...(v.validacion === 'sin_verificar' ? { nivel_propuesto: proposedLevel(c, r) } : {}),
     puntajes: r.puntajes,
   };
 }

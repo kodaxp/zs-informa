@@ -103,6 +103,8 @@ export interface Evento {
   actualizado_en: string;
   /** When it finished; later updates are post-incident notes that bring the card back to the list. */
   finalizado_en?: string;
+  /** Water or power cut: the announced end time; once passed, the event is finished. */
+  hasta?: string;
   fijado: boolean;
 }
 

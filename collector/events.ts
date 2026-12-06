@@ -93,6 +93,7 @@ function create(u: EventInput): Evento {
     creado_en: n.publicado_en,
     actualizado_en: n.publicado_en,
     fijado: false,
+    ...(OUTAGES.includes(u.tipo as TipoEvento) && n.vigente_hasta ? { hasta: n.vigente_hasta } : {}),
   };
   e.nivel = levelOf(e);
   e.historial_nivel = [{ nivel: e.nivel, desde: n.publicado_en }];
@@ -115,6 +116,8 @@ function update(e: Evento, u: EventInput): Evento {
     cita_oficial: (latest && n.cita_oficial) || e.cita_oficial,
     actualizaciones,
     actualizado_en: latest ? n.publicado_en : e.actualizado_en,
+    // A later note with a new end time (the restoration was put off) replaces the announced one.
+    ...(latest && OUTAGES.includes(e.tipo) && n.vigente_hasta ? { hasta: n.vigente_hasta } : {}),
   };
   if (next.estado === 'finalizado' && e.estado !== 'finalizado') next.finalizado_en = n.publicado_en;
   next.nivel = levelOf(next);
@@ -138,7 +141,11 @@ export function applyToEvents(eventos: Evento[], input: EventInput, now: Date): 
     return { eventos: eventos.map((e) => (e.id === found.id ? evento : e)), evento };
   }
   // A news that does not say how the incident is (no state) joins an open event but never opens one.
-  if (u.tipo === 'ninguno' || u.estado === null || RANK[u.noticia.nivel] < RANK.medio) return { eventos, evento: null };
+  // Neither does one whose high level the second reading did not confirm (too old, expired, or not an
+  // incident: "Llega avión de Conaf" was tagged as a fire).
+  if (u.tipo === 'ninguno' || u.estado === null || RANK[u.noticia.nivel] < RANK.medio || n.validacion === 'rebajada') {
+    return { eventos, evento: null };
+  }
   const evento = create(u);
   return { eventos: [...eventos, evento], evento };
 }
@@ -152,13 +159,18 @@ export function setUpdateLevel(e: Evento, url: string, nivel: Nivel): Evento {
   return next;
 }
 
-/** Finishes events with no news for 24 hours. Returns the list and the ids it closed. */
+/**
+ * Finishes events with no news for 24 hours, and water or power cuts once their announced end time has
+ * passed (a source rarely says the water is back). Returns the list and the ids it closed.
+ */
 export function closeStale(eventos: Evento[], now: Date): { eventos: Evento[]; cerrados: string[] } {
   const cerrados: string[] = [];
   const out = eventos.map((e) => {
-    if (e.estado === 'finalizado' || now.getTime() - time(e.actualizado_en) <= STALE_MS) return e;
+    if (e.estado === 'finalizado') return e;
+    const ended = e.hasta !== undefined && time(e.hasta) <= now.getTime();
+    if (!ended && now.getTime() - time(e.actualizado_en) <= STALE_MS) return e;
     cerrados.push(e.id);
-    return { ...e, estado: 'finalizado' as const, fijado: false, finalizado_en: now.toISOString() };
+    return { ...e, estado: 'finalizado' as const, fijado: false, finalizado_en: ended ? e.hasta! : now.toISOString() };
   });
   return { eventos: out, cerrados };
 }

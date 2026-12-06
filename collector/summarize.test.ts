@@ -498,3 +498,15 @@ describe('runSummarize tries again the second reading that could not run', () =>
     expect(old.reagrupadas.map((n) => [n.nivel, n.validacion])).toEqual([['medio', 'rebajada']]);
   });
 });
+
+describe('runSummarize never rates as high a news saying the incident ended', () => {
+  it('publishes a reopening or a restoration at most as Medio, without a second reading', async () => {
+    const ai = fakeAi({ a: { nivel: 'alto', tipo_evento: 'ruta', estado_evento: 'finalizado' }, b: { nivel: 'alto', tipo_evento: 'ruta', estado_evento: 'en_curso' } });
+    const { nuevas } = await run([cand('a', { texto: 'Reabren el paso.' }), cand('b', { texto: 'Cierran el paso.' })], ai.client);
+    expect(nuevas.map((n) => [n.id, n.nivel, n.validacion])).toEqual([
+      ['a', 'medio', 'no_aplica'],
+      ['b', 'medio', 'rebajada'],
+    ]);
+    expect(ai.calls.filter((c) => c.schema === SECOND_READING_SCHEMA)).toHaveLength(1);
+  });
+});
