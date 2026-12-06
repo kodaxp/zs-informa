@@ -30,6 +30,8 @@ Node 22.23 or newer (Node runs the TypeScript scripts directly) and npm.
 
 Crime news is kept only for the weekly security summary. Each candidate gets a suggested category and, for Senapred, the official level.
 
+Official sources: SEC (customers without power per commune, asked for the current Chile hour; one item per commune and day once 500 customers or more are out), Suralis (active water outages in Los Lagos communes), Armada (Directemar SITPORT port restrictions in Los Lagos bays), and the RSS feeds of the Seremi de Salud Los Lagos and MOP Los Lagos. SEC, Suralis and Directemar are read from the undocumented public JSON endpoints behind their official pages, so they may change without notice; a source that fails only shows up in the report errors.
+
 Article bodies: local WordPress outlets are read through their public REST API (`/wp-json/wp/v2/posts`), which carries the full body. Google News items arrive with the title only, so for the outlets listed in `config/cuerpos.json` the collector looks up the article (WordPress search, or the outlet's public sitemap matched by title) and keeps its body and real link. Bodies are capped at 2000 characters. Outlets without a clean route (SoyChile, El Vacanudo, El Repuertero) stay title-only. The report prints `con texto N/M` to follow the coverage.
 
 Options:

@@ -198,3 +198,37 @@ describe('article bodies', () => {
     expect(reporte).toMatchObject({ con_texto: 1, cuerpos: { buscados: 0, encontrados: 0 } });
   });
 });
+
+describe('POST feeds', () => {
+  it('POSTs the JSON body with the Chile date of the run and reads GET feeds as before', async () => {
+    const SEC: FuenteConfig = {
+      id: 'sec', nombre: 'SEC', tipo: 'oficial', url: 'https://www.sec.cl/', lector: 'sec', cada_min: 30, categoria: 'servicios',
+      feeds: [{ url: 'https://sec.example/GetPorFecha', post: { anho: '{anho}', mes: '{mes}', dia: '{dia}', hora: '{hora}' } }],
+    };
+    const calls: unknown[][] = [];
+    const fetchSpy = async (...args: unknown[]) => {
+      calls.push(args);
+      const [url] = args as [string];
+      if (url === 'https://sec.example/GetPorFecha') {
+        return JSON.stringify([{ NOMBRE_REGION: 'Los Lagos', NOMBRE_COMUNA: 'Frutillar', CLIENTES_AFECTADOS: 800 }]);
+      }
+      return fakeFetch(url);
+    };
+    const { candidatos, reporte } = await runCollector({
+      fuentes: [SEC, MUNI], fetchText: fetchSpy, now: NOW, estado: emptyState(),
+      detectPlaces: createPlaceDetector(loadComunas()), exclusiones: loadExclusiones(),
+    });
+    expect(calls).toEqual([
+      [
+        'https://sec.example/GetPorFecha',
+        { method: 'POST', body: '{"anho":2026,"mes":12,"dia":4,"hora":12}', headers: { 'content-type': 'application/json' } },
+      ],
+      ['https://puertomontt.cl/feed/'],
+    ]);
+    expect(candidatos.map((c) => [c.fuente.id, c.titulo, c.comunas, c.categoria_sugerida])).toEqual([
+      ['sec', 'Corte de luz afecta a 800 clientes en Frutillar', ['frutillar'], 'servicios'],
+      ['municipios', 'Convocatoria Foodtrucks', ['puerto-montt'], 'comunidad'],
+    ]);
+    expect(reporte.errores).toEqual([]);
+  });
+});

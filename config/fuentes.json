@@ -273,6 +273,81 @@
           "consulta": "site:biobiochile.cl/noticias/nacional when:1d"
         }
       ]
+    },
+    {
+      "id": "sec",
+      "nombre": "SEC",
+      "tipo": "oficial",
+      "url": "https://www.sec.cl/",
+      "lector": "sec",
+      "cada_min": 30,
+      "categoria": "servicios",
+      "feeds": [
+        {
+          "url": "https://apps.sec.cl/INTONLINEv1/ClientesAfectados/GetPorFecha",
+          "post": {
+            "anho": "{anho}",
+            "mes": "{mes}",
+            "dia": "{dia}",
+            "hora": "{hora}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "suralis",
+      "nombre": "Suralis",
+      "tipo": "oficial",
+      "url": "https://www.suralis.cl/",
+      "lector": "suralis",
+      "cada_min": 30,
+      "categoria": "servicios",
+      "feeds": [
+        {
+          "url": "https://www.suralis.cl/api/suspension-suministro/cortes-activos"
+        }
+      ]
+    },
+    {
+      "id": "directemar",
+      "nombre": "Armada (Directemar)",
+      "tipo": "oficial",
+      "url": "https://sitport.directemar.cl/",
+      "lector": "directemar",
+      "cada_min": 30,
+      "categoria": "servicios",
+      "feeds": [
+        {
+          "url": "https://orion.directemar.cl/sitport/back/users/consultaRestricciones",
+          "post": {}
+        }
+      ]
+    },
+    {
+      "id": "seremi-salud",
+      "nombre": "Seremi de Salud Los Lagos",
+      "tipo": "oficial",
+      "url": "https://seremi10.redsalud.gob.cl/",
+      "lector": "rss",
+      "cada_min": 60,
+      "feeds": [
+        {
+          "url": "https://seremi10.redsalud.gob.cl/feed/"
+        }
+      ]
+    },
+    {
+      "id": "mop",
+      "nombre": "MOP Los Lagos",
+      "tipo": "oficial",
+      "url": "https://www.mop.gob.cl/",
+      "lector": "rss",
+      "cada_min": 60,
+      "feeds": [
+        {
+          "url": "https://www.mop.gob.cl/category/region-de-los-lagos/feed/"
+        }
+      ]
     }
   ]
 }

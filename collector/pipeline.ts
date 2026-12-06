@@ -1,9 +1,12 @@
-import { type Exclusiones, feedUrl, type FuenteConfig, type Lector } from './config.ts';
+import { type Exclusiones, feedPost, feedUrl, type FuenteConfig, type Lector } from './config.ts';
 import { type Candidato, createFilter, type Motivo, type SourcedItem } from './filter.ts';
 import type { BodyFinder } from './bodies.ts';
 import type { PlaceDetector } from './places.ts';
-import type { FetchText } from './readers/fetch.ts';
+import type { FetchInit, FetchText } from './readers/fetch.ts';
+import { parseDirectemar } from './readers/directemar.ts';
 import { parseRss } from './readers/rss.ts';
+import { parseSec } from './readers/sec.ts';
+import { parseSuralis } from './readers/suralis.ts';
 import { parseTelegram } from './readers/telegram.ts';
 import { parseWordpress } from './readers/wordpress.ts';
 import type { RawItem } from './readers/types.ts';
@@ -66,11 +69,17 @@ export const MAX_BODY_LOOKUPS = 60;
 
 export const emptyState = (): Estado => ({ vistos: {}, fuentes: {} });
 
-const READERS: Record<Lector, (body: string) => RawItem[]> = {
+/** Readers get the run time too: the SEC data carries no date of its own. */
+const READERS: Record<Lector, (body: string, now: Date) => RawItem[]> = {
   rss: parseRss,
   telegram: parseTelegram,
   wordpress: parseWordpress,
+  sec: parseSec,
+  suralis: parseSuralis,
+  directemar: parseDirectemar,
 };
+
+const postInit = (body: string): FetchInit => ({ method: 'POST', body, headers: { 'content-type': 'application/json' } });
 
 function isDue(f: FuenteConfig, salud: SaludFuente | undefined, now: Date): boolean {
   if (!salud) return true;
@@ -116,11 +125,13 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
       pista: feed.comuna,
       contexto: feed.contexto,
       medio: feed.medio,
+      post: feedPost(feed, now),
     })),
   );
   const results = await pool(jobs, CONCURRENCY, async (job): Promise<FeedResult> => {
     try {
-      return { ...job, items: READERS[job.lector](await input.fetchText(job.url)) };
+      const text = job.post === undefined ? await input.fetchText(job.url) : await input.fetchText(job.url, postInit(job.post));
+      return { ...job, items: READERS[job.lector](text, now) };
     } catch (err) {
       return { ...job, items: [], error: err instanceof Error ? err.message : String(err) };
     }
