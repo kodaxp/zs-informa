@@ -2,7 +2,7 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Suministro de agua potable normalizado en Rahue tras corte masivo",
+  "titulo": "Normalizan suministro de agua potable en Osorno tras corte masivo",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis restableció el suministro de agua potable en Rahue Bajo y Rahue Alto tras la interrupción que afectó a 60 mil personas y 15.800 clientes en Osorno. Los trabajos de reparación modificaron los horarios de reposición y generaron la instalación de estanques por parte del municipio, además de evaluación de compensaciones e inicio de investigación. Suralis recomendó dejar correr el agua antes de consumirla tras normalizar el servicio.",
+  "resumen_actual": "Suralis restableció el suministro de agua potable en Rahue Bajo y Rahue Alto tras el corte que afectó a 60 mil personas y 15.800 clientes, tras modificar en dos ocasiones el horario de reposición y generar malestar vecinal. La empresa recomendó dejar correr el agua antes de consumirla y la municipalidad instaló estanques y desplegó apoyo, mientras se evalúan compensaciones y se inició una investigación.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -127,9 +127,17 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU0x3WHhnWW1zTThQa0gwSDdYTmZaYzYtZWF3ckJ0UmoxQUlwOHdjdk1HbnJxZEZ1c2dHZ242Vi1WbEVLUFhEcDRGVkU3SExnQlBxQkRQcFZJNTBVX01BZmo4MnpsdGN6SFR1Sm80cDhVbEJhVEk4dHp6ejctYlFmWDZpb1pLek5fQmZkTktULWJyRV9WZUd2TWVVbFdTV1lUX05nQjU4dzVtSnE4M3pyMmlxYkF4a2NBbnVPckotNlVmaktQUUtYeUxvTDVvcWozb0RVZ2tKWQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-06T22:09:17.000Z",
+      "texto": "El alcalde Jaime Bertin evalua pedir a la empresa Suralis que cubra los gastos del operativo municipal tras el corte de agua potable que afecto a sectores de Rahue durante mas de veinticuatro horas. La autoridad comunal indico que se analizan las medidas necesarias para respaldar a los vecinos afectados.",
+      "fuente": "MiradaSurTV",
+      "url": "https://miradasurtv.cl/alcalde-de-osorno-evalua-exigir-compensacion-a-suralis-por-corte-en-rahue/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T10:16:00.000Z",
-  "actualizado_en": "2026-12-06T14:37:00.000Z",
+  "actualizado_en": "2026-12-06T22:09:17.000Z",
   "fijado": true
 }

@@ -191,5 +191,31 @@
     "vigente_hasta": null,
     "evento_id": "e-010ec7963e4e9ef5",
     "validacion": "rebajada"
+  },
+  {
+    "id": "d51c1a3ddf0345ff",
+    "titulo": "Alcalde de Osorno evalua exigir compensacion a Suralis",
+    "resumen": "El alcalde Jaime Bertin evalua pedir a la empresa Suralis que cubra los gastos del operativo municipal tras el corte de agua potable que afecto a sectores de Rahue durante mas de veinticuatro horas. La autoridad comunal indico que se analizan las medidas necesarias para respaldar a los vecinos afectados.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://miradasurtv.cl/alcalde-de-osorno-evalua-exigir-compensacion-a-suralis-por-corte-en-rahue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T22:09:17.000Z",
+    "detectado_en": "2026-12-06T22:12:30.740Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "no_aplica"
   }
 ]
