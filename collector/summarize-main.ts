@@ -11,6 +11,9 @@ import { createAiChain, providersFromEnv } from './ai/chain.ts';
 import { combineCoverage, coverageFromDuplicates, mergeCoverage } from './ai/coverage.ts';
 import { joinLooseNews } from './ai/regroup.ts';
 import { refreshSummaries } from './ai/rewrite.ts';
+import { createBodyFinder } from './bodies.ts';
+import { loadCuerpos } from './config.ts';
+import { createDetailSearch } from './detail.ts';
 import { applyFixedRules, closeStale, relevel } from './events.ts';
 import {
   allJsonFiles,
@@ -28,6 +31,7 @@ import {
   writeJson,
 } from './files.ts';
 import type { Candidato } from './filter.ts';
+import { fetchText } from './readers/fetch.ts';
 import { type CacheEntry, pruneCache, runSummarize } from './summarize.ts';
 
 const argv = process.argv.slice(2);
@@ -60,6 +64,7 @@ const leveled = relevel(closed.eventos, now);
 const stale = { eventos: leveled.eventos, cerrados: closed.cerrados, renivelados: leveled.cambiados };
 
 const ai = createAiChain(providers);
+const cuerpos = loadCuerpos();
 const run = await runSummarize({
   candidatos,
   cache: readJson<Record<string, CacheEntry>>(cacheFile, {}),
@@ -69,6 +74,8 @@ const run = await runSummarize({
   limite,
   ventanaHoras,
   eventos: stale.eventos,
+  // Alto or Crítico title-only news get their text from another outlet with a clean route.
+  buscarDetalle: createDetailSearch(cuerpos, fetchText, createBodyFinder(cuerpos, fetchText)),
 });
 const { nuevas, cache, reporte } = run;
 // News published before their event existed join it once the event changes (one AI call, only when needed).
@@ -98,6 +105,7 @@ console.log(
     (ai.agotados().length ? ` | sin cuota: ${ai.agotados().join(', ')}` : '') +
     ` | enviados ${reporte.enviados} | publicadas ${reporte.publicadas} | ` +
     `descartes ${JSON.stringify(reporte.descartes)} | sin respuesta ${reporte.sin_respuesta}` +
+    (reporte.con_detalle ? ` | urgentes con texto de otro medio ${reporte.con_detalle}` : '') +
     (reporte.detenido_por_limite ? ' | detenido por límite de la API' : ''),
 );
 for (const e of reporte.errores) console.log(`  error: ${e}`);

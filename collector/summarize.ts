@@ -1,10 +1,11 @@
 // Step 6 (and the AI part of steps 3 and 4): send candidates to the AI in batches, keep what it
 // publishes as Noticia, and remember every outcome so nothing is sent twice (spec section 6).
-import type { Categoria, Evento, Nivel, Noticia, Provincia } from '../src/domain/types.ts';
+import type { Categoria, Evento, Nivel, Noticia, OtraFuente, Provincia } from '../src/domain/types.ts';
 import { type AiClient, RetryLaterError } from './ai/client.ts';
 import type { Coberturas } from './ai/coverage.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
 import { loadComunas } from './config.ts';
+import type { DetailSearch } from './detail.ts';
 import { absorb, applyToEvents, isOpen } from './events.ts';
 import type { Candidato } from './filter.ts';
 import { type Validation, validateLevel } from './validate.ts';
@@ -45,6 +46,8 @@ export interface SummarizeInput {
   ventanaHoras?: number;
   /** Known events; open ones get the updates and are listed to the AI. */
   eventos?: Evento[];
+  /** Finds the text of an Alto or Crítico title-only news in another outlet (collector/detail.ts). */
+  buscarDetalle?: DetailSearch;
 }
 
 export interface SummarizeReport {
@@ -53,6 +56,8 @@ export interface SummarizeReport {
   descartes: Record<string, number>;
   sin_respuesta: number;
   detenido_por_limite: boolean;
+  /** Alto or Crítico title-only news that got their text from another outlet. */
+  con_detalle: number;
   errores: string[];
 }
 
@@ -64,6 +69,8 @@ function provinciaDe(comunas: string[], fallback: Provincia | null): Provincia |
 
 /** Google News gives only titles: then there is nothing to summarize. */
 const isTitleOnly = (c: Candidato): boolean => c.texto.trim() === '';
+
+const URGENT: ReadonlySet<Nivel> = new Set(['alto', 'critico']);
 
 const comunasDe = (c: Candidato, r: AiResult): string[] =>
   c.alcance === 'nacional' ? [] : r.comunas.length ? r.comunas : c.comunas;
@@ -184,6 +191,7 @@ export async function runSummarize(input: SummarizeInput) {
     descartes: {},
     sin_respuesta: 0,
     detenido_por_limite: false,
+    con_detalle: 0,
     errores: [],
   };
   const size = input.lote ?? DEFAULT_BATCH;
@@ -209,17 +217,36 @@ export async function runSummarize(input: SummarizeInput) {
     (coberturas[id] ??= []).push({ medio, titulo: c.titulo, texto: c.texto });
   }
 
+  const openEvents = () =>
+    eventos.filter((e) => isOpen(e, now)).map((e) => ({ id: e.id, tipo: e.tipo, titulo: e.titulo, comunas: e.comunas, estado: e.estado }));
+
+  /**
+   * An urgent title-only news: its text is read from another outlet and it is classified again with it,
+   * so the summary, the time and the quote of the second reading come from a real article.
+   */
+  async function withDetail(c: Candidato, r: AiResult): Promise<{ c: Candidato; r: AiResult; otra: OtraFuente } | null> {
+    const found = await input.buscarDetalle?.({ titulo: c.titulo, medio: c.medio, publicado_en: c.publicado_en });
+    if (!found) return null;
+    const enriched = { ...c, texto: found.texto };
+    try {
+      const raw = await input.ai.json({ system: SYSTEM_INSTRUCTION, prompt: buildPrompt([enriched], published, openEvents()), schema: RESPONSE_SCHEMA });
+      const again = parseAiResponse(raw, [c.id]).get(c.id);
+      if (!again) return null;
+      return { c: enriched, r: again, otra: { id: c.fuente.id, nombre: found.medio, tipo: 'medio', url: found.url, titulo: found.titulo } };
+    } catch (err) {
+      // Quota or a bad answer: the news is published title-only, as it came.
+      if (!(err instanceof RetryLaterError)) reporte.errores.push(err instanceof Error ? err.message : String(err));
+      return null;
+    }
+  }
+
   for (let i = 0; i < pending.length; i += size) {
     const batch = pending.slice(i, i + size);
     let results = new Map<string, AiResult>();
     try {
       const raw = await input.ai.json({
         system: SYSTEM_INSTRUCTION,
-        prompt: buildPrompt(
-          batch,
-          published,
-          eventos.filter((e) => isOpen(e, now)).map((e) => ({ id: e.id, tipo: e.tipo, titulo: e.titulo, comunas: e.comunas, estado: e.estado })),
-        ),
+        prompt: buildPrompt(batch, published, openEvents()),
         schema: RESPONSE_SCHEMA,
       });
       results = parseAiResponse(
@@ -236,14 +263,24 @@ export async function runSummarize(input: SummarizeInput) {
     }
     reporte.enviados += batch.length;
 
-    for (const c of batch) {
-      const r = results.get(c.id);
+    for (const candidato of batch) {
+      let c = candidato;
+      let r = results.get(c.id);
       if (!r) {
         cache[c.id] = { estado: 'sin_respuesta', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso };
         reporte.sin_respuesta++;
         continue;
       }
-      const motivo = discardReason(c, r);
+      let motivo = discardReason(c, r);
+      let otra: OtraFuente | null = null;
+      if (!motivo && isTitleOnly(c) && URGENT.has(c.nivel_oficial ?? r.nivel)) {
+        const detailed = await withDetail(c, r);
+        if (detailed) {
+          ({ c, r, otra } = detailed);
+          motivo = discardReason(c, r);
+          reporte.con_detalle++;
+        }
+      }
       if (motivo === 'repetida' && r.repetida_de) addCoverage(r.repetida_de, c);
       if (motivo) {
         cache[c.id] = {
@@ -257,6 +294,7 @@ export async function runSummarize(input: SummarizeInput) {
         continue;
       }
       const noticia = toNoticia(c, r, await validate(c, r, input.ai, now));
+      if (otra) noticia.otras_fuentes = [otra];
       const grouped = applyToEvents(eventos, { noticia, tipo: r.tipo_evento, estado: r.estado_evento, sugerido: r.evento_id }, now);
       eventos = grouped.eventos;
       if (grouped.evento) {

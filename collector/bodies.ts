@@ -64,7 +64,7 @@ const MIN_PARAGRAPH = 40;
 const PROMO = /suscr[ií]bete|recibe nuestras noticias|s[ií]guenos en|canal de whatsapp|newsletter|©|todos los derechos reservados/i;
 
 const SHORT_WORDS = new Set(['del', 'las', 'los', 'por', 'para', 'con', 'una', 'que', 'sus', 'tras', 'ante']);
-const words = (s: string): string[] => fold(s).trim().split(' ').filter((w) => w.length >= 3 && !SHORT_WORDS.has(w));
+export const words = (s: string): string[] => fold(s).trim().split(' ').filter((w) => w.length >= 3 && !SHORT_WORDS.has(w));
 
 /** Share (0 to 1) of the title's words found in the other text (a URL slug or another title). */
 export function titleMatch(titulo: string, other: string): number {

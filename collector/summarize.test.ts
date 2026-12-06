@@ -359,3 +359,54 @@ describe('runSummarize joins earlier news of the same incident', () => {
     expect(loose.evento_id).toBeNull();
   });
 });
+
+describe('runSummarize looks for the detail of urgent title-only news', () => {
+  const detail = { texto: 'Bomberos combaten el fuego. Evacuar el sector Pichil.', url: 'https://radiosago.cl/nota', medio: 'Radio Sago', titulo: 'Incendio en Pichil amenaza viviendas' };
+
+  it('reads an Alto title-only news from another outlet, classifies it again with that text and lists the outlet', async () => {
+    const asked: string[] = [];
+    const { client, calls } = fakeAi({ a: { nivel: 'alto' } });
+    const { nuevas, reporte } = await run([cand('a')], client, {
+      buscarDetalle: async (item) => {
+        asked.push(item.titulo);
+        return detail;
+      },
+    });
+    expect(asked).toEqual(['Título a']);
+    const classify = calls.filter((c) => c.schema !== SECOND_READING_SCHEMA);
+    expect(classify).toHaveLength(2);
+    expect(classify[1]!.prompt).toContain('Evacuar el sector Pichil');
+    expect(classify[1]!.prompt).toContain('"solo_titulo":false');
+    expect(calls.find((c) => c.schema === SECOND_READING_SCHEMA)?.prompt).toContain('Evacuar el sector Pichil');
+    expect(nuevas[0]!.resumen).toBe('Resumen de a.');
+    expect(nuevas[0]!.fuente.url).toBe('https://example.cl/a');
+    expect(nuevas[0]!.otras_fuentes).toEqual([
+      { id: 'google-news', nombre: 'Radio Sago', tipo: 'medio', url: 'https://radiosago.cl/nota', titulo: 'Incendio en Pichil amenaza viviendas' },
+    ]);
+    expect(reporte.con_detalle).toBe(1);
+  });
+
+  it('does not search for news below Alto, news with text, or discarded news', async () => {
+    const asked: string[] = [];
+    const { client } = fakeAi({ b: { nivel: 'alto' }, c: { nivel: 'alto', descartar: true, motivo: 'irrelevante' } });
+    await run([cand('a'), cand('b', { texto: 'Texto.' }), cand('c')], client, {
+      buscarDetalle: async (item) => {
+        asked.push(item.titulo);
+        return detail;
+      },
+    });
+    expect(asked).toEqual([]);
+  });
+
+  it('keeps the title-only news when nothing is found or the second classification fails', async () => {
+    const none = await run([cand('a')], fakeAi({ a: { nivel: 'alto' } }).client, { buscarDetalle: async () => null });
+    expect(none.nuevas[0]!.resumen).toBe('');
+    expect(none.reporte.con_detalle).toBe(0);
+
+    const { client } = fakeAi({ a: { nivel: 'alto' } }, { failAfter: 1 });
+    const failed = await run([cand('a')], client, { buscarDetalle: async () => detail });
+    expect(failed.nuevas).toHaveLength(1);
+    expect(failed.nuevas[0]!.resumen).toBe('');
+    expect(failed.nuevas[0]!.otras_fuentes).toBeUndefined();
+  });
+});
