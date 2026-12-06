@@ -105,6 +105,15 @@ describe('parseAiResponse', () => {
 });
 
 describe('events in the classification call', () => {
+  it('defines each category with examples and settles the doubtful cases', () => {
+    expect(SYSTEM_INSTRUCTION).toContain('emergencias: riesgo para personas o bienes ahora');
+    expect(SYSTEM_INSTRUCTION).toContain('servicios: algo que deja de funcionar o cambia');
+    expect(SYSTEM_INSTRUCTION).toContain('clima: pronósticos, alertas y avisos meteorológicos');
+    expect(SYSTEM_INSTRUCTION).toContain('comunidad: actividades, eventos y anuncios sin urgencia');
+    expect(SYSTEM_INSTRUCTION).toContain('seguridad: delitos que piden una acción');
+    expect(SYSTEM_INSTRUCTION).toContain('Si hay riesgo para personas, emergencias');
+  });
+
   it('lists the open events so updates join them instead of being discarded as repeated', () => {
     const prompt = buildPrompt([cand()], [], [
       { id: 'e-1', tipo: 'incendio', titulo: 'Incendio forestal en Alerce', comunas: ['puerto-montt'], estado: 'en_curso' },
