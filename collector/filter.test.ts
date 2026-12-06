@@ -61,6 +61,15 @@ describe('discard without AI', () => {
     expect(evaluate(item({ titulo: 'Deportes Puerto Montt gana el campeonato', url: 'https://example.cl/d' })).motivo).toBe('deporte');
   });
 
+  it('drops obituaries, but keeps a death in an emergency and court rulings', () => {
+    const evaluate = setup();
+    expect(evaluate(item({ titulo: 'Falleció Don. Elean Serón Paredes', texto: 'Velatorio en Maullín.', url: 'https://example.cl/o1' })).motivo).toBe('exclusion');
+    expect(evaluate(item({ titulo: 'Falleció la Sra. Cristina Bustamante Núñez', texto: 'Puerto Montt.', url: 'https://example.cl/o2' })).motivo).toBe('exclusion');
+    // A ruling can carry practical information; the AI decides whether it matters.
+    expect(evaluate(item({ titulo: 'Corte de Apelaciones ordena a Suralis reponer el agua en Osorno', url: 'https://example.cl/c1' })).candidato).toBeDefined();
+    expect(evaluate(item({ titulo: 'Conductor falleció en accidente en la Ruta 5 en Purranque', url: 'https://example.cl/a1' })).candidato).toBeDefined();
+  });
+
   it('keeps the commune of a municipal feed when the text names no place', () => {
     const r = setup()(item({ titulo: 'Convocatoria Foodtrucks', fuente: MUNI_PM, comuna: 'puerto-montt' }));
     expect(r.candidato).toMatchObject({ comunas: ['puerto-montt'], provincia: 'llanquihue', alcance: 'regional' });

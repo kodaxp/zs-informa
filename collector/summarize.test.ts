@@ -118,6 +118,29 @@ describe('runSummarize', () => {
     expect(reporte.descartes).toEqual({ poco_relevante: 1 });
   });
 
+  it('moves Informativo news to Comunidad, except security and official sources', async () => {
+    const info = { nivel: 'informativo' as const, puntajes: { urgencia: 3, alcance: 3, cercania: 5, novedad: 4 } };
+    const ai = fakeAi({
+      lluvia: { ...info, categoria: 'clima' },
+      obra: { ...info, categoria: 'servicios' },
+      calor: { nivel: 'medio', categoria: 'clima' },
+      busca: { ...info, categoria: 'seguridad' },
+      muni: { ...info, categoria: 'servicios' },
+    });
+    const muni = cand('muni', {
+      fuente: { id: 'municipios', nombre: 'Municipalidad de Puerto Montt', tipo: 'oficial', url: 'https://puertomontt.cl/1' },
+      categoria_sugerida: 'servicios',
+    });
+    const { nuevas } = await run([cand('lluvia'), cand('obra'), cand('calor'), cand('busca'), muni], ai.client);
+    expect(Object.fromEntries(nuevas.map((n) => [n.id, [n.categoria, n.nivel]]))).toEqual({
+      lluvia: ['comunidad', 'informativo'],
+      obra: ['comunidad', 'informativo'],
+      calor: ['clima', 'medio'],
+      busca: ['seguridad', 'informativo'],
+      muni: ['servicios', 'informativo'],
+    });
+  });
+
   it('discards what the AI discards and national items without regional effect', async () => {
     const ai = fakeAi({ a: { descartar: true, motivo: 'farandula' }, n: { efecto_regional: false } });
     const { nuevas, reporte } = await run([cand('a'), cand('n', { alcance: 'nacional', comunas: [] })], ai.client);

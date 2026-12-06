@@ -1,6 +1,6 @@
 // Step 6 (and the AI part of steps 3 and 4): send candidates to the AI in batches, keep what it
 // publishes as Noticia, and remember every outcome so nothing is sent twice (spec section 6).
-import type { Evento, Nivel, Noticia, Provincia } from '../src/domain/types.ts';
+import type { Categoria, Evento, Nivel, Noticia, Provincia } from '../src/domain/types.ts';
 import { type AiClient, RetryLaterError } from './ai/client.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
 import { loadComunas } from './config.ts';
@@ -87,6 +87,17 @@ function validate(c: Candidato, r: AiResult, ai: AiClient, now: Date): Promise<V
   });
 }
 
+/**
+ * Category: the official source's rule first, then the AI. The urgent categories are kept for what
+ * affects people now or in the next days: other Informativo news is community information.
+ * Security keeps its category because it is only published when it asks something of people.
+ */
+function categoriaDe(c: Candidato, r: AiResult, v: Validation): Categoria {
+  if (c.fuente.tipo === 'oficial' && c.categoria_sugerida) return c.categoria_sugerida;
+  if (v.nivel === 'informativo' && r.categoria !== 'seguridad') return 'comunidad';
+  return r.categoria;
+}
+
 function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
   const comunas = comunasDe(c, r);
   return {
@@ -94,8 +105,7 @@ function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
     titulo: r.titulo,
     // No text, no summary: repeating the title in other words adds nothing.
     resumen: isTitleOnly(c) ? '' : r.resumen,
-    // Category: the official source's rule first, then the AI.
-    categoria: c.fuente.tipo === 'oficial' && c.categoria_sugerida ? c.categoria_sugerida : r.categoria,
+    categoria: categoriaDe(c, r, v),
     nivel: v.nivel,
     comunas,
     provincia: c.alcance === 'nacional' ? null : provinciaDe(comunas, c.provincia),
