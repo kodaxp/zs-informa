@@ -10,6 +10,8 @@ export interface OpenAiCompatibleOptions {
   apiKey: string;
   model: string;
   fetchFn?: typeof fetch;
+  /** A request that takes longer is dropped as "try another provider" (default 60 s). */
+  timeoutMs?: number;
 }
 
 /** Quota (429) and server errors (5xx) mean "try later" or "try another provider", not "this item failed". */
@@ -18,11 +20,12 @@ const RETRY_LATER = (status: number) => status === 429 || status >= 500;
 /** Some models wrap the JSON in a markdown code block. */
 const unfence = (text: string) => text.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
 
-export function createOpenAiCompatibleClient({ baseUrl, apiKey, model, fetchFn = fetch }: OpenAiCompatibleOptions): AiClient {
+export function createOpenAiCompatibleClient({ baseUrl, apiKey, model, fetchFn = fetch, timeoutMs = 60_000 }: OpenAiCompatibleOptions): AiClient {
   return {
     async json({ system, prompt, schema }) {
       const res = await fetchFn(`${baseUrl}/chat/completions`, {
         method: 'POST',
+        signal: AbortSignal.timeout(timeoutMs),
         headers: { 'content-type': 'application/json', authorization: `Bearer ${apiKey}` },
         body: JSON.stringify({
           model,
@@ -33,6 +36,9 @@ export function createOpenAiCompatibleClient({ baseUrl, apiKey, model, fetchFn =
           response_format: { type: 'json_schema', json_schema: { name: 'respuesta', schema } },
           temperature: 0.2,
         }),
+      }).catch((err: unknown) => {
+        if (err instanceof Error && err.name === 'TimeoutError') throw new RetryLaterError(`timeout after ${timeoutMs} ms`);
+        throw err;
       });
       const body = (await res.json().catch(() => ({}))) as {
         error?: { message?: string };

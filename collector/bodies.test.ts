@@ -104,6 +104,22 @@ describe('createBodyFinder', () => {
     expect(await find(item('Corte de agua en Castro', 'El Insular'))).toBeNull();
   });
 
+  it('skips a malformed URL in the sitemap instead of losing the whole lookup', async () => {
+    const { find } = finder({
+      'https://dos.cl/sitemap/2026/12/posts.xml': urlset('https://dos.cl/noticia/100%-cierran-calle', ARTICLE),
+      [ARTICLE]: html([P1, P2]),
+    });
+    expect(await find(item('Cierran calle Ramírez por encendido de luces', 'Diario de Osorno'))).toEqual({ texto: `${P1} ${P2}`, url: ARTICLE });
+  });
+
+  it('does not keep a link that is not http or https', async () => {
+    const search = 'https://elinsular.cl/wp-json/wp/v2/posts?per_page=5&_fields=date_gmt,link,title,content&search=' + encodeURIComponent('Incendio de una casa en Llau Llao');
+    const { find } = finder({
+      [search]: JSON.stringify([{ date_gmt: '2026-12-05T20:00:00', link: 'javascript:alert(1)', title: { rendered: 'Incendio de una casa en Llau Llao' }, content: { rendered: `<p>${P1}</p>` } }]),
+    });
+    expect(await find(item('Incendio de una casa en Llau Llao', 'El Insular'))).toBeNull();
+  });
+
   it('returns null for outlets without a route, unmatched titles and failed downloads', async () => {
     const { find } = finder({ 'https://dos.cl/sitemap/2026/12/posts.xml': urlset(ARTICLE) });
     expect(await find(item('Cierran calle Ramírez por encendido de luces', 'SoyChile.cl'))).toBeNull();

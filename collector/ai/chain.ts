@@ -14,13 +14,17 @@ export interface Provider {
 export interface AiChain extends AiClient {
   /** Answers per provider in this run. */
   uso(): Record<string, number>;
-  /** Providers that ran out of quota in this run. */
+  /** Providers skipped for the rest of this run: out of quota, or failing call after call. */
   agotados(): string[];
 }
+
+/** A provider that fails this many calls in a row (not by quota) is broken for this run: wrong model, bad answers. */
+const MAX_FAILURES_IN_A_ROW = 2;
 
 export function createAiChain(providers: Provider[]): AiChain {
   const exhausted = new Set<string>();
   const used: Record<string, number> = {};
+  const failures: Record<string, number> = {};
   return {
     async json(request: AiRequest) {
       let lastError: Error | null = null;
@@ -29,12 +33,18 @@ export function createAiChain(providers: Provider[]): AiChain {
         try {
           const answer = await p.client.json(request);
           used[p.nombre] = (used[p.nombre] ?? 0) + 1;
+          failures[p.nombre] = 0;
           return answer;
         } catch (err) {
           // Out of quota: skip it for the rest of the run. Any other failure (a bad answer, a model that
-          // rejects the request) only moves this call to the next provider.
-          if (err instanceof RetryLaterError) exhausted.add(p.nombre);
-          else lastError = new Error(`${p.nombre.split(':')[0]}: ${err instanceof Error ? err.message : String(err)}`);
+          // rejects the request) moves this call to the next provider, and repeated ones skip it too.
+          if (err instanceof RetryLaterError) {
+            exhausted.add(p.nombre);
+            continue;
+          }
+          lastError = new Error(`${p.nombre}: ${err instanceof Error ? err.message : String(err)}`);
+          failures[p.nombre] = (failures[p.nombre] ?? 0) + 1;
+          if (failures[p.nombre]! >= MAX_FAILURES_IN_A_ROW) exhausted.add(p.nombre);
         }
       }
       throw lastError ?? new RetryLaterError('every AI provider is out of quota');

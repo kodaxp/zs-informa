@@ -42,7 +42,18 @@ function urlDate(url: string): Date | null {
 }
 
 /** Last path segment of an article URL, the slug that repeats its title. */
-const slug = (url: string): string => decodeURIComponent((URL.parse(url)?.pathname ?? '').replace(/\/$/, '').split('/').pop() ?? '').replace(/\.\w+$/, '');
+function slug(url: string): string {
+  const last = (URL.parse(url)?.pathname ?? '').replace(/\/$/, '').split('/').pop() ?? '';
+  try {
+    return decodeURIComponent(last).replace(/\.\w+$/, '');
+  } catch {
+    // A malformed escape ("100%-...") only loses this URL, not the lookup.
+    return '';
+  }
+}
+
+/** Only web links are kept as the article link shown on the site. */
+const isWebLink = (url: string): boolean => /^https?:$/.test(URL.parse(url)?.protocol ?? '');
 
 /** Title and candidate text (a URL slug or another title) are about the same story, in both directions. */
 const sameStory = (titulo: string, other: string): number =>
@@ -125,7 +136,7 @@ export function createBodyFinder(sources: BodySource[], fetchText: FetchText): B
   async function viaWordpress(site: string, titulo: string, date: string): Promise<Body | null> {
     const json = await fetchText(`${wordpressPostsUrl(site, 5)}&search=${encodeURIComponent(titulo)}`);
     const best = parseWordpress(json)
-      .filter((p) => p.texto && closeInTime(date, new Date(p.publicado_en)))
+      .filter((p) => p.texto && isWebLink(p.url) && closeInTime(date, new Date(p.publicado_en)))
       .map((p) => ({ p, score: sameStory(titulo, p.titulo) }))
       .filter((x) => x.score >= MIN_MATCH)
       .sort((a, b) => b.score - a.score)[0];
@@ -134,7 +145,7 @@ export function createBodyFinder(sources: BodySource[], fetchText: FetchText): B
 
   async function viaSitemap(s: BodySource, titulo: string, date: string): Promise<Body | null> {
     const best = (await sitemapUrls(s, date))
-      .filter((url) => closeInTime(date, urlDate(url)))
+      .filter((url) => isWebLink(url) && closeInTime(date, urlDate(url)))
       .map((url) => ({ url, score: sameStory(titulo, slug(url)) }))
       .filter((x) => x.score >= MIN_MATCH)
       .sort((a, b) => b.score - a.score)[0];

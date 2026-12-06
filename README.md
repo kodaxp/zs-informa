@@ -63,7 +63,7 @@ When the Gemini quota runs out, other free providers answer, in this order (`col
 | Groq | `GROQ_API_KEY` | `GROQ_MODELS`: `openai/gpt-oss-120b,openai/gpt-oss-20b` | About 1,000 requests a day per model |
 | OpenRouter | `OPENROUTER_API_KEY` | `OPENROUTER_MODELS`: `openrouter/free` | 50 requests a day across all free models (1,000 after buying 10 USD of credit once) |
 
-A provider out of quota (429 or 5xx) is skipped for the rest of the run. Any other failure (a bad answer, a model that rejects the request) moves only that call to the next provider. The run stops only when every provider is out of quota. The run report (and `ultimo-resumen.json`) shows how many answers each provider gave. Groq and OpenRouter models must support `response_format: json_schema`; the prompt and the answer validation are the same for every provider.
+A provider out of quota (429, 5xx or no answer in 60 seconds) is skipped for the rest of the run. Any other failure (a bad answer, a model that rejects the request) moves that call to the next provider; after two failures in a row the provider is skipped for the rest of the run too. The run stops only when every provider is out of quota. The run report (and `ultimo-resumen.json`) shows how many answers each provider gave. Groq and OpenRouter models must support `response_format: json_schema`; the prompt and the answer validation are the same for every provider.
 
 - Official sources go first, then the newest, up to 40 candidates per run (`-- --limite N` changes it). A quota or overload error (429 or 503) stops the run without spending the retries; the rest waits for the next one.
 - Every outcome is cached in `data/estado/ia.json`, so nothing is sent twice. Items without a valid answer are retried up to three times.

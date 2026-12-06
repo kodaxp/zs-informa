@@ -46,6 +46,20 @@ describe('createAiChain', () => {
     expect(await chain.json(REQ)).toEqual({ ok: 'a' });
   });
 
+  it('skips for the rest of the run a provider that failed twice in a row, so a broken model does not cost every call', async () => {
+    const a = fake([new Error('model does not support json_schema')]);
+    const b = fake([{ ok: 'b' }]);
+    const chain = createAiChain([{ nombre: 'groq:x', client: a.client }, { nombre: 'openrouter:y', client: b.client }]);
+    for (let i = 0; i < 4; i++) expect(await chain.json(REQ)).toEqual({ ok: 'b' });
+    expect(a.calls()).toBe(2);
+    expect(chain.agotados()).toEqual(['groq:x']);
+  });
+
+  it('names the provider and model in the error', async () => {
+    const chain = createAiChain([{ nombre: 'groq:openai/gpt-oss-20b', client: fake([new Error('invalid json')]).client }]);
+    await expect(chain.json(REQ)).rejects.toThrow('groq:openai/gpt-oss-20b: invalid json');
+  });
+
   it('asks to retry later when every provider is out of quota', async () => {
     const chain = createAiChain([
       { nombre: 'gemini', client: fake([new RetryLaterError()]).client },
@@ -108,6 +122,13 @@ describe('createOpenAiCompatibleClient', () => {
       response_format: { type: 'json_schema', json_schema: { name: 'respuesta', schema: { type: 'object' } } },
       temperature: 0.2,
     });
+  });
+
+  it('gives up on a request that takes too long, as a retry-later error', async () => {
+    const hang = (async (_url: string, init?: RequestInit) =>
+      new Promise((_, reject) => init!.signal!.addEventListener('abort', () => reject(init!.signal!.reason)))) as typeof fetch;
+    const client = createOpenAiCompatibleClient({ baseUrl: 'https://x/v1', apiKey: 'k', model: 'm', fetchFn: hang, timeoutMs: 10 });
+    await expect(client.json(REQ)).rejects.toBeInstanceOf(RetryLaterError);
   });
 
   it('accepts an answer wrapped in a markdown code block', async () => {
