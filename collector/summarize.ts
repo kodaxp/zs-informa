@@ -8,6 +8,7 @@ import { loadComunas } from './config.ts';
 import type { DetailSearch } from './detail.ts';
 import { absorb, applyToEvents, isOpen } from './events.ts';
 import type { Candidato } from './filter.ts';
+import { findPhrase, fold } from './text.ts';
 import { type Validation, validateLevel } from './validate.ts';
 
 const WINDOW_MS = 48 * 3600_000;
@@ -108,6 +109,10 @@ function categoriaDe(c: Candidato, r: AiResult, v: Validation): Categoria {
   return r.categoria;
 }
 
+/** Shown as «Instrucción oficial»: kept only when the source says it word for word (case and accents aside). */
+const quoted = (c: Candidato, cita: string | null): string | null =>
+  cita && findPhrase(fold(`${c.titulo} ${c.texto}`), cita) >= 0 ? cita : null;
+
 function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
   const comunas = comunasDe(c, r);
   return {
@@ -122,7 +127,7 @@ function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
     region: c.region,
     alcance: c.alcance,
     fuente: { ...c.fuente, nombre: c.medio ?? c.fuente.nombre },
-    cita_oficial: r.cita_oficial,
+    cita_oficial: quoted(c, r.cita_oficial),
     // A commune center is not the place of the news; maps are for events with a real location.
     ubicacion: null,
     publicado_en: c.publicado_en,

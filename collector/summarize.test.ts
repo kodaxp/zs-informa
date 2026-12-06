@@ -410,3 +410,21 @@ describe('runSummarize looks for the detail of urgent title-only news', () => {
     expect(failed.nuevas[0]!.otras_fuentes).toBeUndefined();
   });
 });
+
+describe('runSummarize keeps only official instructions found in the source', () => {
+  it('keeps a quote that is in the title or text, whatever its case and accents', async () => {
+    const { nuevas } = await run(
+      [cand('a', { texto: 'Senapred indicó: evacuar la ribera del río Lenca de inmediato.' })],
+      fakeAi({ a: { cita_oficial: 'Evacuar la ribera del rio Lenca' } }).client,
+    );
+    expect(nuevas[0]!.cita_oficial).toBe('Evacuar la ribera del rio Lenca');
+  });
+
+  it('drops a quote that the source does not say', async () => {
+    const { nuevas } = await run(
+      [cand('a', { texto: 'Senapred monitorea el río Lenca.' })],
+      fakeAi({ a: { cita_oficial: 'Evacuar la ribera del río Lenca' } }).client,
+    );
+    expect(nuevas[0]!.cita_oficial).toBeNull();
+  });
+});
