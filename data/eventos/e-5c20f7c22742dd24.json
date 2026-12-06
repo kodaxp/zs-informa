@@ -3,7 +3,7 @@
   "tipo": "corte_agua",
   "categoria": "servicios",
   "titulo": "Suministro de agua potable normalizado en Rahue tras corte masivo",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -131,5 +131,5 @@
   ],
   "creado_en": "2026-12-04T10:16:00.000Z",
   "actualizado_en": "2026-12-06T14:37:00.000Z",
-  "fijado": true
+  "fijado": false
 }
