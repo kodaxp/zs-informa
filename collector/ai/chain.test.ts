@@ -120,7 +120,7 @@ describe('createOpenAiCompatibleClient', () => {
       model: 'm',
       messages: [{ role: 'system', content: 'sys' }, { role: 'user', content: 'p' }],
       response_format: { type: 'json_schema', json_schema: { name: 'respuesta', schema: { type: 'object' } } },
-      temperature: 0.2,
+      temperature: 0,
     });
   });
 

@@ -13,6 +13,9 @@ export interface AiClient {
 }
 
 /** The AI cannot answer now (quota or overload); the run stops and the items wait for the next one. */
+/** Same answer for the same news: classification and summaries are not creative work. */
+export const TEMPERATURE = 0;
+
 export class RetryLaterError extends Error {
   constructor(message = 'AI unavailable, retry later') {
     super(message);

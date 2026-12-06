@@ -1,5 +1,5 @@
 import { GoogleGenAI } from '@google/genai';
-import { type AiClient, RetryLaterError } from './client.ts';
+import { type AiClient, RetryLaterError, TEMPERATURE } from './client.ts';
 
 // Verified on 4 Dec 2026 with a free-tier key: 3.7 and 3.8 flash answered 503 (high demand),
 // 2.5 flash is no longer available to new users.
@@ -26,7 +26,7 @@ export function createGeminiClient(apiKey: string, model = DEFAULT_MODEL): AiCli
             systemInstruction: system,
             responseMimeType: 'application/json',
             responseJsonSchema: schema,
-            temperature: 0.2,
+            temperature: TEMPERATURE,
           },
         });
         return JSON.parse(res.text ?? '');

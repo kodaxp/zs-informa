@@ -1,4 +1,4 @@
-import { type AiClient, RetryLaterError } from './client.ts';
+import { type AiClient, RetryLaterError, TEMPERATURE } from './client.ts';
 
 // Adapter for providers with the OpenAI chat completions API (Groq, OpenRouter).
 // Structured output uses `response_format: json_schema` in best-effort mode: the schema has optional
@@ -34,7 +34,7 @@ export function createOpenAiCompatibleClient({ baseUrl, apiKey, model, fetchFn =
             { role: 'user', content: prompt },
           ],
           response_format: { type: 'json_schema', json_schema: { name: 'respuesta', schema } },
-          temperature: 0.2,
+          temperature: TEMPERATURE,
         }),
       }).catch((err: unknown) => {
         if (err instanceof Error && err.name === 'TimeoutError') throw new RetryLaterError(`timeout after ${timeoutMs} ms`);

@@ -102,6 +102,7 @@ describe('parseAiResponse', () => {
     expect(SYSTEM_INSTRUCTION).toContain('porque: si descartas, una frase corta');
     expect(SYSTEM_INSTRUCTION).toContain('se publica si trae algo práctico');
     expect(SYSTEM_INSTRUCTION).toContain('el titulo y el resumen parten por eso práctico');
+    expect(SYSTEM_INSTRUCTION).toContain('Una actividad que ya ocurrió (ceremonia, celebración, inauguración, desfile) se descarta como "aniversario", salvo que deje algo que la gente pueda hacer después');
   });
 
   it('allows the name and description only in searches for missing people', () => {
@@ -123,7 +124,8 @@ describe('parseAiResponse', () => {
   it('asks only for urgency and reach, with a defined scale', () => {
     expect(Object.keys(RESPONSE_SCHEMA.properties.items.items.properties.puntajes.properties)).toEqual(['urgencia', 'alcance']);
     expect(SYSTEM_INSTRUCTION).toContain('urgencia: 5 hay que actuar ahora, 4 hoy, 3 en los próximos días, 2 en semanas, 1 no pide nada');
-    expect(SYSTEM_INSTRUCTION).toContain('alcance: 5 toda la región, 4 una comuna completa o más, 3 varios sectores o barrios, 2 un sector, una calle o un grupo, 1 pocas personas');
+    expect(SYSTEM_INSTRUCTION).toContain('alcance: a cuántas personas esto les cambia algo o les pide algo. 5 toda la región, 4 una comuna completa o más, 3 varios sectores o barrios, 2 un sector, una calle o un grupo, 1 pocas personas');
+    expect(SYSTEM_INSTRUCTION).toContain('Si no le cambia nada a nadie (una ceremonia, un balance, un reconocimiento), 1');
     expect(SYSTEM_INSTRUCTION).not.toContain('cercania');
   });
 
