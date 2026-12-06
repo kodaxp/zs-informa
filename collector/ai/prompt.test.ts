@@ -73,6 +73,8 @@ describe('buildPrompt', () => {
   it('asks the national question only for national items', () => {
     expect(buildPrompt([cand()], [])).not.toContain('efecto_regional: responde');
     expect(buildPrompt([cand({ alcance: 'nacional', comunas: [] })], [])).toContain('efecto_regional: responde');
+    expect(buildPrompt([cand({ alcance: 'nacional', comunas: [] })], [])).toContain('en los próximos 7 días, o trae un plazo o una fecha concreta (postular a un bono hasta el 31, un alza desde enero');
+    expect(buildPrompt([cand({ alcance: 'nacional', comunas: [] })], [])).not.toContain('esta semana');
   });
 
   it('keeps the closed category list without sports', () => {

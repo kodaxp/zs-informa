@@ -136,7 +136,7 @@ export function buildPrompt(items: Candidato[], published: PublishedTitle[], ope
     }),
   );
   const national = items.some((c) => c.alcance === 'nacional')
-    ? '\nPara los elementos con alcance "nacional", efecto_regional: responde true solo si cambia algo práctico para alguien en Los Lagos esta semana (una ley que cambia cuentas o trámites, un bono con plazo, un paro que corta rutas, el día de una elección). Una pelea, una declaración o una encuesta es false. Si es false, descartar con motivo "sin_efecto_regional".\n'
+    ? '\nPara los elementos con alcance "nacional", efecto_regional: responde true solo si cambia algo práctico para alguien en Los Lagos en los próximos 7 días, o trae un plazo o una fecha concreta (postular a un bono hasta el 31, un alza desde enero, un paro que corta rutas, el día de una elección). Una pelea, una declaración o una encuesta es false. Si es false, descartar con motivo "sin_efecto_regional".\n'
     : '';
   const already = published.length
     ? `Ya publicadas en las últimas 48 horas (para detectar repetidas):\n${published.map((p) => `${p.id}: ${p.titulo}`).join('\n')}\n`
