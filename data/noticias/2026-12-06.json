@@ -34,5 +34,31 @@
     "evento_id": null,
     "validacion": "no_aplica",
     "duplicada_de": "c380fb1921d93366"
+  },
+  {
+    "id": "f0edd3a6e81081f9",
+    "titulo": "Inician Programa para Pequeñas Localidades en Cocham3",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "cochamo"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IVjZIbktIZ1NDejJTTkYxV3BtdTBLX3lDZTRwMTlrZFRBbHB2RmRBME0yWGc2eUtJRlhtTzVWUEtZTGxpYlZqY0pzYld1OWxjYTk1TFo0Ti1Ma25qZk5tT003eVFpTVgwRWtiX2p6dkI4a0FQcXc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T14:11:00.000Z",
+    "detectado_en": "2026-12-06T14:21:32.307Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
