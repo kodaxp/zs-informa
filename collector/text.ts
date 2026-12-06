@@ -52,5 +52,6 @@ export function bodyText(html: string): string {
   const text = htmlToText(html.replace(INLINE_TAGS, '')).replace(WORDPRESS_FOOTER, '');
   if (text.length <= BODY_MAX) return text;
   const cut = text.slice(0, BODY_MAX);
-  return `${cut.slice(0, cut.lastIndexOf(' '))}…`;
+  const space = cut.lastIndexOf(' ');
+  return `${space > 0 ? cut.slice(0, space) : cut}…`;
 }

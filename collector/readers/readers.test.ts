@@ -104,6 +104,10 @@ describe('bodyText', () => {
     );
   });
 
+  it('caps a body with no spaces at the limit', () => {
+    expect(bodyText('x'.repeat(BODY_MAX + 50))).toBe(`${'x'.repeat(BODY_MAX)}…`);
+  });
+
   it('caps a long body at a word boundary, ending with an ellipsis', () => {
     const long = `<p>${'palabra '.repeat(1000)}</p>`;
     const text = bodyText(long);

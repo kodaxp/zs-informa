@@ -232,3 +232,20 @@ describe('POST feeds', () => {
     expect(reporte.errores).toEqual([]);
   });
 });
+
+describe('body lookup order', () => {
+  it('looks up emergencies first when the lookup cap leaves some out', async () => {
+    const GN_ONE: FuenteConfig = { ...GN, feeds: [{ url: 'https://news.google.com/rss/one' }] };
+    const titles = ['Feria costumbrista en Frutillar', 'Corte de agua en Frutillar', 'Incendio forestal en Frutillar'];
+    const feed = `<rss><channel>${titles
+      .map((t, i) => `<item><title>${t} - Diario</title><link>https://news.google.com/${i}</link><pubDate>${ago(30)}</pubDate><source url="https://x">Diario</source></item>`)
+      .join('')}</channel></rss>`;
+    const asked: string[] = [];
+    await runCollector({
+      fuentes: [GN_ONE], fetchText: async () => feed, now: NOW, estado: emptyState(),
+      detectPlaces: createPlaceDetector(loadComunas()), exclusiones: loadExclusiones(),
+      buscarCuerpo: async ({ titulo }) => { asked.push(titulo); return null; },
+    });
+    expect(asked).toEqual(['Incendio forestal en Frutillar', 'Corte de agua en Frutillar', 'Feria costumbrista en Frutillar']);
+  });
+});

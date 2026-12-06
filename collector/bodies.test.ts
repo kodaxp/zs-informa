@@ -89,6 +89,21 @@ describe('createBodyFinder', () => {
     expect(await find(item('Incendio de una casa en Llau Llao', 'Periódico El Insular'))).toEqual({ texto: P1, url: 'https://elinsular.cl/incendio/' });
   });
 
+  it('does not take an article from days apart or one whose URL is about much more than the title', async () => {
+    const old = 'https://dos.cl/noticia/actualidad/2026/11/20/corte-de-agua-en-osorno';
+    const longer = 'https://dos.cl/noticia/actualidad/2026/12/05/corte-de-agua-en-osorno-deja-sin-clases-a-cinco-colegios-de-rahue-y-ovejeria';
+    const { find } = finder({ 'https://dos.cl/sitemap/2026/12/posts.xml': urlset(old, longer), [old]: html([P1]), [longer]: html([P2]) });
+    expect(await find(item('Corte de agua en Osorno', 'Diario de Osorno'))).toBeNull();
+  });
+
+  it('does not take a WordPress post published days apart from the item', async () => {
+    const search = 'https://elinsular.cl/wp-json/wp/v2/posts?per_page=5&_fields=date_gmt,link,title,content&search=' + encodeURIComponent('Corte de agua en Castro');
+    const { find } = finder({
+      [search]: JSON.stringify([{ date_gmt: '2026-11-28T10:00:00', link: 'https://elinsular.cl/viejo/', title: { rendered: 'Corte de agua en Castro' }, content: { rendered: `<p>${P1}</p>` } }]),
+    });
+    expect(await find(item('Corte de agua en Castro', 'El Insular'))).toBeNull();
+  });
+
   it('returns null for outlets without a route, unmatched titles and failed downloads', async () => {
     const { find } = finder({ 'https://dos.cl/sitemap/2026/12/posts.xml': urlset(ARTICLE) });
     expect(await find(item('Cierran calle Ramírez por encendido de luces', 'SoyChile.cl'))).toBeNull();

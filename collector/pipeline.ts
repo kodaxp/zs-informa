@@ -67,6 +67,13 @@ export interface RunInput {
 /** Body lookups per run: a first run or a backfill finds hundreds of title-only items. */
 export const MAX_BODY_LOOKUPS = 60;
 
+/** Emergencies first, then weather and services: the lookup cap must not leave an emergency without its body. */
+const LOOKUP_ORDER: (string | null)[] = ['emergencias', 'clima', 'servicios'];
+const lookupRank = (c: Candidato): number => {
+  const i = LOOKUP_ORDER.indexOf(c.categoria_sugerida);
+  return i < 0 ? LOOKUP_ORDER.length : i;
+};
+
 export const emptyState = (): Estado => ({ vistos: {}, fuentes: {} });
 
 /** Readers get the run time too: the SEC data carries no date of its own. */
@@ -175,7 +182,10 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
   const cuerpos = { buscados: 0, encontrados: 0 };
   const buscar = input.buscarCuerpo;
   if (buscar) {
-    const sinTexto = candidatos.filter((c) => !c.texto.trim()).slice(0, MAX_BODY_LOOKUPS);
+    const sinTexto = candidatos
+      .filter((c) => !c.texto.trim())
+      .sort((a, b) => lookupRank(a) - lookupRank(b))
+      .slice(0, MAX_BODY_LOOKUPS);
     cuerpos.buscados = sinTexto.length;
     await pool(sinTexto, CONCURRENCY, async (c) => {
       const body = await buscar(c).catch(() => null);

@@ -60,6 +60,8 @@ describe('detectPlaces', () => {
     expect(detect('Corte de la Ruta 215 por accidente').comunas).toEqual(['osorno', 'puyehue']);
     expect(detect('Taco en la ruta V-505 hacia Nueva Braunau').comunas).toEqual(['puerto-varas']);
     expect(detect('Cierran el bypass de la W-55 por socavón').comunas).toEqual(['castro', 'dalcahue']);
+    // Whole words only: U-40 is not U-400.
+    expect(detect('Corte en la ruta U-400').enRegion).toBe(false);
   });
 
   it('needs regional context for the Carretera Austral, which also crosses Aysén', () => {

@@ -26,6 +26,27 @@ export type BodyFinder = (item: { titulo: string; medio: string | null; publicad
 
 /** Share of the title's words that must appear in the article URL or title. */
 export const MIN_MATCH = 0.8;
+/** And the other way round: a short, recurring headline ("Corte de agua en Osorno") must not take a longer, different story. */
+const MIN_REVERSE_MATCH = 0.5;
+/** An article published further apart than this is another story with the same headline. */
+const MAX_DAYS_APART = 3;
+
+const DAY_MS = 24 * 3600_000;
+const closeInTime = (item: string, article: Date | null): boolean =>
+  article === null || Math.abs(new Date(item).getTime() - article.getTime()) <= MAX_DAYS_APART * DAY_MS;
+
+/** Date in an article URL (/2026/12/05/), or null when the URL has no full date. */
+function urlDate(url: string): Date | null {
+  const m = /\/(20\d{2})\/(\d{2})\/(\d{2})\//.exec(url);
+  return m ? new Date(`${m[1]}-${m[2]}-${m[3]}T12:00:00Z`) : null;
+}
+
+/** Last path segment of an article URL, the slug that repeats its title. */
+const slug = (url: string): string => decodeURIComponent((URL.parse(url)?.pathname ?? '').replace(/\/$/, '').split('/').pop() ?? '').replace(/\.\w+$/, '');
+
+/** Title and candidate text (a URL slug or another title) are about the same story, in both directions. */
+const sameStory = (titulo: string, other: string): number =>
+  titleMatch(other, titulo) >= MIN_REVERSE_MATCH ? titleMatch(titulo, other) : 0;
 /** Shorter paragraphs are captions, share buttons or bylines. */
 const MIN_PARAGRAPH = 40;
 /** Outlet promotion inside or right after the body: newsletter, social channels, copyright. */
@@ -101,18 +122,20 @@ export function createBodyFinder(sources: BodySource[], fetchText: FetchText): B
     return newest ? urlsOf(newest) : [];
   }
 
-  async function viaWordpress(site: string, titulo: string): Promise<Body | null> {
+  async function viaWordpress(site: string, titulo: string, date: string): Promise<Body | null> {
     const json = await fetchText(`${wordpressPostsUrl(site, 5)}&search=${encodeURIComponent(titulo)}`);
     const best = parseWordpress(json)
-      .map((p) => ({ p, score: titleMatch(titulo, p.titulo) }))
-      .filter((x) => x.score >= MIN_MATCH && x.p.texto)
+      .filter((p) => p.texto && closeInTime(date, new Date(p.publicado_en)))
+      .map((p) => ({ p, score: sameStory(titulo, p.titulo) }))
+      .filter((x) => x.score >= MIN_MATCH)
       .sort((a, b) => b.score - a.score)[0];
     return best ? { texto: best.p.texto, url: best.p.url } : null;
   }
 
   async function viaSitemap(s: BodySource, titulo: string, date: string): Promise<Body | null> {
     const best = (await sitemapUrls(s, date))
-      .map((url) => ({ url, score: titleMatch(titulo, decodeURIComponent(url)) }))
+      .filter((url) => closeInTime(date, urlDate(url)))
+      .map((url) => ({ url, score: sameStory(titulo, slug(url)) }))
       .filter((x) => x.score >= MIN_MATCH)
       .sort((a, b) => b.score - a.score)[0];
     if (!best) return null;
@@ -124,7 +147,7 @@ export function createBodyFinder(sources: BodySource[], fetchText: FetchText): B
     const s = medio ? byMedio.get(medio.toLowerCase()) : undefined;
     if (!s || !htmlToText(titulo)) return null;
     try {
-      return s.wordpress ? await viaWordpress(s.wordpress, titulo) : await viaSitemap(s, titulo, publicado_en);
+      return s.wordpress ? await viaWordpress(s.wordpress, titulo, publicado_en) : await viaSitemap(s, titulo, publicado_en);
     } catch {
       // A failed lookup leaves the item as it was: title only.
       return null;
