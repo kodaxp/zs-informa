@@ -1,0 +1,43 @@
+{
+  "id": "e-93e8a3596c54178d",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Corte de agua en Río Negro hasta las 00:00 horas",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-06T19:00:00.000Z"
+    }
+  ],
+  "comunas": [
+    "rio-negro"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La interrupción afecta a los sectores Aysén, Balmaceda, Caupolicán, Lautaro y Punta Arenas debido a una falla en la matriz de distribución. El hecho fue informado por Suralis.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-06T08:15:00.000Z",
+      "texto": "Suralis reporta un corte de agua no programado por falla de matriz que afecta a los sectores Cauquenes, Concepción, Linares, Valparaíso, Balmaceda y Talca en Río Negro, vigente hasta las 13:15 horas del 6 de diciembre de 2026.",
+      "fuente": "Suralis",
+      "url": "https://www.suralis.cl/#corte/25025333",
+      "nivel": "medio",
+      "oficial": true
+    },
+    {
+      "hora": "2026-12-06T19:00:00.000Z",
+      "texto": "Afecta a los sectores Aysén, Balmaceda, Caupolicán, Lautaro y Punta Arenas en Río Negro. Se debe a una falla en la matriz de distribución y se extiende hasta las 00:00 horas, según informó Suralis.",
+      "fuente": "Suralis",
+      "url": "https://www.suralis.cl/#corte/25025336",
+      "nivel": "alto",
+      "oficial": true
+    }
+  ],
+  "creado_en": "2026-12-06T19:00:00.000Z",
+  "actualizado_en": "2026-12-06T19:00:00.000Z",
+  "fijado": true
+}

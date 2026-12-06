@@ -1,0 +1,36 @@
+{
+  "id": "e-010ec7963e4e9ef5",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Reabren el Paso Cardenal Samoré en Puyehue",
+  "estado": "finalizado",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-06T15:00:00.000Z"
+    }
+  ],
+  "comunas": [
+    "puyehue"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El paso fronterizo fue habilitado. Así lo informó Paislobo Prensa.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-06T15:00:00.000Z",
+      "texto": "Reabren el Paso Cardenal Samoré en Puyehue",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXk2WjltZWtrRkFSUXV6VUQydHhWd2xlVGdJLUxaUUNWNVJpa29PbWR3Vlprck96dmJ2SkQzVjExc09QUS1pMXRoX0FoODZoVVJnTjZnQTRMRUFZNThpRVIyVmJ3QXFDQkZHdnk2a3pkMF83a210cExmMjBSUktTcw?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-06T15:00:00.000Z",
+  "actualizado_en": "2026-12-06T15:00:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-06T15:00:00.000Z"
+}

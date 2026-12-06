@@ -1,0 +1,36 @@
+{
+  "id": "e-20fab557db8d765b",
+  "tipo": "incendio",
+  "categoria": "servicios",
+  "titulo": "Controlado incendio en relleno sanitario de Puerto Varas",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-06T19:23:00.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-varas"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El fuego en el recinto fue controlado y el lugar sigue operativo. La información fue entregada por Cooperativa.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-06T19:23:00.000Z",
+      "texto": "Puerto Varas: Incendio en relleno sanitario fue controlado y recinto sigue operativo",
+      "fuente": "Cooperativa",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQS1kSlRvTHdCN2N4VVVPX0tlUUxEVDYySjdRd1BGd2N5WHNySTNBaktpWEJjRXJJaEp4OHBuM25mNFJLeVFKaE5HX3ZmaHVqQTktNmx1eWs4eTJiVGpkQTNpdVFUdDE1bERIWmM3NDR5MEh1ZUtyWHlxZGxhSVBhbGZDbWljaFFpZjh0VWpodmo1eW9JRVkwWGxMUFNPSUtkRm52bUVjVDVjSC00YWxhTmY5NDJMdVcwQ3dqakc3ZFlQTDZia3VSTkJGQXdCdGRpekFpeEJBdmNIc1N0bWdmNHBVeHBTZ9IBjAFBVV95cUxNWWhfU1psSVNpTkkxZXN4YmdOMnBqWWZGMWllblU0eEE0dE1mcUw2QTdIRnVjTmxkaUVTUWxsdk5ZRm5LY3A2d3JSTDNtcDV4S0Q3SUp1ZTRxUTlFa1p6bUxXQnBBbm1jb3VrNjdQTmlpMzhyV0l2RUNlTFFSWlR0bGJJQzJySVRCbVFyRQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-06T19:23:00.000Z",
+  "actualizado_en": "2026-12-06T19:23:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-06T19:23:00.000Z"
+}

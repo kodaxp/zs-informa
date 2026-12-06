@@ -1,0 +1,80 @@
+{
+  "id": "e-26499a93f4ea7de8",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Repuesto servicio de agua potable en Rahue Alto y Rahue Bajo, Osorno",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-05T13:05:43.000Z"
+    },
+    {
+      "nivel": "medio",
+      "desde": "2026-12-06T14:37:00.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El suministro fue totalmente restablecido tras una rotura de matriz que afectó a unas 60 mil personas. La Superintendencia de Servicios Sanitarios inició una investigación y fiscalizará compensaciones económicas a Suralis. El municipio evaluará exigir compensaciones por los gastos operativos. La información fue reportada por Radio Sago, CLG Medios, BioBioChile, Diario de Osorno y Publimicro.",
+  "cita_oficial": "Dejar correr el agua unos momentos antes de tomarla o usarla para cocinar",
+  "actualizaciones": [
+    {
+      "hora": "2026-12-05T13:05:43.000Z",
+      "texto": "Emergencia sanitaria en Osorno: 60 mil clientes afectados por interrupción de agua",
+      "fuente": "Publimicro",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOai1iYnlNYzVVWm8zdGRaODJhOXlkQ3FJV2J1SUxvaEFJUzhIN3paNDc5aldLRVRsbzJhSEIzblZRdEZveWp4OHREcHREQmd3NXNzU0F4ekVQM1pub1BHdFVIQy1QM0QwZGhDcmJlRWNUVGhyMnc0UkRWTDNhdGNkSUxhUkU4YU9adDRsRHBOUEJQNUVOWEltWEhGLTd3OVltZjBfcjh1djlXTU1tUWNCdUZ1YlFjNHFrMEp6Nk16UFZfeG1DMkE?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-05T14:11:07.000Z",
+      "texto": "El servicio de agua potable quedó totalmente restablecido anoche en Rahue Alto tras la reparación de una matriz dañada. La emergencia afectó a más de 15.800 clientes y requirió la habilitación de 41 puntos de abastecimiento y operativos municipales.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/osorno-suministro-de-agua-potable-quedo-normalizado-anoche-en-rahue-alto/",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-05T16:18:07.000Z",
+      "texto": "La sanitaria Suralis informó la reposición total del servicio de agua potable en Rahue Bajo a las 3:30 de la madrugada del sábado. La interrupción dejó sin suministro a unas 60 mil personas desde la noche del jueves debido a una rotura de matriz.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/suralis-restablece-suministro-en-rahue-bajo-tras-corte-que-afecto-a-60-mil-personas/",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-05T17:56:09.000Z",
+      "texto": "Tras el masivo corte de agua que afectó a Rahue Alto durante más de 24 horas, el alcalde Jaime Bertín y el delegado presidencial cuestionaron la capacidad de respuesta de Suralis. El municipio evaluará exigir compensaciones económicas por los gastos operativos desplegados durante la emergencia.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/05/corte-de-agua-en-osorno-critican-respuesta-de-empresa-suralis-y-alcalde-evalua-exigir-compensaciones.shtml",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-05T22:40:01.000Z",
+      "texto": "La Municipalidad de Osorno dispuso seis estanques de 5 mil litros y entrega agua envasada a vecinos afectados en Rahue Alto, con puntos en Chacarilla con Azapa, República con El Arrayán y Azapa con Tacora. Las familias con pacientes postrados o adultos mayores pueden solicitar asistencia al *4111.",
+      "fuente": "Diario de Osorno",
+      "url": "https://www.diariodeosorno.cl/noticia/actualidad/2026/12/municipio-de-osorno-instala-seis-estanques-de-5-mil-litros-para-vecinos-de-rahue-alto-sin-agua-potable",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-06T14:37:00.000Z",
+      "texto": "La Superintendencia de Servicios Sanitarios inició un procedimiento investigativo y fiscalizará compensaciones económicas a Suralis por el prolongado corte de agua potable que afectó a Rahue Alto Norte y otros sectores de Osorno.",
+      "fuente": "Diario de Osorno",
+      "url": "https://www.diariodeosorno.cl/noticia/actualidad/2026/12/inician-investigacion-contra-suralis-por-prolongado-corte-de-agua-potable-en-osorno",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-05T13:05:43.000Z",
+  "actualizado_en": "2026-12-06T14:37:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-05T16:18:07.000Z"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "e-bd7f42b455647227",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Adelantan prohibición de quemas controladas en la Región de Los Lagos",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-05T13:34:19.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt",
+    "osorno",
+    "llanquihue",
+    "palena"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La medida rige desde el 4 de diciembre hasta el 14 de marzo de 2027 en Osorno y Llanquihue, y hasta el 31 de marzo de 2027 en Chiloé y Palena. Un avión AT con capacidad para 2.300 litros de agua llegó al aeródromo La Paloma para apoyar el combate de incendios. Así lo informó la Corporación Nacional Forestal y Soy de Osorno.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-05T13:34:19.000Z",
+      "texto": "Un avión AT con capacidad para 2.300 litros de agua llegó al aeródromo La Paloma de Puerto Montt para apoyar el combate de cuatro incendios activos en la región. Las autoridades llamaron a extremar la prevención ante las altas temperaturas.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/05/conaf-refuerza-combate-de-incendios-forestales-en-los-lagos-con-avion-at-de-2-300-litros-de-agua/",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-05T17:47:28.000Z",
+      "texto": "La Corporación Nacional Forestal determinó adelantar la prohibición de quemas controladas en la Región de Los Lagos debido a las altas temperaturas. La medida rige desde el 4 de diciembre y se extiende hasta el 14 de marzo de 2027 en Osorno y Llanquihue, y hasta el 31 de marzo de 2027 en Chiloé y Palena.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/05/conaf-adelanta-prohibicion-de-quemas-controladas-en-la-region-de-los-lagos-ante-por-riesgo-de-incendios-forestales/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-05T13:34:19.000Z",
+  "actualizado_en": "2026-12-05T17:47:28.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-06T23:11:20.090Z"
+}

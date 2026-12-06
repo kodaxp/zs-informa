@@ -1,223 +1,1677 @@
 {
-  "generado_en": "2026-12-04T18:23:22.860Z",
+  "generado_en": "2026-12-06T23:14:26.590Z",
   "region": "los-lagos",
   "eventos": [
     {
-      "id": "incendio-alerce-puerto-montt",
-      "tipo": "incendio",
+      "id": "e-1ecec7d1b24b4d6a",
+      "tipo": "otro",
       "categoria": "emergencias",
-      "titulo": "Incendio forestal en Alerce, Puerto Montt",
+      "titulo": "Accidente vehicular deja dos lesionados en el sector céntrico",
       "estado": "en_curso",
-      "nivel": "alto",
+      "nivel": "medio",
       "historial_nivel": [
         {
-          "nivel": "alto",
-          "desde": "2026-12-04T16:06:22.860Z"
+          "nivel": "medio",
+          "desde": "2026-12-06T19:27:00.000Z"
         }
       ],
       "comunas": [
-        "puerto-montt"
+        "osorno"
       ],
       "region": "los-lagos",
       "alcance": "regional",
-      "ubicacion": {
-        "lat": -41.398,
-        "lng": -72.903
-      },
-      "resumen_actual": "Conaf mantiene el incendio en combate en el sector de Alerce. Trabajan brigadas, bomberos y apoyo aéreo. Se pide no acercarse y dejar libres los accesos.",
+      "ubicacion": null,
+      "resumen_actual": "La emergencia movilizó a dos carros de Bomberos tras una colisión entre dos vehículos particulares. La información fue entregada por el Diario de Osorno.",
       "cita_oficial": null,
       "actualizaciones": [
         {
-          "hora": "2026-12-04T16:06:22.860Z",
-          "texto": "Primer aviso: incendio forestal en el sector de Alerce.",
-          "fuente": "Conaf",
-          "url": "https://www.conaf.cl/incendios/situacion-actual-y-pronostico-de-incendios/"
-        },
-        {
-          "hora": "2026-12-04T16:41:22.860Z",
-          "texto": "Bomberos se suma por la cercanía de viviendas.",
-          "fuente": "Radio Bío-Bío",
-          "url": "https://www.biobiochile.cl/"
-        },
-        {
-          "hora": "2026-12-04T17:51:22.860Z",
-          "texto": "Sigue en curso, con brigadas y apoyo aéreo. Se pide no acercarse al sector.",
-          "fuente": "Conaf",
-          "url": "https://www.conaf.cl/incendios/situacion-actual-y-pronostico-de-incendios/"
+          "hora": "2026-12-06T19:27:00.000Z",
+          "texto": "La emergencia movilizó a dos carros de Bomberos al sector céntrico tras un accidente entre dos vehículos particulares que dejó dos personas lesionadas.",
+          "fuente": "Diario de Osorno",
+          "url": "https://www.diariodeosorno.cl/noticia/emergencias/2026/12/reportan-dos-personas-lesionadas-por-accidente-vehicular-en-osorno",
+          "nivel": "medio",
+          "oficial": false
         }
       ],
-      "creado_en": "2026-12-04T16:06:22.860Z",
-      "actualizado_en": "2026-12-04T17:51:22.860Z",
-      "fijado": true
+      "creado_en": "2026-12-06T19:27:00.000Z",
+      "actualizado_en": "2026-12-06T19:27:00.000Z",
+      "fijado": false
     },
     {
-      "id": "paro-nacional-camioneros",
-      "tipo": "otro",
+      "id": "e-26499a93f4ea7de8",
+      "tipo": "corte_agua",
       "categoria": "servicios",
-      "titulo": "[Ejemplo] Paro nacional de camioneros desde el lunes",
+      "titulo": "Repuesto servicio de agua potable en Rahue Alto y Rahue Bajo, Osorno",
+      "estado": "finalizado",
+      "nivel": "medio",
+      "historial_nivel": [
+        {
+          "nivel": "alto",
+          "desde": "2026-12-05T13:05:43.000Z"
+        },
+        {
+          "nivel": "medio",
+          "desde": "2026-12-06T14:37:00.000Z"
+        }
+      ],
+      "comunas": [
+        "osorno"
+      ],
+      "region": "los-lagos",
+      "alcance": "regional",
+      "ubicacion": null,
+      "resumen_actual": "El suministro fue totalmente restablecido tras una rotura de matriz que afectó a unas 60 mil personas. La Superintendencia de Servicios Sanitarios inició una investigación y fiscalizará compensaciones económicas a Suralis. El municipio evaluará exigir compensaciones por los gastos operativos. La información fue reportada por Radio Sago, CLG Medios, BioBioChile, Diario de Osorno y Publimicro.",
+      "cita_oficial": "Dejar correr el agua unos momentos antes de tomarla o usarla para cocinar",
+      "actualizaciones": [
+        {
+          "hora": "2026-12-05T13:05:43.000Z",
+          "texto": "Emergencia sanitaria en Osorno: 60 mil clientes afectados por interrupción de agua",
+          "fuente": "Publimicro",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOai1iYnlNYzVVWm8zdGRaODJhOXlkQ3FJV2J1SUxvaEFJUzhIN3paNDc5aldLRVRsbzJhSEIzblZRdEZveWp4OHREcHREQmd3NXNzU0F4ekVQM1pub1BHdFVIQy1QM0QwZGhDcmJlRWNUVGhyMnc0UkRWTDNhdGNkSUxhUkU4YU9adDRsRHBOUEJQNUVOWEltWEhGLTd3OVltZjBfcjh1djlXTU1tUWNCdUZ1YlFjNHFrMEp6Nk16UFZfeG1DMkE?oc=5",
+          "nivel": "medio",
+          "oficial": false
+        },
+        {
+          "hora": "2026-12-05T14:11:07.000Z",
+          "texto": "El servicio de agua potable quedó totalmente restablecido anoche en Rahue Alto tras la reparación de una matriz dañada. La emergencia afectó a más de 15.800 clientes y requirió la habilitación de 41 puntos de abastecimiento y operativos municipales.",
+          "fuente": "Radio Sago",
+          "url": "https://www.radiosago.cl/osorno-suministro-de-agua-potable-quedo-normalizado-anoche-en-rahue-alto/",
+          "nivel": "medio",
+          "oficial": false
+        },
+        {
+          "hora": "2026-12-05T16:18:07.000Z",
+          "texto": "La sanitaria Suralis informó la reposición total del servicio de agua potable en Rahue Bajo a las 3:30 de la madrugada del sábado. La interrupción dejó sin suministro a unas 60 mil personas desde la noche del jueves debido a una rotura de matriz.",
+          "fuente": "CLG Medios",
+          "url": "https://clgmedios.cl/regional/suralis-restablece-suministro-en-rahue-bajo-tras-corte-que-afecto-a-60-mil-personas/",
+          "nivel": "medio",
+          "oficial": false
+        },
+        {
+          "hora": "2026-12-05T17:56:09.000Z",
+          "texto": "Tras el masivo corte de agua que afectó a Rahue Alto durante más de 24 horas, el alcalde Jaime Bertín y el delegado presidencial cuestionaron la capacidad de respuesta de Suralis. El municipio evaluará exigir compensaciones económicas por los gastos operativos desplegados durante la emergencia.",
+          "fuente": "BioBioChile",
+          "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/05/corte-de-agua-en-osorno-critican-respuesta-de-empresa-suralis-y-alcalde-evalua-exigir-compensaciones.shtml",
+          "nivel": "medio",
+          "oficial": false
+        },
+        {
+          "hora": "2026-12-05T22:40:01.000Z",
+          "texto": "La Municipalidad de Osorno dispuso seis estanques de 5 mil litros y entrega agua envasada a vecinos afectados en Rahue Alto, con puntos en Chacarilla con Azapa, República con El Arrayán y Azapa con Tacora. Las familias con pacientes postrados o adultos mayores pueden solicitar asistencia al *4111.",
+          "fuente": "Diario de Osorno",
+          "url": "https://www.diariodeosorno.cl/noticia/actualidad/2026/12/municipio-de-osorno-instala-seis-estanques-de-5-mil-litros-para-vecinos-de-rahue-alto-sin-agua-potable",
+          "nivel": "medio",
+          "oficial": false
+        },
+        {
+          "hora": "2026-12-06T14:37:00.000Z",
+          "texto": "La Superintendencia de Servicios Sanitarios inició un procedimiento investigativo y fiscalizará compensaciones económicas a Suralis por el prolongado corte de agua potable que afectó a Rahue Alto Norte y otros sectores de Osorno.",
+          "fuente": "Diario de Osorno",
+          "url": "https://www.diariodeosorno.cl/noticia/actualidad/2026/12/inician-investigacion-contra-suralis-por-prolongado-corte-de-agua-potable-en-osorno",
+          "nivel": "medio",
+          "oficial": false
+        }
+      ],
+      "creado_en": "2026-12-05T13:05:43.000Z",
+      "actualizado_en": "2026-12-06T14:37:00.000Z",
+      "fijado": false,
+      "finalizado_en": "2026-12-05T16:18:07.000Z"
+    },
+    {
+      "id": "e-7a84b4193ae10734",
+      "tipo": "clima",
+      "categoria": "servicios",
+      "titulo": "Puerto variable en Bahía Quellón",
+      "estado": "en_curso",
+      "nivel": "medio",
+      "historial_nivel": [
+        {
+          "nivel": "medio",
+          "desde": "2026-12-06T13:48:00.000Z"
+        }
+      ],
+      "comunas": [
+        "quellon"
+      ],
+      "region": "los-lagos",
+      "alcance": "regional",
+      "ubicacion": null,
+      "resumen_actual": "La navegación hacia el sur está cerrada para embarcaciones menores y se suspendieron las faenas de buceo y remolque debido a vientos de 12 nudos. La medida fue establecida por la Armada.",
+      "cita_oficial": null,
+      "actualizaciones": [
+        {
+          "hora": "2026-12-06T13:48:00.000Z",
+          "texto": "La Armada estableció condición de puerto variable en Bahía Quellón debido a vientos de 12 nudos. La navegación hacia el sur se encuentra cerrada para embarcaciones menores y están suspendidas las faenas de buceo y remolque.",
+          "fuente": "Armada (Directemar)",
+          "url": "https://sitport.directemar.cl/#restriccion/99077",
+          "nivel": "medio",
+          "oficial": true
+        }
+      ],
+      "creado_en": "2026-12-06T13:48:00.000Z",
+      "actualizado_en": "2026-12-06T13:48:00.000Z",
+      "fijado": false
+    },
+    {
+      "id": "e-9385bfe5654c3714",
+      "tipo": "corte_agua",
+      "categoria": "servicios",
+      "titulo": "Corte de agua en Corte Alto, Purranque, hasta las 05:50",
+      "estado": "en_curso",
+      "nivel": "medio",
+      "historial_nivel": [
+        {
+          "nivel": "medio",
+          "desde": "2026-12-06T00:50:00.000Z"
+        }
+      ],
+      "comunas": [
+        "purranque"
+      ],
+      "region": "los-lagos",
+      "alcance": "regional",
+      "ubicacion": null,
+      "resumen_actual": "La interrupción no programada afecta a los sectores Antonio Varas, Manuel Montt y Phillippi debido a una falla de matriz. Así lo informó Suralis.",
+      "cita_oficial": null,
+      "actualizaciones": [
+        {
+          "hora": "2026-12-06T00:50:00.000Z",
+          "texto": "Suralis informa un corte de agua no programado por falla de matriz en los sectores Antonio Varas, Manuel Montt y Phillippi de Corte Alto, Purranque, vigente hasta las 05:50 horas.",
+          "fuente": "Suralis",
+          "url": "https://www.suralis.cl/#corte/25025332",
+          "nivel": "medio",
+          "oficial": true
+        }
+      ],
+      "creado_en": "2026-12-06T00:50:00.000Z",
+      "actualizado_en": "2026-12-06T00:50:00.000Z",
+      "fijado": false
+    },
+    {
+      "id": "e-93e8a3596c54178d",
+      "tipo": "corte_agua",
+      "categoria": "servicios",
+      "titulo": "Corte de agua en Río Negro hasta las 00:00 horas",
       "estado": "en_curso",
       "nivel": "alto",
       "historial_nivel": [
         {
           "nivel": "alto",
-          "desde": "2026-12-04T15:36:22.860Z"
+          "desde": "2026-12-06T19:00:00.000Z"
         }
       ],
-      "comunas": [],
+      "comunas": [
+        "rio-negro"
+      ],
       "region": "los-lagos",
-      "alcance": "nacional",
+      "alcance": "regional",
       "ubicacion": null,
-      "resumen_actual": "Gremios anuncian un paro con posibles cortes en la Ruta 5. Podría afectar el abastecimiento de combustible y alimentos en la región.",
+      "resumen_actual": "La interrupción afecta a los sectores Aysén, Balmaceda, Caupolicán, Lautaro y Punta Arenas debido a una falla en la matriz de distribución. El hecho fue informado por Suralis.",
       "cita_oficial": null,
       "actualizaciones": [
         {
-          "hora": "2026-12-04T15:36:22.860Z",
-          "texto": "Posibles cortes en la Ruta 5; podría afectar el abastecimiento de combustible en la región.",
-          "fuente": "Radio Bío-Bío",
-          "url": "https://www.biobiochile.cl/"
+          "hora": "2026-12-06T08:15:00.000Z",
+          "texto": "Suralis reporta un corte de agua no programado por falla de matriz que afecta a los sectores Cauquenes, Concepción, Linares, Valparaíso, Balmaceda y Talca en Río Negro, vigente hasta las 13:15 horas del 6 de diciembre de 2026.",
+          "fuente": "Suralis",
+          "url": "https://www.suralis.cl/#corte/25025333",
+          "nivel": "medio",
+          "oficial": true
+        },
+        {
+          "hora": "2026-12-06T19:00:00.000Z",
+          "texto": "Afecta a los sectores Aysén, Balmaceda, Caupolicán, Lautaro y Punta Arenas en Río Negro. Se debe a una falla en la matriz de distribución y se extiende hasta las 00:00 horas, según informó Suralis.",
+          "fuente": "Suralis",
+          "url": "https://www.suralis.cl/#corte/25025336",
+          "nivel": "alto",
+          "oficial": true
         }
       ],
-      "creado_en": "2026-12-04T15:36:22.860Z",
-      "actualizado_en": "2026-12-04T15:36:22.860Z",
+      "creado_en": "2026-12-06T19:00:00.000Z",
+      "actualizado_en": "2026-12-06T19:00:00.000Z",
       "fijado": true
     }
   ],
   "noticias": [
     {
-      "region": "los-lagos",
-      "alcance": "regional",
-      "cita_oficial": null,
-      "evento_id": null,
-      "validacion": "no_aplica",
-      "id": "alerta-calor-extremo",
-      "titulo": "Alerta por calor extremo hasta esta tarde",
-      "resumen": "La Dirección Meteorológica mantiene la alerta por calor extremo. Evita exponerte al sol en las horas de más calor.",
-      "categoria": "clima",
-      "nivel": "medio",
-      "comunas": [],
-      "provincia": null,
-      "fuente": {
-        "id": "dmc",
-        "nombre": "Dirección Meteorológica",
-        "tipo": "oficial",
-        "url": "https://www.meteochile.gob.cl/"
-      },
-      "ubicacion": null,
-      "publicado_en": "2026-12-04T16:26:22.860Z",
-      "detectado_en": "2026-12-04T16:28:22.860Z",
-      "vigente_hasta": "2026-12-04T22:26:22.860Z"
-    },
-    {
-      "region": "los-lagos",
-      "alcance": "regional",
-      "cita_oficial": null,
-      "evento_id": null,
-      "validacion": "no_aplica",
-      "id": "corte-luz-saesa-puerto-montt",
-      "titulo": "Corte de luz programado en Puerto Montt",
-      "resumen": "SAESA programó una desconexión por trabajos en la red eléctrica. Revisa en la fuente si tu sector está incluido y el horario.",
-      "categoria": "servicios",
-      "nivel": "medio",
-      "comunas": [
-        "puerto-montt"
-      ],
-      "provincia": "llanquihue",
-      "fuente": {
-        "id": "saesa",
-        "nombre": "SAESA",
-        "tipo": "oficial",
-        "url": "https://web.gruposaesa.cl/web/saesa/desconexiones-programadas"
-      },
-      "ubicacion": null,
-      "publicado_en": "2026-12-04T15:26:22.860Z",
-      "detectado_en": "2026-12-04T15:31:22.860Z",
-      "vigente_hasta": null,
-      "datos": [
-        {
-          "etiqueta": "Cuándo",
-          "valor": "[Fecha y horario según SAESA]"
-        },
-        {
-          "etiqueta": "Sectores",
-          "valor": "[Sectores según SAESA]"
-        }
-      ]
-    },
-    {
-      "region": "los-lagos",
-      "alcance": "regional",
-      "cita_oficial": null,
-      "evento_id": null,
-      "validacion": "no_aplica",
-      "id": "incendio-relleno-la-laja",
-      "titulo": "Controlado incendio en relleno sanitario La Laja",
-      "resumen": "El fuego en el relleno de Puerto Varas quedó controlado y sin heridos. La recolección de basura sigue normal.",
-      "categoria": "emergencias",
-      "nivel": "medio",
-      "comunas": [
-        "puerto-varas"
-      ],
-      "provincia": "llanquihue",
-      "fuente": {
-        "id": "municipios",
-        "nombre": "Municipalidad de Puerto Varas",
-        "tipo": "oficial",
-        "url": "https://www.ptovaras.cl/"
-      },
-      "ubicacion": null,
-      "publicado_en": "2026-12-04T13:26:22.860Z",
-      "detectado_en": "2026-12-04T13:31:22.860Z",
-      "vigente_hasta": null
-    },
-    {
-      "region": "los-lagos",
-      "alcance": "regional",
-      "cita_oficial": null,
-      "evento_id": null,
-      "validacion": "no_aplica",
-      "id": "luces-navidad-osorno",
-      "titulo": "Encendido de luces de Navidad en Osorno",
-      "resumen": "La municipalidad invita al encendido en la Plaza de Armas. Habrá cortes de tránsito en el centro durante el evento.",
+      "id": "d51c1a3ddf0345ff",
+      "titulo": "Alcalde de Osorno evalúa exigir compensación a Suralis por corte en Rahue",
+      "resumen": "El alcalde de Osorno, Jaime Bertín, analiza solicitar una compensación a Suralis para cubrir los gastos del operativo municipal durante el corte que afectó a Rahue. La medida busca que la sanitaria cubra los recursos destinados a camiones aljibe y estanques para los vecinos.",
       "categoria": "comunidad",
       "nivel": "informativo",
       "comunas": [
         "osorno"
       ],
       "provincia": "osorno",
-      "fuente": {
-        "id": "municipios",
-        "nombre": "Municipalidad de Osorno",
-        "tipo": "oficial",
-        "url": "https://www.imo.cl/"
-      },
-      "ubicacion": null,
-      "publicado_en": "2026-12-04T10:26:22.860Z",
-      "detectado_en": "2026-12-04T10:36:22.860Z",
-      "vigente_hasta": null
-    },
-    {
       "region": "los-lagos",
       "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://miradasurtv.cl/alcalde-de-osorno-evalua-exigir-compensacion-a-suralis-por-corte-en-rahue/"
+      },
       "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T22:09:17.000Z",
+      "detectado_en": "2026-12-06T23:10:22.446Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
       "evento_id": null,
       "validacion": "no_aplica",
-      "id": "resumen-semanal-seguridad",
-      "titulo": "Resumen semanal de seguridad",
-      "resumen": "Osorno: 4 robos a viviendas en Rahue Alto. Puerto Montt y Castro: [cifras por tipo y sector].",
-      "categoria": "seguridad",
-      "nivel": "informativo",
-      "comunas": [],
-      "provincia": null,
-      "fuente": {
-        "id": "resumen",
-        "nombre": "Carabineros y medios",
-        "tipo": "medio",
-        "url": "https://www.carabineros.cl/"
+      "puntajes": {
+        "urgencia": 2,
+        "alcance": 3
       },
+      "otras_fuentes": [
+        {
+          "id": "google-news",
+          "nombre": "El Reporte Diario",
+          "tipo": "medio",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbjVPR0xHdnlmR1M4OGtqRC1JQW9MT0g0UVJBQ3hRdjFCTXlMRmF0bkNSS1ZHQ1V3OXlhc3Zxb1hab25fdkJ6cThUSkJjcklzMmtyamFQNU44bmRkMENjY1ZUck4tV0RlVENBNG51bGMxX2t4cFVpUWJuVlB1ejc5RUxVQ18wTE1FOEhqYW5fVUlYRmZHRGMzTUs4U0JObUNNelkwakliYmdQdFk?oc=5",
+          "titulo": "Corte de agua en Osorno: alcalde evalúa exigir compensaciones a Suralis"
+        }
+      ]
+    },
+    {
+      "id": "2199cb37e5d9fdc0",
+      "titulo": "Inauguran exposición fotográfica inédita en Centro Cultural Sofía Hott de Osorno",
+      "resumen": "La muestra reúne registros de 1967 a 1972 y estará abierta con entrada liberada hasta el 15 de enero de 2027. Las visitas se pueden realizar de lunes a viernes en el centro cultural ubicado en avenida Juan Mackenna 1011.",
+      "categoria": "comunidad",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://www.diariodeosorno.cl/noticia/panoramas-y-cultura/2026/12/inauguran-exposicion-con-fotografias-ineditas-de-osorno-tomadas-entre-1967-y-1972"
+      },
+      "cita_oficial": null,
       "ubicacion": null,
-      "publicado_en": "2026-11-30T18:26:22.860Z",
-      "detectado_en": "2026-11-30T18:26:22.860Z",
-      "vigente_hasta": "2026-12-07T18:26:22.860Z"
+      "publicado_en": "2026-12-06T20:51:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": "2026-12-09T14:00:00.000Z",
+      "vigente_hasta": "2027-01-15T21:00:00.000Z",
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "1ecec7d1b24b4d6a",
+      "titulo": "Dos lesionados tras colisión vehicular en avenida Portales con Juan Mackenna en Osorno",
+      "resumen": "La emergencia movilizó a dos carros de Bomberos al sector céntrico tras un accidente entre dos vehículos particulares que dejó dos personas lesionadas.",
+      "categoria": "emergencias",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://www.diariodeosorno.cl/noticia/emergencias/2026/12/reportan-dos-personas-lesionadas-por-accidente-vehicular-en-osorno"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T19:27:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": "2026-12-06T19:17:00.000Z",
+      "vigente_hasta": null,
+      "evento_id": "e-1ecec7d1b24b4d6a",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 4,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "716b1483dd1be62e",
+      "titulo": "Inauguran paseo en Maicolpué y camión recolector en San Juan de la Costa",
+      "resumen": "Se entregaron dos proyectos financiados por el Gobierno Regional de Los Lagos para mejorar la calidad de vida y el turismo local. Las obras incluyeron el mejoramiento de calle Tranallaquin con pavimentación, iluminación y mobiliario urbano. Informó Radio Sago y Paislobo Prensa.",
+      "categoria": "comunidad",
+      "nivel": "medio",
+      "comunas": [
+        "san-juan-de-la-costa"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXM1V1B4NUxGSzROM0R0RndaOXhLTnJmazR3VG5NZ3V6YXphN2tWaHdGd25XM2hZdlBtX0hzX2tfNHlYSUE0aDJWWVZ5OHNwOU05YXpER1BlTkhaTGQwcnpFNDlhdWRkOWVDT3UxUGNxZktRWE1WdTNCQjByaDB6cA?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T19:26:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      },
+      "otras_fuentes": [
+        {
+          "id": "google-news",
+          "nombre": "Radio Sago",
+          "tipo": "medio",
+          "url": "https://www.radiosago.cl/gore-los-lagos-inaugura-renovado-paseo-turistico-en-maicolpue/",
+          "titulo": "GORE Los Lagos inaugura renovado paseo turístico en Maicolpué"
+        }
+      ]
+    },
+    {
+      "id": "20fab557db8d765b",
+      "titulo": "Puerto Varas: Incendio en relleno sanitario fue controlado y recinto sigue operativo",
+      "resumen": "",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "puerto-varas"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Cooperativa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQS1kSlRvTHdCN2N4VVVPX0tlUUxEVDYySjdRd1BGd2N5WHNySTNBaktpWEJjRXJJaEp4OHBuM25mNFJLeVFKaE5HX3ZmaHVqQTktNmx1eWs4eTJiVGpkQTNpdVFUdDE1bERIWmM3NDR5MEh1ZUtyWHlxZGxhSVBhbGZDbWljaFFpZjh0VWpodmo1eW9JRVkwWGxMUFNPSUtkRm52bUVjVDVjSC00YWxhTmY5NDJMdVcwQ3dqakc3ZFlQTDZia3VSTkJGQXdCdGRpekFpeEJBdmNIc1N0bWdmNHBVeHBTZ9IBjAFBVV95cUxNWWhfU1psSVNpTkkxZXN4YmdOMnBqWWZGMWllblU0eEE0dE1mcUw2QTdIRnVjTmxkaUVTUWxsdk5ZRm5LY3A2d3JSTDNtcDV4S0Q3SUp1ZTRxUTlFa1p6bUxXQnBBbm1jb3VrNjdQTmlpMzhyV0l2RUNlTFFSWlR0bGJJQzJySVRCbVFyRQ?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T19:23:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-20fab557db8d765b",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      },
+      "otras_fuentes": [
+        {
+          "id": "google-news",
+          "nombre": "Instagram",
+          "tipo": "medio",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMNnBaTWNNX2NLMU5COTJxc3NQbzRYUEp0RUJNTmZlanRaRU5pS0hBeVVMdGJSZm0tcUlTSEpDZEVORXh5dUFSRUtsc053cnN6R3c?oc=5",
+          "titulo": "Un extenso operativo de emergencia, que se prolongó por más de cinco horas durante la noche y madrugada del viernes, permitió controlar un incendio registrado en el Relleno Sanitario La Laja. La emergencia movilizó a cuatro compañías del sector urban"
+        }
+      ]
+    },
+    {
+      "id": "93e8a3596c54178d",
+      "titulo": "Corte de agua no programado en Río Negro hasta la medianoche",
+      "resumen": "Afecta a los sectores Aysén, Balmaceda, Caupolicán, Lautaro y Punta Arenas en Río Negro. Se debe a una falla en la matriz de distribución y se extiende hasta las 00:00 horas, según informó Suralis.",
+      "categoria": "servicios",
+      "nivel": "alto",
+      "comunas": [
+        "rio-negro"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "suralis",
+        "nombre": "Suralis",
+        "tipo": "oficial",
+        "url": "https://www.suralis.cl/#corte/25025336"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T19:00:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": "2026-12-06T19:00:00.000Z",
+      "vigente_hasta": "2026-12-07T03:00:00.000Z",
+      "evento_id": "e-93e8a3596c54178d",
+      "validacion": "aprobada",
+      "puntajes": {
+        "urgencia": 4,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "3336c4fac55a7107",
+      "titulo": "Inauguran iluminación navideña en la Plaza de Armas de Osorno",
+      "resumen": "Osorno dio la bienvenida a la Navidad con un concierto sinfónico en la Plaza de Armas, seguido del encendido del Árbol de Navidad y la inauguración de figuras lumínicas. La ceremonia fue encabezada por el alcalde Jaime Bertin, quien invitó a los vecinos a visitar el espacio durante diciembre.",
+      "categoria": "comunidad",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://www.diariodeosorno.cl/noticia/actualidad/2026/12/osorno-dio-la-bienvenida-a-la-navidad-con-masivo-concierto-sinfonico"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T17:30:01.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "3879cd01220742dc",
+      "titulo": "Aprueban 107 millones para diseño de conectividad en Punta Gruesa, Chaitén",
+      "resumen": "El Consejo Regional aprobó $107 millones para el diseño de infraestructura de conectividad en Punta Gruesa, península de Huequi, con una inversión total estimada en $536 millones y financiamiento compartido con el MOP. La iniciativa busca beneficiar a 982 habitantes para reducir tiempos de viaje y mejorar el acceso a servicios básicos.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "chaiten",
+        "hualaihue",
+        "palena"
+      ],
+      "provincia": "palena",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Insular",
+        "tipo": "medio",
+        "url": "https://elinsular.cl/2026/12/06/aprueban-107-millones-para-avanzar-en-el-diseno-de-nueva-infraestructura-de-conectividad-en-punta-gruesa/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T16:00:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 2,
+        "alcance": 3
+      }
+    },
+    {
+      "id": "010ec7963e4e9ef5",
+      "titulo": "Reabren el Paso Cardenal Samoré en Puyehue",
+      "resumen": "",
+      "categoria": "servicios",
+      "nivel": "alto",
+      "comunas": [
+        "puyehue"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXk2WjltZWtrRkFSUXV6VUQydHhWd2xlVGdJLUxaUUNWNVJpa29PbWR3Vlprck96dmJ2SkQzVjExc09QUS1pMXRoX0FoODZoVVJnTjZnQTRMRUFZNThpRVIyVmJ3QXFDQkZHdnk2a3pkMF83a210cExmMjBSUktTcw?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T15:00:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-010ec7963e4e9ef5",
+      "validacion": "aprobada",
+      "puntajes": {
+        "urgencia": 4,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "6ec5a9bd315cf6de",
+      "titulo": "Realizan encuentro de artesanos y productores rurales en Puerto Varas",
+      "resumen": "La vigésima séptima versión del Encuentro de Creadores y Productores de Los Lagos reúne a más de 90 artesanos y productores de seis regiones del país en Puerto Varas. La actividad es organizada por la Fundación Artesanías de Chile y el municipio local para poner en valor los oficios tradicionales.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "puerto-varas",
+        "puerto-montt",
+        "san-juan-de-la-costa",
+        "quinchao"
+      ],
+      "provincia": null,
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Insular",
+        "tipo": "medio",
+        "url": "https://elinsular.cl/2026/12/06/encuentro-de-creadores-y-productores-de-los-lagos-reunira-a-mas-de-90-artesanas-artesanos-y-productores-rurales/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T15:00:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 2,
+        "alcance": 4
+      },
+      "otras_fuentes": [
+        {
+          "id": "google-news",
+          "nombre": "El Heraldo Austral",
+          "tipo": "medio",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNU3k1VXR2WjJGWm0xM3BhR0p3MXVxdjNNR2hnUXVDOC1naE02VjJ5Rk1fRmVQRC11MHhabm5nYmFkS2lNNFFfa0NDc2xjd3p2UDd1NWJSZFJlcTd2NGx5N01IcmlCYWRnOVlRamFfZkpkcGxtSnpFYzlzclI0WWhtRVFVWUdCQUJSaEhSMFhJd3BGN0FrOTM1bWk1U19yVkpZYmlUcmY0dkl0azVJSkdsLWM0QTNpNnpLZ1loZ0otLWhPSnl5cTY4anNzZ0lHSmNJOUtWdUd1TF9jNUlxblVZbWF1VTNNd2djRTh5UlhhcWh5QkJoTG1FYVpXTndYWk3SAYQCQVVfeXFMTWNVaXlrdVJ3cUZLNV84cnhMRVVlNFZiOWZJVGdoUk1sY3ZZMDZBNGVFLVJ4TFNaUFR0Y0RiMGhFTlVJLTliRW1yb0xJMmJTeEJYOHlpSExhSDYxb1NxR1F2LWo3a2lHOFVsc0pOUGFjMUh2WGQzUW1xR0ZCdWRlWXRrdHNINXVaTXRPb1ZseEpaczRxQWg5WUxwcWNDSUlGQ0xNMVlfc0NYNWRVNnV3N3pkSzNJMjhfQnVvU0dpZm1KYVQ0NnBrY1BvTnFwT1dpRkNXaWZLYXlXcjZocUkxMllHLVVFQWh6eXJNVkV2Yl9Oald3X2dDbjNnbktLVXNaRjVtVEE?oc=5",
+          "titulo": "En Puerto Varas se darán cita más de 90 artesanas, artesanos y productores rurales en el Encuentro de Creadores y Productores de Los Lagos"
+        },
+        {
+          "id": "google-news",
+          "nombre": "Diario Chiloé",
+          "tipo": "medio",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVd0aUdyb1FlYVJRdXZrMzdlbnl3bEFac0NGS0Nqa1FhOGNscktiVlNqSGM3STFhckVQX2N4bjlFcXRyU3EwOVgwUW5KUTRVbEFnMWlucFFzUzFCWUxJMHBfck5pQkN4dm1MWGJEemZBa05RNEI1eHI5eW5LM25sVGE1QzlfVXdHcUJlOWEteE1xNVItNzhkdWVRZmJHX1Noc2JkV19ydVNIeGFzMmRNX2xVRG5OUlJqc0NPUVhR?oc=5",
+          "titulo": "Encuentro de Creadores y Productores de Los Lagos reunirá a más de 90 artesanos en Puerto Varas"
+        }
+      ]
+    },
+    {
+      "id": "8ca74b149160067b",
+      "titulo": "Inician investigación contra Suralis por corte de agua en Osorno",
+      "resumen": "La Superintendencia de Servicios Sanitarios inició un procedimiento investigativo y fiscalizará compensaciones económicas a Suralis por el prolongado corte de agua potable que afectó a Rahue Alto Norte y otros sectores de Osorno.",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://www.diariodeosorno.cl/noticia/actualidad/2026/12/inician-investigacion-contra-suralis-por-prolongado-corte-de-agua-potable-en-osorno"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T14:37:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-26499a93f4ea7de8",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "7a84b4193ae10734",
+      "titulo": "Restringen navegación hacia el sur y faenas en puerto de Quellón por viento",
+      "resumen": "La Armada estableció condición de puerto variable en Bahía Quellón debido a vientos de 12 nudos. La navegación hacia el sur se encuentra cerrada para embarcaciones menores y están suspendidas las faenas de buceo y remolque.",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "quellon"
+      ],
+      "provincia": "chiloe",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "directemar",
+        "nombre": "Armada (Directemar)",
+        "tipo": "oficial",
+        "url": "https://sitport.directemar.cl/#restriccion/99077"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T13:48:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": "2026-12-06T13:48:00.000Z",
+      "vigente_hasta": null,
+      "evento_id": "e-7a84b4193ae10734",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "e8920b42bc1c6b50",
+      "titulo": "Clínica Alemana y Servicio de Salud Osorno firman convenio para reducir listas de espera",
+      "resumen": "El acuerdo incorpora mecanismos de colaboración para resolver consultas de especialidad y procedimientos diagnósticos en Osorno. La alianza busca contribuir a mejorar el acceso a la atención de salud pública mediante recursos del Programa de Beneficencia de la clínica.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/clinica-alemana-osorno-y-servicio-de-salud-osorno-firman-convenio-de-colaboracion-y-fortalecen-alianza-para-contribuir-a-reducir-listas-de-espera/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T13:10:00.000Z",
+      "detectado_en": "2026-12-06T23:10:22.446Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "2e015c451dbf265f",
+      "titulo": "Director del Hospital Base de Osorno responde a observaciones de Contraloría",
+      "resumen": "El hospital presentará sus respuestas antes del 30 de diciembre mientras el sumario administrativo continúa abierto. La autoridad defendió los procesos administrativos y los tratos directos cuestionados por la Contraloría Regional. Informaron CLG Medios y MiradaSurTV.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/director-del-hospital-base-de-osorno-defiende-procesos-administrativos-ante-contraloria/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T12:18:08.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 2,
+        "alcance": 4
+      },
+      "otras_fuentes": [
+        {
+          "id": "medios",
+          "nombre": "MiradaSurTV",
+          "tipo": "medio",
+          "url": "https://miradasurtv.cl/director-del-hospital-base-de-osorno-responde-a-contraloria-en-ningun-momento-se-objeta-que-alguien-se-llevo-plata/",
+          "titulo": "Director del Hospital Base de Osorno responde a Contraloría: «En ningún momento se objeta que alguien se llevó plata»"
+        }
+      ],
+      "duplicada_de": "432b757bd0ecfe0c"
+    },
+    {
+      "id": "03f70a02ca597f60",
+      "titulo": "Jornada por la Rehabilitación de Chiloé recauda más de 233 millones de pesos",
+      "resumen": "La décima quinta versión superó la meta trazada por el Club de Leones de Ancud con diversas iniciativas en las comunas de Chiloé. Los recursos obtenidos asegurarán la atención de más de 450 usuarios en los centros de rehabilitación de Ancud y Castro.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "ancud",
+        "castro"
+      ],
+      "provincia": "chiloe",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Insular",
+        "tipo": "medio",
+        "url": "https://elinsular.cl/2026/12/06/jornada-por-la-rehabilitacion-de-chiloe-supero-la-meta/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-06T12:09:37.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "4d4945313de3ccee",
+      "titulo": "Instalan seis estanques de agua en Rahue Alto, Osorno",
+      "resumen": "La Municipalidad de Osorno dispuso seis estanques de 5 mil litros y entrega agua envasada a vecinos afectados en Rahue Alto, con puntos en Chacarilla con Azapa, República con El Arrayán y Azapa con Tacora. Las familias con pacientes postrados o adultos mayores pueden solicitar asistencia al *4111.",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://www.diariodeosorno.cl/noticia/actualidad/2026/12/municipio-de-osorno-instala-seis-estanques-de-5-mil-litros-para-vecinos-de-rahue-alto-sin-agua-potable"
+      },
+      "cita_oficial": "Comunicarse al *4111, donde recibirán orientación y apoyo",
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T22:40:01.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-26499a93f4ea7de8",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "abab5326c6428648",
+      "titulo": "Encuentro navideño familiar en Plaza Nueva Braunau el sábado 12",
+      "resumen": "",
+      "categoria": "comunidad",
+      "nivel": "medio",
+      "comunas": [
+        "puerto-varas"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GcEN0Tnc0bW5SUS1JMko4OXdXVm5lTkpZSDZfcUZCMkQ3VV9Wa0dpQjNnU19NUW5ncGJCdG1oMm02cG1jcm52MXk5djZGYW0tTUE?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T20:56:04.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": "2026-12-12T20:00:00.000Z",
+      "vigente_hasta": "2026-12-13T00:00:00.000Z",
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "232c463dc91b5207",
+      "titulo": "Personas mayores de Puerto Montt y Osorno participan en paseos recreativos",
+      "resumen": "Un grupo de 76 afiliados de Caja Los Héroes de Puerto Montt y Osorno participó en paseos recreativos hacia Termas Aguas Calientes, Puerto Octay y Frutillar. La iniciativa busca promover la vida activa y el bienestar social de los pensionados.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "puerto-montt",
+        "osorno"
+      ],
+      "provincia": null,
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://www.diariodeosorno.cl/noticia/actualidad/2026/12/mas-de-70-personas-mayores-de-puerto-montt-y-osorno-participaron-en-paseos-recreativos-por-la-region-de-los-lagos"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T19:00:02.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 3
+      }
+    },
+    {
+      "id": "7e9fa4762f9060b8",
+      "titulo": "Servicio de Salud Chiloé coordina red hospitalaria provincial",
+      "resumen": "El director del Servicio de Salud Chiloé encabezó una reunión de trabajo con los equipos directivos de los cinco hospitales de la provincia para alinear prioridades y optimizar la gestión sanitaria. La instancia busca fortalecer la articulación y dar respuestas oportunas a la población.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "ancud",
+        "castro",
+        "quellon",
+        "quinchao",
+        "queilen"
+      ],
+      "provincia": "chiloe",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/servicio-de-salud-chiloe-fortalece-la-coordinacion-de-su-red-hospitalaria-y-define-prioridades/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T18:15:53.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "7ed65f9431663e77",
+      "titulo": "Seleccionan 42 emprendimientos para la Escuela de Turismo Gastronómico Circular",
+      "resumen": "Un total de 42 emprendimientos de Calbuco, Ancud, Maullín y Quemchi fueron seleccionados para integrar la Escuela de Formación Turismo Gastronómico Circular, con un 78,6% de participación de mujeres. Los beneficiarios accederán a 40 horas de capacitación presencial y 30 horas de mentorías estratégicas apoyadas por Corfo.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "calbuco",
+        "ancud",
+        "quemchi",
+        "maullin"
+      ],
+      "provincia": null,
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/en-la-region-de-los-lagos-se-seleccionaron-42-emprendimientos-para-impulsar-el-turismo/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T18:10:33.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 3
+      }
+    },
+    {
+      "id": "5a2b2356c5df7cb6",
+      "titulo": "Críticas a Suralis por corte en Osorno y alcalde evalúa compensaciones",
+      "resumen": "Tras el masivo corte de agua que afectó a Rahue Alto durante más de 24 horas, el alcalde Jaime Bertín y el delegado presidencial cuestionaron la capacidad de respuesta de Suralis. El municipio evaluará exigir compensaciones económicas por los gastos operativos desplegados durante la emergencia.",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/05/corte-de-agua-en-osorno-critican-respuesta-de-empresa-suralis-y-alcalde-evalua-exigir-compensaciones.shtml"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T17:56:09.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-26499a93f4ea7de8",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 3
+      }
+    },
+    {
+      "id": "069ae17de50b21cf",
+      "titulo": "Conaf adelanta prohibición de quemas controladas en Los Lagos por riesgo de incendios",
+      "resumen": "La Corporación Nacional Forestal determinó adelantar la prohibición de quemas controladas en la Región de Los Lagos debido a las altas temperaturas. La medida rige desde el 4 de diciembre y se extiende hasta el 14 de marzo de 2027 en Osorno y Llanquihue, y hasta el 31 de marzo de 2027 en Chiloé y Palena.",
+      "categoria": "clima",
+      "nivel": "medio",
+      "comunas": [
+        "osorno",
+        "llanquihue",
+        "palena",
+        "puerto-montt"
+      ],
+      "provincia": null,
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/05/conaf-adelanta-prohibicion-de-quemas-controladas-en-la-region-de-los-lagos-ante-por-riesgo-de-incendios-forestales/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T17:47:28.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": "2026-12-04T03:00:00.000Z",
+      "vigente_hasta": "2027-04-01T02:59:00.000Z",
+      "evento_id": "e-bd7f42b455647227",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 5
+      }
+    },
+    {
+      "id": "5f4736674ba5b6e7",
+      "titulo": "Pronostican más lluvias en Puerto Montt hasta este miércoles",
+      "resumen": "",
+      "categoria": "clima",
+      "nivel": "medio",
+      "comunas": [
+        "puerto-montt"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Megatiempo",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3ZXUGYweUxOdVlENXdNQWdSM0swS2xXelAwbk9KNU1FNUw3c0czRDJBdVU3Q2tqS2JDVDdfVWxadVJPRUh4aXh3bTR5WHhGMk9FUllBVlJnT2F4WVVvemQ0d24yQXhXbkF1N0JxZ2Y5QVA3Rk1DNGxYM3Jta0kzV0FwVFAxRjNpU2w5UA?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T17:37:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "6507874fb16354a2",
+      "titulo": "Concejo Municipal de Puerto Varas aprueba presupuesto 2027",
+      "resumen": "",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "puerto-varas"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMHg1Vjhkb3pGVFktd1NVT1ZtcmxDcW94c0R6TEhXeUlZVVFMWElyVkNQeTkzbXRQT2E4VFI1dGxiQW5WUUZDVFZyRzc4N3lUczFFTXlvMnc0WlFQR2E5TERKNU1TZnB4RFNkbUU3amdJWXpuQ19fYlR1WlIzZ2oxUjhtRk04UEFwQXdqR0hjWXk4YXE5d3lYTVNJRmdwVllYUjAxVjI5aDhQTjgxWGdfQllpMVBWSElTa19yQ2xkVUNyX3pHQ202YVZqdk04d0stVU5YSGc3SmhuaUxaNzgwZ2dBTElSNk0yandRQml2MHpvZ1lyU2cxRTlnUTNwSUdsd1HSAYcCQVVfeXFMUDc1X2F4dkRuRUNvN3k0R2Rib3h6TlJoc181ckRkaElMaGtuVjRwQWxUS1dnMDFycXh5bEF0REdOZUVJLUtBbktVYU44SVJFS3E1am9kUmVkUnl0Q0tBS0c3aUM1RVhIRGR3U2hHVUpaTndLRDZFRGdFcmlsMzJRTHVpdzFiU19IT0dLSUZtTUJFU1pERjNFejVlWFNRYm1fdHFOMXRVaGw0RkdqU0wxWmJaYmd2VnFaZXJ2SWNiTFlkVWNhMWttQ3NfZVV5S2pRTjJlMk9JdGp6THJvVnc4VU9IemFEeXpTNmRROWp1RWt1ZnRlMUVvRGIyaW1jOUFCZlNhVjIwOVk?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T17:24:05.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 4
+      },
+      "duplicada_de": "7ed616766f7caf55"
+    },
+    {
+      "id": "254261ba57b1fe20",
+      "titulo": "Suralis restablece suministro en Rahue Bajo tras corte que afectó a 60 mil personas",
+      "resumen": "La sanitaria Suralis informó la reposición total del servicio de agua potable en Rahue Bajo a las 3:30 de la madrugada del sábado. La interrupción dejó sin suministro a unas 60 mil personas desde la noche del jueves debido a una rotura de matriz.",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/suralis-restablece-suministro-en-rahue-bajo-tras-corte-que-afecto-a-60-mil-personas/"
+      },
+      "cita_oficial": "Dejar correr el agua unos momentos antes de tomarla o usarla para cocinar",
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T16:18:07.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-26499a93f4ea7de8",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 3
+      },
+      "otras_fuentes": [
+        {
+          "id": "medios",
+          "nombre": "MiradaSurTV",
+          "tipo": "medio",
+          "url": "https://miradasurtv.cl/agua-volvio-a-rahue-bajo-recien-a-las-330-tras-masivo-corte-en-osorno/",
+          "titulo": "Agua volvió a Rahue Bajo recién a las 3:30 tras masivo corte en Osorno"
+        }
+      ]
+    },
+    {
+      "id": "91e43e6491fc13c3",
+      "titulo": "Maullín prepara cuatro proyectos para postular a recursos regionales",
+      "resumen": "El municipio elaborará cuatro iniciativas enfocadas en empleabilidad, acceso universal, turismo y desarrollo productivo tras el anuncio de fondos regionales por 640 millones de pesos.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "maullin"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/maullin-prepara-postulacion-de-cuatro-proyectos-ante-anuncio-de-recursos-regionales-por-640-millones/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T16:11:46.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "4bdfbd026891a026",
+      "titulo": "Plan Salmón 2050 propone medidas de empleo para incluir en propuesta de 100 días",
+      "resumen": "La sesión realizada en Magallanes consensuó medidas prioritarias de reactivación y empleo para enfrentar el desempleo en el sur austral, solicitando agilizar la entrega de concesiones.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "puerto-montt"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/plan-salmon-2050-plantea-medidas-para-incluir-en-propuesta-de-100-dias-de-kast/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T15:41:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 2,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "9d7630ee2c1aceb0",
+      "titulo": "Puerto Montt reforzará la seguridad en sectores comerciales de cara a fiestas de fin de año",
+      "resumen": "",
+      "categoria": "seguridad",
+      "nivel": "medio",
+      "comunas": [
+        "puerto-montt"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Cooperativa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVU13dDVsNVhMLXZQUFc5T3h2X1ZVbU5HYW1mT2tmSlVpMVFFZWdheDUxQlJnRlRpc0hKTGVmWklvZWV2VUJzQXA3SEhzSFI1Rl80SmxlZGxOcnAyeFB5Z3U0bUZqVEdBNXdGMy1PbGdFQzNlUmpWV0s5NXBOVlhVMkdNVEREV2pGdS1mN1RXUDhMMWhGeV9GZXFMU0l2YWtlZDNNLUxvWG9ONGJseWRUdzFSWUsxbmtUd19sU0NDRXkzYU45THRaNUtDcVY0XzJNYVV2aHVGQ3pqTHRSZS0tSUpKdFhDalVo0gGMAUFVX3lxTFBYcUNsNnAtVl82aDBQbndoaHV3ZkFPbVA2UTBSNG14clJndTJiOS1yek9oOTcza2p3bFBqSWZtaGMxY3hkMS1iSWpSdlVFOUFfUDg5TGxRV3laMWw0Y05IcWx2VUl2NF9RYmwtUzUzMlc1MlpjVmtYUVJsUmNmNy14Y0Q1aFhYd2E3eGxy?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T15:27:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 3
+      }
+    },
+    {
+      "id": "df5b4b400d5d74f6",
+      "titulo": "Operativo médico simultáneo en hospitales de Chiloé busca reducir lista de espera infantil",
+      "resumen": "",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "castro",
+        "ancud",
+        "quellon"
+      ],
+      "provincia": "chiloe",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "G5noticias",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcmlsYTZJbV8wSEFBeUdOWUg3MEM3bkJlMlVDUkhNangwcm9BU0Q0dm9rT0pVOEJENWNNWmRLZkIzWFRmV2ZzaGlCOU9lOVlHYjNHcUhZQU5OaTFacFY5SGhuUV9BaThtMFVFZlFCMzBVZENERmhWUjJvcXBHWHU0aE16bFBOMHlNcWd0TDdlbWVnVnJqUHQ0OUpUQzlRT0x6UWM3cXR1TWxMWUYtdTdTRWloZ0JwUEJVQ2JnWEdQZ1RjTDFGaURWVU9iMXpqMDZxcDB0Ujh5ZEZXanhpY2ZuU1c4Wjk4eHVaX2xMN1V1VThWZkl2Zmc?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T15:19:49.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "7ed616766f7caf55",
+      "titulo": "Concejo Municipal de Puerto Varas aprueba presupuesto 2027",
+      "resumen": "",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "puerto-varas"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81SjFlc2tMUnc1MmVzOXc3WGx0VHF6QjUxdnhOT19reWZXZG5kYllpOGZtUGtiVnM1Yi13MGZaUXYtazlhWEh5b2xRdC1mWXByZHc?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T15:02:34.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 4
+      },
+      "otras_fuentes": [
+        {
+          "id": "google-news",
+          "nombre": "El Heraldo Austral",
+          "tipo": "medio",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMHg1Vjhkb3pGVFktd1NVT1ZtcmxDcW94c0R6TEhXeUlZVVFMWElyVkNQeTkzbXRQT2E4VFI1dGxiQW5WUUZDVFZyRzc4N3lUczFFTXlvMnc0WlFQR2E5TERKNU1TZnB4RFNkbUU3amdJWXpuQ19fYlR1WlIzZ2oxUjhtRk04UEFwQXdqR0hjWXk4YXE5d3lYTVNJRmdwVllYUjAxVjI5aDhQTjgxWGdfQllpMVBWSElTa19yQ2xkVUNyX3pHQ202YVZqdk04d0stVU5YSGc3SmhuaUxaNzgwZ2dBTElSNk0yandRQml2MHpvZ1lyU2cxRTlnUTNwSUdsd1HSAYcCQVVfeXFMUDc1X2F4dkRuRUNvN3k0R2Rib3h6TlJoc181ckRkaElMaGtuVjRwQWxUS1dnMDFycXh5bEF0REdOZUVJLUtBbktVYU44SVJFS3E1am9kUmVkUnl0Q0tBS0c3aUM1RVhIRGR3U2hHVUpaTndLRDZFRGdFcmlsMzJRTHVpdzFiU19IT0dLSUZtTUJFU1pERjNFejVlWFNRYm1fdHFOMXRVaGw0RkdqU0wxWmJaYmd2VnFaZXJ2SWNiTFlkVWNhMWttQ3NfZVV5S2pRTjJlMk9JdGp6THJvVnc4VU9IemFEeXpTNmRROWp1RWt1ZnRlMUVvRGIyaW1jOUFCZlNhVjIwOVk?oc=5",
+          "titulo": "Concejo Municipal de Puerto Varas aprueba presupuesto 2027"
+        }
+      ]
+    },
+    {
+      "id": "248d3bc5f3424189",
+      "titulo": "Meteorología proyecta menos lluvias de lo normal en la Región de Los Lagos",
+      "resumen": "La Dirección Meteorológica de Chile prevé precipitaciones por debajo de lo habitual entre diciembre de 2026 y febrero de 2027 en sectores como Puerto Montt, Futaleufú y Quellón. La proyección se da en el contexto de la permanencia del fenómeno de El Niño hasta marzo.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "quellon",
+        "puerto-montt",
+        "futaleufu",
+        "osorno"
+      ],
+      "provincia": null,
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Insular",
+        "tipo": "medio",
+        "url": "https://elinsular.cl/2026/12/05/pronostico-lluvias-region-de-los-lagos-verano-2027/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T15:00:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 5
+      }
+    },
+    {
+      "id": "50d935574bacf6fb",
+      "titulo": "Invitan a viajeros del paso Cardenal Samoré a evaluar servicios fronterizos",
+      "resumen": "La Unidad de Pasos Fronterizos mantiene abierta hasta finales de diciembre la Encuesta Nacional de Experiencia Usuaria. Los viajeros y transportistas que utilicen el complejo Cardenal Samoré pueden participar para evaluar la infraestructura y los tiempos de atención.",
+      "categoria": "comunidad",
+      "nivel": "medio",
+      "comunas": [
+        "puyehue"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://www.diariodeosorno.cl/noticia/chile-argentina/2026/12/invitan-a-viajeros-del-paso-cardenal-samore-a-evaluar-servicios-fronterizos"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T14:40:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": "2026-11-27T03:00:00.000Z",
+      "vigente_hasta": "2027-01-01T02:59:00.000Z",
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "90dcb19748b35c30",
+      "titulo": "OFLALLAN presenta la Novena de Beethoven en el Teatro del Lago de Frutillar",
+      "resumen": "La Orquesta Filarmónica del Lago Llanquihue interpretará la Novena Sinfonía de Beethoven en el Teatro del Lago el martes 29 de diciembre a las 20:00 horas, con la participación de más de 150 artistas. Las entradas están a la venta en Ticketplus.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "frutillar"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/oflallan-monta-novena-de-beethoven-con-mas-de-150-artistas-en-frutillar/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T14:18:08.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 3
+      },
+      "duplicada_de": "21073a74c8fc05ba"
+    },
+    {
+      "id": "8dc4c1a62a25ec84",
+      "titulo": "Suministro de agua potable quedó normalizado en Rahue Alto, Osorno",
+      "resumen": "El servicio de agua potable quedó totalmente restablecido anoche en Rahue Alto tras la reparación de una matriz dañada. La emergencia afectó a más de 15.800 clientes y requirió la habilitación de 41 puntos de abastecimiento y operativos municipales.",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/osorno-suministro-de-agua-potable-quedo-normalizado-anoche-en-rahue-alto/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T14:11:07.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-26499a93f4ea7de8",
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 3
+      }
+    },
+    {
+      "id": "bd7f42b455647227",
+      "titulo": "Conaf refuerza combate de incendios forestales en Los Lagos con avión AT en Puerto Montt",
+      "resumen": "Un avión AT con capacidad para 2.300 litros de agua llegó al aeródromo La Paloma de Puerto Montt para apoyar el combate de cuatro incendios activos en la región. Las autoridades llamaron a extremar la prevención ante las altas temperaturas.",
+      "categoria": "emergencias",
+      "nivel": "medio",
+      "comunas": [
+        "puerto-montt"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/05/conaf-refuerza-combate-de-incendios-forestales-en-los-lagos-con-avion-at-de-2-300-litros-de-agua/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T13:34:19.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-bd7f42b455647227",
+      "validacion": "rebajada",
+      "puntajes": {
+        "urgencia": 4,
+        "alcance": 5
+      },
+      "otras_fuentes": [
+        {
+          "id": "medios",
+          "nombre": "MiradaSurTV",
+          "tipo": "medio",
+          "url": "https://miradasurtv.cl/conaf-suma-avion-de-2-300-litros-para-combatir-incendios-forestales-en-los-lagos/",
+          "titulo": "CONAF suma avión de 2.300 litros para combatir incendios forestales en Los Lagos"
+        }
+      ]
+    },
+    {
+      "id": "26499a93f4ea7de8",
+      "titulo": "Emergencia sanitaria en Osorno: 60 mil clientes afectados por interrupción de agua",
+      "resumen": "",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Publimicro",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOai1iYnlNYzVVWm8zdGRaODJhOXlkQ3FJV2J1SUxvaEFJUzhIN3paNDc5aldLRVRsbzJhSEIzblZRdEZveWp4OHREcHREQmd3NXNzU0F4ekVQM1pub1BHdFVIQy1QM0QwZGhDcmJlRWNUVGhyMnc0UkRWTDNhdGNkSUxhUkU4YU9adDRsRHBOUEJQNUVOWEltWEhGLTd3OVltZjBfcjh1djlXTU1tUWNCdUZ1YlFjNHFrMEp6Nk16UFZfeG1DMkE?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T13:05:43.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": "e-26499a93f4ea7de8",
+      "validacion": "rebajada",
+      "puntajes": {
+        "urgencia": 4,
+        "alcance": 3
+      }
+    },
+    {
+      "id": "602be338266f2929",
+      "titulo": "Reabren el primer piso de la Tenencia de Ensenada en Puerto Varas",
+      "resumen": "",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "puerto-varas"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtaWY4TVZGYU1JYlBQTFJGdUtScER6bDVHZHVsME02SFo2TzcyZWhYX3lScXMwYldGZFdJNFNaZ2hBNEVzOXRTRm1CcGpDQTZpNkE?oc=5"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T13:01:24.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 2
+      }
+    },
+    {
+      "id": "432b757bd0ecfe0c",
+      "titulo": "Construcción de Sala de Acogida Intercultural en el Hospital Base San José de Osorno hasta junio de 2027",
+      "resumen": "La obra beneficia a usuarios rurales y de pueblos originarios con una inversión de 429 millones de pesos del FNDR y una superficie de 129 m², proyectando su puesta en marcha para junio de 2027. El proyecto responde a una demanda del Consejo de Pueblos Originarios en Salud de la Futahuillimapu y ofrece un espacio protegido para quienes esperan atención médica. Lo informó el Servicio de Salud Osorno, MiradaSurTV y CLG Medios.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://www.diariodeosorno.cl/noticia/salud/2026/12/entregan-terreno-para-construir-sala-de-acogida-intercultural-en-hospital-de-osorno"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T13:00:01.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 3
+      },
+      "otras_fuentes": [
+        {
+          "id": "medios",
+          "nombre": "MiradaSurTV",
+          "tipo": "medio",
+          "url": "https://miradasurtv.cl/hospital-de-osorno-inicia-obras-de-ruka-intercultural-con-fondos-fndr/",
+          "titulo": "Hospital de Osorno inicia obras de Ruka intercultural con fondos FNDR"
+        },
+        {
+          "id": "medios",
+          "nombre": "CLG Medios",
+          "tipo": "medio",
+          "url": "https://clgmedios.cl/regional/hospital-base-de-osorno-inicia-construccion-de-sala-intercultural-financiada-por-fndr/",
+          "titulo": "Inician obras de sala intercultural en Hospital Base de Osorno"
+        },
+        {
+          "id": "medios",
+          "nombre": "CLG Medios",
+          "tipo": "medio",
+          "url": "https://clgmedios.cl/regional/director-del-hospital-base-de-osorno-defiende-procesos-administrativos-ante-contraloria/",
+          "titulo": "Director del Hospital Base de Osorno responde a observaciones de Contraloría"
+        }
+      ]
+    },
+    {
+      "id": "630242047099d69b",
+      "titulo": "Vigilarán suministro eléctrico en el sur de Chiloé durante el verano",
+      "resumen": "El Coordinador Eléctrico Nacional advirtió sobre el riesgo de que la línea Castro-Chonchi no cubra la demanda estival por las altas temperaturas. Se mantendrá monitoreo y coordinación de centrales en Quellón, advirtiendo que podría requerirse restringir el consumo si superan los 25 °C.",
+      "categoria": "servicios",
+      "nivel": "medio",
+      "comunas": [
+        "castro",
+        "chonchi",
+        "quellon"
+      ],
+      "provincia": "chiloe",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "El Insular",
+        "tipo": "medio",
+        "url": "https://elinsular.cl/2026/12/05/suministro-electrico-chiloe-monitoreo-verano/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T13:00:00.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": "2027-03-01T02:59:00.000Z",
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 3
+      }
+    },
+    {
+      "id": "fd44458462ada858",
+      "titulo": "Inician obras de sala intercultural en Hospital Base de Osorno",
+      "resumen": "Con una inversión de 429 millones de pesos del FNDR, se entregó oficialmente el terreno para levantar la Sala de Acogida Intercultural Ruka en el Hospital Base San José de Osorno, con apertura estimada para junio de 2027.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "osorno"
+      ],
+      "provincia": "osorno",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/hospital-base-de-osorno-inicia-construccion-de-sala-intercultural-financiada-por-fndr/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T12:18:30.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 1,
+        "alcance": 3
+      },
+      "duplicada_de": "432b757bd0ecfe0c"
+    },
+    {
+      "id": "622c9327c27e1bf2",
+      "titulo": "Fundación Soymás abre capacitación gratuita en salmonicultura para madres jóvenes en Puerto Montt",
+      "resumen": "La fundación abrió su proceso de admisión 2027 sumando a Puerto Montt como sede para ofrecer capacitación gratuita en procesos productivos de la industria salmonera. El programa está dirigido a madres de hasta 29 años en situación de vulnerabilidad, e incluye acompañamiento psicosocial y vinculación laboral.",
+      "categoria": "comunidad",
+      "nivel": "informativo",
+      "comunas": [
+        "puerto-montt"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://miradasurtv.cl/fundacion-soymas-llega-a-puerto-montt-con-capacitacion-gratuita-en-salmonicultura-para-madres-jovenes/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T12:08:14.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": null,
+      "vigente_hasta": null,
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 2,
+        "alcance": 4
+      }
+    },
+    {
+      "id": "21073a74c8fc05ba",
+      "titulo": "Concierto de la Novena de Beethoven en el Teatro del Lago de Frutillar el 29 de diciembre de 2026",
+      "resumen": "Más de 150 artistas participan en el concierto «Somos Beethoven» el martes 29 de diciembre a las 20:00 horas, bajo la dirección de Lucas Sepúlveda Cárdenas, con la Orquesta Filarmónica del Lago Llanquihue, el Coro Ciudadano Regional y cuatro solistas líricos. Las entradas están a la venta en Ticketplus. Lo informaron MiradaSurTV y CLG Medios.",
+      "categoria": "comunidad",
+      "nivel": "medio",
+      "comunas": [
+        "frutillar"
+      ],
+      "provincia": "llanquihue",
+      "region": "los-lagos",
+      "alcance": "regional",
+      "fuente": {
+        "id": "medios",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://miradasurtv.cl/oflallan-llevara-la-novena-de-beethoven-al-teatro-del-lago-con-mas-de-150-artistas/"
+      },
+      "cita_oficial": null,
+      "ubicacion": null,
+      "publicado_en": "2026-12-05T11:50:25.000Z",
+      "detectado_en": "2026-12-06T21:30:01.136Z",
+      "vigente_desde": "2026-12-29T23:00:00.000Z",
+      "vigente_hasta": "2026-12-30T01:00:00.000Z",
+      "evento_id": null,
+      "validacion": "no_aplica",
+      "puntajes": {
+        "urgencia": 3,
+        "alcance": 4
+      },
+      "otras_fuentes": [
+        {
+          "id": "medios",
+          "nombre": "CLG Medios",
+          "tipo": "medio",
+          "url": "https://clgmedios.cl/regional/oflallan-monta-novena-de-beethoven-con-mas-de-150-artistas-en-frutillar/",
+          "titulo": "OFLALLAN presenta la Novena de Beethoven en el Teatro del Lago de Frutillar"
+        }
+      ]
     }
   ]
 }

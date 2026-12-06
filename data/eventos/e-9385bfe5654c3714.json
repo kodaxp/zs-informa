@@ -1,0 +1,35 @@
+{
+  "id": "e-9385bfe5654c3714",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Corte de agua en Corte Alto, Purranque, hasta las 05:50",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-06T00:50:00.000Z"
+    }
+  ],
+  "comunas": [
+    "purranque"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La interrupción no programada afecta a los sectores Antonio Varas, Manuel Montt y Phillippi debido a una falla de matriz. Así lo informó Suralis.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-06T00:50:00.000Z",
+      "texto": "Suralis informa un corte de agua no programado por falla de matriz en los sectores Antonio Varas, Manuel Montt y Phillippi de Corte Alto, Purranque, vigente hasta las 05:50 horas.",
+      "fuente": "Suralis",
+      "url": "https://www.suralis.cl/#corte/25025332",
+      "nivel": "medio",
+      "oficial": true
+    }
+  ],
+  "creado_en": "2026-12-06T00:50:00.000Z",
+  "actualizado_en": "2026-12-06T00:50:00.000Z",
+  "fijado": false
+}

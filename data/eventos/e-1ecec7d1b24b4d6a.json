@@ -1,0 +1,35 @@
+{
+  "id": "e-1ecec7d1b24b4d6a",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Accidente vehicular deja dos lesionados en el sector céntrico",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-06T19:27:00.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La emergencia movilizó a dos carros de Bomberos tras una colisión entre dos vehículos particulares. La información fue entregada por el Diario de Osorno.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-06T19:27:00.000Z",
+      "texto": "La emergencia movilizó a dos carros de Bomberos al sector céntrico tras un accidente entre dos vehículos particulares que dejó dos personas lesionadas.",
+      "fuente": "Diario de Osorno",
+      "url": "https://www.diariodeosorno.cl/noticia/emergencias/2026/12/reportan-dos-personas-lesionadas-por-accidente-vehicular-en-osorno",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-06T19:27:00.000Z",
+  "actualizado_en": "2026-12-06T19:27:00.000Z",
+  "fijado": false
+}

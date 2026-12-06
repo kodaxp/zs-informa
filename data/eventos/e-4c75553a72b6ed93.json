@@ -1,0 +1,36 @@
+{
+  "id": "e-4c75553a72b6ed93",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Corte de agua en Quellón hasta las 16:30",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-05T17:30:00.000Z"
+    }
+  ],
+  "comunas": [
+    "quellon"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La interrupción no programada por falla de matriz afecta a la avenida Pedro Montt, Freire y José Vivar. La información fue comunicada por Suralis.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-05T17:30:00.000Z",
+      "texto": "Suralis comunica un corte de agua no programado por falla de matriz en la avenida Pedro Montt, Freire y José Vivar en Quellón, vigente hasta las 16:30 horas.",
+      "fuente": "Suralis",
+      "url": "https://www.suralis.cl/#corte/25025331",
+      "nivel": "medio",
+      "oficial": true
+    }
+  ],
+  "creado_en": "2026-12-05T17:30:00.000Z",
+  "actualizado_en": "2026-12-05T17:30:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-06T23:11:20.090Z"
+}
