@@ -37,7 +37,7 @@ const raw = await ai.json({
 });
 const groups = parseGroups(raw, new Set(sueltas.map((n) => n.id)), new Set(open.map((e) => e.id)));
 const out = applyGroups(eventos, recientes, groups, now);
-out.eventos = await refreshSummaries(out.eventos, out.cambiados, ai);
+out.eventos = await refreshSummaries(out.eventos, out.cambiados, ai, now);
 // Repeated news that are not an incident: one card with every source; the rest are hidden.
 const noticias = applyDuplicates(out.noticias, groups);
 const movidas = noticias.filter((n, i) => n !== recientes[i]);

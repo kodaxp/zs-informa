@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { Evento } from '../../src/domain/types.ts';
 import { type AiClient, type AiRequest, RetryLaterError } from './client.ts';
-import { buildRewritePrompt, refreshSummaries } from './rewrite.ts';
+import { buildRewritePrompt, refreshSummaries, REWRITE_SYSTEM } from './rewrite.ts';
 
 const evento = (id: string, over: Partial<Evento> = {}): Evento => ({
   id,
@@ -41,10 +41,15 @@ function fakeAi(answer: unknown) {
 
 describe('buildRewritePrompt', () => {
   it('sends every update of each event, oldest first, with its time and source', () => {
-    const prompt = buildRewritePrompt([evento('e-1')]);
+    const prompt = buildRewritePrompt([evento('e-1')], new Date('2026-12-04T18:00:00Z'));
+    expect(prompt).toContain('Ahora en Chile: viernes, 4 de diciembre de 2026, 15:00.');
     expect(prompt).toContain('e-1 (corte_agua, en_curso)');
-    expect(prompt).toContain('2026-12-04T14:08:00Z BioBioChile: Corte de agua afecta a 60 mil clientes en Osorno');
+    expect(prompt).toContain('2026-12-04 11:08 (hora de Chile) BioBioChile: Corte de agua afecta a 60 mil clientes en Osorno');
     expect(prompt.indexOf('BioBioChile')).toBeLessThan(prompt.indexOf('Radio Sago'));
+  });
+
+  it('tells that a finished event stays finished and its later notes come after the incident', () => {
+    expect(REWRITE_SYSTEM).toContain('Si el evento está finalizado, el título y la primera frase dicen que terminó');
   });
 });
 

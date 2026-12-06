@@ -98,7 +98,7 @@ const combined = await combineCoverage(fixed.noticias, coberturas, ai);
 const nuevasFinal = combined.slice(publicadas.length);
 const reagrupadas = combined.slice(0, publicadas.length).filter((n, i) => n !== publicadas[i]);
 // One call rewrites the title and summary of every event that got news, from all its updates.
-const eventos = await refreshSummaries(fixed.eventos, cambiados, ai);
+const eventos = await refreshSummaries(fixed.eventos, cambiados, ai, now);
 
 console.log(
   `IA ${JSON.stringify(ai.uso())}` +

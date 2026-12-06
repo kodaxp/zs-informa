@@ -2,6 +2,7 @@
 // title and its short summary from all its updates. One call per run covers every changed event.
 import type { Evento } from '../../src/domain/types.ts';
 import type { AiClient } from './client.ts';
+import { chileStamp, nowLine } from './prompt.ts';
 import { aiText, garbledWords, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 export const REWRITE_SCHEMA = {
@@ -23,14 +24,15 @@ export const REWRITE_SYSTEM = `Eres el editor de ZS Informa (Región de Los Lago
 Para cada evento escribe, en español de Chile neutro:
 - titulo: ${TITLE_RULE} Incluye el estado más reciente (controlado, repuesto, alerta rebajada).
 - resumen: ${SUMMARY_RULE} Junta lo que dicen todas las actualizaciones; la primera frase es el estado más reciente. Si solo hay títulos, el resumen solo puede juntar lo que dicen esos títulos.
+Si el evento está finalizado, el título y la primera frase dicen que terminó (controlado, extinguido, repuesto, habilitada); las notas posteriores (causas, investigación, compensaciones) van después como información posterior, sin presentar el incidente como activo.
 Respondes solo con el JSON pedido, un resultado por evento.`;
 
-export function buildRewritePrompt(eventos: Evento[]): string {
-  return eventos
+export function buildRewritePrompt(eventos: Evento[], now = new Date()): string {
+  return `${nowLine(now)}\n\n` + eventos
     .map((e) => {
       const updates = [...e.actualizaciones]
         .sort((a, b) => a.hora.localeCompare(b.hora))
-        .map((u) => `  ${u.hora} ${u.fuente}: ${u.texto}`);
+        .map((u) => `  ${chileStamp(u.hora)} ${u.fuente}: ${u.texto}`);
       return `${e.id} (${e.tipo}, ${e.estado})\n${updates.join('\n')}`;
     })
     .join('\n\n');
@@ -40,12 +42,12 @@ const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object
 const text = aiText;
 
 /** Rewrites title and summary of the events in `ids`. On any failure the events stay as they are. */
-export async function refreshSummaries(eventos: Evento[], ids: string[], ai: AiClient): Promise<Evento[]> {
+export async function refreshSummaries(eventos: Evento[], ids: string[], ai: AiClient, now = new Date()): Promise<Evento[]> {
   const changed = eventos.filter((e) => ids.includes(e.id));
   if (!changed.length) return eventos;
   let raw: unknown;
   try {
-    raw = await ai.json({ system: REWRITE_SYSTEM, prompt: buildRewritePrompt(changed), schema: REWRITE_SCHEMA });
+    raw = await ai.json({ system: REWRITE_SYSTEM, prompt: buildRewritePrompt(changed, now), schema: REWRITE_SCHEMA });
   } catch {
     return eventos;
   }
