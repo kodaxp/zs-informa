@@ -82,7 +82,7 @@ Reglas:
 - comunas: ids de esta lista donde ocurre o a las que afecta, no las que se nombran de paso (en "vecinos de Puerto Montt viajan a Osorno por el corte de agua", solo osorno). comunas_detectadas: las que encontró el buscador de lugares, que conoce sectores, rutas y calles (Rahue es Osorno, Alerce es Puerto Montt); confírmalas o corrígelas con el texto. Lista: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
 - titulo: ${TITLE_RULE}
 - resumen: ${SUMMARY_RULE}
-- Si solo_titulo es true, resumen es "" (vacío): no hay más información que el título y no se repite con otras palabras. El titulo igual se reescribe corto y sin adjetivos, sin agregar datos.
+- Si solo_titulo es true, resumen es "" (vacío): no hay más información que el título y no se repite con otras palabras. El titulo sigue la regla del titulo usando solo lo que dice el título original; puedes agregar la comuna solo si está en comunas_detectadas. No agregues horas, plazos, cifras ni causas que el título no diga.
 - cita_oficial: la instrucción oficial textual (por ejemplo "Evacuar la ribera del río Lenca") si el texto la trae; si no, null.
 - vigente_hasta: fecha y hora ISO 8601 hasta la que la información sirve (fin de una alerta o de un corte) si el texto la dice; si no, null.
 - efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.

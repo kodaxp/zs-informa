@@ -55,6 +55,10 @@ describe('buildPrompt', () => {
     const prompt = buildPrompt([cand({ texto: '' })], []);
     expect(prompt).toContain('"solo_titulo":true');
     expect(SYSTEM_INSTRUCTION).toContain('Si solo_titulo es true, resumen es ""');
+    expect(SYSTEM_INSTRUCTION).toContain('El titulo sigue la regla del titulo usando solo lo que dice el título original');
+    expect(SYSTEM_INSTRUCTION).toContain('puedes agregar la comuna solo si está en comunas_detectadas');
+    expect(SYSTEM_INSTRUCTION).toContain('No agregues horas, plazos, cifras ni causas que el título no diga');
+    expect(SYSTEM_INSTRUCTION).not.toContain('se reescribe corto y sin adjetivos');
     expect(buildPrompt([cand()], [])).toContain('"solo_titulo":false');
   });
 
