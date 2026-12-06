@@ -6,7 +6,7 @@ import type { Coberturas } from './ai/coverage.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
 import { loadComunas } from './config.ts';
 import type { DetailSearch } from './detail.ts';
-import { absorb, applyToEvents, isOpen } from './events.ts';
+import { absorb, applyToEvents, isFollowable } from './events.ts';
 import type { Candidato } from './filter.ts';
 import { findPhrase, fold } from './text.ts';
 import { type Validation, validateLevel } from './validate.ts';
@@ -224,7 +224,7 @@ export async function runSummarize(input: SummarizeInput) {
   }
 
   const openEvents = () =>
-    eventos.filter((e) => isOpen(e, now)).map((e) => ({ id: e.id, tipo: e.tipo, titulo: e.titulo, comunas: e.comunas, estado: e.estado }));
+    eventos.filter((e) => isFollowable(e, now)).map((e) => ({ id: e.id, tipo: e.tipo, titulo: e.titulo, comunas: e.comunas, estado: e.estado }));
 
   /**
    * An urgent title-only news: its text is read from another outlet and it is classified again with it,

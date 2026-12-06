@@ -19,18 +19,20 @@ export interface EventInput {
 
 const time = (iso: string) => new Date(iso).getTime();
 export const isOpen = (e: Evento, now: Date) => e.estado !== 'finalizado' && now.getTime() - time(e.actualizado_en) <= STALE_MS;
+/** Later notes (an investigation, compensation) can still join an event finished in the last 48 hours. */
+const FOLLOW_MS = 48 * 3600_000;
+/** Open events, and events finished recently: the AI may attach later notes to them. */
+export const isFollowable = (e: Evento, now: Date) =>
+  isOpen(e, now) || (e.estado === 'finalizado' && now.getTime() - time(e.actualizado_en) <= FOLLOW_MS);
 const isPinned = (e: Pick<Evento, 'estado' | 'nivel'>) => e.estado === 'en_curso' && RANK[e.nivel] >= RANK.alto;
 const sameZone = (e: Evento, n: Noticia) =>
   e.alcance === n.alcance &&
   ((e.comunas.length === 0 && n.comunas.length === 0) || n.comunas.some((c) => e.comunas.includes(c)));
 
-/** Only an official source can declare an event finished; a medium saying so moves it to follow-up. */
-const stateFrom = (estado: EstadoEvento, oficial: boolean): EstadoEvento =>
-  estado === 'finalizado' && !oficial ? 'seguimiento' : estado;
-
 function findEvent(eventos: Evento[], u: EventInput, now: Date): Evento | undefined {
   const open = eventos.filter((e) => isOpen(e, now));
-  const suggested = open.find((e) => e.id === u.sugerido);
+  // A finished event takes later notes only when the AI points to it: a new fire in the same place is another event.
+  const suggested = eventos.filter((e) => isFollowable(e, now)).find((e) => e.id === u.sugerido);
   // A follow-up that is not an incident itself (a complaint, a statement) joins only by the AI.
   if (u.tipo === 'ninguno') return suggested;
   const sameType = open.filter((e) => e.tipo === u.tipo);
@@ -71,8 +73,7 @@ const toUpdate = (n: Noticia) => ({
 
 function create(u: EventInput): Evento {
   const n = u.noticia;
-  const oficial = n.fuente.tipo === 'oficial';
-  const estado = stateFrom(u.estado ?? 'en_curso', oficial);
+  const estado = u.estado ?? 'en_curso';
   const e: Evento = {
     id: `e-${n.id}`,
     tipo: u.tipo as TipoEvento,
@@ -100,13 +101,13 @@ function create(u: EventInput): Evento {
 
 function update(e: Evento, u: EventInput): Evento {
   const n = u.noticia;
-  const oficial = n.fuente.tipo === 'oficial';
   const latest = time(n.publicado_en) >= time(e.actualizado_en);
   const actualizaciones = [...e.actualizaciones, toUpdate(n)].sort((a, b) => time(a.hora) - time(b.hora));
   const next: Evento = {
     ...e,
-    // A late item that is older than the last update does not change the state.
-    estado: latest && u.estado ? stateFrom(u.estado, oficial) : e.estado,
+    // Finished is final: later notes join the timeline as post-incident news. A late item that is
+    // older than the last update does not change the state either.
+    estado: e.estado === 'finalizado' ? 'finalizado' : latest && u.estado ? u.estado : e.estado,
     comunas: [...new Set([...e.comunas, ...n.comunas])],
     resumen_actual: actualizaciones.at(-1)!.texto,
     cita_oficial: (latest && n.cita_oficial) || e.cita_oficial,

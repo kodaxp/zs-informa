@@ -213,6 +213,13 @@ describe('events in the classification call', () => {
     expect(buildPrompt([cand()], [])).toContain('No hay eventos abiertos.');
   });
 
+  it('finishes an event only when the source says the incident ended, and lists finished events for later notes', () => {
+    expect(SYSTEM_INSTRUCTION).toContain('finalizado solo si la fuente dice explícitamente que el incidente terminó (incendio controlado, apagado o extinguido; suministro repuesto o normalizado; ruta habilitada; alerta cancelada)');
+    expect(SYSTEM_INSTRUCTION).toContain('Si el evento está finalizado, solo para notas posteriores sobre ese mismo incidente');
+    const prompt = buildPrompt([cand()], [], [{ id: 'e-2', tipo: 'corte_agua', titulo: 'Corte de agua en Osorno', comunas: ['osorno'], estado: 'finalizado' }]);
+    expect(prompt).toContain('e-2 [corte_agua, finalizado] Corte de agua en Osorno (osorno)');
+  });
+
   it('says what day and time it is in Chile, and when each item was published in Chile time', () => {
     const prompt = buildPrompt([cand({ publicado_en: '2026-12-04T17:54:48.000Z' })], [], [], new Date('2026-12-06T21:46:00Z'));
     expect(prompt).toContain('Ahora en Chile: domingo, 6 de diciembre de 2026, 18:46.');

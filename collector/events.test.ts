@@ -101,12 +101,26 @@ describe('applyToEvents', () => {
     expect(run([input(noticia('b'))], closed).eventos).toHaveLength(2);
   });
 
-  it('lets only an official source finish an event; others move it to follow-up', () => {
+  it('lets any source finish an event when it says the incident ended', () => {
     const first = run([input(noticia('a', { nivel: 'alto', validacion: 'aprobada' }))]).eventos;
     const media = run([input(noticia('b', { publicado_en: ago(1) }), { estado: 'finalizado' })], first).eventos[0]!;
-    expect(media.estado).toBe('seguimiento');
+    expect([media.estado, media.fijado]).toEqual(['finalizado', false]);
     const oficial = noticia('b', { publicado_en: ago(1), fuente: { id: 'senapred', nombre: 'Senapred', tipo: 'oficial', url: 'https://t.me/s/1' } });
     expect(run([input(oficial, { estado: 'finalizado' })], first).eventos[0]!.estado).toBe('finalizado');
+  });
+
+  it('keeps a finished event finished: later news join its timeline when the AI points to it', () => {
+    const first = run([input(noticia('a', { publicado_en: ago(5) })), input(noticia('b', { publicado_en: ago(4) }), { estado: 'finalizado' })]).eventos;
+    const after = run([input(noticia('c', { titulo: 'Inician investigación', publicado_en: ago(1) }), { estado: 'en_curso', sugerido: 'e-a' })], first).eventos;
+    expect(after).toHaveLength(1);
+    expect([after[0]!.estado, after[0]!.actualizaciones.length, after[0]!.actualizado_en]).toEqual(['finalizado', 3, ago(1)]);
+  });
+
+  it('does not join a finished event by rule, nor one finished more than 48 hours ago', () => {
+    const first = run([input(noticia('a', { publicado_en: ago(5) })), input(noticia('b', { publicado_en: ago(4) }), { estado: 'finalizado' })]).eventos;
+    expect(run([input(noticia('c', { publicado_en: ago(1) }))], first).eventos).toHaveLength(2);
+    const old = first.map((e) => ({ ...e, actualizado_en: ago(49) }));
+    expect(run([input(noticia('c', { publicado_en: ago(1) }), { sugerido: 'e-a' })], old).eventos).toHaveLength(2);
   });
 
   it('takes the latest official level, and records level changes', () => {
