@@ -87,6 +87,12 @@ describe('parseAiResponse', () => {
     expect(SYSTEM_INSTRUCTION).toContain('el titulo y el resumen parten por eso práctico');
   });
 
+  it('allows the name and description only in searches for missing people', () => {
+    expect(SYSTEM_INSTRUCTION).toContain('Nunca escribas nombres de víctimas ni de detenidos');
+    expect(SYSTEM_INSTRUCTION).toContain('Excepción: en la búsqueda de una persona extraviada');
+    expect(SYSTEM_INSTRUCTION).toContain('Si es menor de edad, solo cuando la búsqueda la difunden Carabineros o la PDI');
+  });
+
   it('drops results for ids that were not asked, and malformed ones', () => {
     const res = parseAiResponse({ items: [{ ...ok, id: 'zz' }, { id: 'a1', descartar: 'no' }] }, ['a1']);
     expect(res.size).toBe(0);
