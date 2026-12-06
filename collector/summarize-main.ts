@@ -8,6 +8,7 @@ import type { Evento, Noticia } from '../src/domain/types.ts';
 import { buildActivos } from './activos.ts';
 import { positiveIntArg } from './cli.ts';
 import { createAiChain, providersFromEnv } from './ai/chain.ts';
+import { combineCoverage, coverageFromDuplicates, mergeCoverage } from './ai/coverage.ts';
 import { joinLooseNews } from './ai/regroup.ts';
 import { refreshSummaries } from './ai/rewrite.ts';
 import { applyFixedRules, closeStale, relevel } from './events.ts';
@@ -84,8 +85,11 @@ const movidas = new Map([...run.reagrupadas, ...joined.movidas].map((n) => [n.id
 const pool = [...publicadas.map((n) => movidas.get(n.id) ?? n), ...nuevas];
 const fixed = applyFixedRules(joined.eventos, pool, now);
 const cambiados = [...new Set([...run.cambiados, ...joined.cambiados, ...fixed.cambiados])];
-const nuevasFinal = fixed.noticias.slice(publicadas.length);
-const reagrupadas = fixed.noticias.slice(0, publicadas.length).filter((n, i) => n !== publicadas[i]);
+// A story told by several outlets: one call rewrites its summary from what every outlet told.
+const coberturas = mergeCoverage(run.coberturas, coverageFromDuplicates(pool, fixed.noticias));
+const combined = await combineCoverage(fixed.noticias, coberturas, ai);
+const nuevasFinal = combined.slice(publicadas.length);
+const reagrupadas = combined.slice(0, publicadas.length).filter((n, i) => n !== publicadas[i]);
 // One call rewrites the title and summary of every event that got news, from all its updates.
 const eventos = await refreshSummaries(fixed.eventos, cambiados, ai);
 
@@ -97,6 +101,8 @@ console.log(
     (reporte.detenido_por_limite ? ' | detenido por límite de la API' : ''),
 );
 for (const e of reporte.errores) console.log(`  error: ${e}`);
+const sumados = Object.values(coberturas).reduce((n, list) => n + list.length, 0);
+if (sumados) console.log(`Medios sumados a noticias publicadas: ${sumados}, en ${Object.keys(coberturas).length} noticias`);
 if (cambiados.length || stale.cerrados.length || stale.renivelados.length || reagrupadas.length) {
   console.log(
     `Eventos: ${cambiados.length} con novedades, ${stale.cerrados.length} finalizados por 24 h sin novedades, ` +

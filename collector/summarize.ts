@@ -2,6 +2,7 @@
 // publishes as Noticia, and remember every outcome so nothing is sent twice (spec section 6).
 import type { Categoria, Evento, Nivel, Noticia, Provincia } from '../src/domain/types.ts';
 import { type AiClient, RetryLaterError } from './ai/client.ts';
+import type { Coberturas } from './ai/coverage.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
 import { loadComunas } from './config.ts';
 import { absorb, applyToEvents, isOpen } from './events.ts';
@@ -188,6 +189,22 @@ export async function runSummarize(input: SummarizeInput) {
   // Published news that join an event now; the caller rewrites them with their evento_id.
   const loose = new Map(input.publicadas.filter((n) => n.evento_id === null).map((n) => [n.id, n]));
   const reagrupadas = new Map<string, Noticia>();
+  const coberturas: Coberturas = {};
+  const publishedById = new Map(input.publicadas.map((n) => [n.id, n]));
+
+  /** A repeated story keeps its outlet: it is listed on the published news, and what it told is kept for the combined summary. */
+  function addCoverage(id: string, c: Candidato) {
+    const nueva = nuevas.findIndex((n) => n.id === id);
+    const target = nueva >= 0 ? nuevas[nueva] : (reagrupadas.get(id) ?? publishedById.get(id));
+    if (!target) return;
+    const medio = c.medio ?? c.fuente.nombre;
+    const known = [target.fuente, ...(target.otras_fuentes ?? [])];
+    if (known.some((f) => f.nombre === medio || f.url === c.fuente.url)) return;
+    const updated = { ...target, otras_fuentes: [...(target.otras_fuentes ?? []), { ...c.fuente, nombre: medio, titulo: c.titulo }] };
+    if (nueva >= 0) nuevas[nueva] = updated;
+    else reagrupadas.set(id, updated);
+    (coberturas[id] ??= []).push({ medio, titulo: c.titulo, texto: c.texto });
+  }
 
   for (let i = 0; i < pending.length; i += size) {
     const batch = pending.slice(i, i + size);
@@ -224,6 +241,7 @@ export async function runSummarize(input: SummarizeInput) {
         continue;
       }
       const motivo = discardReason(c, r);
+      if (motivo === 'repetida' && r.repetida_de) addCoverage(r.repetida_de, c);
       if (motivo) {
         cache[c.id] = { estado: 'descartada', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso, motivo };
         reporte.descartes[motivo] = (reporte.descartes[motivo] ?? 0) + 1;
@@ -252,5 +270,5 @@ export async function runSummarize(input: SummarizeInput) {
     }
   }
 
-  return { nuevas, cache, reporte, eventos, cambiados: [...cambiados], reagrupadas: [...reagrupadas.values()] };
+  return { nuevas, cache, reporte, eventos, cambiados: [...cambiados], reagrupadas: [...reagrupadas.values()], coberturas };
 }

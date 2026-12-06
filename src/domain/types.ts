@@ -28,6 +28,11 @@ export interface Fuente {
   url: string;
 }
 
+/** Another outlet that told the same story, with its own headline. */
+export interface OtraFuente extends Fuente {
+  titulo?: string;
+}
+
 export interface Noticia {
   id: string;
   titulo: string;
@@ -49,7 +54,7 @@ export interface Noticia {
   /** Id of the news kept in its place: the same story told by another source (hidden from lists). */
   duplicada_de?: string;
   /** Other sources that told the same story (shown next to the source). */
-  otras_fuentes?: Fuente[];
+  otras_fuentes?: OtraFuente[];
   /** Optional key facts shown on the news page (label -> value). */
   datos?: { etiqueta: string; valor: string }[];
 }

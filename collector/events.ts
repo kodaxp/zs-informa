@@ -237,7 +237,7 @@ export function applyDuplicates(noticias: Noticia[], groups: Group[]): Noticia[]
         b.resumen.length - a.resumen.length ||
         time(a.publicado_en) - time(b.publicado_en),
     );
-    const otras = [...(keep!.otras_fuentes ?? []), ...rest.map((n) => n.fuente)];
+    const otras = [...(keep!.otras_fuentes ?? []), ...rest.map((n) => ({ ...n.fuente, titulo: n.titulo }))];
     updates.set(keep!.id, { ...keep!, otras_fuentes: otras.filter((f, i) => otras.findIndex((x) => x.url === f.url) === i) });
     for (const n of rest) updates.set(n.id, { ...n, duplicada_de: keep!.id });
   }

@@ -200,6 +200,7 @@ describe('applyDuplicates (one card for repeated news that are not an incident)'
       ['b', null, ['The Clinic']],
       ['c', null, []],
     ]);
+    expect(out[1]!.otras_fuentes![0]!.titulo).toBe('Título a');
   });
 
   it('ignores incident groups, single news and news already in an event or already hidden', () => {

@@ -299,6 +299,46 @@ describe('runSummarize with events', () => {
   });
 });
 
+describe('runSummarize keeps the outlets of repeated stories', () => {
+  const kept = {
+    id: 'p1', titulo: 'Fonasa Osorno habilita hora silenciosa', resumen: 'Fonasa habilita una hora silenciosa.', evento_id: null,
+    publicado_en: ago(300), fuente: { id: 'google-news', nombre: 'CLG Medios', tipo: 'medio', url: 'https://clg.cl/p1' },
+    nivel: 'informativo', comunas: ['osorno'],
+  } as Noticia;
+  const repeated = (id: string, medio: string, texto = '') =>
+    cand(id, { medio, titulo: `Hora silenciosa en Fonasa (${medio})`, texto, fuente: { id: 'google-news', nombre: 'Google Noticias', tipo: 'medio', url: `https://x.cl/${id}` } });
+
+  it('adds the outlet of a repeated story to the published news, with its title, and returns what it told', async () => {
+    const ai = fakeAi({ b: { descartar: true, motivo: 'repetida', repetida_de: 'p1' } });
+    const { reagrupadas, coberturas, reporte } = await run([repeated('b', 'MiradaSurTV', 'Atiende de 8 a 10 horas.')], ai.client, { publicadas: [kept] });
+    expect(reporte.descartes).toEqual({ repetida: 1 });
+    expect(reagrupadas).toHaveLength(1);
+    expect(reagrupadas[0]!.otras_fuentes).toEqual([
+      { id: 'google-news', nombre: 'MiradaSurTV', tipo: 'medio', url: 'https://x.cl/b', titulo: 'Hora silenciosa en Fonasa (MiradaSurTV)' },
+    ]);
+    expect(coberturas).toEqual({ p1: [{ medio: 'MiradaSurTV', titulo: 'Hora silenciosa en Fonasa (MiradaSurTV)', texto: 'Atiende de 8 a 10 horas.' }] });
+    expect(kept.otras_fuentes).toBeUndefined();
+  });
+
+  it('adds it to a news published in the same run, once per outlet', async () => {
+    const ai = fakeAi({
+      b: { descartar: true, motivo: 'repetida', repetida_de: 'a' },
+      c: { descartar: true, motivo: 'repetida', repetida_de: 'a' },
+      d: { descartar: true, motivo: 'repetida', repetida_de: 'a' },
+    });
+    const { nuevas } = await run([cand('a'), repeated('b', 'MiradaSurTV'), repeated('c', 'MiradaSurTV'), repeated('d', 'El Llanquihue')], ai.client, { lote: 1 });
+    // The same outlet twice, or the outlet of the published news itself, adds nothing.
+    expect(nuevas[0]!.otras_fuentes?.map((f) => f.nombre)).toEqual(['MiradaSurTV']);
+  });
+
+  it('ignores a repeated story that points to a news it does not know', async () => {
+    const ai = fakeAi({ b: { descartar: true, motivo: 'repetida', repetida_de: 'nope' } });
+    const { reagrupadas, coberturas } = await run([repeated('b', 'MiradaSurTV')], ai.client, { publicadas: [kept] });
+    expect(reagrupadas).toEqual([]);
+    expect(coberturas).toEqual({});
+  });
+});
+
 describe('runSummarize joins earlier news of the same incident', () => {
   it('adds the published news the AI marks as the same incident to the event, and returns them relinked', async () => {
     const loose = { id: 'p1', titulo: 'Corte de agua en Frutillar', resumen: '', evento_id: null, publicado_en: ago(300),
