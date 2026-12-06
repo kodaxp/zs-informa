@@ -1,0 +1,38 @@
+[
+  {
+    "id": "407c78d87452ad99",
+    "titulo": "Profesor recibe compromiso de reincorporación tras controversia en SLEP de Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "24horas",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT3dLcDh1bjRfRngzWmszeFk3VlZ1eTdoMHZGMGVaZmpxUGx2OEpJeUZEQTl2NWxZeWg4RGY5di15QUJJdC1aRUdnNk5vRXNGY3lsczg0eHlhYzdfVDJwdzJKWGRJOVRiT1ZJWENGSE1yV3R3aVRUWm1kYUs2bHlzY0djOEQ4ckdLUEtnMks2Rm90bDdSR1BDRWU2cmEyNFMyYk9Sb0ZhVjFHMDVTZ25zaHQxYURiSTRpOHhuajhUMG5sRF9zTXZtZmlXUjRrQmxSYkZ6VnJmeWlMTWfSAeABQVVfeXFMTW1MWXdVbTRrdFEtamNQNlZwUE1RVkxHbG1INl9GUWJwTWppdDNzaFRnazR2dWUtSW1mel95dHZCS0wzdmxVNkl6QkN1ak5UQUtzc1hiUlpKX1kwVmJHU3dKQ0htQ3BpNWhzdF9zcnhub01RaUpTVk84T3d5NnhVOFd6bWJXa1M2TDVXa3RJbHdFM0JydjRObmFTOGdZLTV6LVJ1MjZoMGdHamtvc3BlVEZwRkNUS1Y5T3F1QjVNeWJkNHFMcUdKUTJUb1VrLVlCRFpjTVg1UlgtcWVGVU44dTQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T06:25:00.000Z",
+    "detectado_en": "2026-12-06T07:20:35.849Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "duplicada_de": "c380fb1921d93366"
+  }
+]

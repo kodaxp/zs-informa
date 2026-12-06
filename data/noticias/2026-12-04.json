@@ -1732,6 +1732,14 @@
     "detectado_en": "2026-12-05T02:37:03.238Z",
     "vigente_hasta": null,
     "evento_id": null,
-    "validacion": "no_aplica"
+    "validacion": "no_aplica",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "24horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT3dLcDh1bjRfRngzWmszeFk3VlZ1eTdoMHZGMGVaZmpxUGx2OEpJeUZEQTl2NWxZeWg4RGY5di15QUJJdC1aRUdnNk5vRXNGY3lsczg0eHlhYzdfVDJwdzJKWGRJOVRiT1ZJWENGSE1yV3R3aVRUWm1kYUs2bHlzY0djOEQ4ckdLUEtnMks2Rm90bDdSR1BDRWU2cmEyNFMyYk9Sb0ZhVjFHMDVTZ25zaHQxYURiSTRpOHhuajhUMG5sRF9zTXZtZmlXUjRrQmxSYkZ6VnJmeWlMTWfSAeABQVVfeXFMTW1MWXdVbTRrdFEtamNQNlZwUE1RVkxHbG1INl9GUWJwTWppdDNzaFRnazR2dWUtSW1mel95dHZCS0wzdmxVNkl6QkN1ak5UQUtzc1hiUlpKX1kwVmJHU3dKQ0htQ3BpNWhzdF9zcnhub01RaUpTVk84T3d5NnhVOFd6bWJXa1M2TDVXa3RJbHdFM0JydjRObmFTOGdZLTV6LVJ1MjZoMGdHamtvc3BlVEZwRkNUS1Y5T3F1QjVNeWJkNHFMcUdKUTJUb1VrLVlCRFpjTVg1UlgtcWVGVU44dTQ?oc=5"
+      }
+    ]
   }
 ]
