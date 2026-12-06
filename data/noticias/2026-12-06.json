@@ -138,5 +138,32 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "b79c876e9317c77c",
+    "titulo": "Infraccionan a transportistas por traslado de madera nativa sin acreditar origen",
+    "resumen": "Transportistas fueron infraccionados por llevar madera nativa sin acreditar su origen en Los Muermos y Puerto Montt. El operativo de Conaf priorizó sectores con indicios de intervención irregular en el bosque nativo según monitoreo satelital.",
+    "categoria": "seguridad",
+    "nivel": "informativo",
+    "comunas": [
+      "los-muermos",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Insular",
+      "tipo": "medio",
+      "url": "https://elinsular.cl/2026/12/06/infraccionan-a-transportistas-por-llevar-madera-nativa-sin-acreditar-su-origen/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T18:17:08.000Z",
+    "detectado_en": "2026-12-06T18:22:10.181Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
