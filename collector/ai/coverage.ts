@@ -3,7 +3,7 @@
 // told, so a detail that only one outlet gave (a schedule, who it applies to) is not lost.
 import type { Noticia } from '../../src/domain/types.ts';
 import type { AiClient } from './client.ts';
-import { aiText, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
+import { aiText, garbledWords, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 /** What another outlet told about a published news item. */
 export interface Aporte {
@@ -86,7 +86,9 @@ export async function combineCoverage(noticias: Noticia[], aportes: Coberturas, 
     if (!isObj(r) || typeof r.id !== 'string') continue;
     const titulo = text(r.titulo);
     const resumen = text(r.resumen);
-    if (titulo && resumen) answers.set(r.id, { titulo, resumen });
+    const n = due.find((x) => x.id === r.id);
+    const source = n ? [n.titulo, n.resumen, ...(aportes[n.id] ?? []).flatMap((a) => [a.titulo, a.texto])].join(' ') : '';
+    if (titulo && resumen && !garbledWords(`${titulo} ${resumen}`, source).length) answers.set(r.id, { titulo, resumen });
   }
   return noticias.map((n) => {
     const a = due.includes(n) ? answers.get(n.id) : undefined;

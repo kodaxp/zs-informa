@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { COVERAGE_SYSTEM } from './coverage.ts';
 import { SYSTEM_INSTRUCTION } from './prompt.ts';
 import { REWRITE_SYSTEM } from './rewrite.ts';
-import { aiText, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
+import { aiText, garbledWords, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 describe('title rule', () => {
   it('asks for a short title that leads with the effect on people and the place', () => {
@@ -58,5 +58,14 @@ describe('aiText', () => {
     expect(aiText('  ')).toBeNull();
     expect(aiText(3)).toBeNull();
     expect(aiText('Centro de acopio de le\u0011a en Alerce')).toBeNull();
+  });
+});
+
+describe('garbledWords', () => {
+  it('finds words mixing letters and digits that the source does not have', () => {
+    const source = 'Inician Programa para Pequeñas Localidades en Cochamó con $1.597 millones. Casos de COVID19 y la Ruta 5.';
+    expect(garbledWords('Inician programa en Cocham3', source)).toEqual(['Cocham3']);
+    expect(garbledWords('Programa en Cochamó por $1.597 millones; COVID19 en la Ruta 5 y el 4G', source)).toEqual(['4G']);
+    expect(garbledWords('Sin cifras raras', source)).toEqual([]);
   });
 });

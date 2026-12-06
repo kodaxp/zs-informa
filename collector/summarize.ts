@@ -4,6 +4,7 @@ import type { Categoria, Evento, Nivel, Noticia, OtraFuente, Provincia } from '.
 import { type AiClient, RetryLaterError } from './ai/client.ts';
 import type { Coberturas } from './ai/coverage.ts';
 import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_INSTRUCTION } from './ai/prompt.ts';
+import { garbledWords } from './ai/writing.ts';
 import { loadComunas } from './config.ts';
 import type { DetailSearch } from './detail.ts';
 import { absorb, applyToEvents, isFollowable } from './events.ts';
@@ -72,6 +73,10 @@ function provinciaDe(comunas: string[], fallback: Provincia | null): Provincia |
 const isTitleOnly = (c: Candidato): boolean => c.texto.trim() === '';
 
 const URGENT: ReadonlySet<Nivel> = new Set(['alto', 'critico']);
+
+/** A published answer with a word the model broke ("Cocham3" for "Cochamó") is no valid answer: it is retried. */
+const garbled = (c: Candidato, r: AiResult): boolean =>
+  !r.descartar && garbledWords(`${r.titulo} ${r.resumen}`, `${c.titulo} ${c.texto}`).length > 0;
 
 const comunasDe = (c: Candidato, r: AiResult): string[] =>
   c.alcance === 'nacional' ? [] : r.comunas.length ? r.comunas : c.comunas;
@@ -237,7 +242,7 @@ export async function runSummarize(input: SummarizeInput) {
     try {
       const raw = await input.ai.json({ system: SYSTEM_INSTRUCTION, prompt: buildPrompt([enriched], published, openEvents(), now), schema: RESPONSE_SCHEMA });
       const again = parseAiResponse(raw, [c.id]).get(c.id);
-      if (!again) return null;
+      if (!again || garbled(enriched, again)) return null;
       return { c: enriched, r: again, otra: { id: c.fuente.id, nombre: found.medio, tipo: 'medio', url: found.url, titulo: found.titulo } };
     } catch (err) {
       // Quota or a bad answer: the news is published title-only, as it came.
@@ -272,6 +277,7 @@ export async function runSummarize(input: SummarizeInput) {
     for (const candidato of batch) {
       let c = candidato;
       let r = results.get(c.id);
+      if (r && garbled(c, r)) r = undefined;
       if (!r) {
         cache[c.id] = { estado: 'sin_respuesta', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso };
         reporte.sin_respuesta++;

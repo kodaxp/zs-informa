@@ -65,6 +65,7 @@ describe('refreshSummaries', () => {
       new RetryLaterError(),
       { eventos: [{ id: 'e-1', titulo: '', resumen: '' }] },
       { eventos: [{ id: 'e-1', titulo: 'Acopio de le\u0011a', resumen: 'Texto.' }] },
+      { eventos: [{ id: 'e-1', titulo: 'Corte en Osorn0', resumen: 'Texto.' }] },
     ]) {
       const out = await refreshSummaries([evento('e-1')], ['e-1'], fakeAi(answer).client);
       expect([out[0]!.titulo, out[0]!.resumen_actual]).toEqual(['Prolongación de corte de agua en Osorno', 'Último texto.']);

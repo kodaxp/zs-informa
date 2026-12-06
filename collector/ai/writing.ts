@@ -26,3 +26,15 @@ export function aiText(v: unknown): string | null {
   const s = decodeEntities(v).trim();
   return s || null;
 }
+
+const tokens = (s: string): string[] => s.normalize('NFC').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+const mixed = (w: string): boolean => /\p{L}/u.test(w) && /\p{N}/u.test(w);
+
+/**
+ * Words of AI text that mix letters and digits and are not in the source: one answer wrote
+ * "Cocham3" for "Cochamó". Real ones ("COVID19", "4G") are kept when the source has them.
+ */
+export function garbledWords(text: string, source: string): string[] {
+  const known = new Set(tokens(source).map((w) => w.toLowerCase()));
+  return tokens(text).filter((w) => mixed(w) && !known.has(w.toLowerCase()));
+}

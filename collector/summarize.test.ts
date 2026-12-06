@@ -449,3 +449,15 @@ describe('runSummarize keeps when the effect starts', () => {
     expect(nuevas[0]!.vigente_hasta).toBe('2026-12-08T17:00:00.000Z');
   });
 });
+
+describe('runSummarize retries garbled AI text', () => {
+  it('treats a title with a word the source does not have, mixing letters and digits, as no answer', async () => {
+    const { nuevas, reporte, cache } = await run(
+      [cand('a', { titulo: 'Inician programa en Cochamó', texto: 'El programa parte en Cochamó.' })],
+      fakeAi({ a: { titulo: 'Inician programa en Cocham3' } }).client,
+    );
+    expect(nuevas).toEqual([]);
+    expect(reporte.sin_respuesta).toBe(1);
+    expect(cache.a?.estado).toBe('sin_respuesta');
+  });
+});

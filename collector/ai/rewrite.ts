@@ -2,7 +2,7 @@
 // title and its short summary from all its updates. One call per run covers every changed event.
 import type { Evento } from '../../src/domain/types.ts';
 import type { AiClient } from './client.ts';
-import { aiText, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
+import { aiText, garbledWords, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 export const REWRITE_SCHEMA = {
   type: 'object',
@@ -54,7 +54,9 @@ export async function refreshSummaries(eventos: Evento[], ids: string[], ai: AiC
     if (!isObj(r) || typeof r.id !== 'string') continue;
     const titulo = text(r.titulo);
     const resumen = text(r.resumen);
-    if (titulo && resumen) answers.set(r.id, { titulo, resumen });
+    const e = changed.find((x) => x.id === r.id);
+    const source = e ? [e.titulo, ...e.actualizaciones.map((a) => a.texto)].join(' ') : '';
+    if (titulo && resumen && !garbledWords(`${titulo} ${resumen}`, source).length) answers.set(r.id, { titulo, resumen });
   }
   return eventos.map((e) => {
     const a = ids.includes(e.id) ? answers.get(e.id) : undefined;

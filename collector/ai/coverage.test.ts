@@ -49,6 +49,7 @@ describe('combineCoverage', () => {
     expect(await combineCoverage([fonasa], aportes, ai(new Error('quota')).client)).toEqual([fonasa]);
     expect(await combineCoverage([fonasa], aportes, ai({ noticias: [{ id: 'p1', titulo: 'X', resumen: '' }] }).client)).toEqual([fonasa]);
     expect(await combineCoverage([fonasa], aportes, ai({ noticias: [{ id: 'p1', titulo: 'Le\u0011a', resumen: 'Texto.' }] }).client)).toEqual([fonasa]);
+    expect(await combineCoverage([fonasa], aportes, ai({ noticias: [{ id: 'p1', titulo: 'Fonasa Osorn0', resumen: 'Texto.' }] }).client)).toEqual([fonasa]);
   });
 });
 
