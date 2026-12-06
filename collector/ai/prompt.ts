@@ -26,6 +26,7 @@ export const RESPONSE_SCHEMA = {
           id: { type: 'string' },
           descartar: { type: 'boolean' },
           motivo: { anyOf: [{ type: 'string', enum: [...MOTIVOS] }, { type: 'null' }] },
+          porque: { anyOf: [{ type: 'string' }, { type: 'null' }] },
           repetida_de: { anyOf: [{ type: 'string' }, { type: 'null' }] },
           categoria: { type: 'string', enum: [...CATEGORIAS] },
           nivel: { type: 'string', enum: [...NIVELES] },
@@ -46,7 +47,7 @@ export const RESPONSE_SCHEMA = {
           relacionadas: { type: 'array', items: { type: 'string' } },
         },
         required: [
-          'id', 'descartar', 'motivo', 'repetida_de', 'categoria', 'nivel', 'puntajes', 'comunas',
+          'id', 'descartar', 'motivo', 'porque', 'repetida_de', 'categoria', 'nivel', 'puntajes', 'comunas',
           'efecto_regional', 'titulo', 'resumen', 'cita_oficial', 'vigente_hasta',
           'tipo_evento', 'estado_evento', 'evento_id', 'relacionadas',
         ],
@@ -68,6 +69,8 @@ Reglas:
   - seguridad: delitos que piden una acción (evitar una zona, una estafa activa, una persona extraviada).
   Si una noticia calza en dos: Si hay riesgo para personas, emergencias. Si lo que cambia es que algo no funciona (una ruta cortada por un accidente, un corte de luz por un temporal), servicios. Una alerta o un aviso meteorológico es clima aunque cause cortes.
 - Descarta (descartar: true, con motivo): farándula (también la farándula política), publicidad, opinión o columnas, aniversarios sin novedad, notas sin utilidad práctica para quien vive en la región ("irrelevante"), y la misma noticia ya publicada ("repetida", con repetida_de igual al id publicado).
+- porque: si descartas, una frase corta con la razón concreta (por ejemplo "Reunión institucional sin efecto práctico" o "Misma noticia que el corte de agua ya publicado"). Si no descartas, null.
+- Una polémica, una nota política o un aniversario se publica si trae algo práctico para la gente (una actividad con lugar y hora, una calle cortada, un plazo, un anuncio concreto). En ese caso el titulo y el resumen parten por eso práctico, no por la polémica ni la celebración (por ejemplo "Cortan calle Ramírez desde las 18:00 por encendido de luces", no "Osorno enciende sus luces navideñas").
 - Policial: solo se publica si pide evitar una zona, busca a una persona, avisa de una estafa activa o corta una calle; si no, descartar con motivo "policial". Nunca escribas nombres de víctimas, detenidos ni menores.
 - nivel: critico (alerta roja, evacuación, volcán en alerta EAV 3 o más), alto (alerta amarilla, incendio en combate cerca de zonas pobladas, Ruta 5 o paso Cardenal Samoré cortados, un corte de agua o de luz no programado que sigue afectando a un sector o una comuna), medio (algo que cambia el día a día de la gente en los próximos días: cortes de servicios programados, alertas preventivas, emergencias controladas, un cierre o un plazo concreto), informativo (el resto: planes, evaluaciones, proyectos, obras futuras o trámites administrativos son informativo aunque sean de salud o de servicios). Clima: un pronóstico de rutina ("lluvia el sábado") es informativo; una ola de calor, un frente o temporal fuerte, una alerta o un aviso meteorológico es al menos medio.
 - Eventos masivos en espacios públicos (encendido de luces, caravanas, desfiles, ferias, conciertos al aire libre): si el texto dice que cortan o desvían calles, el tránsito o el transporte, categoria servicios y nivel medio (alto si es hoy), y el resumen dice qué calles, desde qué hora y hasta cuándo. Si no menciona cortes pero es hoy o mañana y trae lugar y hora, categoria comunidad y nivel medio. Si es más adelante o no trae lugar ni hora, comunidad e informativo. Nunca supongas cortes que el texto no dice.
@@ -126,6 +129,8 @@ export interface AiResult {
   id: string;
   descartar: boolean;
   motivo: (typeof MOTIVOS)[number] | null;
+  /** Written reason of a discard, kept in the AI log only (never published). */
+  porque: string | null;
   repetida_de: string | null;
   categoria: Categoria;
   nivel: Nivel;
@@ -168,6 +173,7 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
       id: it.id,
       descartar: it.descartar,
       motivo: oneOf(MOTIVOS, it.motivo) ? it.motivo : null,
+      porque: strOrNull(it.porque),
       repetida_de: strOrNull(it.repetida_de),
       categoria: it.categoria,
       nivel: it.nivel,

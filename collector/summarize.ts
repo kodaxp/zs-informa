@@ -25,6 +25,8 @@ export interface CacheEntry {
   intentos: number;
   en: string;
   motivo?: string;
+  /** The AI's written reason for a discard, to review discards later. */
+  porque?: string;
 }
 
 export interface SummarizeInput {
@@ -243,7 +245,13 @@ export async function runSummarize(input: SummarizeInput) {
       const motivo = discardReason(c, r);
       if (motivo === 'repetida' && r.repetida_de) addCoverage(r.repetida_de, c);
       if (motivo) {
-        cache[c.id] = { estado: 'descartada', intentos: (cache[c.id]?.intentos ?? 0) + 1, en: nowIso, motivo };
+        cache[c.id] = {
+          estado: 'descartada',
+          intentos: (cache[c.id]?.intentos ?? 0) + 1,
+          en: nowIso,
+          motivo,
+          ...(r.porque && r.descartar ? { porque: r.porque } : {}),
+        };
         reporte.descartes[motivo] = (reporte.descartes[motivo] ?? 0) + 1;
         continue;
       }

@@ -25,6 +25,7 @@ const ok = {
   id: 'a1',
   descartar: false,
   motivo: null,
+  porque: null,
   repetida_de: null,
   categoria: 'servicios',
   nivel: 'medio',
@@ -71,6 +72,19 @@ describe('buildPrompt', () => {
 describe('parseAiResponse', () => {
   it('returns the valid result for each requested id', () => {
     expect(parseAiResponse({ items: [ok] }, ['a1'])).toEqual(new Map([['a1', ok]]));
+  });
+
+  it('keeps the written reason of a discard, and null when it is missing', () => {
+    const discarded = { ...ok, descartar: true, motivo: 'irrelevante', porque: ' Reunión institucional sin efecto práctico. ' };
+    expect(parseAiResponse({ items: [discarded] }, ['a1']).get('a1')!.porque).toBe('Reunión institucional sin efecto práctico.');
+    const { porque: _, ...without } = discarded;
+    expect(parseAiResponse({ items: [without] }, ['a1']).get('a1')!.porque).toBeNull();
+  });
+
+  it('asks for the reason of each discard and to lead with the practical part of a controversy or anniversary', () => {
+    expect(SYSTEM_INSTRUCTION).toContain('porque: si descartas, una frase corta');
+    expect(SYSTEM_INSTRUCTION).toContain('se publica si trae algo práctico');
+    expect(SYSTEM_INSTRUCTION).toContain('el titulo y el resumen parten por eso práctico');
   });
 
   it('drops results for ids that were not asked, and malformed ones', () => {

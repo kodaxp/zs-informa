@@ -32,6 +32,7 @@ const result = (id: string, over: Partial<AiResult> = {}): AiResult => ({
   id,
   descartar: false,
   motivo: null,
+  porque: null,
   repetida_de: null,
   categoria: 'servicios',
   nivel: 'medio',
@@ -223,6 +224,12 @@ describe('runSummarize', () => {
       { ventanaHoras: 168 },
     );
     expect(nuevas.map((n) => n.id)).toEqual(['old']);
+  });
+
+  it('records the written reason of each discard in the cache', async () => {
+    const ai = fakeAi({ a: { descartar: true, motivo: 'irrelevante', porque: 'Reunión institucional sin efecto práctico.' } });
+    const { cache } = await run([cand('a')], ai.client);
+    expect(cache.a).toMatchObject({ estado: 'descartada', motivo: 'irrelevante', porque: 'Reunión institucional sin efecto práctico.' });
   });
 
   it('sends the published titles so the AI can spot repeated stories', async () => {

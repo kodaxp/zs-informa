@@ -67,6 +67,8 @@ A provider out of quota (429, 5xx or no answer in 60 seconds) is skipped for the
 
 - Official sources go first, then the newest, up to 40 candidates per run (`-- --limite N` changes it). A quota or overload error (429 or 503) stops the run without spending the retries; the rest waits for the next one.
 - Every outcome is cached in `data/estado/ia.json`, so nothing is sent twice. Items without a valid answer are retried up to three times.
+- Each discard keeps its reason (`motivo`) and the AI's one-line explanation (`porque`) in that file, to review what was left out. It is never published.
+- A controversy, a political story or an anniversary is published only when it brings something practical (an activity with place and time, a closed street, a deadline), and then the title and summary lead with that practical part.
 - Informativo items are published only when the AI gives them at least 3 of 5 in urgency or reach (discard reason `poco_relevante`).
 - Levels: the official one (Senapred) wins. Until double validation exists, an Alto or Crítico suggested only by the AI is published as Medio and marked `validacion: pendiente`.
 - Google News gives only titles: those items are published with an empty summary (the site shows the title and the source link) instead of the title in other words.
