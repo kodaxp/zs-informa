@@ -48,7 +48,7 @@ function run(inputs: EventInput[], start: Evento[] = []) {
 }
 
 describe('applyToEvents', () => {
-  it('spec case: fire in Alerce in combat, then controlled, then the mayor files a complaint → one event, three updates, unpinned', () => {
+  it('spec case: fire in Alerce in combat, then controlled, then the mayor files a complaint → one event, three updates, pinned until it finishes', () => {
     const { eventos, ids } = run([
       input(noticia('a', { titulo: 'Incendio forestal en Alerce', nivel: 'alto', validacion: 'aprobada', publicado_en: ago(5) })),
       input(noticia('b', { titulo: 'Incendio en Alerce está controlado', publicado_en: ago(3) }), { estado: 'seguimiento' }),
@@ -61,7 +61,7 @@ describe('applyToEvents', () => {
     expect(ids).toEqual(['e-a', 'e-a', 'e-a']);
     expect(eventos).toHaveLength(1);
     const e = eventos[0]!;
-    expect([e.tipo, e.categoria, e.estado, e.nivel, e.fijado]).toEqual(['incendio', 'emergencias', 'seguimiento', 'alto', false]);
+    expect([e.tipo, e.categoria, e.estado, e.nivel, e.fijado]).toEqual(['incendio', 'emergencias', 'seguimiento', 'alto', true]);
     expect(e.actualizaciones.map((u) => u.texto)).toEqual(['Resumen a.', 'Resumen b.', 'Resumen c.']);
     expect(e.resumen_actual).toBe('Resumen c.');
     expect(e.actualizado_en).toBe(ago(1));

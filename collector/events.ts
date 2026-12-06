@@ -24,7 +24,8 @@ const FOLLOW_MS = 48 * 3600_000;
 /** Open events, and events finished recently: the AI may attach later notes to them. */
 export const isFollowable = (e: Evento, now: Date) =>
   isOpen(e, now) || (e.estado === 'finalizado' && now.getTime() - time(e.actualizado_en) <= FOLLOW_MS);
-const isPinned = (e: Pick<Evento, 'estado' | 'nivel'>) => e.estado === 'en_curso' && RANK[e.nivel] >= RANK.alto;
+/** Alto and Crítico events stay on top, En vivo or En seguimiento, until they finish. */
+const isPinned = (e: Pick<Evento, 'estado' | 'nivel'>) => e.estado !== 'finalizado' && RANK[e.nivel] >= RANK.alto;
 const sameZone = (e: Evento, n: Noticia) =>
   e.alcance === n.alcance &&
   ((e.comunas.length === 0 && n.comunas.length === 0) || n.comunas.some((c) => e.comunas.includes(c)));

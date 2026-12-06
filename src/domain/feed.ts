@@ -51,55 +51,22 @@ export interface Home {
   hasCritical: boolean;
 }
 
-/** Hours of activity without news after which an open event goes from En vivo to En seguimiento. */
-const LIVE_ACTIVE_HOURS = 6;
-/** Night hours in Chile (00:00 to 07:00) do not count: outlets rarely publish then. */
-const NIGHT_END_HOUR = 7;
-
-const localClock = new Intl.DateTimeFormat('en-GB', {
-  timeZone: TIME_ZONE,
-  hour: '2-digit',
-  minute: '2-digit',
-  second: '2-digit',
-  hourCycle: 'h23',
-});
-
-/** Milliseconds since local midnight in Chile. */
-function msSinceLocalMidnight(ms: number): number {
-  const parts = Object.fromEntries(localClock.formatToParts(ms).map((p) => [p.type, Number(p.value)]));
-  return ((parts.hour ?? 0) * 3600 + (parts.minute ?? 0) * 60 + (parts.second ?? 0)) * 1000 + (ms % 1000);
-}
-
-/** Time between two instants, leaving out the night hours. */
-export function activeMsBetween(from: number, to: number): number {
-  const nightEnd = NIGHT_END_HOUR * HOUR;
-  let active = 0;
-  let cur = from;
-  while (cur < to) {
-    const sinceMidnight = msSinceLocalMidnight(cur);
-    if (sinceMidnight < nightEnd) {
-      cur += nightEnd - sinceMidnight;
-    } else {
-      const next = cur + (24 * HOUR - sinceMidnight);
-      active += Math.min(next, to) - cur;
-      cur = next;
-    }
-  }
-  return active;
-}
+/** Minutes without news after which an open event goes from En vivo to En seguimiento. */
+const LIVE_MINUTES = 30;
 
 /**
  * State shown to people, from the time of the last update rather than the AI's reading of the text:
- * En vivo for 6 hours of activity after the last update, then En seguimiento. Finalizado (an official
- * source said so, or 24 hours without news) is kept.
+ * En vivo for 30 minutes after the last update, then En seguimiento. Finalizado (a source said the
+ * incident ended, or 24 hours without news) is kept.
  */
 export function liveState(e: Pick<Evento, 'estado' | 'actualizado_en'>, now: Date): EstadoEvento {
   if (e.estado === 'finalizado') return 'finalizado';
-  return activeMsBetween(time(e.actualizado_en), now.getTime()) < LIVE_ACTIVE_HOURS * HOUR ? 'en_curso' : 'seguimiento';
+  return now.getTime() - time(e.actualizado_en) < LIVE_MINUTES * 60_000 ? 'en_curso' : 'seguimiento';
 }
 
+/** Alto and Crítico events stay on top, En vivo or En seguimiento, until they finish. */
 function isPinned(e: Evento, now: Date): boolean {
-  return liveState(e, now) === 'en_curso' && (e.nivel === 'critico' || e.nivel === 'alto');
+  return liveState(e, now) !== 'finalizado' && (e.nivel === 'critico' || e.nivel === 'alto');
 }
 
 /** A news item is shown while in force (at most 7 days), or for 48 hours when it has no end date. */

@@ -76,16 +76,19 @@ describe('buildHome', () => {
     expect(home.hasCritical).toBe(true);
   });
 
-  it('does not pin events in seguimiento or finalizado, and hides finalizado', () => {
+  it('pins Alto and Crítico events En vivo or En seguimiento until they finish; Medio goes in the list; finalizado is hidden', () => {
     const home = buildHome({
       eventos: [
         evento({ id: 'seg', actualizado_en: '2026-12-04T08:00:00-03:00' }),
+        evento({ id: 'seg-ai', estado: 'seguimiento', actualizado_en: '2026-12-04T09:00:00-03:00' }),
+        evento({ id: 'medio', nivel: 'medio', actualizado_en: '2026-12-04T17:50:00-03:00' }),
         evento({ id: 'fin', estado: 'finalizado' }),
       ],
       noticias: [],
       now: NOW,
     });
-    expect(home.pinned).toEqual([]);
+    expect(home.pinned.map((e) => e.id)).toEqual(['seg-ai', 'seg']);
+    expect(home.followUp.map((e) => e.id)).toEqual(['medio']);
     expect(home.hasCritical).toBe(false);
   });
 
@@ -353,26 +356,20 @@ describe('liveState', () => {
   const at = (iso: string) => new Date(iso);
   const last = (iso: string) => evento({ actualizado_en: iso });
 
-  it('is En vivo for 6 hours of activity after the last update, then En seguimiento', () => {
+  it('is En vivo for 30 minutes after the last update, then En seguimiento', () => {
     const e = last('2026-12-04T17:00:00-03:00');
-    expect(liveState(e, at('2026-12-04T22:59:00-03:00'))).toBe('en_curso');
-    expect(liveState(e, at('2026-12-04T23:00:00-03:00'))).toBe('seguimiento');
+    expect(liveState(e, at('2026-12-04T17:29:00-03:00'))).toBe('en_curso');
+    expect(liveState(e, at('2026-12-04T17:30:00-03:00'))).toBe('seguimiento');
   });
 
-  it('does not count the night (00:00 to 07:00): an update at 21:00 stays En vivo until 10:00', () => {
-    const e = last('2026-12-04T21:00:00-03:00');
-    expect(liveState(e, at('2026-12-05T09:59:00-03:00'))).toBe('en_curso');
-    expect(liveState(e, at('2026-12-05T10:00:00-03:00'))).toBe('seguimiento');
-  });
-
-  it('counts from 07:00 for an update made during the night', () => {
-    const e = last('2026-12-05T02:00:00-03:00');
-    expect(liveState(e, at('2026-12-05T12:59:00-03:00'))).toBe('en_curso');
-    expect(liveState(e, at('2026-12-05T13:00:00-03:00'))).toBe('seguimiento');
+  it('counts the night too: an update at 23:50 is En seguimiento at 00:20', () => {
+    const e = last('2026-12-04T23:50:00-03:00');
+    expect(liveState(e, at('2026-12-05T00:19:00-03:00'))).toBe('en_curso');
+    expect(liveState(e, at('2026-12-05T00:20:00-03:00'))).toBe('seguimiento');
   });
 
   it('ignores the state the AI read from the text, except finalizado', () => {
-    expect(liveState(evento({ estado: 'seguimiento', actualizado_en: '2026-12-04T17:00:00-03:00' }), NOW)).toBe('en_curso');
+    expect(liveState(evento({ estado: 'seguimiento', actualizado_en: '2026-12-04T17:45:00-03:00' }), NOW)).toBe('en_curso');
     expect(liveState(evento({ estado: 'finalizado', actualizado_en: '2026-12-04T17:00:00-03:00' }), NOW)).toBe('finalizado');
   });
 });
