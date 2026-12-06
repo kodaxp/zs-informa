@@ -140,6 +140,21 @@ export function pruneCache(cache: Record<string, CacheEntry>, now: Date): Record
   );
 }
 
+/**
+ * Order in which candidates reach the AI, so the run limit and the AI quota never leave an emergency
+ * behind: official emergency sources (Senapred), any emergency, other official sources (municipal
+ * notices), weather and services, then the rest.
+ */
+function priority(c: Candidato): number {
+  const oficial = c.fuente.tipo === 'oficial';
+  const emergencia = c.categoria_sugerida === 'emergencias';
+  if (oficial && emergencia) return 4;
+  if (emergencia) return 3;
+  if (oficial) return 2;
+  if (c.categoria_sugerida === 'clima' || c.categoria_sugerida === 'servicios') return 1;
+  return 0;
+}
+
 export async function runSummarize(input: SummarizeInput) {
   const { now } = input;
   const nowIso = now.toISOString();
@@ -154,11 +169,7 @@ export async function runSummarize(input: SummarizeInput) {
       const e = cache[c.id];
       return !e || (e.estado === 'sin_respuesta' && e.intentos < MAX_ATTEMPTS);
     })
-    .sort(
-      (a, b) =>
-        Number(b.fuente.tipo === 'oficial') - Number(a.fuente.tipo === 'oficial') ||
-        b.publicado_en.localeCompare(a.publicado_en),
-    )
+    .sort((a, b) => priority(b) - priority(a) || b.publicado_en.localeCompare(a.publicado_en))
     .slice(0, input.limite ?? DEFAULT_LIMIT);
 
   const published = input.publicadas.map((n) => ({ id: n.id, titulo: n.titulo }));

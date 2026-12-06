@@ -171,6 +171,20 @@ describe('runSummarize', () => {
     ]);
   });
 
+  it('sends urgent candidates before the rest when the limit leaves some out', async () => {
+    const ai = fakeAi();
+    const cands = [
+      cand('cultura', { publicado_en: ago(5) }),
+      cand('corte', { publicado_en: ago(50), categoria_sugerida: 'servicios' }),
+      cand('incendio', { publicado_en: ago(200), categoria_sugerida: 'emergencias' }),
+      cand('feria', { publicado_en: ago(1), categoria_sugerida: 'comunidad' }),
+      cand('muni', { publicado_en: ago(2), categoria_sugerida: 'comunidad', fuente: { id: 'municipios', nombre: 'Municipalidad', tipo: 'oficial', url: 'm' } }),
+      cand('senapred', { publicado_en: ago(400), categoria_sugerida: 'emergencias', fuente: { id: 'senapred', nombre: 'Senapred', tipo: 'oficial', url: 'u' } }),
+    ];
+    const { nuevas } = await run(cands, ai.client, { limite: 4, lote: 1 });
+    expect(nuevas.map((n) => n.id)).toEqual(['senapred', 'incendio', 'muni', 'corte']);
+  });
+
   it('sends official sources first, then the newest, up to the limit, in batches', async () => {
     const ai = fakeAi();
     const cands = [
