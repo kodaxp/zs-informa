@@ -71,6 +71,20 @@ describe('detectPlaces', () => {
     expect(detect('Derrumbe corta la Carretera Austral', { comuna: 'chaiten' }).comunas).toEqual(['chaiten']);
   });
 
+  it('counts a street only for its commune, and only when the source is about that commune', () => {
+    expect(detect('Cierran calle Ramírez frente a la Plaza de Armas', { comuna: 'osorno' }).comunas).toEqual(['osorno']);
+    expect(detect('Cierran calle Ramírez frente a la Plaza de Armas').enRegion).toBe(false);
+    // Streets with the same name in several communes do not add the others.
+    expect(detect("Cortan calle O'Higgins en Osorno por desfile").comunas).toEqual(['osorno']);
+    expect(detect('Desvíos en calle San Martín por feria', { comuna: 'castro' }).comunas).toEqual(['castro']);
+    expect(detect('Taco en avenida Mackenna por obras', { comuna: 'osorno' }).comunas).toEqual(['osorno']);
+  });
+
+  it('needs the street type before a street name, which is often a surname or a common word', () => {
+    expect(detect('El canciller Francisco Pérez Mackenna anuncia consulado móvil', { comuna: 'osorno' }).enRegion).toBe(false);
+    expect(detect('Crucero de 285 metros recala en Valparaíso', { comuna: 'puerto-montt' }).enRegion).toBe(false);
+  });
+
   it('leaves the province empty when communes span several provinces', () => {
     expect(detect('Lluvias en Osorno y Puerto Montt')).toMatchObject({
       comunas: ['osorno', 'puerto-montt'],

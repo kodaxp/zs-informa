@@ -6,6 +6,8 @@ export interface Localidad {
   nombre: string;
   /** Also a common word: only counts with regional context. */
   ambigua?: boolean;
+  /** A street: its name repeats across Chile, so it only counts when the source is about its commune. */
+  calle?: boolean;
 }
 
 export interface Comuna {

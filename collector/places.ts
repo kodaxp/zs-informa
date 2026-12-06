@@ -28,17 +28,27 @@ interface Term {
   ambigua: boolean;
   /** A locality (not the commune name itself): the query hint can vouch for it. */
   localidad: boolean;
+  /** A street: only the hint of its own commune vouches for it, regional context does not. */
+  calle: boolean;
 }
+
+/** A street name alone is often a surname or a common word ("Mackenna", "Crucero"): the text must name the street type. */
+const STREET_TYPES = ['calle', 'avenida', 'av', 'pasaje'];
+const NAMED_TYPE = /^(avenida|av|calle|pasaje|plaza|puente|paseo|camino|costanera)\b/i;
+const streetPhrases = (name: string): string[] => (NAMED_TYPE.test(name) ? [name] : STREET_TYPES.map((t) => `${t} ${name}`));
 
 export function createPlaceDetector(config: ComunasConfig) {
   const terms: Term[] = config.comunas.flatMap((c) => [
-    { phrase: c.nombre, comuna: c.id, ambigua: c.ambigua === true, localidad: false },
-    ...c.localidades.map((l) => ({
-      phrase: l.nombre,
-      comuna: c.id,
-      ambigua: l.ambigua === true || c.ambigua === true,
-      localidad: true,
-    })),
+    { phrase: c.nombre, comuna: c.id, ambigua: c.ambigua === true, localidad: false, calle: false },
+    ...c.localidades.flatMap((l) =>
+      (l.calle ? streetPhrases(l.nombre) : [l.nombre]).map((phrase) => ({
+        phrase,
+        comuna: c.id,
+        ambigua: l.ambigua === true || l.calle === true || c.ambigua === true,
+        localidad: true,
+        calle: l.calle === true,
+      })),
+    ),
   ]);
   const byId = new Map(config.comunas.map((c) => [c.id, c]));
 
@@ -47,10 +57,10 @@ export function createPlaceDetector(config: ComunasConfig) {
     const regionMention = config.region.menciones.some((m) => findPhrase(folded, m) >= 0);
     const provinces = config.provincias.filter((p) => p.menciones.some((m) => findPhrase(folded, m) >= 0));
 
-    const hits: { comuna: string; pos: number; ambigua: boolean; localidad: boolean }[] = [];
+    const hits: { comuna: string; pos: number; ambigua: boolean; localidad: boolean; calle: boolean }[] = [];
     for (const t of terms) {
       const pos = findPhrase(folded, t.phrase);
-      if (pos >= 0) hits.push({ comuna: t.comuna, pos, ambigua: t.ambigua, localidad: t.localidad });
+      if (pos >= 0) hits.push({ comuna: t.comuna, pos, ambigua: t.ambigua, localidad: t.localidad, calle: t.calle });
     }
 
     // Ambiguous names (surnames, common words) need some other sign that the text is about the region.
@@ -58,7 +68,11 @@ export function createPlaceDetector(config: ComunasConfig) {
     const context =
       regionMention || provinces.length > 0 || findPhrase(folded, 'Los Lagos') >= 0 || hits.some((h) => !h.ambigua);
     const accepted = hits
-      .filter((h) => !h.ambigua || context || (h.comuna === hint.comuna && (h.localidad || hint.contexto === true)))
+      .filter((h) =>
+        h.calle
+          ? h.comuna === hint.comuna
+          : !h.ambigua || context || (h.comuna === hint.comuna && (h.localidad || hint.contexto === true)),
+      )
       .sort((a, b) => a.pos - b.pos);
 
     const comunas = [...new Set(accepted.map((h) => h.comuna))];

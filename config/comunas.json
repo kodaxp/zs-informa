@@ -74,6 +74,138 @@
         },
         {
           "nombre": "U-720"
+        },
+        {
+          "nombre": "Plaza de Armas",
+          "calle": true
+        },
+        {
+          "nombre": "Mackenna",
+          "calle": true
+        },
+        {
+          "nombre": "Ramírez",
+          "calle": true
+        },
+        {
+          "nombre": "Matta",
+          "calle": true
+        },
+        {
+          "nombre": "O'Higgins",
+          "calle": true
+        },
+        {
+          "nombre": "Subiabre",
+          "calle": true
+        },
+        {
+          "nombre": "Arturo Prat",
+          "calle": true
+        },
+        {
+          "nombre": "René Soriano",
+          "calle": true
+        },
+        {
+          "nombre": "César Ercilla",
+          "calle": true
+        },
+        {
+          "nombre": "Avenida Francia",
+          "calle": true
+        },
+        {
+          "nombre": "Bühler",
+          "calle": true
+        },
+        {
+          "nombre": "Zenteno",
+          "calle": true
+        },
+        {
+          "nombre": "Buschmann",
+          "calle": true
+        },
+        {
+          "nombre": "Avenida Portales",
+          "calle": true
+        },
+        {
+          "nombre": "Avenida Real",
+          "calle": true
+        },
+        {
+          "nombre": "Avenida República",
+          "calle": true
+        },
+        {
+          "nombre": "Bellavista",
+          "calle": true
+        },
+        {
+          "nombre": "Blanco Encalada",
+          "calle": true
+        },
+        {
+          "nombre": "Diego de Almagro",
+          "calle": true
+        },
+        {
+          "nombre": "Francke",
+          "calle": true
+        },
+        {
+          "nombre": "Héroes de la Concepción",
+          "calle": true
+        },
+        {
+          "nombre": "Inés de Suárez",
+          "calle": true
+        },
+        {
+          "nombre": "José Joaquín Pérez",
+          "calle": true
+        },
+        {
+          "nombre": "Los Carrera",
+          "calle": true
+        },
+        {
+          "nombre": "Luis Cruz",
+          "calle": true
+        },
+        {
+          "nombre": "Bulnes",
+          "calle": true
+        },
+        {
+          "nombre": "Manuel Rodríguez",
+          "calle": true
+        },
+        {
+          "nombre": "Patricio Lynch",
+          "calle": true
+        },
+        {
+          "nombre": "Pilauco",
+          "calle": true
+        },
+        {
+          "nombre": "Plaza Yungay",
+          "calle": true
+        },
+        {
+          "nombre": "Puente San Pablo",
+          "calle": true
+        },
+        {
+          "nombre": "Freire",
+          "calle": true
+        },
+        {
+          "nombre": "Fuchslocher",
+          "calle": true
         }
       ]
     },
@@ -248,6 +380,126 @@
         },
         {
           "nombre": "V-720"
+        },
+        {
+          "nombre": "Plaza de Armas",
+          "calle": true
+        },
+        {
+          "nombre": "Antonio Varas",
+          "calle": true
+        },
+        {
+          "nombre": "Diego Portales",
+          "calle": true
+        },
+        {
+          "nombre": "Benavente",
+          "calle": true
+        },
+        {
+          "nombre": "Egaña",
+          "calle": true
+        },
+        {
+          "nombre": "O'Higgins",
+          "calle": true
+        },
+        {
+          "nombre": "Costanera",
+          "calle": true
+        },
+        {
+          "nombre": "San Martín",
+          "calle": true
+        },
+        {
+          "nombre": "Urmeneta",
+          "calle": true
+        },
+        {
+          "nombre": "Avenida Austral",
+          "calle": true
+        },
+        {
+          "nombre": "Crucero",
+          "calle": true
+        },
+        {
+          "nombre": "Avenida Ferrocarril",
+          "calle": true
+        },
+        {
+          "nombre": "Presidente Ibáñez",
+          "calle": true
+        },
+        {
+          "nombre": "Sargento Silva",
+          "calle": true
+        },
+        {
+          "nombre": "Monseñor Ramón Munita",
+          "calle": true
+        },
+        {
+          "nombre": "Pacheco Altamirano",
+          "calle": true
+        },
+        {
+          "nombre": "Parque Industrial",
+          "calle": true
+        },
+        {
+          "nombre": "Presidente Alessandri",
+          "calle": true
+        },
+        {
+          "nombre": "Jorge Alessandri",
+          "calle": true
+        },
+        {
+          "nombre": "Los Notros",
+          "calle": true
+        },
+        {
+          "nombre": "Cardonal",
+          "calle": true
+        },
+        {
+          "nombre": "Ejército",
+          "calle": true
+        },
+        {
+          "nombre": "Padre Harter",
+          "calle": true
+        },
+        {
+          "nombre": "Regimiento",
+          "calle": true
+        },
+        {
+          "nombre": "Sol de Granada",
+          "calle": true
+        },
+        {
+          "nombre": "Volcán Puntiagudo",
+          "calle": true
+        },
+        {
+          "nombre": "Fourcade",
+          "calle": true
+        },
+        {
+          "nombre": "Bulnes",
+          "calle": true
+        },
+        {
+          "nombre": "Santa María",
+          "calle": true
+        },
+        {
+          "nombre": "Seminario",
+          "calle": true
         }
       ]
     },
@@ -437,6 +689,66 @@
         },
         {
           "nombre": "V-53"
+        },
+        {
+          "nombre": "Plaza de Armas",
+          "calle": true
+        },
+        {
+          "nombre": "Costanera",
+          "calle": true
+        },
+        {
+          "nombre": "Vicente Pérez Rosales",
+          "calle": true
+        },
+        {
+          "nombre": "Del Salvador",
+          "calle": true
+        },
+        {
+          "nombre": "San José",
+          "calle": true
+        },
+        {
+          "nombre": "San Juan",
+          "calle": true
+        },
+        {
+          "nombre": "San Pedro",
+          "calle": true
+        },
+        {
+          "nombre": "Santa Rosa",
+          "calle": true
+        },
+        {
+          "nombre": "Walker Martínez",
+          "calle": true
+        },
+        {
+          "nombre": "Avenida Colón",
+          "calle": true
+        },
+        {
+          "nombre": "Gramado",
+          "calle": true
+        },
+        {
+          "nombre": "Los Colonos",
+          "calle": true
+        },
+        {
+          "nombre": "Neudorfer",
+          "calle": true
+        },
+        {
+          "nombre": "San Bernardo",
+          "calle": true
+        },
+        {
+          "nombre": "San Francisco",
+          "calle": true
         }
       ]
     },
@@ -459,6 +771,70 @@
         },
         {
           "nombre": "W-55"
+        },
+        {
+          "nombre": "Plaza de Armas",
+          "calle": true
+        },
+        {
+          "nombre": "Blanco Encalada",
+          "calle": true
+        },
+        {
+          "nombre": "Esmeralda",
+          "calle": true
+        },
+        {
+          "nombre": "San Martín",
+          "calle": true
+        },
+        {
+          "nombre": "Balmaceda",
+          "calle": true
+        },
+        {
+          "nombre": "Chacabuco",
+          "calle": true
+        },
+        {
+          "nombre": "Freire",
+          "calle": true
+        },
+        {
+          "nombre": "Gabriela Mistral",
+          "calle": true
+        },
+        {
+          "nombre": "Galvarino Riveros",
+          "calle": true
+        },
+        {
+          "nombre": "Irarrázaval",
+          "calle": true
+        },
+        {
+          "nombre": "Los Carrera",
+          "calle": true
+        },
+        {
+          "nombre": "Magallanes",
+          "calle": true
+        },
+        {
+          "nombre": "O'Higgins",
+          "calle": true
+        },
+        {
+          "nombre": "Pedro Montt",
+          "calle": true
+        },
+        {
+          "nombre": "Portales",
+          "calle": true
+        },
+        {
+          "nombre": "Ubaldo Mansilla",
+          "calle": true
         }
       ]
     },
