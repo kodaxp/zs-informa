@@ -7,6 +7,7 @@ import {
   buildHome,
   contentVersion,
   estadoLabel,
+  isOnHome,
   liveState,
   freshness,
   relativeTime,
@@ -90,6 +91,36 @@ describe('buildHome', () => {
     expect(home.pinned.map((e) => e.id)).toEqual(['seg-ai', 'seg']);
     expect(home.followUp.map((e) => e.id)).toEqual(['medio']);
     expect(home.hasCritical).toBe(false);
+  });
+
+  it('brings back a finished event that got a later note: in the list at the note level, its news not repeated, for 48 hours', () => {
+    const fin = (over: Partial<Evento>) =>
+      evento({
+        estado: 'finalizado',
+        finalizado_en: '2026-12-04T10:00:00-03:00',
+        actualizaciones: [
+          { hora: '2026-12-04T08:00:00-03:00', texto: 'Incendio en Alerce.', fuente: 'Bomberos', url: 'https://x.cl/1', nivel: 'alto' },
+          { hora: '2026-12-04T10:00:00-03:00', texto: 'Incendio extinguido.', fuente: 'Bomberos', url: 'https://x.cl/2', nivel: 'alto' },
+          { hora: '2026-12-04T16:00:00-03:00', texto: 'Investigan las causas.', fuente: 'Radio', url: 'https://x.cl/3', nivel: 'informativo' },
+        ],
+        ...over,
+      });
+    const home = buildHome({
+      eventos: [
+        fin({ id: 'later', actualizado_en: '2026-12-04T16:00:00-03:00' }),
+        fin({ id: 'quiet', actualizado_en: '2026-12-04T10:00:00-03:00' }),
+        fin({ id: 'old', finalizado_en: '2026-12-01T10:00:00-03:00', actualizado_en: '2026-12-02T16:00:00-03:00' }),
+      ],
+      noticias: [
+        noticia({ id: 'causas', nivel: 'informativo', evento_id: 'later', publicado_en: '2026-12-04T16:00:00-03:00' }),
+        noticia({ id: 'medio', nivel: 'medio', publicado_en: '2026-12-04T12:00:00-03:00' }),
+      ],
+      now: NOW,
+    });
+    expect(home.pinned).toEqual([]);
+    expect(home.recent.map((r) => (r.tipo === 'evento' ? `evento:${r.evento.id}` : r.noticia.id))).toEqual(['medio', 'evento:later']);
+    expect(isOnHome(fin({ actualizado_en: '2026-12-04T16:00:00-03:00' }), NOW)).toBe(true);
+    expect(isOnHome(fin({ actualizado_en: '2026-12-04T10:00:00-03:00' }), NOW)).toBe(false);
   });
 
   it('orders news by level, then newest first', () => {

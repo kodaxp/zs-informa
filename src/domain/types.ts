@@ -98,6 +98,8 @@ export interface Evento {
   actualizaciones: Actualizacion[];
   creado_en: string;
   actualizado_en: string;
+  /** When it finished; later updates are post-incident notes that bring the card back to the list. */
+  finalizado_en?: string;
   fijado: boolean;
 }
 

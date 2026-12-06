@@ -96,6 +96,7 @@ function create(u: EventInput): Evento {
   };
   e.nivel = levelOf(e);
   e.historial_nivel = [{ nivel: e.nivel, desde: n.publicado_en }];
+  if (estado === 'finalizado') e.finalizado_en = n.publicado_en;
   e.fijado = isPinned(e);
   return e;
 }
@@ -115,6 +116,7 @@ function update(e: Evento, u: EventInput): Evento {
     actualizaciones,
     actualizado_en: latest ? n.publicado_en : e.actualizado_en,
   };
+  if (next.estado === 'finalizado' && e.estado !== 'finalizado') next.finalizado_en = n.publicado_en;
   next.nivel = levelOf(next);
   if (next.nivel !== e.nivel) next.historial_nivel = [...e.historial_nivel, { nivel: next.nivel, desde: n.publicado_en }];
   next.fijado = isPinned(next);
@@ -147,7 +149,7 @@ export function closeStale(eventos: Evento[], now: Date): { eventos: Evento[]; c
   const out = eventos.map((e) => {
     if (e.estado === 'finalizado' || now.getTime() - time(e.actualizado_en) <= STALE_MS) return e;
     cerrados.push(e.id);
-    return { ...e, estado: 'finalizado' as const, fijado: false };
+    return { ...e, estado: 'finalizado' as const, fijado: false, finalizado_en: now.toISOString() };
   });
   return { eventos: out, cerrados };
 }
@@ -294,6 +296,7 @@ function mergeInto(target: Evento, other: Evento): Evento {
   const next: Evento = {
     ...target,
     estado: latest.estado,
+    finalizado_en: latest.estado === 'finalizado' ? latest.finalizado_en : undefined,
     comunas: [...new Set([...target.comunas, ...other.comunas])],
     actualizaciones,
     resumen_actual: latest.resumen_actual,

@@ -10,6 +10,12 @@ const n = (id: string, publicado: string, vigente: string | null = null) =>
 const e = (id: string, estado: Evento['estado']) => ({ id, estado }) as Evento;
 
 describe('buildActivos', () => {
+  it('keeps a finished event that got a later note, for the home page list', () => {
+    const later = { ...e('f', 'finalizado'), finalizado_en: ago(6), actualizado_en: ago(2) } as Evento;
+    const quiet = { ...e('q', 'finalizado'), finalizado_en: ago(6), actualizado_en: ago(6) } as Evento;
+    expect(buildActivos({ noticias: [], eventos: [later, quiet], now: NOW }).eventos.map((x) => x.id)).toEqual(['f']);
+  });
+
   it('keeps news of the last 48 hours or still in force, newest first', () => {
     const activos = buildActivos({
       noticias: [n('old', ago(50)), n('recent', ago(2)), n('weekly', ago(96), ago(-72)), n('expired', ago(3), ago(1)), n('mid', ago(20))],

@@ -109,6 +109,15 @@ describe('applyToEvents', () => {
     expect(run([input(oficial, { estado: 'finalizado' })], first).eventos[0]!.estado).toBe('finalizado');
   });
 
+  it('records when an event finished: by a source, or after 24 hours without news', () => {
+    const first = run([input(noticia('a', { publicado_en: ago(5) })), input(noticia('b', { publicado_en: ago(4) }), { estado: 'finalizado' })]).eventos;
+    expect(first[0]!.finalizado_en).toBe(ago(4));
+    const after = run([input(noticia('c', { publicado_en: ago(1) }), { estado: null, sugerido: 'e-a' })], first).eventos;
+    expect(after[0]!.finalizado_en).toBe(ago(4));
+    const stale = closeStale(run([input(noticia('d', { publicado_en: ago(30) }))]).eventos, NOW).eventos;
+    expect(stale[0]!.finalizado_en).toBe(NOW.toISOString());
+  });
+
   it('keeps a finished event finished: later news join its timeline when the AI points to it', () => {
     const first = run([input(noticia('a', { publicado_en: ago(5) })), input(noticia('b', { publicado_en: ago(4) }), { estado: 'finalizado' })]).eventos;
     const after = run([input(noticia('c', { titulo: 'Inician investigación', publicado_en: ago(1) }), { estado: 'en_curso', sugerido: 'e-a' })], first).eventos;

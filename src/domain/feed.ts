@@ -64,6 +64,15 @@ export function liveState(e: Pick<Evento, 'estado' | 'actualizado_en'>, now: Dat
   return now.getTime() - time(e.actualizado_en) < LIVE_MINUTES * 60_000 ? 'en_curso' : 'seguimiento';
 }
 
+/**
+ * On the home page: events not finished, and finished events that got a later note (the cause, an
+ * investigation) in the last 48 hours, so the note is read with its whole thread.
+ */
+export function isOnHome(e: Pick<Evento, 'estado' | 'actualizado_en' | 'finalizado_en'>, now: Date): boolean {
+  if (e.estado !== 'finalizado') return true;
+  return !!e.finalizado_en && time(e.actualizado_en) > time(e.finalizado_en) && now.getTime() - time(e.actualizado_en) <= NEWS_WINDOW_MS;
+}
+
 /** Alto and Crítico events stay on top, En vivo or En seguimiento, until they finish. */
 function isPinned(e: Evento, now: Date): boolean {
   return liveState(e, now) !== 'finalizado' && (e.nivel === 'critico' || e.nivel === 'alto');
@@ -86,18 +95,22 @@ export function buildHome(input: HomeInput): Home {
   const inCategory = (x: { categoria: Categoria }) => cat === null || x.categoria === cat;
 
   const open = input.eventos.filter((e) => e.estado !== 'finalizado' && allowed(e));
+  // Finished events with a later note come back to the list (never pinned).
+  const reopened = input.eventos.filter((e) => e.estado === 'finalizado' && isOnHome(e, input.now) && allowed(e));
   const hasCritical = open.some((e) => isPinned(e, input.now) && e.nivel === 'critico');
   const byEventDate = byLevelThenNewest<Evento>((e) => e.actualizado_en);
 
   // The news of an open event are already in its card and timeline.
-  const inOpenEvent = new Set(open.map((e) => e.id));
+  const inOpenEvent = new Set([...open, ...reopened].map((e) => e.id));
 
-  const followUp = open.filter((e) => !isPinned(e, input.now) && inCategory(e)).sort(byEventDate);
+  const followUp = [...open.filter((e) => !isPinned(e, input.now)), ...reopened].filter(inCategory).sort(byEventDate);
+  // A finished event goes where its later note goes: by that note's level.
+  const listLevel = (e: Evento): Nivel => (e.estado === 'finalizado' ? (e.actualizaciones.at(-1)?.nivel ?? e.nivel) : e.nivel);
   const news = input.noticias
       .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now) && !n.duplicada_de && !(n.evento_id && inOpenEvent.has(n.evento_id)))
       .sort(byLevelThenNewest<Noticia>((n) => n.publicado_en));
   const recent: RecentItem[] = [
-    ...followUp.map((evento) => ({ tipo: 'evento' as const, evento, nivel: evento.nivel, fecha: evento.actualizado_en })),
+    ...followUp.map((evento) => ({ tipo: 'evento' as const, evento, nivel: listLevel(evento), fecha: evento.actualizado_en })),
     ...news.map((noticia) => ({ tipo: 'noticia' as const, noticia, nivel: noticia.nivel, fecha: noticia.publicado_en })),
   ]
     .sort(byLevelThenNewest((x) => x.fecha))
