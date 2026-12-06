@@ -1,0 +1,35 @@
+{
+  "id": "e-010ec7963e4e9ef5",
+  "tipo": "ruta",
+  "categoria": "emergencias",
+  "titulo": "Cierre temporal de Paso Cardenal Samoré",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-06T15:00:00.000Z"
+    }
+  ],
+  "comunas": [
+    "puyehue"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Se registra el cierre temporal del Paso Cardenal Samoré debido a un problema de agua. La situación afecta a quienes transitan por la ruta fronteriza. La información fue comunicada por Paislobo Prensa.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-06T15:00:00.000Z",
+      "texto": "Cierre temporal de Paso Cardenal Samoré por problema de agua",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXk2WjltZWtrRkFSUXV6VUQydHhWd2xlVGdJLUxaUUNWNVJpa29PbWR3Vlprck96dmJ2SkQzVjExc09QUS1pMXRoX0FoODZoVVJnTjZnQTRMRUFZNThpRVIyVmJ3QXFDQkZHdnk2a3pkMF83a210cExmMjBSUktTcw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-06T15:00:00.000Z",
+  "actualizado_en": "2026-12-06T15:00:00.000Z",
+  "fijado": false
+}
