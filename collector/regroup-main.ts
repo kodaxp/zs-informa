@@ -4,7 +4,7 @@
 // Options: --dry-run (print the groups, write nothing).
 import type { Evento, Noticia } from '../src/domain/types.ts';
 import { buildActivos } from './activos.ts';
-import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
+import { createAiChain, providersFromEnv } from './ai/chain.ts';
 import { buildRegroupPrompt, parseGroups, REGROUP_SCHEMA, REGROUP_SYSTEM } from './ai/regroup.ts';
 import { refreshSummaries } from './ai/rewrite.ts';
 import { applyDuplicates, applyGroups, isOpen } from './events.ts';
@@ -12,9 +12,9 @@ import { allJsonFiles, DATA, EVENTOS, NOTICIAS, readJson, recentDayFiles, rewrit
 
 const WINDOW_MS = 48 * 3600_000;
 const dryRun = process.argv.includes('--dry-run');
-const apiKey = process.env.GEMINI_API_KEY;
-if (!apiKey) {
-  console.error('Falta GEMINI_API_KEY. Agrégala a un archivo .env (está en .gitignore) o como secreto de GitHub Actions.');
+const providers = providersFromEnv(process.env);
+if (providers.length === 0) {
+  console.error('Falta una clave de IA (GEMINI_API_KEY, GROQ_API_KEY u OPENROUTER_API_KEY). Agrégala a un archivo .env (está en .gitignore).');
   process.exit(1);
 }
 
@@ -25,7 +25,7 @@ const eventos = allJsonFiles(EVENTOS).map((f) => readJson<Evento>(f, {} as Event
 const open = eventos.filter((e) => isOpen(e, now));
 const sueltas = recientes.filter((n) => n.evento_id === null);
 
-const ai = createGeminiClient(apiKey, process.env.GEMINI_MODEL || DEFAULT_MODEL);
+const ai = createAiChain(providers);
 const raw = await ai.json({
   system: REGROUP_SYSTEM,
   prompt: buildRegroupPrompt(

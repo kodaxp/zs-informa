@@ -55,6 +55,16 @@ Sources: Senapred through its public Telegram preview, Google News (one search p
 
 `npm run summarize` sends the collector candidates of the last 48 hours to Gemini, in batches, to classify, summarize and discard (farándula, opinion, repeated stories, national news with no effect in the region, crime news that asks nothing of people). It needs `GEMINI_API_KEY`: put it in a local `.env` file (git-ignored) or in a GitHub Actions secret. `GEMINI_MODEL` changes the model (default `gemini-3.5-flash-lite`, whose free tier allows 500 requests a day; the free quota of `gemini-3.5-flash` ran out after about 40 requests on 4 Dec 2026).
 
+When the Gemini quota runs out, other free providers answer, in this order (`collector/ai/chain.ts`). Each one is optional: without its key it is skipped.
+
+| Provider | Key | Models (default) | Free tier (Dec 2026) |
+|---|---|---|---|
+| Gemini | `GEMINI_API_KEY` | `GEMINI_MODEL`: `gemini-3.5-flash-lite` | Shown in AI Studio |
+| Groq | `GROQ_API_KEY` | `GROQ_MODELS`: `openai/gpt-oss-120b,openai/gpt-oss-20b` | About 1,000 requests a day per model |
+| OpenRouter | `OPENROUTER_API_KEY` | `OPENROUTER_MODELS`: `openrouter/free` | 50 requests a day across all free models (1,000 after buying 10 USD of credit once) |
+
+A provider out of quota (429 or 5xx) is skipped for the rest of the run. Any other failure (a bad answer, a model that rejects the request) moves only that call to the next provider. The run stops only when every provider is out of quota. The run report (and `ultimo-resumen.json`) shows how many answers each provider gave. Groq and OpenRouter models must support `response_format: json_schema`; the prompt and the answer validation are the same for every provider.
+
 - Official sources go first, then the newest, up to 40 candidates per run (`-- --limite N` changes it). A quota or overload error (429 or 503) stops the run without spending the retries; the rest waits for the next one.
 - Every outcome is cached in `data/estado/ia.json`, so nothing is sent twice. Items without a valid answer are retried up to three times.
 - Informativo items are published only when the AI gives them at least 3 of 5 in urgency or reach (discard reason `poco_relevante`).
@@ -99,3 +109,4 @@ One-time setup:
    ```
    gh secret set GEMINI_API_KEY --body "$(sed -n 's/^GEMINI_API_KEY=//p' .env)"
    ```
+   Optional fallbacks, the same way: `GROQ_API_KEY` (console.groq.com) and `OPENROUTER_API_KEY` (openrouter.ai).

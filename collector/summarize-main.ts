@@ -7,7 +7,7 @@
 import type { Evento, Noticia } from '../src/domain/types.ts';
 import { buildActivos } from './activos.ts';
 import { positiveIntArg } from './cli.ts';
-import { createGeminiClient, DEFAULT_MODEL } from './ai/gemini.ts';
+import { createAiChain, providersFromEnv } from './ai/chain.ts';
 import { joinLooseNews } from './ai/regroup.ts';
 import { refreshSummaries } from './ai/rewrite.ts';
 import { applyFixedRules, closeStale, relevel } from './events.ts';
@@ -34,14 +34,16 @@ const dryRun = argv.includes('--dry-run');
 const limite = positiveIntArg(argv, '--limite');
 const ventanaHoras = positiveIntArg(argv, '--horas');
 
-const apiKey = process.env.GEMINI_API_KEY;
-if (!apiKey) {
-  console.error('Falta GEMINI_API_KEY. Agrégala a un archivo .env (está en .gitignore) o como secreto de GitHub Actions.');
+const providers = providersFromEnv(process.env);
+if (providers.length === 0) {
+  console.error(
+    'Falta una clave de IA (GEMINI_API_KEY, GROQ_API_KEY u OPENROUTER_API_KEY). ' +
+      'Agrégala a un archivo .env (está en .gitignore) o como secreto de GitHub Actions.',
+  );
   process.exit(1);
 }
 
 const now = new Date();
-const model = process.env.GEMINI_MODEL || DEFAULT_MODEL;
 // One Chile day more than the window covers it across midnight (three days for 48 hours).
 const candidatos = recentDayFiles(ENTRADA, now, Math.ceil((ventanaHoras ?? 48) / 24) + 1).flatMap((f) => readJson<Candidato[]>(f, []));
 const noticiaFiles = recentDayFiles(NOTICIAS, now, 8);
@@ -56,7 +58,7 @@ const closed = closeStale(
 const leveled = relevel(closed.eventos, now);
 const stale = { eventos: leveled.eventos, cerrados: closed.cerrados, renivelados: leveled.cambiados };
 
-const ai = createGeminiClient(apiKey, model);
+const ai = createAiChain(providers);
 const run = await runSummarize({
   candidatos,
   cache: readJson<Record<string, CacheEntry>>(cacheFile, {}),
@@ -88,7 +90,9 @@ const reagrupadas = fixed.noticias.slice(0, publicadas.length).filter((n, i) => 
 const eventos = await refreshSummaries(fixed.eventos, cambiados, ai);
 
 console.log(
-  `Modelo ${model} | enviados ${reporte.enviados} | publicadas ${reporte.publicadas} | ` +
+  `IA ${JSON.stringify(ai.uso())}` +
+    (ai.agotados().length ? ` | sin cuota: ${ai.agotados().join(', ')}` : '') +
+    ` | enviados ${reporte.enviados} | publicadas ${reporte.publicadas} | ` +
     `descartes ${JSON.stringify(reporte.descartes)} | sin respuesta ${reporte.sin_respuesta}` +
     (reporte.detenido_por_limite ? ' | detenido por límite de la API' : ''),
 );
@@ -115,7 +119,7 @@ if (dryRun) {
   }
   rewriteNews(NOTICIAS, reagrupadas);
   writeJson(cacheFile, pruneCache(cache, now));
-  writeJson(new URL('ultimo-resumen.json', ESTADO), { en: now.toISOString(), modelo: model, ...reporte });
+  writeJson(new URL('ultimo-resumen.json', ESTADO), { en: now.toISOString(), ia: ai.uso(), sin_cuota: ai.agotados(), ...reporte });
   for (const e of eventos.filter((x) => cambiados.includes(x.id) || stale.cerrados.includes(x.id) || stale.renivelados.includes(x.id))) {
     writeJson(new URL(`${e.id}.json`, EVENTOS), e);
   }
