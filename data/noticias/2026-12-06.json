@@ -112,5 +112,31 @@
     "vigente_hasta": null,
     "evento_id": "e-010ec7963e4e9ef5",
     "validacion": "rebajada"
+  },
+  {
+    "id": "25b6b9b7fa5cbf9d",
+    "titulo": "GORE Los Lagos inaugura renovado paseo turístico en Maicolpué",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeVN0Qm5oSWgtbG9MWWd0bnZTcUVfRXd3SU5QNEVLTFY5aG5nd1lHSFFOZWxOcFM2cjNCOVZid1pSRnVKM19DeVpOaG5ta0huQnFTVE0xelJSZHZ6cGlDTkx1M3V1SW52SEt6aXhuT0lndS1IRXY2NWIyTDdQeERjcVBDYmxpN1NPcS1MN0RyX2w?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T14:34:00.000Z",
+    "detectado_en": "2026-12-06T15:51:42.366Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica"
   }
 ]
