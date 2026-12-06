@@ -3,7 +3,7 @@
 // told, so a detail that only one outlet gave (a schedule, who it applies to) is not lost.
 import type { Noticia } from '../../src/domain/types.ts';
 import type { AiClient } from './client.ts';
-import { SUMMARY_RULE, TITLE_RULE } from './writing.ts';
+import { aiText, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 /** What another outlet told about a published news item. */
 export interface Aporte {
@@ -65,7 +65,7 @@ export function buildCoveragePrompt(noticias: Noticia[], aportes: Coberturas): s
 }
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
-const text = (v: unknown): string | null => (typeof v === 'string' && v.trim() ? v.trim() : null);
+const text = aiText;
 
 /**
  * Rewrites title and summary of the news that got other outlets with text, in one call. News in an

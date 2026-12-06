@@ -3,7 +3,7 @@
 import type { Categoria, EstadoEvento, Nivel, Puntajes, TipoEvento } from '../../src/domain/types.ts';
 import { loadComunas } from '../config.ts';
 import type { Candidato } from '../filter.ts';
-import { SUMMARY_RULE, TITLE_RULE } from './writing.ts';
+import { aiText, isDamaged, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 const CATEGORIAS = ['emergencias', 'servicios', 'clima', 'comunidad', 'seguridad'] as const;
 const NIVELES = ['critico', 'alto', 'medio', 'informativo'] as const;
@@ -169,8 +169,10 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
   for (const it of raw.items) {
     if (!isObj(it) || typeof it.id !== 'string' || !wanted.has(it.id)) continue;
     if (typeof it.descartar !== 'boolean' || !oneOf(CATEGORIAS, it.categoria) || !oneOf(NIVELES, it.nivel)) continue;
-    const titulo = strOrNull(it.titulo);
-    const resumen = strOrNull(it.resumen);
+    // Damaged text is no valid answer: the item is sent again in the next run.
+    if (isDamaged(it.titulo) || isDamaged(it.resumen)) continue;
+    const titulo = aiText(it.titulo);
+    const resumen = aiText(it.resumen);
     if (!it.descartar && (!titulo || (!resumen && !soloTitulo.has(it.id)))) continue;
     const p = isObj(it.puntajes) ? it.puntajes : {};
     const vigente = strOrNull(it.vigente_hasta);
@@ -178,7 +180,7 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
       id: it.id,
       descartar: it.descartar,
       motivo: oneOf(MOTIVOS, it.motivo) ? it.motivo : null,
-      porque: strOrNull(it.porque),
+      porque: aiText(it.porque),
       repetida_de: strOrNull(it.repetida_de),
       categoria: it.categoria,
       nivel: it.nivel,
@@ -187,7 +189,7 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
       efecto_regional: typeof it.efecto_regional === 'boolean' ? it.efecto_regional : null,
       titulo: titulo ?? '',
       resumen: resumen ?? '',
-      cita_oficial: strOrNull(it.cita_oficial),
+      cita_oficial: aiText(it.cita_oficial),
       vigente_hasta: vigente && !Number.isNaN(new Date(vigente).getTime()) ? new Date(vigente).toISOString() : null,
       tipo_evento: oneOf(TIPOS_EVENTO, it.tipo_evento) ? it.tipo_evento : 'ninguno',
       estado_evento: oneOf(ESTADOS_EVENTO, it.estado_evento) ? it.estado_evento : null,

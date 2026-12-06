@@ -78,6 +78,12 @@ describe('parseAiResponse', () => {
     expect(parseAiResponse({ items: [ok] }, ['a1'])).toEqual(new Map([['a1', ok]]));
   });
 
+  it('leaves out an answer with damaged text, so it is retried, and decodes copied entities', () => {
+    expect(parseAiResponse({ items: [{ ...ok, titulo: 'Acopio de le\u0011a en Alerce' }] }, ['a1']).size).toBe(0);
+    expect(parseAiResponse({ items: [{ ...ok, resumen: 'Acopio de le\u0011a.' }] }, ['a1']).size).toBe(0);
+    expect(parseAiResponse({ items: [{ ...ok, titulo: 'Fin de a&ntilde;o' }] }, ['a1']).get('a1')?.titulo).toBe('Fin de año');
+  });
+
   it('keeps the written reason of a discard, and null when it is missing', () => {
     const discarded = { ...ok, descartar: true, motivo: 'irrelevante', porque: ' Reunión institucional sin efecto práctico. ' };
     expect(parseAiResponse({ items: [discarded] }, ['a1']).get('a1')!.porque).toBe('Reunión institucional sin efecto práctico.');

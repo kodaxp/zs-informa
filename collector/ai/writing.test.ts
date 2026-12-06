@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { COVERAGE_SYSTEM } from './coverage.ts';
 import { SYSTEM_INSTRUCTION } from './prompt.ts';
 import { REWRITE_SYSTEM } from './rewrite.ts';
-import { SUMMARY_RULE, TITLE_RULE } from './writing.ts';
+import { aiText, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 describe('title rule', () => {
   it('asks for a short title that leads with the effect on people and the place', () => {
@@ -45,5 +45,18 @@ describe('summary rule', () => {
     expect(COVERAGE_SYSTEM).toContain('Si un medio trae un dato que los otros no traen');
     expect(REWRITE_SYSTEM).toContain('la primera frase es el estado más reciente');
     expect(REWRITE_SYSTEM).toContain('Si solo hay títulos, el resumen solo puede juntar lo que dicen esos títulos');
+  });
+});
+
+describe('aiText', () => {
+  it('trims and decodes entities the model copied', () => {
+    expect(aiText('  Fiestas de fin de a&ntilde;o ')).toBe('Fiestas de fin de año');
+    expect(aiText('Primera línea.\nSegunda.')).toBe('Primera línea.\nSegunda.');
+  });
+
+  it('rejects empty and damaged text (a control character where a letter was)', () => {
+    expect(aiText('  ')).toBeNull();
+    expect(aiText(3)).toBeNull();
+    expect(aiText('Centro de acopio de le\u0011a en Alerce')).toBeNull();
   });
 });

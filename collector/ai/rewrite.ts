@@ -2,7 +2,7 @@
 // title and its short summary from all its updates. One call per run covers every changed event.
 import type { Evento } from '../../src/domain/types.ts';
 import type { AiClient } from './client.ts';
-import { SUMMARY_RULE, TITLE_RULE } from './writing.ts';
+import { aiText, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 export const REWRITE_SCHEMA = {
   type: 'object',
@@ -37,7 +37,7 @@ export function buildRewritePrompt(eventos: Evento[]): string {
 }
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
-const text = (v: unknown): string | null => (typeof v === 'string' && v.trim() ? v.trim() : null);
+const text = aiText;
 
 /** Rewrites title and summary of the events in `ids`. On any failure the events stay as they are. */
 export async function refreshSummaries(eventos: Evento[], ids: string[], ai: AiClient): Promise<Evento[]> {
