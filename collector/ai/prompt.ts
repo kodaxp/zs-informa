@@ -3,7 +3,7 @@
 import type { Categoria, EstadoEvento, Nivel, Puntajes, TipoEvento } from '../../src/domain/types.ts';
 import { loadComunas } from '../config.ts';
 import type { Candidato } from '../filter.ts';
-import { TITLE_RULE } from './title.ts';
+import { SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
 const CATEGORIAS = ['emergencias', 'servicios', 'clima', 'comunidad', 'seguridad'] as const;
 const NIVELES = ['critico', 'alto', 'medio', 'informativo'] as const;
@@ -81,7 +81,7 @@ Reglas:
   - alcance: 5 toda la región, 4 una comuna completa o más, 3 varios sectores o barrios, 2 un sector, una calle o un grupo, 1 pocas personas.
 - comunas: ids de esta lista donde ocurre o a las que afecta, no las que se nombran de paso (en "vecinos de Puerto Montt viajan a Osorno por el corte de agua", solo osorno). comunas_detectadas: las que encontró el buscador de lugares, que conoce sectores, rutas y calles (Rahue es Osorno, Alerce es Puerto Montt); confírmalas o corrígelas con el texto. Lista: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
 - titulo: ${TITLE_RULE}
-- resumen: 3 a 4 líneas con qué pasó, dónde, qué hacer y quién lo dijo. Sin adjetivos. Usa solo lo que dicen el título y el texto: no inventes cifras, horas, lugares, causas, recomendaciones ni declaraciones.
+- resumen: ${SUMMARY_RULE}
 - Si solo_titulo es true, resumen es "" (vacío): no hay más información que el título y no se repite con otras palabras. El titulo igual se reescribe corto y sin adjetivos, sin agregar datos.
 - cita_oficial: la instrucción oficial textual (por ejemplo "Evacuar la ribera del río Lenca") si el texto la trae; si no, null.
 - vigente_hasta: fecha y hora ISO 8601 hasta la que la información sirve (fin de una alerta o de un corte) si el texto la dice; si no, null.
