@@ -59,6 +59,21 @@
         },
         {
           "nombre": "Pichil"
+        },
+        {
+          "nombre": "Ruta 215"
+        },
+        {
+          "nombre": "U-160"
+        },
+        {
+          "nombre": "U-40"
+        },
+        {
+          "nombre": "U-55"
+        },
+        {
+          "nombre": "U-720"
         }
       ]
     },
@@ -74,6 +89,12 @@
         },
         {
           "nombre": "Rupanco"
+        },
+        {
+          "nombre": "U-55"
+        },
+        {
+          "nombre": "U-551"
         }
       ]
     },
@@ -89,6 +110,9 @@
         },
         {
           "nombre": "Coligual"
+        },
+        {
+          "nombre": "U-900"
         }
       ]
     },
@@ -113,6 +137,9 @@
         },
         {
           "nombre": "Cordón Caulle"
+        },
+        {
+          "nombre": "Ruta 215"
         }
       ]
     },
@@ -129,6 +156,9 @@
         },
         {
           "nombre": "Chahuilco"
+        },
+        {
+          "nombre": "U-720"
         }
       ]
     },
@@ -212,6 +242,12 @@
         },
         {
           "nombre": "Caleta La Arena"
+        },
+        {
+          "nombre": "Ruta 226"
+        },
+        {
+          "nombre": "V-720"
         }
       ]
     },
@@ -230,6 +266,12 @@
         },
         {
           "nombre": "Isla Huar"
+        },
+        {
+          "nombre": "V-85"
+        },
+        {
+          "nombre": "V-815"
         }
       ]
     },
@@ -251,6 +293,9 @@
         },
         {
           "nombre": "Sotomó"
+        },
+        {
+          "nombre": "V-69"
         }
       ]
     },
@@ -266,6 +311,15 @@
         },
         {
           "nombre": "Tegualda"
+        },
+        {
+          "nombre": "U-960"
+        },
+        {
+          "nombre": "V-46"
+        },
+        {
+          "nombre": "V-200"
         }
       ]
     },
@@ -293,6 +347,12 @@
         },
         {
           "nombre": "Estaquilla"
+        },
+        {
+          "nombre": "V-46"
+        },
+        {
+          "nombre": "V-60"
         }
       ]
     },
@@ -306,6 +366,15 @@
       "localidades": [
         {
           "nombre": "Loncotoro"
+        },
+        {
+          "nombre": "V-155"
+        },
+        {
+          "nombre": "V-30"
+        },
+        {
+          "nombre": "V-351"
         }
       ]
     },
@@ -321,6 +390,12 @@
         },
         {
           "nombre": "Quenuir"
+        },
+        {
+          "nombre": "V-90"
+        },
+        {
+          "nombre": "V-974"
         }
       ]
     },
@@ -350,6 +425,18 @@
         },
         {
           "nombre": "Colonia Río Sur"
+        },
+        {
+          "nombre": "Ruta 225"
+        },
+        {
+          "nombre": "V-500"
+        },
+        {
+          "nombre": "V-505"
+        },
+        {
+          "nombre": "V-53"
         }
       ]
     },
@@ -369,6 +456,9 @@
         },
         {
           "nombre": "Llau Llao"
+        },
+        {
+          "nombre": "W-55"
         }
       ]
     },
@@ -393,6 +483,9 @@
         },
         {
           "nombre": "Chepu"
+        },
+        {
+          "nombre": "W-115"
         }
       ]
     },
@@ -435,6 +528,12 @@
       "localidades": [
         {
           "nombre": "Tenaún"
+        },
+        {
+          "nombre": "W-45"
+        },
+        {
+          "nombre": "W-55"
         }
       ]
     },
@@ -522,6 +621,14 @@
         },
         {
           "nombre": "Michinmahuida"
+        },
+        {
+          "nombre": "Carretera Austral",
+          "ambigua": true
+        },
+        {
+          "nombre": "Ruta 7",
+          "ambigua": true
         }
       ]
     },
@@ -531,7 +638,14 @@
       "provincia": "palena",
       "lat": -43.1847,
       "lng": -71.8667,
-      "localidades": []
+      "localidades": [
+        {
+          "nombre": "Ruta 231"
+        },
+        {
+          "nombre": "Ruta 235"
+        }
+      ]
     },
     {
       "id": "hualaihue",
@@ -551,6 +665,14 @@
         },
         {
           "nombre": "Pichicolo"
+        },
+        {
+          "nombre": "Carretera Austral",
+          "ambigua": true
+        },
+        {
+          "nombre": "Ruta 7",
+          "ambigua": true
         }
       ]
     },
@@ -561,7 +683,11 @@
       "lat": -43.6167,
       "lng": -71.8,
       "ambigua": true,
-      "localidades": []
+      "localidades": [
+        {
+          "nombre": "Ruta 235"
+        }
+      ]
     }
   ]
 }

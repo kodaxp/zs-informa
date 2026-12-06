@@ -56,6 +56,19 @@ describe('detectPlaces', () => {
     expect(detect('Incendio forestal en Alerce', { comuna: 'puerto-montt' }).comunas).toEqual(['puerto-montt']);
   });
 
+  it('finds the communes of a regional road by its number', () => {
+    expect(detect('Corte de la Ruta 215 por accidente').comunas).toEqual(['osorno', 'puyehue']);
+    expect(detect('Taco en la ruta V-505 hacia Nueva Braunau').comunas).toEqual(['puerto-varas']);
+    expect(detect('Cierran el bypass de la W-55 por socavón').comunas).toEqual(['castro', 'dalcahue']);
+  });
+
+  it('needs regional context for the Carretera Austral, which also crosses Aysén', () => {
+    expect(detect('Derrumbe corta la Carretera Austral').enRegion).toBe(false);
+    expect(detect('Derrumbe corta la Carretera Austral en Hualaihué')).toMatchObject({ provincia: 'palena', enRegion: true });
+    expect(detect('Derrumbe corta la Carretera Austral en Hualaihué').comunas).toContain('hualaihue');
+    expect(detect('Derrumbe corta la Carretera Austral', { comuna: 'chaiten' }).comunas).toEqual(['chaiten']);
+  });
+
   it('leaves the province empty when communes span several provinces', () => {
     expect(detect('Lluvias en Osorno y Puerto Montt')).toMatchObject({
       comunas: ['osorno', 'puerto-montt'],
