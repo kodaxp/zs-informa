@@ -133,7 +133,8 @@ export function applyToEvents(eventos: Evento[], input: EventInput, now: Date): 
     const evento = update(found, u);
     return { eventos: eventos.map((e) => (e.id === found.id ? evento : e)), evento };
   }
-  if (u.tipo === 'ninguno' || RANK[u.noticia.nivel] < RANK.medio) return { eventos, evento: null };
+  // A news that does not say how the incident is (no state) joins an open event but never opens one.
+  if (u.tipo === 'ninguno' || u.estado === null || RANK[u.noticia.nivel] < RANK.medio) return { eventos, evento: null };
   const evento = create(u);
   return { eventos: [...eventos, evento], evento };
 }

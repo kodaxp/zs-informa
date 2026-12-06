@@ -123,6 +123,10 @@ describe('applyToEvents', () => {
     ]);
   });
 
+  it('does not open an event for a news without a state (a forecast the AI typed as clima)', () => {
+    expect(run([input(noticia('a'), { tipo: 'clima', estado: null })]).eventos).toEqual([]);
+  });
+
   it('does not let a late, older item change the state', () => {
     const first = run([input(noticia('a', { publicado_en: ago(1) }))]).eventos;
     expect(run([input(noticia('b', { publicado_en: ago(4) }), { estado: 'seguimiento' })], first).eventos[0]!.estado).toBe('en_curso');

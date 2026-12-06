@@ -171,6 +171,7 @@ describe('parseAiResponse', () => {
   it('opens events only for real incidents and lets follow-ups leave the state as it is', () => {
     expect(SYSTEM_INSTRUCTION).toContain('No son eventos (van como "ninguno"): pronósticos, medidas preventivas, la llegada de recursos, planes, inspecciones, advertencias generales');
     expect(SYSTEM_INSTRUCTION).toContain('en_curso solo si la fuente dice que sigue');
+    expect(SYSTEM_INSTRUCTION).toContain('un incendio es un fuego concreto en un lugar; refuerzos, prohibiciones de quemas, prevención o balances de la temporada no son un incendio');
     expect(SYSTEM_INSTRUCTION).toContain('Una nota que no dice cómo está el incidente (una investigación, compensaciones, críticas, una querella, un balance): null, y el estado no cambia');
   });
 
