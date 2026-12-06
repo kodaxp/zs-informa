@@ -1,0 +1,35 @@
+{
+  "id": "e-4a8d27d56f306fa9",
+  "tipo": "otro",
+  "categoria": "comunidad",
+  "titulo": "Avistamiento de ballena jorobada en playa Pelluhuin, Puerto Montt",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-06T02:07:49.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El ejemplar fue visto a unos 100 metros de la costa. Especialistas llaman a tomar precauciones con las embarcaciones ante el inusual tránsito del cetáceo por el sector. La información fue difundida por BioBioChile.",
+  "cita_oficial": "Tener concientizado de que existe la posibilidad de que esta ballena esté aquí y tomar las medidas correspondientes es muy importante, sobre todo con el tema de las embarcaciones",
+  "actualizaciones": [
+    {
+      "hora": "2026-12-06T02:07:49.000Z",
+      "texto": "Una ballena jorobada fue avistada a unos 100 metros de la costa de Puerto Montt, frente a la playa Pelluhuin. Expertos llaman a tomar precauciones con las embarcaciones ante el inusual tránsito del cetáceo por la zona.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/05/avistan-ballena-jorobada-frente-a-la-costa-de-puerto-montt-la-grabaron-desde-el-aire.shtml",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-06T02:07:49.000Z",
+  "actualizado_en": "2026-12-06T02:07:49.000Z",
+  "fijado": false
+}

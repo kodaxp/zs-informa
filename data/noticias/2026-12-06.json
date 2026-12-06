@@ -408,7 +408,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Notitdf",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNy05MUxXZGJhRUktN3VJUmJhT2N0MFlvMFpSWlUxV2h3dU1UUnJ6bGtnUDNVLWVmMEluTTk1aVVGSDJwdUtDT2FFQTUtNy00UXlsdElDVlFlMXhNWUc0dy1DbGFUOHI2VnRhd09GNmJXcGhZSXE3aWdPRjRKZjZaMDRzYUpfTk1SdjQ5Nk9uWWo2WXd5?oc=5",
+        "titulo": "Vialidad de Chile despejó lado argentino del Paso Cardenal Samoré"
+      }
+    ]
   },
   {
     "id": "8ca74b149160067b",
@@ -661,7 +670,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSWJzc2dCNENqZTM0akwxX0FfVTd5VWNzTk1VSk5zSFpzZkNyU1pQcWlZSG50LVV5Wkg5WWNLLWw4VGlDX3BfR1EwMFlUWHlLZGpMd1JKTWNWMTVKd0otNlhha3dHZHYzT3VuUDR6Q1loZjNUdGJQVjYyREM0T1VGMWgxUQ?oc=5",
+        "titulo": "Vigilarán el suministro eléctrico del sur de Chiloé este verano"
+      }
+    ]
   },
   {
     "id": "2199cb37e5d9fdc0",
@@ -981,7 +999,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd04zS2lnRlJwM29RM1UzVTJhYzc4UDJpUTFKbnRydFh0c1VZRmdMeW5sWnRiX0ZZSnZ4MndZZ0pfcE43X05MOGRkc3V0R2pINEpkWGplZGpGTm5UTkVXOGJYM2t4Qm9kRlVTTjU4ZjdSYlA0MjRydURmOG9CQWp2UjFOSmhKNTJRUkJZclk5Y0w?oc=5",
+        "titulo": "Jornada por la Rehabilitación de Chiloé superó la meta"
+      }
+    ]
   },
   {
     "id": "abab5326c6428648",
@@ -1374,7 +1401,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb1lwV0NNcGlHLXZ3a0lWbV9qSTZPTVN3d3MwTkFIRFVuZDhoZ2xjTkRSaExlaTQtUDQ5LVdJTlNZbWtIemIzWExpVERvU3BlVUpIMU8ybFlFVS1EU3B5dVpjRWNXUDVXcjExbzVzRzg3OVp3WjRJTURHeDUtekR4X3oyUUNCVFFZUnNHZWpxNG11aWV4bXZRd1o2SnhWUWtPclVmM2o1VGpUeDdLdUl1dWJURFhuQS1vaHBWcU4tQnE0UnRKTzJpbWoweGNjcFYyN2ZGcUprV09hd1dp0gHiAUFVX3lxTE1tZGtXanhKNVZwZ3Jzazc5YnlxWTNWaWRwRVppcVloSzJKbWtJQ2NMUEw3bHdTVlR0aEpFZ1FzeFdrbHVCU1ZUUDBmWEhDRklQQmdabS10N0JWeHdicDBQSHRvdEQ3ZVJjTjNad3Z1N1F6bTdoMERhQjlmNndQeThZTDZydVVFcXdLdTJvTGJIbkp4MS02SFJGZ25iUmxISllRaTNDSTJtbmI4YWVWVFpfZU9PMU1aVTZ5Yi1EcFdSU0RRRzVQOElBODdiTEFkVFpPUnhMQnNvckZkTlVIY2lQVUE?oc=5",
+        "titulo": "A casi cuatro meses del incendio: rehabilitan primer piso de la Tenencia de Ensenada para la atención de público"
+      }
+    ]
   },
   {
     "id": "432b757bd0ecfe0c",
@@ -1532,5 +1568,96 @@
         "titulo": "OFLALLAN presenta la Novena de Beethoven en el Teatro del Lago de Frutillar"
       }
     ]
+  },
+  {
+    "id": "a8e09301455bf433",
+    "titulo": "Cortes de luz en Osorno: Programados para el 5, 8, 9, 10 y 11 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Vacanudo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlJsRkRmc29jVlNpeG9JdDc5ZGpZYVJkQlZpV2R6MTc4Q3JFSEtRT3JYcGJRNWh5VVR2ZFM2UjAzZlJfcUdxVG9HYmtoTEN5akN2bUU3OWVDVnlkMHptRzdIaTliZ2Fuc3ExeUMxT2ZHMDkxRFd6T25sYzVNM0trTUd5RmxMdmpWVDktdWNOcWV5VWF6SG1KdlZ2SjVpNWlDZF9mM3o4cmhrZDktZ1ZRcUtWb2dxSnpwdmdycg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T02:53:20.000Z",
+    "detectado_en": "2026-12-06T23:22:30.195Z",
+    "vigente_desde": "2026-12-05T03:00:00.000Z",
+    "vigente_hasta": "2026-12-12T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4a8d27d56f306fa9",
+    "titulo": "Avistan ballena jorobada frente a la costa de Puerto Montt",
+    "resumen": "Una ballena jorobada fue avistada a unos 100 metros de la costa de Puerto Montt, frente a la playa Pelluhuin. Expertos llaman a tomar precauciones con las embarcaciones ante el inusual tránsito del cetáceo por la zona.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/05/avistan-ballena-jorobada-frente-a-la-costa-de-puerto-montt-la-grabaron-desde-el-aire.shtml"
+    },
+    "cita_oficial": "Tener concientizado de que existe la posibilidad de que esta ballena esté aquí y tomar las medidas correspondientes es muy importante, sobre todo con el tema de las embarcaciones",
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T02:07:49.000Z",
+    "detectado_en": "2026-12-06T23:22:30.195Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4a8d27d56f306fa9",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "40d17c783a642cea",
+    "titulo": "Crean póster educativo para conocer jaibas y cangrejos en Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "elciudadano.com",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb3h6eW41aVJTeDZmbjJDUmtheGdoOUJzdzRudnNlMndKbm9qcUZLZk9ORzVOdzFTdFFEbkVCOEo0TmhuckQtN0EycUFrNE8wekxOem9oeVRDSXNJNUdhUXdPMllEQ2g2UzFWTjlhRkJWaDVua0c0RXhSeTA3RGV0T1l1cjlMNTVvYnpsbDV2N0tWVGZKRXRRNi1yVUdhOWxzMDlmU3hfUm80bEJEMWtMQ0VlYktLNEdHOFN3YkJOU28tRUFNaWhiZDR4VnBvRS11enY0?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-05T21:41:58.000Z",
+    "detectado_en": "2026-12-06T23:22:30.195Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
