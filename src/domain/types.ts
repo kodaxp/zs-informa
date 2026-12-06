@@ -58,7 +58,10 @@ export interface Noticia {
   vigente_desde?: string | null;
   vigente_hasta: string | null;
   evento_id: string | null;
-  validacion: 'no_aplica' | 'aprobada' | 'rebajada' | 'pendiente';
+  /** sin_verificar: the second reading could not run; the next run tries again while the news is recent. */
+  validacion: 'no_aplica' | 'aprobada' | 'rebajada' | 'pendiente' | 'sin_verificar';
+  /** The level proposed before a second reading that could not run, to check it again. */
+  nivel_propuesto?: Nivel;
   /** Missing in news published before 6 Dec 2026. */
   puntajes?: Puntajes;
   /** Id of the news kept in its place: the same story told by another source (hidden from lists). */

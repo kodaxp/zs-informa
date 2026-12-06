@@ -143,6 +143,15 @@ export function applyToEvents(eventos: Evento[], input: EventInput, now: Date): 
   return { eventos: [...eventos, evento], evento };
 }
 
+/** A news of the event got its level late (a second reading that could not run before): its update and the event follow. */
+export function setUpdateLevel(e: Evento, url: string, nivel: Nivel): Evento {
+  const next: Evento = { ...e, actualizaciones: e.actualizaciones.map((a) => (a.url === url ? { ...a, nivel } : a)) };
+  next.nivel = levelOf(next);
+  if (next.nivel !== e.nivel) next.historial_nivel = [...e.historial_nivel, { nivel: next.nivel, desde: e.actualizado_en }];
+  next.fijado = isPinned(next);
+  return next;
+}
+
 /** Finishes events with no news for 24 hours. Returns the list and the ids it closed. */
 export function closeStale(eventos: Evento[], now: Date): { eventos: Evento[]; cerrados: string[] } {
   const cerrados: string[] = [];

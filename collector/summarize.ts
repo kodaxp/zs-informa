@@ -7,7 +7,7 @@ import { type AiResult, buildPrompt, parseAiResponse, RESPONSE_SCHEMA, SYSTEM_IN
 import { garbledWords } from './ai/writing.ts';
 import { loadComunas } from './config.ts';
 import type { DetailSearch } from './detail.ts';
-import { absorb, applyToEvents, isFollowable } from './events.ts';
+import { absorb, applyToEvents, isFollowable, setUpdateLevel } from './events.ts';
 import type { Candidato } from './filter.ts';
 import { findPhrase, fold } from './text.ts';
 import { type Validation, validateLevel } from './validate.ts';
@@ -81,6 +81,12 @@ const garbled = (c: Candidato, r: AiResult): boolean =>
 const comunasDe = (c: Candidato, r: AiResult): string[] =>
   c.alcance === 'nacional' ? [] : r.comunas.length ? r.comunas : c.comunas;
 
+/** Place of a news in words, for the second reading. */
+const lugarDe = (alcance: Candidato['alcance'], comunas: string[]): string =>
+  alcance === 'nacional'
+    ? 'Todo Chile, incluida la Región de Los Lagos'
+    : comunas.map((id) => NOMBRE_DE.get(id) ?? id).join(', ') || 'Región de Los Lagos';
+
 /** Levels: the official one is read from the data (control 1); Alto and Crítico go through the double validation. */
 function validate(c: Candidato, r: AiResult, ai: AiClient, now: Date): Promise<Validation> {
   const comunas = comunasDe(c, r);
@@ -91,10 +97,7 @@ function validate(c: Candidato, r: AiResult, ai: AiClient, now: Date): Promise<V
     titulo: c.titulo,
     texto: c.texto,
     resumen: r.resumen,
-    lugar:
-      c.alcance === 'nacional'
-        ? 'Todo Chile, incluida la Región de Los Lagos'
-        : comunas.map((id) => NOMBRE_DE.get(id) ?? id).join(', ') || 'Región de Los Lagos',
+    lugar: lugarDe(c.alcance, comunas),
     publicado_en: c.publicado_en,
     vigente_hasta: r.vigente_hasta,
     alcance: c.alcance,
@@ -141,6 +144,7 @@ function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
     vigente_hasta: r.vigente_hasta,
     evento_id: null,
     validacion: v.validacion,
+    ...(v.validacion === 'sin_verificar' ? { nivel_propuesto: c.nivel_oficial ?? r.nivel } : {}),
     puntajes: r.puntajes,
   };
 }
@@ -226,6 +230,34 @@ export async function runSummarize(input: SummarizeInput) {
     if (nueva >= 0) nuevas[nueva] = updated;
     else reagrupadas.set(id, updated);
     (coberturas[id] ??= []).push({ medio, titulo: c.titulo, texto: c.texto });
+  }
+
+  // A second reading that could not run (quota) is tried again while the news is recent: the source
+  // text is still in the candidates. If it runs now, the news and its event take the checked level.
+  const candById = new Map(input.candidatos.map((c) => [c.id, c]));
+  for (const n of input.publicadas) {
+    const c = candById.get(n.id);
+    if (n.validacion !== 'sin_verificar' || !n.nivel_propuesto || !c) continue;
+    const v = await validateLevel({
+      nivel: n.nivel_propuesto,
+      oficial: c.fuente.tipo === 'oficial',
+      titulo: c.titulo,
+      texto: c.texto,
+      resumen: n.resumen,
+      lugar: lugarDe(n.alcance, n.comunas),
+      publicado_en: n.publicado_en,
+      vigente_hasta: n.vigente_hasta,
+      alcance: n.alcance,
+      now,
+      ai: input.ai,
+    });
+    if (v.validacion === 'sin_verificar') continue;
+    const { nivel_propuesto: _, ...rest } = n;
+    reagrupadas.set(n.id, { ...rest, nivel: v.nivel, validacion: v.validacion });
+    if (n.evento_id) {
+      eventos = eventos.map((e) => (e.id === n.evento_id ? setUpdateLevel(e, n.fuente.url, v.nivel) : e));
+      cambiados.add(n.evento_id);
+    }
   }
 
   const openEvents = () =>

@@ -3,6 +3,7 @@
 // official level when there is one. This module runs controls 2 and 3, and the interim rule for
 // controls 4 and 5 until manual approval by Telegram exists (phase 6).
 import type { Alcance, Nivel, Noticia } from '../src/domain/types.ts';
+import { ALTO_CASOS, CRITICO_CASOS } from './ai/levels.ts';
 import { chileStamp, nowLine } from './ai/prompt.ts';
 import type { AiClient } from './ai/client.ts';
 import { fold } from './text.ts';
@@ -42,9 +43,9 @@ export const SECOND_READING_SCHEMA = {
   required: ['nivel_ok', 'lugar_ok', 'hora_ok', 'cita'],
 } as const;
 
-const SECOND_READING_SYSTEM = `Eres un verificador. Recibes el texto original de una fuente y lo que se va a publicar.
+export const SECOND_READING_SYSTEM = `Eres un verificador. Recibes el texto original de una fuente y lo que se va a publicar.
 Respondes solo con el JSON pedido. Responde true solo si el texto original lo dice de forma explícita:
-- nivel_ok: ¿la fuente respalda ese nivel de urgencia? (critico: alerta roja, evacuación, alerta o evacuación por tsunami, volcán en alerta EAV 3 o más; alto: alerta amarilla, un incendio activo de cualquier tipo (un fuego concreto en un lugar, no refuerzos, prohibiciones de quemas ni prevención), Ruta 5, Ruta 215, Ruta 226 o Carretera Austral o paso Cardenal Samoré cortados, barcazas del canal de Chacao suspendidas, un corte de agua o de luz no programado que sigue afectando a un sector o una comuna, un corte de agua o de luz programado para hoy)
+- nivel_ok: ¿la fuente respalda ese nivel de urgencia? (critico: ${CRITICO_CASOS}; alto: ${ALTO_CASOS})
 - lugar_ok: ¿la fuente dice ese lugar?
 - hora_ok: ¿la fuente habla de algo actual a esa hora, no de un aviso antiguo?
 - cita: la frase exacta del texto original que lo respalda, copiada sin cambios. Si no hay, "".`;
@@ -63,6 +64,7 @@ function secondReadingPrompt(v: ValidationInput): string {
     `Lugar: ${v.lugar} (alcance ${v.alcance})`,
     `Hora de publicación: ${chileStamp(v.publicado_en)}`,
     nowLine(v.now),
+    ...(v.texto.trim() ? [] : ['La fuente es solo un título: el momento de referencia es la hora de publicación.']),
   ].join('\n');
 }
 
@@ -90,8 +92,9 @@ export async function validateLevel(v: ValidationInput): Promise<Validation> {
   try {
     raw = await v.ai.json({ system: SECOND_READING_SYSTEM, prompt: secondReadingPrompt(v), schema: SECOND_READING_SCHEMA });
   } catch {
-    // Quota, overload or a bad answer: never publish a high level that was not checked.
-    return { nivel: 'medio', validacion: 'pendiente' };
+    // Quota, overload or a bad answer: never publish a high level that was not checked. The next
+    // run tries again while the news is recent (summarize.ts).
+    return { nivel: 'medio', validacion: 'sin_verificar' };
   }
   if (!confirmed(raw, `${v.titulo} ${v.texto}`)) return { nivel: 'medio', validacion: 'rebajada' };
 

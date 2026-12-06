@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import type { Nivel } from '../src/domain/types.ts';
 import { type AiClient, type AiRequest, RetryLaterError } from './ai/client.ts';
-import { validateLevel, type ValidationInput } from './validate.ts';
+import { ALTO_CASOS, CRITICO_CASOS } from './ai/levels.ts';
+import { SYSTEM_INSTRUCTION } from './ai/prompt.ts';
+import { SECOND_READING_SYSTEM, validateLevel, type ValidationInput } from './validate.ts';
 
 const NOW = new Date('2026-12-04T15:00:00Z');
 const ago = (h: number) => new Date(NOW.getTime() - h * 3600_000).toISOString();
@@ -54,7 +56,7 @@ describe('validateLevel (double validation for Alto and Crítico)', () => {
     expect(ai.calls[0]!.system).toContain('un incendio activo de cualquier tipo');
     expect(ai.calls[0]!.system).toContain('tsunami');
     expect(ai.calls[0]!.system).toContain('barcazas del canal de Chacao suspendidas');
-    expect(ai.calls[0]!.system).toContain('Ruta 215, Ruta 226 o Carretera Austral');
+    expect(ai.calls[0]!.system).toContain('Ruta 215, Ruta 226, Carretera Austral');
     expect(ai.calls[0]!.system).toContain('corte de agua o de luz programado para hoy');
   });
 
@@ -90,8 +92,22 @@ describe('validateLevel (double validation for Alto and Crítico)', () => {
     expect(await validateLevel({ ...input('critico', { oficial: false }), ai: ai.client })).toEqual({ nivel: 'alto', validacion: 'pendiente' });
   });
 
-  it('publishes as Medio pending when the second reading cannot run', async () => {
+  it('publishes as Medio not verified when the second reading cannot run, to try again in the next run', async () => {
     const ai = fakeAi('retry');
-    expect(await validateLevel({ ...input('alto'), ai: ai.client })).toEqual({ nivel: 'medio', validacion: 'pendiente' });
+    expect(await validateLevel({ ...input('alto'), ai: ai.client })).toEqual({ nivel: 'medio', validacion: 'sin_verificar' });
+  });
+
+  it('tells the verifier that a title-only source is current at its publication time', async () => {
+    const ai = fakeAi({ nivel_ok: false, lugar_ok: false, hora_ok: false, cita: '' });
+    await validateLevel({ ...input('alto', { texto: '' }), ai: ai.client });
+    expect(ai.calls[0]!.prompt).toContain('La fuente es solo un título: el momento de referencia es la hora de publicación.');
+    await validateLevel({ ...input('alto'), ai: ai.client });
+    expect(ai.calls[1]!.prompt).not.toContain('La fuente es solo un título');
+  });
+
+  it('uses the same Crítico and Alto cases as the classification', () => {
+    expect(SECOND_READING_SYSTEM).toContain(`critico: ${CRITICO_CASOS}; alto: ${ALTO_CASOS})`);
+    expect(SYSTEM_INSTRUCTION).toContain(`critico (${CRITICO_CASOS}), alto (${ALTO_CASOS}),`);
+    expect(ALTO_CASOS).toContain('esté o no cerca de zonas pobladas');
   });
 });

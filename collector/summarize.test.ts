@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { Noticia } from '../src/domain/types.ts';
+import type { Evento, Noticia } from '../src/domain/types.ts';
 import { type AiClient, type AiRequest, RetryLaterError } from './ai/client.ts';
 import type { AiResult } from './ai/prompt.ts';
 import { SECOND_READING_SCHEMA } from './validate.ts';
@@ -459,5 +459,42 @@ describe('runSummarize retries garbled AI text', () => {
     expect(nuevas).toEqual([]);
     expect(reporte.sin_respuesta).toBe(1);
     expect(cache.a?.estado).toBe('sin_respuesta');
+  });
+});
+
+describe('runSummarize tries again the second reading that could not run', () => {
+  const quote = 'Bomberos combaten el fuego';
+  const texto = `${quote} en una casa de Rahue.`;
+  const published = (over: Partial<Noticia> = {}): Noticia =>
+    ({
+      id: 'a', titulo: 'Incendio en Rahue', resumen: 'Resumen.', categoria: 'emergencias', nivel: 'medio', comunas: ['frutillar'],
+      provincia: 'llanquihue', region: 'los-lagos', alcance: 'regional',
+      fuente: { id: 'google-news', nombre: 'El Llanquihue', tipo: 'medio', url: 'https://example.cl/a' }, cita_oficial: null, ubicacion: null,
+      publicado_en: ago(60), detectado_en: ago(55), vigente_hasta: null, evento_id: 'e-a', validacion: 'sin_verificar', nivel_propuesto: 'alto',
+      ...over,
+    }) as Noticia;
+  const evento = {
+    id: 'e-a', tipo: 'incendio', categoria: 'emergencias', titulo: 'Incendio en Rahue', resumen_actual: 'Resumen.', nivel: 'medio', estado: 'en_curso',
+    comunas: ['frutillar'], provincia: 'llanquihue', region: 'los-lagos', alcance: 'regional', ubicacion: null, cita_oficial: null, fijado: false,
+    historial_nivel: [{ nivel: 'medio', desde: ago(60) }], creado_en: ago(60), actualizado_en: ago(60),
+    actualizaciones: [{ hora: ago(60), texto: 'Resumen.', fuente: 'El Llanquihue', url: 'https://example.cl/a', nivel: 'medio', oficial: false }],
+  } as Evento;
+  const confirm = { reading: (p: string) => ({ nivel_ok: true, lugar_ok: true, hora_ok: true, cita: p.includes(quote) ? quote : 'x' }) };
+
+  it('raises the news and its event when the check now confirms the level', async () => {
+    const { reagrupadas, eventos, cambiados } = await run([cand('a', { texto })], fakeAi({}, confirm).client, { publicadas: [published()], eventos: [evento] });
+    expect(reagrupadas.map((n) => [n.id, n.nivel, n.validacion])).toEqual([['a', 'alto', 'aprobada']]);
+    expect([eventos[0]!.nivel, eventos[0]!.fijado, cambiados]).toEqual(['alto', true, ['e-a']]);
+  });
+
+  it('leaves it as it is while the check still cannot run, and lowers it for good once it is older than 12 hours', async () => {
+    const still = await run([cand('a', { texto })], fakeAi({}, { failAfter: 0 }).client, { publicadas: [published()], eventos: [evento] });
+    expect(still.reagrupadas).toEqual([]);
+    const old = await run([cand('a', { texto, publicado_en: ago(13 * 60) })], fakeAi({}, confirm).client, {
+      publicadas: [published({ publicado_en: ago(13 * 60) })],
+      eventos: [evento],
+      ventanaHoras: 48,
+    });
+    expect(old.reagrupadas.map((n) => [n.nivel, n.validacion])).toEqual([['medio', 'rebajada']]);
   });
 });
