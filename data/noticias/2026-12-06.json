@@ -165,5 +165,31 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "49a2b8617d981846",
+    "titulo": "Vialidad despeja lado argentino del Paso Cardenal Samoré",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Notitdf",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNy05MUxXZGJhRUktN3VJUmJhT2N0MFlvMFpSWlUxV2h3dU1UUnJ6bGtnUDNVLWVmMEluTTk1aVVGSDJwdUtDT2FFQTUtNy00UXlsdElDVlFlMXhNWUc0dy1DbGFUOHI2VnRhd09GNmJXcGhZSXE3aWdPRjRKZjZaMDRzYUpfTk1SdjQ5Nk9uWWo2WXd5?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T02:38:17.000Z",
+    "detectado_en": "2026-12-06T19:42:04.957Z",
+    "vigente_hasta": null,
+    "evento_id": "e-010ec7963e4e9ef5",
+    "validacion": "rebajada"
   }
 ]

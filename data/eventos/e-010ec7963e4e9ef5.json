@@ -2,7 +2,7 @@
   "id": "e-010ec7963e4e9ef5",
   "tipo": "ruta",
   "categoria": "emergencias",
-  "titulo": "Cierre temporal de Paso Cardenal Samoré",
+  "titulo": "Cierre temporal del Paso Cardenal Samoré",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,9 +17,17 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Se registra el cierre temporal del Paso Cardenal Samoré debido a un problema de agua. La situación afecta a quienes transitan por la ruta fronteriza. La información fue comunicada por Paislobo Prensa.",
+  "resumen_actual": "Se informa el cierre temporal de Paso Cardenal Samoré por problema de agua, según indicó Paislobo Prensa. Previamente, Vialidad había despejado el lado argentino del Paso Cardenal Samoré, de acuerdo a lo reportado por Notitdf.",
   "cita_oficial": null,
   "actualizaciones": [
+    {
+      "hora": "2026-12-06T02:38:17.000Z",
+      "texto": "Vialidad despeja lado argentino del Paso Cardenal Samoré",
+      "fuente": "Notitdf",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNy05MUxXZGJhRUktN3VJUmJhT2N0MFlvMFpSWlUxV2h3dU1UUnJ6bGtnUDNVLWVmMEluTTk1aVVGSDJwdUtDT2FFQTUtNy00UXlsdElDVlFlMXhNWUc0dy1DbGFUOHI2VnRhd09GNmJXcGhZSXE3aWdPRjRKZjZaMDRzYUpfTk1SdjQ5Nk9uWWo2WXd5?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
     {
       "hora": "2026-12-06T15:00:00.000Z",
       "texto": "Cierre temporal de Paso Cardenal Samoré por problema de agua",
