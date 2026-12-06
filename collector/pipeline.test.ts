@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { feedUrl, type FuenteConfig, loadComunas, loadExclusiones } from './config.ts';
 import { createPlaceDetector } from './places.ts';
-import { emptyState, runCollector, type Estado } from './pipeline.ts';
+import { emptyState, errorText, runCollector, type Estado } from './pipeline.ts';
 
 const NOW = new Date('2026-12-04T15:00:00Z');
 const ago = (min: number) => new Date(NOW.getTime() - min * 60_000).toISOString();
@@ -247,5 +247,15 @@ describe('body lookup order', () => {
       buscarCuerpo: async ({ titulo }) => { asked.push(titulo); return null; },
     });
     expect(asked).toEqual(['Incendio forestal en Frutillar', 'Corte de agua en Frutillar', 'Feria costumbrista en Frutillar']);
+  });
+});
+
+describe('errorText', () => {
+  it('adds the network cause that fetch hides behind "fetch failed"', () => {
+    const timeout = new TypeError('fetch failed', { cause: Object.assign(new Error('Connect Timeout Error'), { code: 'UND_ERR_CONNECT_TIMEOUT' }) });
+    expect(errorText(timeout)).toBe('fetch failed (UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error)');
+    expect(errorText(new TypeError('fetch failed', { cause: new Error('certificate has expired') }))).toBe('fetch failed (certificate has expired)');
+    expect(errorText(new Error('HTTP 403'))).toBe('HTTP 403');
+    expect(errorText('raro')).toBe('raro');
   });
 });

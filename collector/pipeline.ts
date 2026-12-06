@@ -140,7 +140,7 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
       const text = job.post === undefined ? await input.fetchText(job.url) : await input.fetchText(job.url, postInit(job.post));
       return { ...job, items: READERS[job.lector](text, now) };
     } catch (err) {
-      return { ...job, items: [], error: err instanceof Error ? err.message : String(err) };
+      return { ...job, items: [], error: errorText(err) };
     }
   });
 
@@ -235,4 +235,13 @@ export async function runCollector(input: RunInput): Promise<{ candidatos: Candi
       cuerpos,
     },
   };
+}
+
+/** Error text for the source health log. fetch says only "fetch failed": its cause tells a timeout, a refused connection or a bad certificate apart. */
+export function errorText(err: unknown): string {
+  if (!(err instanceof Error)) return String(err);
+  const cause = err.cause;
+  if (!(cause instanceof Error)) return err.message;
+  const code = (cause as { code?: unknown }).code;
+  return `${err.message} (${typeof code === 'string' ? `${code}: ` : ''}${cause.message})`;
 }
