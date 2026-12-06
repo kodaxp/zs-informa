@@ -123,6 +123,7 @@ function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
     vigente_hasta: r.vigente_hasta,
     evento_id: null,
     validacion: v.validacion,
+    puntajes: r.puntajes,
   };
 }
 

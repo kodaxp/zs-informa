@@ -29,7 +29,7 @@ const ok = {
   repetida_de: null,
   categoria: 'servicios',
   nivel: 'medio',
-  puntajes: { urgencia: 3, alcance: 2, cercania: 4, novedad: 4 },
+  puntajes: { urgencia: 3, alcance: 2 },
   comunas: ['frutillar'],
   efecto_regional: null,
   titulo: 'Corte de agua en Frutillar hasta las 18:00',
@@ -103,6 +103,13 @@ describe('parseAiResponse', () => {
     expect(SYSTEM_INSTRUCTION).toContain('cortes de servicios programados para otro día');
   });
 
+  it('asks only for urgency and reach, with a defined scale', () => {
+    expect(Object.keys(RESPONSE_SCHEMA.properties.items.items.properties.puntajes.properties)).toEqual(['urgencia', 'alcance']);
+    expect(SYSTEM_INSTRUCTION).toContain('urgencia: 5 hay que actuar ahora, 4 hoy, 3 en los próximos días, 2 en semanas, 1 no pide nada');
+    expect(SYSTEM_INSTRUCTION).toContain('alcance: 5 toda la región, 4 una comuna completa o más, 3 varios sectores o barrios, 2 un sector, una calle o un grupo, 1 pocas personas');
+    expect(SYSTEM_INSTRUCTION).not.toContain('cercania');
+  });
+
   it('drops results for ids that were not asked, and malformed ones', () => {
     const res = parseAiResponse({ items: [{ ...ok, id: 'zz' }, { id: 'a1', descartar: 'no' }] }, ['a1']);
     expect(res.size).toBe(0);
@@ -110,10 +117,10 @@ describe('parseAiResponse', () => {
 
   it('removes unknown communes and clamps scores', () => {
     const res = parseAiResponse(
-      { items: [{ ...ok, comunas: ['frutillar', 'santiago'], puntajes: { urgencia: 9, alcance: 0, cercania: 3, novedad: 2.6 } }] },
+      { items: [{ ...ok, comunas: ['frutillar', 'santiago'], puntajes: { urgencia: 9, alcance: 0, cercania: 3 } }] },
       ['a1'],
     );
-    expect(res.get('a1')).toMatchObject({ comunas: ['frutillar'], puntajes: { urgencia: 5, alcance: 1, cercania: 3, novedad: 3 } });
+    expect(res.get('a1')).toMatchObject({ comunas: ['frutillar'], puntajes: { urgencia: 5, alcance: 1 } });
   });
 
   it('rejects a kept item without title or summary', () => {

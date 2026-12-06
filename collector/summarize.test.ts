@@ -36,7 +36,7 @@ const result = (id: string, over: Partial<AiResult> = {}): AiResult => ({
   repetida_de: null,
   categoria: 'servicios',
   nivel: 'medio',
-  puntajes: { urgencia: 3, alcance: 3, cercania: 5, novedad: 4 },
+  puntajes: { urgencia: 3, alcance: 3 },
   comunas: ['frutillar'],
   efecto_regional: null,
   titulo: `Resumen título ${id}`,
@@ -93,6 +93,7 @@ describe('runSummarize', () => {
         vigente_hasta: null,
         evento_id: null,
         validacion: 'no_aplica',
+        puntajes: { urgencia: 3, alcance: 3 },
       },
     ]);
   });
@@ -107,7 +108,7 @@ describe('runSummarize', () => {
   });
 
   it('publishes Informativo only with urgency or reach of at least 3', async () => {
-    const low = { nivel: 'informativo' as const, puntajes: { urgencia: 2, alcance: 2, cercania: 5, novedad: 5 } };
+    const low = { nivel: 'informativo' as const, puntajes: { urgencia: 2, alcance: 2 } };
     const ai = fakeAi({
       low,
       reach: { ...low, puntajes: { ...low.puntajes, alcance: 3 } },
@@ -120,7 +121,7 @@ describe('runSummarize', () => {
   });
 
   it('moves Informativo news to Comunidad, except security and official sources', async () => {
-    const info = { nivel: 'informativo' as const, puntajes: { urgencia: 3, alcance: 3, cercania: 5, novedad: 4 } };
+    const info = { nivel: 'informativo' as const, puntajes: { urgencia: 3, alcance: 3 } };
     const ai = fakeAi({
       lluvia: { ...info, categoria: 'clima' },
       obra: { ...info, categoria: 'servicios' },

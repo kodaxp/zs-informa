@@ -28,6 +28,12 @@ export interface Fuente {
   url: string;
 }
 
+/** AI scores from 1 to 5, to order news of the same level: how soon people must act, and how many it affects. */
+export interface Puntajes {
+  urgencia: number;
+  alcance: number;
+}
+
 /** Another outlet that told the same story, with its own headline. */
 export interface OtraFuente extends Fuente {
   titulo?: string;
@@ -51,6 +57,8 @@ export interface Noticia {
   vigente_hasta: string | null;
   evento_id: string | null;
   validacion: 'no_aplica' | 'aprobada' | 'rebajada' | 'pendiente';
+  /** Missing in news published before 6 Dec 2026. */
+  puntajes?: Puntajes;
   /** Id of the news kept in its place: the same story told by another source (hidden from lists). */
   duplicada_de?: string;
   /** Other sources that told the same story (shown next to the source). */

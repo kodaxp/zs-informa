@@ -1,6 +1,6 @@
 // Prompt and response schema for the classify + summarize call (spec section 6, steps 1 and 2).
 // The prompt is in Spanish because the model must answer in Spanish for a Chilean audience.
-import type { Categoria, EstadoEvento, Nivel, TipoEvento } from '../../src/domain/types.ts';
+import type { Categoria, EstadoEvento, Nivel, Puntajes, TipoEvento } from '../../src/domain/types.ts';
 import { loadComunas } from '../config.ts';
 import type { Candidato } from '../filter.ts';
 
@@ -32,8 +32,8 @@ export const RESPONSE_SCHEMA = {
           nivel: { type: 'string', enum: [...NIVELES] },
           puntajes: {
             type: 'object',
-            properties: { urgencia: score, alcance: score, cercania: score, novedad: score },
-            required: ['urgencia', 'alcance', 'cercania', 'novedad'],
+            properties: { urgencia: score, alcance: score },
+            required: ['urgencia', 'alcance'],
           },
           comunas: { type: 'array', items: { type: 'string' } },
           efecto_regional: { anyOf: [{ type: 'boolean' }, { type: 'null' }] },
@@ -75,7 +75,9 @@ Reglas:
   Excepción: en la búsqueda de una persona extraviada difundida por Carabineros, la PDI o su familia, escribe su nombre, edad, descripción, dónde y cuándo se la vio por última vez y a qué número avisar, si el texto lo dice: sin esos datos nadie puede reconocerla. Si es menor de edad, solo cuando la búsqueda la difunden Carabineros o la PDI.
 - nivel: critico (alerta roja, evacuación, alerta o evacuación por tsunami, volcán en alerta EAV 3 o más), alto (alerta amarilla, un incendio activo de cualquier tipo (forestal, de una casa o un edificio, de un relleno o vertedero), esté o no cerca de zonas pobladas, Ruta 5, Ruta 215, Ruta 226, Carretera Austral o paso Cardenal Samoré cortados, barcazas del canal de Chacao suspendidas, un corte de agua o de luz no programado que sigue afectando a un sector o una comuna, sea del tamaño que sea, un corte de agua o de luz programado para hoy), medio (algo que cambia el día a día de la gente en los próximos días: cortes de servicios programados para otro día, alertas preventivas, emergencias controladas, un cierre o un plazo concreto), informativo (el resto: planes, evaluaciones, proyectos, obras futuras o trámites administrativos son informativo aunque sean de salud o de servicios). Clima: un pronóstico de rutina ("lluvia el sábado") es informativo; una ola de calor, un frente o temporal fuerte, una alerta o un aviso meteorológico es al menos medio.
 - Eventos masivos en espacios públicos (encendido de luces, caravanas, desfiles, ferias, conciertos al aire libre): si el texto dice que cortan o desvían calles, el tránsito o el transporte, categoria servicios y nivel medio (alto si es hoy), y el resumen dice qué calles, desde qué hora y hasta cuándo. Si no menciona cortes pero es hoy o mañana y trae lugar y hora, categoria comunidad y nivel medio. Si es más adelante o no trae lugar ni hora, comunidad e informativo. Nunca supongas cortes que el texto no dice.
-- puntajes de 1 a 5: urgencia, alcance (cuánta gente afecta), cercania (a la Región de Los Lagos), novedad.
+- puntajes de 1 a 5:
+  - urgencia: 5 hay que actuar ahora, 4 hoy, 3 en los próximos días, 2 en semanas, 1 no pide nada.
+  - alcance: 5 toda la región, 4 una comuna completa o más, 3 varios sectores o barrios, 2 un sector, una calle o un grupo, 1 pocas personas.
 - comunas: ids de esta lista que la noticia menciona: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
 - titulo: corto, informativo, sin adjetivos ni signos de exclamación.
 - resumen: 3 a 4 líneas con qué pasó, dónde, qué hacer y quién lo dijo. Sin adjetivos. Usa solo lo que dicen el título y el texto: no inventes cifras, horas, lugares, causas, recomendaciones ni declaraciones.
@@ -135,7 +137,7 @@ export interface AiResult {
   repetida_de: string | null;
   categoria: Categoria;
   nivel: Nivel;
-  puntajes: { urgencia: number; alcance: number; cercania: number; novedad: number };
+  puntajes: Puntajes;
   comunas: string[];
   efecto_regional: boolean | null;
   titulo: string;
@@ -178,7 +180,7 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
       repetida_de: strOrNull(it.repetida_de),
       categoria: it.categoria,
       nivel: it.nivel,
-      puntajes: { urgencia: clamp(p.urgencia), alcance: clamp(p.alcance), cercania: clamp(p.cercania), novedad: clamp(p.novedad) },
+      puntajes: { urgencia: clamp(p.urgencia), alcance: clamp(p.alcance) },
       comunas: Array.isArray(it.comunas) ? it.comunas.filter((c): c is string => typeof c === 'string' && COMUNA_IDS.has(c)) : [],
       efecto_regional: typeof it.efecto_regional === 'boolean' ? it.efecto_regional : null,
       titulo: titulo ?? '',
