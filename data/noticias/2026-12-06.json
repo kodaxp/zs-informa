@@ -1708,6 +1708,15 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "PortalPortuario",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcnBmV2FqdmZPZFdDYTBFeVpma055M0h6b25feXBsZ3hlelkxYVNMUWlLSUU2RThKbEZheHZ2cGNsSGlULVE5NVItekhudEg3M2FSc0dmRDRwXzBkUzF4a0VTZEZaMGttZGFBZ21UZjV4czFvNTlQOW1KSUpya2tlME9ZbnF6R2lnTUlzWFVYVkZGZzc2RENZcHFvS0ZuWEZL?oc=5",
+        "titulo": "Región de Los Lagos da inicio oficial a temporada de cruceros 2026-2027"
+      }
+    ]
   }
 ]
