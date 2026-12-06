@@ -43,7 +43,7 @@ export const SECOND_READING_SCHEMA = {
 
 const SECOND_READING_SYSTEM = `Eres un verificador. Recibes el texto original de una fuente y lo que se va a publicar.
 Respondes solo con el JSON pedido. Responde true solo si el texto original lo dice de forma explícita:
-- nivel_ok: ¿la fuente respalda ese nivel de urgencia? (critico: alerta roja, evacuación; alto: alerta amarilla, incendio en combate cerca de zonas pobladas, Ruta 5 cortada, un corte de agua o de luz no programado que sigue afectando a un sector o una comuna)
+- nivel_ok: ¿la fuente respalda ese nivel de urgencia? (critico: alerta roja, evacuación, alerta o evacuación por tsunami, volcán en alerta EAV 3 o más; alto: alerta amarilla, incendio en combate cerca de zonas pobladas, Ruta 5, Ruta 215, Ruta 226 o Carretera Austral o paso Cardenal Samoré cortados, barcazas del canal de Chacao suspendidas, un corte de agua o de luz no programado que sigue afectando a un sector o una comuna, un corte de agua o de luz programado para hoy)
 - lugar_ok: ¿la fuente dice ese lugar?
 - hora_ok: ¿la fuente habla de algo actual a esa hora, no de un aviso antiguo?
 - cita: la frase exacta del texto original que lo respalda, copiada sin cambios. Si no hay, "".`;

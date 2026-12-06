@@ -93,6 +93,14 @@ describe('parseAiResponse', () => {
     expect(SYSTEM_INSTRUCTION).toContain('Si es menor de edad, solo cuando la búsqueda la difunden Carabineros o la PDI');
   });
 
+  it('raises the cases that cut off the region or affect people today', () => {
+    expect(SYSTEM_INSTRUCTION).toContain('alerta o evacuación por tsunami');
+    expect(SYSTEM_INSTRUCTION).toContain('barcazas del canal de Chacao suspendidas');
+    expect(SYSTEM_INSTRUCTION).toContain('Ruta 5, Ruta 215, Ruta 226, Carretera Austral o paso Cardenal Samoré cortados');
+    expect(SYSTEM_INSTRUCTION).toContain('un corte de agua o de luz programado para hoy');
+    expect(SYSTEM_INSTRUCTION).toContain('cortes de servicios programados para otro día');
+  });
+
   it('drops results for ids that were not asked, and malformed ones', () => {
     const res = parseAiResponse({ items: [{ ...ok, id: 'zz' }, { id: 'a1', descartar: 'no' }] }, ['a1']);
     expect(res.size).toBe(0);
