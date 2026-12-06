@@ -31,6 +31,7 @@ const raw = await ai.json({
   prompt: buildRegroupPrompt(
     sueltas,
     open.map((e) => ({ id: e.id, tipo: e.tipo, titulo: e.titulo, comunas: e.comunas, estado: e.estado })),
+    now,
   ),
   schema: REGROUP_SCHEMA,
 });

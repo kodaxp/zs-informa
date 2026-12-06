@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import type { Evento, Noticia } from '../../src/domain/types.ts';
 import type { AiClient } from './client.ts';
+import { ESTADO_RULE, INCIDENTE_RULE } from './levels.ts';
+import { SYSTEM_INSTRUCTION } from './prompt.ts';
 import { buildRegroupPrompt, joinLooseNews, parseGroups, REGROUP_SYSTEM } from './regroup.ts';
 
 const n = (id: string, titulo: string, over: Partial<Noticia> = {}) =>
@@ -11,10 +13,21 @@ describe('buildRegroupPrompt', () => {
     const prompt = buildRegroupPrompt(
       [n('a', 'Corte de agua afecta a 60 mil clientes en Osorno', { resumen: 'Essal informa.' })],
       [{ id: 'e-1', tipo: 'corte_agua', titulo: 'Prolongación de corte de agua en Osorno', comunas: ['osorno'], estado: 'en_curso' }],
+      new Date('2026-12-04T18:00:00Z'),
     );
-    expect(prompt).toContain('a | 2026-12-04T14:00:00.000Z | osorno | Corte de agua afecta a 60 mil clientes en Osorno | Essal informa.');
+    expect(prompt).toContain('Ahora en Chile: viernes, 4 de diciembre de 2026, 15:00.');
+    expect(prompt).toContain('a | 2026-12-04 11:00 (hora de Chile) | osorno | Corte de agua afecta a 60 mil clientes en Osorno | Essal informa.');
     expect(prompt).toContain('e-1 [corte_agua, en_curso] Prolongación de corte de agua en Osorno (osorno)');
     expect(REGROUP_SYSTEM).toContain('"ninguno"');
+  });
+
+  it('uses the same event type and state rules as the classification', () => {
+    for (const system of [REGROUP_SYSTEM, SYSTEM_INSTRUCTION]) {
+      expect(system).toContain(INCIDENTE_RULE);
+      expect(system).toContain(ESTADO_RULE);
+    }
+    expect(ESTADO_RULE).toContain('seguimiento (el servicio ya está volviendo, con restricción, alerta rebajada)');
+    expect(ESTADO_RULE).toContain('finalizado solo si la fuente dice explícitamente que el incidente terminó (incendio controlado, apagado o extinguido');
   });
 });
 

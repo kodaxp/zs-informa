@@ -3,7 +3,8 @@
 import type { Evento, Noticia } from '../../src/domain/types.ts';
 import { applyGroups, type Group, isOpen } from '../events.ts';
 import type { AiClient } from './client.ts';
-import { type OpenEvent, TIPOS_EVENTO } from './prompt.ts';
+import { ESTADO_RULE, INCIDENTE_RULE } from './levels.ts';
+import { chileStamp, nowLine, type OpenEvent, TIPOS_EVENTO } from './prompt.ts';
 
 const ESTADOS = ['en_curso', 'seguimiento', 'finalizado'] as const;
 
@@ -32,17 +33,17 @@ Agrupa las noticias que tratan del mismo incidente: el mismo hecho en el mismo l
 Respondes solo con el JSON pedido:
 - grupos: uno por incidente con al menos dos noticias, o con una noticia que pertenece a un evento abierto.
 - evento_id: el id del evento abierto si el grupo es de ese incidente; si no, null.
-- tipo_evento: si el grupo es un incidente que está pasando o acaba de pasar (incendio, alerta, corte de luz o de agua no programado, ruta cortada, volcán, temporal): incendio, alerta, corte_luz, corte_agua, ruta, volcan, clima u otro. Si son la misma noticia contada por varios medios pero no es un incidente (una decisión, un anuncio, una obra, un trámite): "ninguno".
-- estado_evento: lo que dice la noticia más reciente del grupo: en_curso, seguimiento o finalizado.
+- tipo_evento: si el grupo es sobre ${INCIDENTE_RULE} Si son la misma noticia contada por varios medios pero no es un incidente (una decisión, un anuncio, una obra, un trámite): "ninguno".
+- estado_evento: lo que dice la noticia más reciente del grupo que habla de cómo está el incidente: ${ESTADO_RULE} Si tipo_evento es "ninguno", null.
 - ids: los ids de las noticias del grupo.
 No agrupes hechos distintos solo porque son del mismo tipo o de la misma comuna (dos cortes de luz programados en días distintos son dos hechos). Una noticia que no se parece a ninguna otra no va en ningún grupo.`;
 
-export function buildRegroupPrompt(noticias: Noticia[], open: OpenEvent[]): string {
+export function buildRegroupPrompt(noticias: Noticia[], open: OpenEvent[], now = new Date()): string {
   const events = open.length
     ? `Eventos abiertos:\n${open.map((e) => `${e.id} [${e.tipo}, ${e.estado}] ${e.titulo} (${e.comunas.join(', ') || 'región'})`).join('\n')}`
     : 'No hay eventos abiertos.';
-  const lines = noticias.map((x) => `${x.id} | ${x.publicado_en} | ${x.comunas.join(', ') || 'región'} | ${x.titulo} | ${x.resumen}`);
-  return `${events}\n\nNoticias publicadas (id | publicada | comunas | título | resumen):\n${lines.join('\n')}`;
+  const lines = noticias.map((x) => `${x.id} | ${chileStamp(x.publicado_en)} | ${x.comunas.join(', ') || 'región'} | ${x.titulo} | ${x.resumen}`);
+  return `${nowLine(now)}\n${events}\n\nNoticias publicadas (id | publicada | comunas | título | resumen):\n${lines.join('\n')}`;
 }
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -101,6 +102,7 @@ export async function joinLooseNews(input: JoinInput): Promise<{ eventos: Evento
       prompt: buildRegroupPrompt(
         loose,
         targets.map((e) => ({ id: e.id, tipo: e.tipo, titulo: e.titulo, comunas: e.comunas, estado: e.estado })),
+        input.now,
       ),
       schema: REGROUP_SCHEMA,
     });
