@@ -110,6 +110,12 @@ describe('parseAiResponse', () => {
     expect(SYSTEM_INSTRUCTION).not.toContain('cercania');
   });
 
+  it('asks for the communes where it happens and sends the detected ones as a hint', () => {
+    expect(buildPrompt([cand({ comunas: ['osorno'] })], [])).toContain('"comunas_detectadas":["osorno"]');
+    expect(SYSTEM_INSTRUCTION).toContain('donde ocurre o a las que afecta, no las que se nombran de paso');
+    expect(SYSTEM_INSTRUCTION).toContain('comunas_detectadas: las que encontró el buscador de lugares');
+  });
+
   it('drops results for ids that were not asked, and malformed ones', () => {
     const res = parseAiResponse({ items: [{ ...ok, id: 'zz' }, { id: 'a1', descartar: 'no' }] }, ['a1']);
     expect(res.size).toBe(0);

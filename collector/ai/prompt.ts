@@ -78,7 +78,7 @@ Reglas:
 - puntajes de 1 a 5:
   - urgencia: 5 hay que actuar ahora, 4 hoy, 3 en los próximos días, 2 en semanas, 1 no pide nada.
   - alcance: 5 toda la región, 4 una comuna completa o más, 3 varios sectores o barrios, 2 un sector, una calle o un grupo, 1 pocas personas.
-- comunas: ids de esta lista que la noticia menciona: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
+- comunas: ids de esta lista donde ocurre o a las que afecta, no las que se nombran de paso (en "vecinos de Puerto Montt viajan a Osorno por el corte de agua", solo osorno). comunas_detectadas: las que encontró el buscador de lugares, que conoce sectores, rutas y calles (Rahue es Osorno, Alerce es Puerto Montt); confírmalas o corrígelas con el texto. Lista: ${COMUNAS.map((c) => `${c.id} (${c.nombre})`).join(', ')}.
 - titulo: corto, informativo, sin adjetivos ni signos de exclamación.
 - resumen: 3 a 4 líneas con qué pasó, dónde, qué hacer y quién lo dijo. Sin adjetivos. Usa solo lo que dicen el título y el texto: no inventes cifras, horas, lugares, causas, recomendaciones ni declaraciones.
 - Si solo_titulo es true, resumen es "" (vacío): no hay más información que el título y no se repite con otras palabras. El titulo igual se reescribe corto y sin adjetivos, sin agregar datos.
@@ -114,6 +114,7 @@ export function buildPrompt(items: Candidato[], published: PublishedTitle[], ope
       titulo: c.titulo,
       texto: c.texto,
       solo_titulo: c.texto.trim() === '',
+      comunas_detectadas: c.comunas,
     }),
   );
   const national = items.some((c) => c.alcance === 'nacional')
