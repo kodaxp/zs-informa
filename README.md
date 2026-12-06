@@ -88,7 +88,8 @@ A provider out of quota (429, 5xx or no answer in 60 seconds) is skipped for the
 News about one incident (a fire, an alert, an unscheduled outage, a closed road) are grouped into an event with a timeline, a state and a level, in `data/eventos/{id}.json`.
 
 - Grouping: an open event of the same type that shares a commune gets the update. The classification call also lists the open events, and the AI settles doubtful cases and attaches follow-ups (for example a complaint about a fire). News that add something to an event are kept as updates, not discarded as repeated.
-- New events open only for incidents of level Medio or higher; scheduled outages and notices stay as news.
+- New events open only for real incidents of level Medio or higher (a fire, an unscheduled cut, a closed road, an alert declared by an authority, a volcano, a storm with damage); forecasts, preventive measures, arriving resources, plans, inspections, general warnings, scheduled outages and notices stay as news.
+- A follow-up that does not say how the incident is (an investigation, compensation, criticism, a complaint) joins the timeline without changing the state; `en_curso` needs the source to say it goes on.
 - State: `en_curso`, `seguimiento` (controlled, restoring) or `finalizado`. Only an official source finishes an event; with no news for 24 hours it is finished automatically. An event is pinned while it is `en_curso` and Alto or Crítico.
 - Level, in the spec's order: the latest official update's; then fixed rules (an unscheduled water or power cut in progress is Alto, and goes back to its base level in follow-up); then the highest validated level of its updates. Open events are re-leveled on every run.
 - The home page does not repeat the news of an open event as separate cards; the archive lists them.

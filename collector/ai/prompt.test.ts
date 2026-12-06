@@ -168,6 +168,12 @@ describe('parseAiResponse', () => {
     expect(parseAiResponse({ items: [{ ...ok, vigente_desde: 'el martes' }] }, ['a1']).get('a1')?.vigente_desde).toBeNull();
   });
 
+  it('opens events only for real incidents and lets follow-ups leave the state as it is', () => {
+    expect(SYSTEM_INSTRUCTION).toContain('No son eventos (van como "ninguno"): pronósticos, medidas preventivas, la llegada de recursos, planes, inspecciones, advertencias generales');
+    expect(SYSTEM_INSTRUCTION).toContain('en_curso solo si la fuente dice que sigue');
+    expect(SYSTEM_INSTRUCTION).toContain('Una nota que no dice cómo está el incidente (una investigación, compensaciones, críticas, una querella, un balance): null, y el estado no cambia');
+  });
+
   it('asks for start and end only for something that starts and ends, in Chile time', () => {
     expect(RESPONSE_SCHEMA.properties.items.items.required).toContain('vigente_desde');
     expect(SYSTEM_INSTRUCTION).toContain('vigente_desde y vigente_hasta: solo para algo que empieza y termina (un corte, una alerta, una calle cerrada, una restricción)');
