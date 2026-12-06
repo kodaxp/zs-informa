@@ -23,28 +23,34 @@
       "cada_min": 10,
       "feeds": [
         {
-          "url": "https://elinsular.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
-          "medio": "El Insular"
+          "url": "https://elinsular.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content",
+          "lector": "wordpress",
+          "medio": "El Insular",
+          "comuna": "castro"
         },
         {
-          "url": "https://soydeosorno.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
-          "medio": "Soy de Osorno"
+          "url": "https://soydeosorno.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content",
+          "lector": "wordpress",
+          "medio": "Soy de Osorno",
+          "comuna": "osorno"
         },
         {
-          "url": "https://www.elcalbucano.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
-          "medio": "El Calbucano"
+          "url": "https://www.elcalbucano.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content",
+          "lector": "wordpress",
+          "medio": "El Calbucano",
+          "comuna": "puerto-montt"
         },
         {
-          "url": "https://clgmedios.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
-          "medio": "CLG Medios"
+          "url": "https://clgmedios.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content",
+          "lector": "wordpress",
+          "medio": "CLG Medios",
+          "comuna": "osorno"
         },
         {
-          "url": "https://miradasurtv.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content", "lector": "wordpress",
-          "medio": "MiradaSurTV"
-        },
-        {
-          "url": "https://enfoquedigital.cl/feed/",
-          "medio": "Enfoque Digital"
+          "url": "https://miradasurtv.cl/wp-json/wp/v2/posts?per_page=30&_fields=date_gmt,link,title,content",
+          "lector": "wordpress",
+          "medio": "MiradaSurTV",
+          "comuna": "osorno"
         }
       ]
     },
