@@ -94,6 +94,8 @@ describe('parseAiResponse', () => {
   });
 
   it('raises the cases that cut off the region or affect people today', () => {
+    expect(SYSTEM_INSTRUCTION).toContain('un incendio activo de cualquier tipo (forestal, de una casa o un edificio, de un relleno o vertedero), esté o no cerca de zonas pobladas');
+    expect(SYSTEM_INSTRUCTION).not.toContain('incendio en combate cerca de zonas pobladas');
     expect(SYSTEM_INSTRUCTION).toContain('alerta o evacuación por tsunami');
     expect(SYSTEM_INSTRUCTION).toContain('barcazas del canal de Chacao suspendidas');
     expect(SYSTEM_INSTRUCTION).toContain('Ruta 5, Ruta 215, Ruta 226, Carretera Austral o paso Cardenal Samoré cortados');

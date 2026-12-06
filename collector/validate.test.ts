@@ -49,6 +49,7 @@ describe('validateLevel (double validation for Alto and Crítico)', () => {
     expect(ai.calls[0]!.prompt).toContain('Nivel propuesto: alto');
     expect(ai.calls[0]!.system).toContain('corte de agua o de luz no programado que sigue afectando');
     // Same level list as the classification prompt, or the second reading lowers the new cases.
+    expect(ai.calls[0]!.system).toContain('un incendio activo de cualquier tipo');
     expect(ai.calls[0]!.system).toContain('tsunami');
     expect(ai.calls[0]!.system).toContain('barcazas del canal de Chacao suspendidas');
     expect(ai.calls[0]!.system).toContain('Ruta 215, Ruta 226 o Carretera Austral');
