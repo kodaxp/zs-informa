@@ -3,7 +3,7 @@
   "tipo": "corte_agua",
   "categoria": "servicios",
   "titulo": "Normalizan suministro de agua potable en Osorno tras corte masivo",
-  "estado": "en_curso",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Suralis restableció el suministro de agua potable en Rahue Bajo y Rahue Alto tras el corte que afectó a 60 mil personas y 15.800 clientes, tras modificar en dos ocasiones el horario de reposición y generar malestar vecinal. La empresa recomendó dejar correr el agua antes de consumirla y la municipalidad instaló estanques y desplegó apoyo, mientras se evalúan compensaciones y se inició una investigación.",
+  "resumen_actual": "El servicio de agua potable fue normalizado en los sectores de Rahue Bajo y Rahue Alto tras la interrupción que afectó a 60 mil clientes y personas de la comuna. La empresa Suralis recomendó dejar correr el agua antes de consumirla luego de completar los trabajos de reparación. La municipalidad desplegó apoyo, instaló estanques y evalúa exigir a la empresa el reembolso de gastos, mientras se iniciaron investigaciones por el corte.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -135,9 +135,17 @@
       "url": "https://miradasurtv.cl/alcalde-de-osorno-evalua-exigir-compensacion-a-suralis-por-corte-en-rahue/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-06T22:18:28.000Z",
+      "texto": "El municipio evalúa exigir a Suralis el reembolso de gastos por el operativo de abastecimiento tras la interrupción del suministro. La autoridad comunal indicó que la medida busca cubrir los costos extraordinarios generados por la emergencia que afectó a la comuna.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/alcalde-de-osorno-busca-compensacion-municipal-tras-corte-de-agua-en-rahue/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T10:16:00.000Z",
-  "actualizado_en": "2026-12-06T22:09:17.000Z",
-  "fijado": true
+  "actualizado_en": "2026-12-06T22:18:28.000Z",
+  "fijado": false
 }

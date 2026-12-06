@@ -217,5 +217,31 @@
     "vigente_hasta": null,
     "evento_id": "e-5c20f7c22742dd24",
     "validacion": "no_aplica"
+  },
+  {
+    "id": "f0c4e0472a450a21",
+    "titulo": "Alcalde de Osorno busca compensación municipal tras corte de agua",
+    "resumen": "El municipio evalúa exigir a Suralis el reembolso de gastos por el operativo de abastecimiento tras la interrupción del suministro. La autoridad comunal indicó que la medida busca cubrir los costos extraordinarios generados por la emergencia que afectó a la comuna.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/alcalde-de-osorno-busca-compensacion-municipal-tras-corte-de-agua-en-rahue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T22:18:28.000Z",
+    "detectado_en": "2026-12-06T22:22:30.965Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "no_aplica"
   }
 ]
