@@ -35,6 +35,7 @@ const ok = {
   titulo: 'Corte de agua en Frutillar hasta las 18:00',
   resumen: 'Suralis informa un corte de agua en Frutillar hasta las 18:00.',
   cita_oficial: null,
+  vigente_desde: null,
   vigente_hasta: '2026-12-04T21:00:00.000Z',
   tipo_evento: 'ninguno',
   estado_evento: null,
@@ -155,6 +156,22 @@ describe('parseAiResponse', () => {
 
   it('accepts an empty summary for title-only items', () => {
     expect(parseAiResponse({ items: [{ ...ok, resumen: '' }] }, ['a1'], new Set(['a1'])).get('a1')?.resumen).toBe('');
+  });
+
+  it('reads times without a zone as Chile time and keeps times with a zone', () => {
+    const r = parseAiResponse({ items: [{ ...ok, vigente_desde: '2026-12-08T09:00', vigente_hasta: '2026-12-08T23:59' }] }, ['a1']).get('a1')!;
+    expect(r.vigente_desde).toBe('2026-12-08T12:00:00.000Z');
+    expect(r.vigente_hasta).toBe('2026-12-09T02:59:00.000Z');
+    expect(parseAiResponse({ items: [{ ...ok, vigente_hasta: '2026-12-04T23:55:00-03:00' }] }, ['a1']).get('a1')?.vigente_hasta).toBe('2026-12-05T02:55:00.000Z');
+    expect(parseAiResponse({ items: [{ ...ok, vigente_desde: 'el martes' }] }, ['a1']).get('a1')?.vigente_desde).toBeNull();
+  });
+
+  it('asks for start and end only for something that starts and ends, in Chile time', () => {
+    expect(RESPONSE_SCHEMA.properties.items.items.required).toContain('vigente_desde');
+    expect(SYSTEM_INSTRUCTION).toContain('vigente_desde y vigente_hasta: solo para algo que empieza y termina (un corte, una alerta, una calle cerrada, una restricción)');
+    expect(SYSTEM_INSTRUCTION).toContain('Hora de Chile, formato "AAAA-MM-DDTHH:MM" sin zona horaria');
+    expect(SYSTEM_INSTRUCTION).toContain('Si solo dice el día: vigente_desde a las 00:00 y vigente_hasta a las 23:59 de ese día');
+    expect(SYSTEM_INSTRUCTION).toContain('Un alza, un plazo, un anuncio o un proyecto: los dos null');
   });
 
   it('rejects an invalid date for vigente_hasta by setting it to null', () => {

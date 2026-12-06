@@ -3,6 +3,8 @@ import type { Activos, Actualizacion, Categoria, EstadoEvento, Evento, Nivel, No
 export const TIME_ZONE = 'America/Santiago';
 const HOUR = 60 * 60 * 1000;
 const NEWS_WINDOW_MS = 48 * HOUR;
+/** A news in force stays on the home page at most this long, from publication or from the start of its effect. */
+const MAX_IN_FORCE_MS = 7 * 24 * HOUR;
 const STALE_AFTER_MIN = 30;
 const MAX_STEPS = 5;
 
@@ -100,9 +102,12 @@ function isPinned(e: Evento, now: Date): boolean {
   return liveState(e, now) === 'en_curso' && (e.nivel === 'critico' || e.nivel === 'alto');
 }
 
-/** A news item is shown while in force, or for 48 hours when it has no end date. */
-export function isNewsVisible(n: Pick<Noticia, 'vigente_hasta' | 'publicado_en'>, now: number): boolean {
-  if (n.vigente_hasta !== null) return time(n.vigente_hasta) > now;
+/** A news item is shown while in force (at most 7 days), or for 48 hours when it has no end date. */
+export function isNewsVisible(n: Pick<Noticia, 'vigente_desde' | 'vigente_hasta' | 'publicado_en'>, now: number): boolean {
+  if (n.vigente_hasta !== null) {
+    const from = Math.max(time(n.publicado_en), n.vigente_desde ? time(n.vigente_desde) : 0);
+    return time(n.vigente_hasta) > now && now - from <= MAX_IN_FORCE_MS;
+  }
   return now - time(n.publicado_en) <= NEWS_WINDOW_MS;
 }
 

@@ -17,6 +17,7 @@ const href = url(`noticia/${n.id}/`);
 const dateFmt = new Intl.DateTimeFormat('es-CL', { timeZone: TIME_ZONE, day: 'numeric', month: 'long' });
 const when = (iso: string) => `${dateFmt.format(new Date(iso))}, ${clock(iso)}`;
 const datos = [...(n.datos ?? [])];
+if (n.vigente_desde) datos.push({ etiqueta: 'Desde', valor: when(n.vigente_desde) });
 if (n.vigente_hasta) datos.push({ etiqueta: 'Vigente hasta', valor: when(n.vigente_hasta) });
 ---
 <Layout title={n.titulo} description={n.resumen || n.titulo}>

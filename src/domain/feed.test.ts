@@ -118,6 +118,23 @@ describe('buildHome', () => {
     expect(home.news.map((n) => n.id)).toEqual(['weekly']);
   });
 
+  it('shows news in force for at most 7 days from publication or from the start of the effect', () => {
+    const home = buildHome({
+      eventos: [],
+      noticias: [
+        noticia({ id: 'tariff', publicado_en: '2026-11-26T08:00:00-03:00', vigente_hasta: '2027-01-31T23:59:00-03:00' }),
+        noticia({
+          id: 'cut',
+          publicado_en: '2026-11-20T08:00:00-03:00',
+          vigente_desde: '2026-12-04T09:00:00-03:00',
+          vigente_hasta: '2026-12-04T20:00:00-03:00',
+        }),
+      ],
+      now: NOW,
+    });
+    expect(home.news.map((n) => n.id)).toEqual(['cut']);
+  });
+
   it('hides news whose validity already expired', () => {
     const home = buildHome({
       eventos: [],

@@ -54,6 +54,8 @@ export interface Noticia {
   ubicacion: Ubicacion | null;
   publicado_en: string;
   detectado_en: string;
+  /** When the effect starts (a scheduled cut), to raise the news on its day. Absent in news published before it existed. */
+  vigente_desde?: string | null;
   vigente_hasta: string | null;
   evento_id: string | null;
   validacion: 'no_aplica' | 'aprobada' | 'rebajada' | 'pendiente';

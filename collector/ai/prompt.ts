@@ -1,7 +1,7 @@
 // Prompt and response schema for the classify + summarize call (spec section 6, steps 1 and 2).
 // The prompt is in Spanish because the model must answer in Spanish for a Chilean audience.
 import type { Categoria, EstadoEvento, Nivel, Puntajes, TipoEvento } from '../../src/domain/types.ts';
-import { loadComunas } from '../config.ts';
+import { chileTimeToIso, loadComunas } from '../config.ts';
 import type { Candidato } from '../filter.ts';
 import { aiText, isDamaged, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
@@ -41,7 +41,8 @@ export const RESPONSE_SCHEMA = {
           titulo: { type: 'string' },
           resumen: { type: 'string' },
           cita_oficial: { anyOf: [{ type: 'string' }, { type: 'null' }] },
-          vigente_hasta: { anyOf: [{ type: 'string', format: 'date-time' }, { type: 'null' }] },
+          vigente_desde: { anyOf: [{ type: 'string' }, { type: 'null' }] },
+          vigente_hasta: { anyOf: [{ type: 'string' }, { type: 'null' }] },
           tipo_evento: { type: 'string', enum: [...TIPOS_EVENTO, 'ninguno'] },
           estado_evento: { anyOf: [{ type: 'string', enum: [...ESTADOS_EVENTO] }, { type: 'null' }] },
           evento_id: { anyOf: [{ type: 'string' }, { type: 'null' }] },
@@ -49,7 +50,7 @@ export const RESPONSE_SCHEMA = {
         },
         required: [
           'id', 'descartar', 'motivo', 'porque', 'repetida_de', 'categoria', 'nivel', 'puntajes', 'comunas',
-          'efecto_regional', 'titulo', 'resumen', 'cita_oficial', 'vigente_hasta',
+          'efecto_regional', 'titulo', 'resumen', 'cita_oficial', 'vigente_desde', 'vigente_hasta',
           'tipo_evento', 'estado_evento', 'evento_id', 'relacionadas',
         ],
       },
@@ -85,7 +86,7 @@ Reglas:
 - resumen: ${SUMMARY_RULE}
 - Si solo_titulo es true, resumen es "" (vacío): no hay más información que el título y no se repite con otras palabras. El titulo sigue la regla del titulo usando solo lo que dice el título original; puedes agregar la comuna solo si está en comunas_detectadas. No agregues horas, plazos, cifras ni causas que el título no diga.
 - cita_oficial: una instrucción que una autoridad o el servicio afectado (Senapred, Carabineros, Bomberos, Conaf, Seremi, municipio, Suralis, SAESA, Armada) da a la gente sobre qué hacer: evacuar, hervir el agua, evitar una ruta, acudir a un punto de abastecimiento (por ejemplo "Evacuar la ribera del río Lenca"). Copiada tal cual del texto, una sola frase, sin comillas; si el texto la cuenta ("Suralis recomendó dejar correr el agua unos momentos antes de tomarla"), copia solo la instrucción ("dejar correr el agua unos momentos antes de tomarla"). Declaraciones, opiniones o balances no son instrucciones: null. Si el texto no trae una instrucción, null.
-- vigente_hasta: fecha y hora ISO 8601 hasta la que la información sirve (fin de una alerta o de un corte) si el texto la dice; si no, null.
+- vigente_desde y vigente_hasta: solo para algo que empieza y termina (un corte, una alerta, una calle cerrada, una restricción): cuándo empieza y cuándo termina, si el texto lo dice. Hora de Chile, formato "AAAA-MM-DDTHH:MM" sin zona horaria (por ejemplo "2026-12-08T09:00"). Si solo dice el día: vigente_desde a las 00:00 y vigente_hasta a las 23:59 de ese día. Si dice solo el inicio o solo el fin, el otro es null. Un alza, un plazo, un anuncio o un proyecto: los dos null.
 - efecto_regional: solo para elementos con alcance "nacional"; en el resto, null.
 - tipo_evento: si el elemento trata de un incidente que está pasando o acaba de pasar (incendio, alerta, corte de luz o de agua no programado, ruta cortada, volcán, temporal), su tipo: incendio, alerta, corte_luz, corte_agua, ruta, volcan, clima u otro. Los cortes programados, avisos, trámites y el resto: "ninguno".
 - estado_evento: si tipo_evento no es "ninguno", lo que dice la fuente: en_curso (sigue), seguimiento (controlado, el servicio ya está volviendo, con restricción, alerta rebajada) o finalizado (terminó, repuesto, alerta cancelada). Un corte cuya reposición se extiende, se atrasa o tiene nuevo plazo sigue en_curso: todavía no se arregla. Si no, null.
@@ -146,6 +147,7 @@ export interface AiResult {
   titulo: string;
   resumen: string;
   cita_oficial: string | null;
+  vigente_desde: string | null;
   vigente_hasta: string | null;
   tipo_evento: TipoEvento | 'ninguno';
   estado_evento: EstadoEvento | null;
@@ -163,6 +165,15 @@ const clamp = (v: unknown): number => Math.min(5, Math.max(1, Math.round(typeof 
  * Validates the model output. Anything malformed is dropped, so the candidate is retried next run.
  * `soloTitulo` lists the ids sent without text: for them an empty summary is valid.
  */
+/** "2026-12-08T09:00" is Chile time (the servers run in UTC); a time with a zone is taken as it is. */
+function aiTime(v: unknown): string | null {
+  if (typeof v !== 'string' || !v.trim()) return null;
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::\d{2}(?:\.\d+)?)?$/.exec(v.trim());
+  if (m) return chileTimeToIso(Number(m[1]), Number(m[2]), Number(m[3]), Number(m[4]), Number(m[5]));
+  const d = new Date(v);
+  return Number.isNaN(d.getTime()) ? null : d.toISOString();
+}
+
 export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<string> = new Set()): Map<string, AiResult> {
   const out = new Map<string, AiResult>();
   if (!isObj(raw) || !Array.isArray(raw.items)) return out;
@@ -176,7 +187,6 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
     const resumen = aiText(it.resumen);
     if (!it.descartar && (!titulo || (!resumen && !soloTitulo.has(it.id)))) continue;
     const p = isObj(it.puntajes) ? it.puntajes : {};
-    const vigente = strOrNull(it.vigente_hasta);
     out.set(it.id, {
       id: it.id,
       descartar: it.descartar,
@@ -191,7 +201,8 @@ export function parseAiResponse(raw: unknown, ids: string[], soloTitulo: Set<str
       titulo: titulo ?? '',
       resumen: resumen ?? '',
       cita_oficial: aiText(it.cita_oficial),
-      vigente_hasta: vigente && !Number.isNaN(new Date(vigente).getTime()) ? new Date(vigente).toISOString() : null,
+      vigente_desde: aiTime(it.vigente_desde),
+      vigente_hasta: aiTime(it.vigente_hasta),
       tipo_evento: oneOf(TIPOS_EVENTO, it.tipo_evento) ? it.tipo_evento : 'ninguno',
       estado_evento: oneOf(ESTADOS_EVENTO, it.estado_evento) ? it.estado_evento : null,
       evento_id: strOrNull(it.evento_id),

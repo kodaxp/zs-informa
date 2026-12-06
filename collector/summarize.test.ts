@@ -42,6 +42,7 @@ const result = (id: string, over: Partial<AiResult> = {}): AiResult => ({
   titulo: `Resumen título ${id}`,
   resumen: `Resumen de ${id}.`,
   cita_oficial: null,
+  vigente_desde: null,
   vigente_hasta: null,
   tipo_evento: 'ninguno',
   estado_evento: null,
@@ -90,6 +91,7 @@ describe('runSummarize', () => {
         ubicacion: null,
         publicado_en: ago(60),
         detectado_en: ago(55),
+        vigente_desde: null,
         vigente_hasta: null,
         evento_id: null,
         validacion: 'no_aplica',
@@ -434,5 +436,16 @@ describe('runSummarize keeps only official instructions found in the source', ()
       fakeAi({ a: { cita_oficial: 'Evacuar la ribera del río Lenca' } }).client,
     );
     expect(nuevas[0]!.cita_oficial).toBeNull();
+  });
+});
+
+describe('runSummarize keeps when the effect starts', () => {
+  it('publishes the start and end of a scheduled cut', async () => {
+    const { nuevas } = await run(
+      [cand('a', { texto: 'Corte de luz el martes 8 de 9:00 a 14:00.' })],
+      fakeAi({ a: { vigente_desde: '2026-12-08T12:00:00.000Z', vigente_hasta: '2026-12-08T17:00:00.000Z' } }).client,
+    );
+    expect(nuevas[0]!.vigente_desde).toBe('2026-12-08T12:00:00.000Z');
+    expect(nuevas[0]!.vigente_hasta).toBe('2026-12-08T17:00:00.000Z');
   });
 });

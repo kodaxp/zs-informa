@@ -132,6 +132,7 @@ function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
     ubicacion: null,
     publicado_en: c.publicado_en,
     detectado_en: c.detectado_en,
+    vigente_desde: r.vigente_desde,
     vigente_hasta: r.vigente_hasta,
     evento_id: null,
     validacion: v.validacion,
