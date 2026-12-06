@@ -64,6 +64,7 @@ describe('buildPrompt', () => {
   it('defines the official instruction: who gives it, what it asks, copied word for word', () => {
     expect(SYSTEM_INSTRUCTION).toContain('cita_oficial: una instrucción que una autoridad o el servicio afectado (Senapred, Carabineros, Bomberos, Conaf, Seremi, municipio, Suralis, SAESA, Armada)');
     expect(SYSTEM_INSTRUCTION).toContain('Copiada tal cual del texto, una sola frase, sin comillas');
+    expect(SYSTEM_INSTRUCTION).toContain('si el texto la cuenta ("Suralis recomendó dejar correr el agua unos momentos antes de tomarla"), copia solo la instrucción');
     expect(SYSTEM_INSTRUCTION).toContain('Declaraciones, opiniones o balances no son instrucciones: null');
     expect(buildPrompt([cand()], [])).toContain('"solo_titulo":false');
   });

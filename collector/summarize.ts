@@ -111,7 +111,7 @@ function categoriaDe(c: Candidato, r: AiResult, v: Validation): Categoria {
 
 /** Shown as «Instrucción oficial»: kept only when the source says it word for word (case and accents aside). */
 const quoted = (c: Candidato, cita: string | null): string | null =>
-  cita && findPhrase(fold(`${c.titulo} ${c.texto}`), cita) >= 0 ? cita : null;
+  cita && findPhrase(fold(`${c.titulo} ${c.texto}`), cita) >= 0 ? cita.charAt(0).toUpperCase() + cita.slice(1) : null;
 
 function toNoticia(c: Candidato, r: AiResult, v: Validation): Noticia {
   const comunas = comunasDe(c, r);

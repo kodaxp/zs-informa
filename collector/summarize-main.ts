@@ -122,6 +122,8 @@ if (cambiados.length || stale.cerrados.length || stale.renivelados.length || rea
 if (dryRun) {
   for (const n of nuevas) {
     console.log(`  + [${n.categoria}/${n.nivel}${n.evento_id ? ` ${n.evento_id}` : ''}] ${n.titulo}\n    ${n.resumen}`);
+    if (n.cita_oficial) console.log(`    Instrucción oficial: «${n.cita_oficial}»`);
+    for (const f of n.otras_fuentes ?? []) console.log(`    También en ${f.nombre}${f.titulo ? `: ${f.titulo}` : ''}`);
   }
   for (const e of eventos.filter((x) => cambiados.includes(x.id))) {
     console.log(`  evento ${e.id} [${e.tipo}/${e.nivel}/${e.estado}] ${e.titulo} (${e.actualizaciones.length} actualizaciones)`);

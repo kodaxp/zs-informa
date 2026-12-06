@@ -420,6 +420,14 @@ describe('runSummarize keeps only official instructions found in the source', ()
     expect(nuevas[0]!.cita_oficial).toBe('Evacuar la ribera del rio Lenca');
   });
 
+  it('starts a quote taken from reported speech with a capital letter', async () => {
+    const { nuevas } = await run(
+      [cand('a', { texto: 'Suralis recomendó dejar correr el agua unos momentos antes de tomarla.' })],
+      fakeAi({ a: { cita_oficial: 'dejar correr el agua unos momentos antes de tomarla' } }).client,
+    );
+    expect(nuevas[0]!.cita_oficial).toBe('Dejar correr el agua unos momentos antes de tomarla');
+  });
+
   it('drops a quote that the source does not say', async () => {
     const { nuevas } = await run(
       [cand('a', { texto: 'Senapred monitorea el río Lenca.' })],
