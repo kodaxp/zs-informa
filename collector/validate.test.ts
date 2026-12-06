@@ -47,6 +47,8 @@ describe('validateLevel (double validation for Alto and Crítico)', () => {
     expect(await validateLevel({ ...input('alto'), ai: ai.client })).toEqual({ nivel: 'alto', validacion: 'aprobada' });
     expect(ai.calls[0]!.prompt).toContain(TEXTO);
     expect(ai.calls[0]!.prompt).toContain('Nivel propuesto: alto');
+    expect(ai.calls[0]!.prompt).toContain('Ahora en Chile: viernes, 4 de diciembre de 2026, 12:00.');
+    expect(ai.calls[0]!.prompt).toContain('Hora de publicación: 2026-12-04 11:00 (hora de Chile)');
     expect(ai.calls[0]!.system).toContain('corte de agua o de luz no programado que sigue afectando');
     // Same level list as the classification prompt, or the second reading lowers the new cases.
     expect(ai.calls[0]!.system).toContain('un incendio activo de cualquier tipo');

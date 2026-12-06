@@ -235,7 +235,7 @@ export async function runSummarize(input: SummarizeInput) {
     if (!found) return null;
     const enriched = { ...c, texto: found.texto };
     try {
-      const raw = await input.ai.json({ system: SYSTEM_INSTRUCTION, prompt: buildPrompt([enriched], published, openEvents()), schema: RESPONSE_SCHEMA });
+      const raw = await input.ai.json({ system: SYSTEM_INSTRUCTION, prompt: buildPrompt([enriched], published, openEvents(), now), schema: RESPONSE_SCHEMA });
       const again = parseAiResponse(raw, [c.id]).get(c.id);
       if (!again) return null;
       return { c: enriched, r: again, otra: { id: c.fuente.id, nombre: found.medio, tipo: 'medio', url: found.url, titulo: found.titulo } };
@@ -252,7 +252,7 @@ export async function runSummarize(input: SummarizeInput) {
     try {
       const raw = await input.ai.json({
         system: SYSTEM_INSTRUCTION,
-        prompt: buildPrompt(batch, published, openEvents()),
+        prompt: buildPrompt(batch, published, openEvents(), now),
         schema: RESPONSE_SCHEMA,
       });
       results = parseAiResponse(

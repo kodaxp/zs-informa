@@ -1,7 +1,7 @@
 // Prompt and response schema for the classify + summarize call (spec section 6, steps 1 and 2).
 // The prompt is in Spanish because the model must answer in Spanish for a Chilean audience.
 import type { Categoria, EstadoEvento, Nivel, Puntajes, TipoEvento } from '../../src/domain/types.ts';
-import { chileTimeToIso, loadComunas } from '../config.ts';
+import { chileClock, chileTimeToIso, loadComunas } from '../config.ts';
 import type { Candidato } from '../filter.ts';
 import { aiText, isDamaged, SUMMARY_RULE, TITLE_RULE } from './writing.ts';
 
@@ -106,14 +106,29 @@ export interface PublishedTitle {
   titulo: string;
 }
 
-export function buildPrompt(items: Candidato[], published: PublishedTitle[], open: OpenEvent[] = []): string {
+const pad = (n: number) => String(n).padStart(2, '0');
+/** Publication time on the Chile clock: the rules talk about "hoy" and "mañana" in Chile. */
+export function chileStamp(iso: string): string {
+  const c = chileClock(new Date(iso));
+  return `${c.anho}-${pad(c.mes)}-${pad(c.dia)} ${pad(c.hora)}:${pad(c.minuto)} (hora de Chile)`;
+}
+
+const TODAY_FORMAT = new Intl.DateTimeFormat('es-CL', {
+  timeZone: 'America/Santiago', weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+});
+
+/** "Ahora en Chile: domingo, 6 de diciembre de 2026, 18:46." */
+export const nowLine = (now: Date): string => `Ahora en Chile: ${TODAY_FORMAT.format(now)}.`;
+
+/** `now` tells the AI what "hoy", "mañana" or "el martes" mean. */
+export function buildPrompt(items: Candidato[], published: PublishedTitle[], open: OpenEvent[] = [], now = new Date()): string {
   const lines = items.map((c) =>
     JSON.stringify({
       id: c.id,
       fuente: c.fuente.nombre,
       medio: c.medio,
       alcance: c.alcance,
-      publicado_en: c.publicado_en,
+      publicado_en: chileStamp(c.publicado_en),
       titulo: c.titulo,
       texto: c.texto,
       solo_titulo: c.texto.trim() === '',
@@ -129,7 +144,7 @@ export function buildPrompt(items: Candidato[], published: PublishedTitle[], ope
   const events = open.length
     ? `Eventos abiertos:\n${open.map((e) => `${e.id} [${e.tipo}, ${e.estado}] ${e.titulo} (${e.comunas.join(', ') || 'región'})`).join('\n')}\n`
     : 'No hay eventos abiertos.\n';
-  return `${already}${events}${national}\nElementos a revisar (uno por línea, JSON):\n${lines.join('\n')}\n\nDevuelve un resultado por cada id.`;
+  return `${nowLine(now)}\n${already}${events}${national}\nElementos a revisar (uno por línea, JSON):\n${lines.join('\n')}\n\nDevuelve un resultado por cada id.`;
 }
 
 export interface AiResult {

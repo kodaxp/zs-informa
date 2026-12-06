@@ -204,6 +204,12 @@ describe('events in the classification call', () => {
     expect(buildPrompt([cand()], [])).toContain('No hay eventos abiertos.');
   });
 
+  it('says what day and time it is in Chile, and when each item was published in Chile time', () => {
+    const prompt = buildPrompt([cand({ publicado_en: '2026-12-04T17:54:48.000Z' })], [], [], new Date('2026-12-06T21:46:00Z'));
+    expect(prompt).toContain('Ahora en Chile: domingo, 6 de diciembre de 2026, 18:46.');
+    expect(prompt).toContain('"publicado_en":"2026-12-04 14:54 (hora de Chile)"');
+  });
+
   it('reads the event type, state and suggested event', () => {
     const raw = { items: [{ ...ok, tipo_evento: 'incendio', estado_evento: 'seguimiento', evento_id: 'e-1' }] };
     const r = parseAiResponse(raw, ['a1']).get('a1');

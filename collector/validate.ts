@@ -3,6 +3,7 @@
 // official level when there is one. This module runs controls 2 and 3, and the interim rule for
 // controls 4 and 5 until manual approval by Telegram exists (phase 6).
 import type { Alcance, Nivel, Noticia } from '../src/domain/types.ts';
+import { chileStamp, nowLine } from './ai/prompt.ts';
 import type { AiClient } from './ai/client.ts';
 import { fold } from './text.ts';
 
@@ -60,7 +61,8 @@ function secondReadingPrompt(v: ValidationInput): string {
     `Resumen: ${v.resumen || v.titulo}`,
     `Nivel propuesto: ${v.nivel}`,
     `Lugar: ${v.lugar} (alcance ${v.alcance})`,
-    `Hora de publicación: ${v.publicado_en}`,
+    `Hora de publicación: ${chileStamp(v.publicado_en)}`,
+    nowLine(v.now),
   ].join('\n');
 }
 
