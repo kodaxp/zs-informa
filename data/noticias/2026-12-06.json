@@ -60,5 +60,31 @@
     "vigente_hasta": null,
     "evento_id": null,
     "validacion": "no_aplica"
+  },
+  {
+    "id": "8ca74b149160067b",
+    "titulo": "Inician investigación contra Suralis por corte de agua potable en Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU0x3WHhnWW1zTThQa0gwSDdYTmZaYzYtZWF3ckJ0UmoxQUlwOHdjdk1HbnJxZEZ1c2dHZ242Vi1WbEVLUFhEcDRGVkU3SExnQlBxQkRQcFZJNTBVX01BZmo4MnpsdGN6SFR1Sm80cDhVbEJhVEk4dHp6ejctYlFmWDZpb1pLek5fQmZkTktULWJyRV9WZUd2TWVVbFdTV1lUX05nQjU4dzVtSnE4M3pyMmlxYkF4a2NBbnVPckotNlVmaktQUUtYeUxvTDVvcWozb0RVZ2tKWQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-06T14:37:00.000Z",
+    "detectado_en": "2026-12-06T14:51:34.712Z",
+    "vigente_hasta": null,
+    "evento_id": "e-5c20f7c22742dd24",
+    "validacion": "pendiente"
   }
 ]

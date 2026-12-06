@@ -2,7 +2,7 @@
   "id": "e-5c20f7c22742dd24",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Normalizan suministro de agua potable en Rahue Alto y Rahue Bajo en Osorno",
+  "titulo": "Suministro de agua potable normalizado en Rahue tras corte masivo",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa Suralis informó la normalización del servicio de agua potable en Rahue Bajo y Rahue Alto tras el corte no programado que afectó a 60 mil clientes en Osorno. La interrupción generó la postergación de la reposición, el despliegue de apoyo y estanques por parte de la Municipalidad de Osorno, y la evaluación de compensaciones. Suralis recomendó dejar correr el agua antes de consumirla tras completar los trabajos de reparación.",
+  "resumen_actual": "La empresa Suralis restableció el suministro de agua potable en Rahue Bajo y Rahue Alto tras la interrupción que afectó a 60 mil personas y 15.800 clientes en Osorno. Los trabajos de reparación modificaron los horarios de reposición y generaron la instalación de estanques por parte del municipio, además de evaluación de compensaciones e inicio de investigación. Suralis recomendó dejar correr el agua antes de consumirla tras normalizar el servicio.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -119,9 +119,17 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOFBONERvd3lRWE9CSDdtbmRxdXItcTdpVVJFaTVrZ2Voc0V4QjZZMU5VWVVqLVQ5aHl3dF9zU0c0SG5rZnNlVTgwNDMyeDhhZFFoMkFIUHlrZ2FrRkE4ZFhIenhQYTZObkxrZVdBT3FxQTZtQ2dWSGJKZW9KZ1pYbkZLM2hyTVhCejBGYXpicHdvVVVlWmVkNDRPWkFtdFRzMldZVkFQMHJqb1V4THFtZXd3Rk5aQ01iay1sd3M4emY4WGtwZFM5ZmEwRVBacGhhV1FSN19JYXFIeVB6bHdQa1o1aUJsTmJSRWJKTEZERnY?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-06T14:37:00.000Z",
+      "texto": "Inician investigación contra Suralis por corte de agua potable en Osorno",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU0x3WHhnWW1zTThQa0gwSDdYTmZaYzYtZWF3ckJ0UmoxQUlwOHdjdk1HbnJxZEZ1c2dHZ242Vi1WbEVLUFhEcDRGVkU3SExnQlBxQkRQcFZJNTBVX01BZmo4MnpsdGN6SFR1Sm80cDhVbEJhVEk4dHp6ejctYlFmWDZpb1pLek5fQmZkTktULWJyRV9WZUd2TWVVbFdTV1lUX05nQjU4dzVtSnE4M3pyMmlxYkF4a2NBbnVPckotNlVmaktQUUtYeUxvTDVvcWozb0RVZ2tKWQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-04T10:16:00.000Z",
-  "actualizado_en": "2026-12-05T22:40:01.000Z",
+  "actualizado_en": "2026-12-06T14:37:00.000Z",
   "fijado": true
 }
