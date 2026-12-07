@@ -1,0 +1,63 @@
+{
+  "id": "e-ae81b5302144daec",
+  "tipo": "clima",
+  "categoria": "clima",
+  "titulo": "MeteoChile emite aviso por probables tormentas eléctricas en Los Lagos",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-07T14:18:17.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno",
+    "puerto-octay",
+    "purranque",
+    "puyehue",
+    "rio-negro",
+    "san-pablo",
+    "puerto-montt",
+    "calbuco",
+    "cochamo",
+    "fresia",
+    "frutillar",
+    "los-muermos",
+    "llanquihue",
+    "maullin",
+    "puerto-varas",
+    "castro",
+    "ancud",
+    "chonchi",
+    "curaco-de-velez",
+    "dalcahue",
+    "puqueldon",
+    "queilen",
+    "quellon",
+    "quemchi",
+    "quinchao",
+    "chaiten",
+    "futaleufu",
+    "hualaihue",
+    "palena"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La Dirección Meteorológica de Chile emitió un aviso por probables tormentas eléctricas de severidad moderada para la tarde y noche del lunes 7 de diciembre en toda la Región de Los Lagos. El organismo recomienda mantenerse informado y considerar las condiciones meteorológicas en actividades al aire libre. La información fue publicada por MeteoChile.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-07T14:18:17.000Z",
+      "texto": "La Dirección Meteorológica de Chile emitió un aviso por probables tormentas eléctricas de severidad moderada para la tarde y noche del lunes 7 de diciembre en toda la Región de Los Lagos. El organismo recomienda mantenerse informado y considerar las condiciones meteorológicas en actividades al aire libre. La información fue publicada por MeteoChile.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/meteochile-activa-aviso-por-tormentas-electricas-en-el-sur-para-la-tarde-y-noche/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-07T14:18:17.000Z",
+  "actualizado_en": "2026-12-07T14:18:17.000Z",
+  "fijado": false
+}

@@ -347,5 +347,64 @@
       "alcance": 2
     },
     "duplicada_de": "6ec5a9bd315cf6de"
+  },
+  {
+    "id": "ae81b5302144daec",
+    "titulo": "MeteoChile emite aviso por probables tormentas eléctricas en Los Lagos",
+    "resumen": "La Dirección Meteorológica de Chile emitió un aviso por probables tormentas eléctricas de severidad moderada para la tarde y noche del lunes 7 de diciembre en toda la Región de Los Lagos. El organismo recomienda mantenerse informado y considerar las condiciones meteorológicas en actividades al aire libre. La información fue publicada por MeteoChile.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/meteochile-activa-aviso-por-tormentas-electricas-en-el-sur-para-la-tarde-y-noche/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T14:18:17.000Z",
+    "detectado_en": "2026-12-07T14:24:42.382Z",
+    "vigente_desde": "2026-12-07T15:00:00.000Z",
+    "vigente_hasta": "2026-12-08T02:59:00.000Z",
+    "evento_id": "e-ae81b5302144daec",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
