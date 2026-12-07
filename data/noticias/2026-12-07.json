@@ -717,7 +717,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSGhNTmxWWlVzazZBRXlUaG1XeDctMmNzeWwyVVhmcHVUWnEycDFpYUlKLWd4TjRIT0lXVjIxNjVPTG9ENU42bUhoZGRUVzRWTXBxVFNBaldZOTRmaWZEZ3ZXcGRJY2FLVkllZkx0LVJNRFJvcVNZelh1aTVmeDFPa041Y2lMMWdoX3E4RFhNT3hBd0dZV3RqMGlUZkZvWUtHWmxwTHkzdUNVWG0wVHF3bm1IRThZS3l4TU9vU3dMZm5CWWc?oc=5",
+        "titulo": "Estudiante de primero básico cae en una fosa séptica de su colegio en Quemchi"
+      }
+    ]
   },
   {
     "id": "755620dda94a94e8",
@@ -808,6 +817,38 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
+    }
+  },
+  {
+    "id": "bffc2535fdf2e3cb",
+    "titulo": "Aprueban instructivo del Fondo Comunidad 2027 con 6.800 millones de pesos en Los Lagos",
+    "resumen": "El Consejo Regional de Los Lagos aprobó el instructivo del Fondo Comunidad 2027 que dispondrá de $6.800 millones para organizaciones sociales y comunitarias de las cuatro provincias. La iniciativa contempla líneas de financiamiento social, cultural, deportiva, de seguridad ciudadana y medio ambiente. La información fue confirmada por el Consejo Regional.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/07/consejeros-regionales-aprueban-instructivo-del-fondo-comunidad-2027-que-dispondra-de-6-800-millones-para-organizaciones-sociales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T19:24:22.000Z",
+    "detectado_en": "2026-12-07T22:06:44.181Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
     }
   }
 ]
