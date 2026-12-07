@@ -406,5 +406,36 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "7514fd24334d30f1",
+    "titulo": "Revocan licitación de agua potable en camiones aljibe en Osorno para 2027",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wdGxuNzRRZ2ZMZkxvRnZzX2lKRTRVY3ZYRE5vTHA2UUNtVlhFWWN5am44Qk5NVlBSVFhiOFBkY1FuZUU5dUx0TkdFMDlHc1ZhQTFiMkVkWGc1RmxfUlU2cnFhOFNDWjduOE1ITHZfaDBiWmRiMzloWms1dXQ5SG8?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T14:45:00.000Z",
+    "detectado_en": "2026-12-07T14:54:43.168Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
