@@ -778,5 +778,36 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "35639ba83f5e04f9",
+    "titulo": "Puerto Montt celebrar# 50 a#os de Monte Verde con festival gratuito",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVXhfMnJzT3MtU0MxLUpveGtPMnJsVWZuMlhHVnROYWlpaWowdXlqMHNSOUJRQk9RWmhuQmlWczdwOGt3dy02ck05dDh5cjVlY2M0cVJzOURkSlQ5bkx6Nm8tT3pBTi1GWUI0d1E0TndlSjZmajFXYkpubjdQQXJZTUhR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T19:09:00.000Z",
+    "detectado_en": "2026-12-07T22:06:44.181Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
