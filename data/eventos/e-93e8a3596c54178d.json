@@ -3,7 +3,7 @@
   "tipo": "corte_agua",
   "categoria": "servicios",
   "titulo": "Corte de agua en Río Negro hasta las 00:00 horas",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -39,5 +39,6 @@
   ],
   "creado_en": "2026-12-06T19:00:00.000Z",
   "actualizado_en": "2026-12-06T19:00:00.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-07T19:05:23.748Z"
 }
