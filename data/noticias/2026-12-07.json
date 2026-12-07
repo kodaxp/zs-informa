@@ -27,5 +27,36 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "593548872c8f0ce9",
+    "titulo": "Pronóstico del tiempo para Puerto Montt este lunes 7 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVjFwUWE2MXFFRVdFSjk5dHpjUUxZbW9nMENKcGE0NjF2LXZua1E2TVpXOGNrU2U2eWxzUGxwSzlxYnFfVmJNYWU0Yk9MYkpEV0YxLVRYQWpXYjlObmNNS29EcTlXYTlwbFVscC1nSDJ2OXo0em9KRTBtNk9GZVVmcS0wSjF0alFqcWlqUUo1RU5IUndzM0l2TUdPMER3WWMxeTFEdzU2MFdUYW5LS1Fqa2E4dVVGUlFTQ3B2TGpic1VWUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T02:02:51.000Z",
+    "detectado_en": "2026-12-07T04:33:20.449Z",
+    "vigente_desde": "2026-12-07T03:00:00.000Z",
+    "vigente_hasta": "2026-12-08T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
