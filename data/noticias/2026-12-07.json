@@ -568,6 +568,55 @@
       "urgencia": 1,
       "alcance": 4
     },
-    "duplicada_de": "d731d575091f4b02"
+    "duplicada_de": "d731d575091f4b02",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Dimension Turistica Magazine",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0FxUnYyRFZQcHhrWWx1S19hbG1OMWJDNmlMQ1N2YW5NbV9nTk91NE1VRWZTVjg1YzZwQTE5bURSN3otUGhOZXp2Z1VZdzNrQUxXbkRuVVIycmQwLUU4bk10NHJQbXFtejBwNlRicFg3TFRkQm1qTTBMN0h0SHUwV05IS0tqVkEzQWZSVVZZQjdZOERhbmZ3c2x4XzlJSlRVbllXZ2ZWU0NDcWNrRWl4MWwwbVU?oc=5",
+        "titulo": "La Región de Los Lagos inaugura oficialmente la temporada de cruceros 2026-2027."
+      }
+    ]
+  },
+  {
+    "id": "7fe60d8d87a3bdbc",
+    "titulo": "Chiloé refuerza preparación ante floraciones de algas nocivas con municipios y gremios",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Revista AQUA",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZTJFZ1k5MGU5TWxDLUVmYnUzRmxydVRGbmpjNl91T1d3WV9YRmNMX2ZlbEpvZjlCU2piSWhiX2ZBTkhWTWlpbWZGRGtfaWdfNDR2cVBCWjVLcnJVYVBCd1BJcE0ydzU5VWVMaF91QjFrODhjblZoaUVWQVF1alpoR3Ezd3BxMDJHcGEwWnVxNHJBd0o2Vkdyb1RWRmV0NlJ5YVpEblBjS0JTbnREUmVZ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T17:32:18.000Z",
+    "detectado_en": "2026-12-07T17:35:18.110Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]

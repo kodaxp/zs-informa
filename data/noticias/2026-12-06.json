@@ -111,7 +111,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Conaf",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQm9nR1YyYWY2cjVvMFo3TGdSdDk5dllPVG01MmdoZzdtUVF5NFI5VE5BQ1JwRzVyc1NLTUY5NVJKR2psWEVpa0dyN1g5SWFHMkY0dnFRVVl0UDRLY04xNTFQR1p3djdrMFU1Z1N0SzBnS3g3MDhiMFVEMU1ibW4yWFZNaFI5enl3ODVGRA?oc=5",
+        "titulo": "CONAF prohíbe las quemas controladas en la Región de Los Lagos"
+      }
+    ]
   },
   {
     "id": "254261ba57b1fe20",
