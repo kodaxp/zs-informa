@@ -173,6 +173,13 @@ export function relativeTime(iso: string, now: Date): string {
   return `${then.weekday} ${then.day} ${MONTHS[then.month - 1]}`;
 }
 
+/** Header line: when the last run published, so a reader sees the site is working. */
+export function lastUpdate(generadoEn: string, now: Date): string {
+  const then = chileDate(new Date(generadoEn));
+  const day = then.key === chileDate(now).key ? '' : `el ${then.weekday} ${then.day} ${MONTHS[then.month - 1]} `;
+  return `Última actualización ${day}a las ${clock(generadoEn)}`;
+}
+
 export interface Freshness {
   minutes: number;
   label: string;

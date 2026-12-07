@@ -5,7 +5,7 @@ import Icon from '../components/Icon.astro';
 import EventCard from '../components/EventCard.astro';
 import NewsCard from '../components/NewsCard.astro';
 import CategoryChips from '../components/CategoryChips.astro';
-import { buildHome, contentVersion, freshness } from '../domain/feed';
+import { buildHome, contentVersion, freshness, lastUpdate } from '../domain/feed';
 import { activos, url } from '../lib/data';
 
 const now = new Date();
@@ -26,7 +26,7 @@ const critical = home.pinned.find((e) => e.nivel === 'critico');
         <Logo size={36} />
         <div class="brand-text">
           <span class="name">ZS Informa</span>
-          <span class="region">Región de Los Lagos</span>
+          <span class="region">Región de Los Lagos · <span data-last-update>{lastUpdate(activos.generado_en, now)}</span></span>
         </div>
         <a class="icon-btn" href={url('ajustes/')} aria-label="Ajustes"><Icon name="ajustes" size={22} /></a>
       </div>

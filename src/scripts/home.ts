@@ -1,4 +1,4 @@
-import { estadoLabel, freshness, liveState, relativeTime, updatedLabel } from '../domain/feed';
+import { estadoLabel, freshness, lastUpdate, liveState, relativeTime, updatedLabel } from '../domain/feed';
 import { getPrefs } from './prefs';
 
 const POLL_MS = 60_000;
@@ -83,6 +83,7 @@ function initFreshness(): void {
     const f = freshness(generado, now);
     for (const el of qsa('[data-fresh]')) el.textContent = f.label.replace('Actualizado ', '');
     for (const el of qsa('[data-fresh-full]')) el.textContent = f.label;
+    for (const el of qsa('[data-last-update]')) el.textContent = lastUpdate(generado, now);
     const stale = document.querySelector<HTMLElement>('[data-stale]');
     if (stale) stale.hidden = !f.stale;
     for (const el of qsa('[data-time]')) el.textContent = relativeTime(el.dataset.time ?? '', now);

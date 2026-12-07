@@ -10,6 +10,7 @@ import {
   isOnHome,
   liveState,
   freshness,
+  lastUpdate,
   relativeTime,
   timelineSteps,
   type RecentItem,
@@ -273,6 +274,13 @@ describe('timelineSteps', () => {
   it('sorts unordered updates', () => {
     const steps = timelineSteps([ups[3]!, ups[1]!]);
     expect(steps.map((s) => s.texto)).toEqual(['Paso 1', 'Paso 3']);
+  });
+});
+
+describe('lastUpdate', () => {
+  it('gives the Chile time of the last run, with the day when it was not today', () => {
+    expect(lastUpdate('2026-12-04T20:44:00Z', NOW)).toBe('Última actualización a las 17:44');
+    expect(lastUpdate('2026-12-03T23:10:00-03:00', NOW)).toBe('Última actualización el jue. 3 dic a las 23:10');
   });
 });
 
