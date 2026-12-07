@@ -358,8 +358,8 @@ describe('timelineSteps', () => {
 
 describe('lastUpdate', () => {
   it('gives the Chile time of the last run, with the day when it was not today', () => {
-    expect(lastUpdate('2026-12-04T20:44:00Z', NOW)).toBe('Última actualización a las 17:44');
-    expect(lastUpdate('2026-12-03T23:10:00-03:00', NOW)).toBe('Última actualización el jue. 3 dic a las 23:10');
+    expect(lastUpdate('2026-12-04T20:44:00Z', NOW)).toBe('Última actualización 17:44');
+    expect(lastUpdate('2026-12-03T23:10:00-03:00', NOW)).toBe('Última actualización jue. 3 dic 23:10');
   });
 });
 

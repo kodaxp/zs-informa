@@ -226,8 +226,8 @@ export function relativeTime(iso: string, now: Date): string {
 /** Header line: when the last run published, so a reader sees the site is working. */
 export function lastUpdate(generadoEn: string, now: Date): string {
   const then = chileDate(new Date(generadoEn));
-  const day = then.key === chileDate(now).key ? '' : `el ${then.weekday} ${then.day} ${MONTHS[then.month - 1]} `;
-  return `Última actualización ${day}a las ${clock(generadoEn)}`;
+  const day = then.key === chileDate(now).key ? '' : `${then.weekday} ${then.day} ${MONTHS[then.month - 1]} `;
+  return `Última actualización ${day}${clock(generadoEn)}`;
 }
 
 export interface Freshness {
