@@ -87,6 +87,25 @@ export function isNewsVisible(n: Pick<Noticia, 'vigente_desde' | 'vigente_hasta'
   return now - time(n.publicado_en) <= NEWS_WINDOW_MS;
 }
 
+const SCHEDULED_CUT = /\b(corte|cortes|suspensi[oó]n|interrupci[oó]n)\b.*\b(agua|luz|el[eé]ctric\w*|suministro)\b/i;
+
+/**
+ * A news with a start date comes up on its day: it is ordered by its start, not by when it was published
+ * days before. A scheduled water or power cut is also Alto on its first day (the classification rates a cut
+ * "programado para hoy" as Alto, but it was rated when announced).
+ */
+function onItsDay(n: Noticia, now: Date): { noticia: Noticia; fecha: string } {
+  const start = n.vigente_desde;
+  if (!start || (time(start) > now.getTime() && chileDate(new Date(start)).key !== chileDate(now).key)) {
+    return { noticia: n, fecha: n.publicado_en };
+  }
+  const fecha = time(start) > time(n.publicado_en) ? start : n.publicado_en;
+  // Only on the first day: "cortes el 5, 8 y 11" has no cut on the days in between.
+  const firstDay = chileDate(new Date(start)).key === chileDate(now).key;
+  const raise = firstDay && SCHEDULED_CUT.test(n.titulo) && LEVEL_RANK[n.nivel] > LEVEL_RANK.alto;
+  return { noticia: raise ? { ...n, nivel: 'alto' } : n, fecha };
+}
+
 export function buildHome(input: HomeInput): Home {
   const now = input.now.getTime();
   const national = input.includeNational ?? true;
@@ -106,12 +125,15 @@ export function buildHome(input: HomeInput): Home {
   const followUp = [...open.filter((e) => !isPinned(e, input.now)), ...reopened].filter(inCategory).sort(byEventDate);
   // A finished event goes where its later note goes: by that note's level.
   const listLevel = (e: Evento): Nivel => (e.estado === 'finalizado' ? (e.actualizaciones.at(-1)?.nivel ?? e.nivel) : e.nivel);
-  const news = input.noticias
-      .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now) && !n.duplicada_de && !(n.evento_id && inOpenEvent.has(n.evento_id)))
-      .sort(byLevelThenNewest<Noticia>((n) => n.publicado_en));
+  const dated = input.noticias
+    .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now) && !n.duplicada_de && !(n.evento_id && inOpenEvent.has(n.evento_id)))
+    .map((n) => onItsDay(n, input.now))
+    .map((x) => ({ ...x, nivel: x.noticia.nivel }))
+    .sort(byLevelThenNewest((x) => x.fecha));
+  const news = dated.map((x) => x.noticia);
   const recent: RecentItem[] = [
     ...followUp.map((evento) => ({ tipo: 'evento' as const, evento, nivel: listLevel(evento), fecha: evento.actualizado_en })),
-    ...news.map((noticia) => ({ tipo: 'noticia' as const, noticia, nivel: noticia.nivel, fecha: noticia.publicado_en })),
+    ...dated.map(({ noticia, fecha }) => ({ tipo: 'noticia' as const, noticia, nivel: noticia.nivel, fecha })),
   ]
     .sort(byLevelThenNewest((x) => x.fecha))
     .map((x) => (x.tipo === 'evento' ? { tipo: 'evento', evento: x.evento } : { tipo: 'noticia', noticia: x.noticia }));

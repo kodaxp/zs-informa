@@ -67,6 +67,44 @@ function evento(over: Partial<Evento> = {}): Evento {
   };
 }
 
+describe('buildHome with dated news', () => {
+  const ids = (h: ReturnType<typeof buildHome>) => h.news.map((x) => [x.id, x.nivel]);
+  const otra = noticia({ id: 'otra', titulo: 'Abren postulación a subsidio', publicado_en: '2026-12-04T17:00:00-03:00' });
+
+  it('raises a scheduled water or power cut to Alto on its day, ordered by its start', () => {
+    const corte = noticia({
+      id: 'corte', titulo: 'Corte de luz programado en Alerce', publicado_en: '2026-12-01T10:00:00-03:00',
+      vigente_desde: '2026-12-04T09:00:00-03:00', vigente_hasta: '2026-12-04T19:00:00-03:00',
+    });
+    expect(ids(buildHome({ eventos: [], noticias: [otra, corte], now: NOW }))).toEqual([['corte', 'alto'], ['otra', 'medio']]);
+  });
+
+  it('raises a cut spanning several days only on its first day: the dates in between may have no cut', () => {
+    const varios = noticia({
+      id: 'corte', titulo: 'Cortes de luz en Osorno el 3, 5 y 8 de diciembre', publicado_en: '2026-12-01T10:00:00-03:00',
+      vigente_desde: '2026-12-03T09:00:00-03:00', vigente_hasta: '2026-12-08T19:00:00-03:00',
+    });
+    expect(ids(buildHome({ eventos: [], noticias: [otra, varios], now: NOW }))).toEqual([['otra', 'medio'], ['corte', 'medio']]);
+  });
+
+  it('leaves a cut of another day as it is', () => {
+    const manana = noticia({
+      id: 'corte', titulo: 'Corte de agua programado en Alerce', publicado_en: '2026-12-04T10:00:00-03:00',
+      vigente_desde: '2026-12-05T09:00:00-03:00', vigente_hasta: '2026-12-05T19:00:00-03:00',
+    });
+    expect(ids(buildHome({ eventos: [], noticias: [otra, manana], now: NOW }))).toEqual([['otra', 'medio'], ['corte', 'medio']]);
+  });
+
+  it('orders anything else that starts today by its start, without raising it', () => {
+    const feria = noticia({
+      id: 'feria', titulo: 'Feria navideña en la plaza', categoria: 'comunidad', publicado_en: '2026-12-01T10:00:00-03:00',
+      vigente_desde: '2026-12-04T10:00:00-03:00', vigente_hasta: '2026-12-06T20:00:00-03:00',
+    });
+    const ayer = noticia({ id: 'ayer', titulo: 'Nueva ruta de buses', publicado_en: '2026-12-03T20:00:00-03:00' });
+    expect(ids(buildHome({ eventos: [], noticias: [ayer, feria], now: NOW }))).toEqual([['feria', 'medio'], ['ayer', 'medio']]);
+  });
+});
+
 describe('buildHome', () => {
   it('pins in-progress Crítico and Alto events, Crítico first', () => {
     const home = buildHome({
