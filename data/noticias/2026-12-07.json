@@ -1,0 +1,31 @@
+[
+  {
+    "id": "e20cb27fad2c14af",
+    "titulo": "Región de Los Lagos da inicio a nueva temporada de cruceros internacionales",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "PortalPortuario",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNaU1RMF9XLV9JdXFMQTY1S2IwbU1pc0NRd05tWFRQVENfWG1yRENreVVNRzk5RGctcXNSU1o0aDllREJVMEJnS2t2cnh1cGw1bHRqeWpoOTVkYmxOTnNvQ3EySG9lRC1zZnNGbHl5Z3drMU02V1VybnVmbHl6TTdick51OFJTY2FqRHU3Sm9udEpJMzhER1ZHSkRYRldJOVM4REZlTEpXNUNRR2NMMjBuY0FmVzJWbEhaNS1oVzYxLWQyMXlQNEdrWGZjZno0cVc4ZVhibGp4VGY4YUtRRzBfUXN5NWZqUDlkYVhNWTJGZTJZcFBDVW1ISVliVW1vaTA0bFRROVJn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T03:13:52.000Z",
+    "detectado_en": "2026-12-07T03:23:14.820Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  }
+]
