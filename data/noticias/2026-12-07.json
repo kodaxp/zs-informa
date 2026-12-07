@@ -90,5 +90,65 @@
       "alcance": 4
     },
     "duplicada_de": "d731d575091f4b02"
+  },
+  {
+    "id": "89732fae4af41b27",
+    "titulo": "Buscan a dos personas extraviadas en el volcán Casablanca, Puyehue",
+    "resumen": "Equipos de emergencia despliegan un operativo de búsqueda en el volcán Casablanca tras la desaparición de dos excursionistas que no regresaron. Un puesto de comando opera en el centro de esquí Antillanca, donde se encuentra el vehículo de los extraviados, mientras la densa niebla dificulta las labores de rastreo.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/07/buscan-a-dos-personas-que-se-extraviaron-en-ascenso-a-volcan-casablanca-en-puyehue.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T11:54:49.000Z",
+    "detectado_en": "2026-12-07T12:04:13.550Z",
+    "vigente_desde": "2026-12-07T11:54:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "def8cb1083517fc0",
+    "titulo": "Inicia postulación a la sexta convocatoria del Subsidio Eléctrico",
+    "resumen": "La Seremi de Energía de Los Lagos habilitó las postulaciones para el beneficio estatal que entrega descuentos en las cuentas de electricidad. Las familias pertenecientes al 40% más vulnerable del Registro Social de Hogares pueden postular entre el 7 y el 23 de diciembre en el sitio web oficial utilizando su Clave Única.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/07/este-07-de-diciembre-comienza-la-6ta-convocatoria-del-subsidio-electrico/"
+    },
+    "cita_oficial": "La postulación se realizará entre el 7 y el 23 de diciembre, a través del sitio web www.subsidioelectrico.cl, con Clave Única",
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T12:03:27.000Z",
+    "detectado_en": "2026-12-07T12:04:13.550Z",
+    "vigente_desde": "2026-12-07T03:00:00.000Z",
+    "vigente_hasta": "2026-12-24T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
