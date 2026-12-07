@@ -1,8 +1,8 @@
 [
   {
     "id": "e20cb27fad2c14af",
-    "titulo": "Región de Los Lagos da inicio a nueva temporada de cruceros internacionales",
-    "resumen": "",
+    "titulo": "Inicio de temporada de cruceros internacionales en Puerto Montt y Chilo",
+    "resumen": "La actividad beneficia a Puerto Montt, Chilo y las provincias de la regin con proyecciones de 40 recaladas en Puerto Montt y 15 en Castro. Esto contempla ms de 76 mil personas entre pasajeros y tripulantes durante el periodo. As lo inform la Delegacin Presidencial Regional de Los Lagos y la Empresa Portuaria Puerto Montt.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [],
@@ -26,7 +26,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/07/gobierno-destaca-proyeccion-economica-y-turistica-de-la-temporada-de-cruceros-2026-2027-en-la-region-de-los-lagos/",
+        "titulo": "Gobierno destaca proyección económica y turística de la temporada de cruceros 2026-2027 en la Región de Los Lagos"
+      }
+    ]
   },
   {
     "id": "593548872c8f0ce9",
@@ -89,7 +98,23 @@
       "urgencia": 3,
       "alcance": 4
     },
-    "duplicada_de": "d731d575091f4b02"
+    "duplicada_de": "d731d575091f4b02",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "PortalCruceros",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYWhGdF90WFlpMVJ3enpVcnVaeGpyR3dLZG1Fb3BEMGJZUU9MR3hMQ2V6RkhWR0ducDgtczZ4b2RHWjNGbFF3NVRoS0ZOVXM5QU1XallhT0dEaVBiZ2ZiRlljMlJHSDRXWHN1WGF0ZEMzOGhYSy1WaEVOU3Fydks1OHlZVHJpYlhEN195SklZS1RmQXU1cWZnbWpUN2JiZ2xQcEQ4alhweUpXSkl5ZURXVnlrZlFVem9PUUl3eTNtcnFzSnBMc2JqVmJsQmxqdw?oc=5",
+        "titulo": "Puerto Montt espera 40 cruceros internacionales y cerca de 50 mil pasajeros en temporada recién inaugurada"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Puranoticia",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnNEQkEzLTdIQU83M0JKenhIdDlicXFUZ1RVd0tBSkpMV3l6R1hzYjhad1RUUHNmYzBLZkJiY2hqcW81THlVZ045VHM1ZDl0M2RlYmRjdmtiY1V5cTUyaEp4ZktldmVreC1WYWJwTVphVVJ3NGNlekNpU3dmTzV0dU9wREp6RjA2NGdEMWhpVGlOSFNxRl9ZR3N4c2U2Sy1QZTg5cTV6R0NNaGdi?oc=5",
+        "titulo": "Puerto Montt lanza temporada de cruceros 2026-2027 con 40 recaladas y un alza del 25% en arribos"
+      }
+    ]
   },
   {
     "id": "89732fae4af41b27",
@@ -149,6 +174,99 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
+    }
+  },
+  {
+    "id": "bca587d1788e3041",
+    "titulo": "Puerto Varas mantiene vigilancia térmica en relleno sanitario",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Publimicro",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ2U5VEdZUERYdFRiRTVDbHpYdTVWYWItN2RjUVhaMEhBa0RHNUlWVm9XTmVkNXc1bG1BOW02aUVLSFFsSWtJR2Z4VFhjeXRFSlYxdmhrWTlRS3c0U2R6YTV3bmNCQm9NWmpLVVNLMlBibEt4N0o3bXZ1SmN3Z3ZCU0l3anpNVE0wQlJ4cHJEUmd4cUpEOG9LZXlvMy1lYXFTTUdnWTNOaV9HSW9SbUlUdTVUb1Z3MVB5U054QUpmOUlpVHNNX1BwYw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T12:15:48.000Z",
+    "detectado_en": "2026-12-07T12:24:23.010Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-20fab557db8d765b",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "54d6c2f1ad923947",
+    "titulo": "Corte de luz programado en Puerto Montt el miércoles 9 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeWpzbFdQOGtGRE1nS0N5aUt1U0h1TlR3bndQRkRTWVNqMXk1aVdkNjBSUnVsQW1McUhjZ2xxdmhNR1BMOHJ1SUtFQXVFRXByVy1GckpYSjcwazJOY2p0eUtCLVIwVnpsTnNid0lhOHRlLVBOTXM4dXlOWURvbEpoa2FZZWN0aEpNRUhIUDFfem53Q2huNnA2SXMzYjhGTk94VDZYblVXWXo0V21TREtlUk8xdFFfSjJKaG1KRmJsOVhzOG5t?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T12:50:52.000Z",
+    "detectado_en": "2026-12-07T12:54:25.374Z",
+    "vigente_desde": "2026-12-09T03:00:00.000Z",
+    "vigente_hasta": "2026-12-10T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "1b4facb7d5b4385c",
+    "titulo": "Recorrido del Viejito Pascuero con trineo navideño en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WcFN3MWN2SnkxTlNSUnlHYzhrbTRVcDI3NUlrd3I3dG5uVFU0RDNMNjdJRVlZWHJxX2hxVDc3S0Zqc2RoVnRWVlFJT2VnaXFRcEE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T12:20:07.000Z",
+    "detectado_en": "2026-12-07T12:34:17.301Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
     }
   }
 ]
