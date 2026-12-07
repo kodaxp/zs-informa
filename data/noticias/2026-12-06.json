@@ -874,8 +874,8 @@
   },
   {
     "id": "6ec5a9bd315cf6de",
-    "titulo": "Realizan encuentro de artesanos y productores rurales en Puerto Varas",
-    "resumen": "La vigésima séptima versión del Encuentro de Creadores y Productores de Los Lagos reúne a más de 90 artesanos y productores de seis regiones del país en Puerto Varas. La actividad es organizada por la Fundación Artesanías de Chile y el municipio local para poner en valor los oficios tradicionales.",
+    "titulo": "Encuentros de artesanos y emprendedores en Puerto Varas",
+    "resumen": "La vigsima sptima versin del Encuentro de Creadores y Productores de Los Lagos rene a ms de 90 artesanos y productores. Asimismo, el sbado 12 de diciembre de 2026, de 10:00 a 14:00 horas, se realizar el encuentro de marketing FOCO Los Lagos en el Club Alemn para emprendedores y pymes. Las inscripciones para esta ltima actividad se realizan en el sitio ponteenfoco.cl. La informacin fue dada a conocer por El Insular y El Calbucano.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -919,6 +919,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVd0aUdyb1FlYVJRdXZrMzdlbnl3bEFac0NGS0Nqa1FhOGNscktiVlNqSGM3STFhckVQX2N4bjlFcXRyU3EwOVgwUW5KUTRVbEFnMWlucFFzUzFCWUxJMHBfck5pQkN4dm1MWGJEemZBa05RNEI1eHI5eW5LM25sVGE1QzlfVXdHcUJlOWEteE1xNVItNzhkdWVRZmJHX1Noc2JkV19ydVNIeGFzMmRNX2xVRG5OUlJqc0NPUVhR?oc=5",
         "titulo": "Encuentro de Creadores y Productores de Los Lagos reunirá a más de 90 artesanos en Puerto Varas"
+      },
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/foco-los-lagos-reunira-a-emprendedores-en-puerto-varas/",
+        "titulo": "Encuentro de marketing para emprendedores en Puerto Varas el sábado 12 de diciembre"
       }
     ]
   },

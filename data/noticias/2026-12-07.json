@@ -113,6 +113,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnNEQkEzLTdIQU83M0JKenhIdDlicXFUZ1RVd0tBSkpMV3l6R1hzYjhad1RUUHNmYzBLZkJiY2hqcW81THlVZ045VHM1ZDl0M2RlYmRjdmtiY1V5cTUyaEp4ZktldmVreC1WYWJwTVphVVJ3NGNlekNpU3dmTzV0dU9wREp6RjA2NGdEMWhpVGlOSFNxRl9ZR3N4c2U2Sy1QZTg5cTV6R0NNaGdi?oc=5",
         "titulo": "Puerto Montt lanza temporada de cruceros 2026-2027 con 40 recaladas y un alza del 25% en arribos"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQa2NXMkRTOTZZRTlLbkVnTG1ZMWM2aWlkVUtaWk9LSEtRVEtxb0FqT0s3ajktRkQxLWt6WS1hZXQ5VDdJVkxYNjBHck9OdUszZHZoX0llc0x2V0U0VWJFYjRVeE56QkY5UmxWc20zYWlmLUJkbVE5eTdQczg5cHVPZ2dWd2lRTk1MZnl4RUJpNzViYWwxbFhQQUJRSHpXbnYyMzJtRTI4cHVTZzIwVmtnUGRCYklxSmtROGFHaXJaQ1hoZ2tqQWI3OThQdFVSaC1TVEFMLTBSR0pibG1vNGhoZUZIdGw0UDBKX3NTX2lUZHJxM00?oc=5",
+        "titulo": "Puerto Montt inaugura temporada de cruceros con 40 recaladas y más de 76 mil visitantes proyectados"
       }
     ]
   },
@@ -308,5 +315,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "a0ccc72c90d9e894",
+    "titulo": "Encuentro de marketing para emprendedores en Puerto Varas el sábado 12 de diciembre",
+    "resumen": "La primera edición de FOCO Los Lagos se realizará el sábado 12 de diciembre de 2026, de 10:00 a 14:00 horas, en el Club Alemán de Puerto Varas. La jornada está dirigida a emprendedores y pymes para trabajar en la creación de contenido y videos con celulares. Organiza Marea Producciones y las inscripciones se realizan en el sitio ponteenfoco.cl.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/foco-los-lagos-reunira-a-emprendedores-en-puerto-varas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T13:40:48.000Z",
+    "detectado_en": "2026-12-07T13:44:29.566Z",
+    "vigente_desde": "2026-12-12T12:00:00.000Z",
+    "vigente_hasta": "2026-12-12T17:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "6ec5a9bd315cf6de"
   }
 ]
