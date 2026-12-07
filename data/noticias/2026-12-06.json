@@ -1346,7 +1346,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT195YVZKN25YVXI0eHNKWHpKT0Z4V1lmbHdhUFZlV1hKUElBQjJoSnp5RlFBSXBxNWlGc2I2NDNnek15Xzg0d3BpVnBkdHZROFZaQjVJcGhWN21QeUdVSFRkOFN1RHQwTXdDM2M3UC05N1FtRkxsRDhZdmVhXzhTVVNKVko5QzRoY013VjhHSWlGVjlYMW5jc2kzaWh4N1RPa3FrWjVwMDFPTGpiWHNfN3FtbTM0UQ?oc=5",
+        "titulo": "Operativo permitió realizar 42 cirugías infantiles en hospitales de Castro, Ancud y Quellón"
+      }
+    ]
   },
   {
     "id": "7ed616766f7caf55",

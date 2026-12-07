@@ -1,0 +1,35 @@
+{
+  "id": "e-199e243578d9155f",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Menor cae a fosa séptica en la Escuela Mil Paisajes de Quemchi",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-07T21:25:24.000Z"
+    }
+  ],
+  "comunas": [
+    "quemchi"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La estudiante fue trasladada al Cesfam en estado estable y sin lesiones visibles tras ceder una tapa deteriorada. El establecimiento y el SLEP Chiloé iniciaron investigaciones y medidas de seguridad. Así lo informó BioBioChile.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-07T21:25:24.000Z",
+      "texto": "Una menor cayó a una fosa séptica en la Escuela Mil Paisajes de Quemchi tras ceder una tapa deteriorada. La estudiante fue trasladada al Cesfam estable y sin lesiones visibles, mientras el establecimiento y el SLEP Chiloé iniciaron investigaciones y medidas de seguridad.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/07/alumna-de-primero-basico-cayo-a-una-de-las-fosas-septicas-de-su-colegio-en-quemchi.shtml",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-07T21:25:24.000Z",
+  "actualizado_en": "2026-12-07T21:25:24.000Z",
+  "fijado": false
+}

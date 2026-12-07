@@ -127,6 +127,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdTVBLVpPajc4TFlMRnhnSmRucndZcmFuVjU0Wm9CZ01ZVGZnd3E0Z0RVdi1qTzU1U0FteFdfLVBxQUZ3RGhkeWwxLUpSQ0dYUjNFbVV1TkZIMmRQdkE0cEFkSS1KTnNJUm8wWWg5Tm5ycGU1bmpwU3BRSzVncmNON3hWdGNpSl9IZVJMbWxfVzN1TFdBT0VIZFAxOGJoRTFFTm9abGdUOVZrTmxvSmZCMVoxbUtGaE01VFdSV0locVJxXzVHODQtNWFTNU8xSTdvTjZkcmU3MGFUYlVjX1J0Qjh2XzR1MXdOc2l0S1VrVG9yVkhWU1JQWmh3?oc=5",
         "titulo": "El Gobierno resalta el crecimiento económico y turístico previsto para la temporada de cruceros 2026-2027 en la Región de Los Lagos."
+      },
+      {
+        "id": "google-news",
+        "nombre": "24horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVmFTV05aN2duUFRvOXJJeEEyZlBubG9GdzRtUUp5U2prVDZueTUzTXZKcVFSbzJweTBKWmFJUXJ3dVhyUDlRMFNoeFhXb3FfMmQtTFM1aVl0N19wVm4zOGRKS1lLWFBiNUhOd09EdXBrMDNyTGl5OG9nNlVnbkZBZEltWWI1ZWEtMlBzLVdWdVFGOWNCS25redIBngFBVV95cUxQQUU2T0RPRWFnRnNveTREbi1uX0RhQTlQZHRURFdta2RhdkdUQm1DT1M0V0JsLWhPMjVIcXJOQ0hJdzdJcjdOSE4xR0s1VnVQU1otbWtpc05WaWx5WC1QZTVxNUdxQXJFSFB5R1ByN3ptNU10LXg5MUROYkxER2dEUFpTTkV5UXMwZW1TM09PWU95OURlRmxLXzQ0aGdiZw?oc=5",
+        "titulo": "Puerto Montt inicia temporada de cruceros con 40 recaladas proyectadas"
       }
     ]
   },
@@ -679,6 +686,97 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
+    }
+  },
+  {
+    "id": "199e243578d9155f",
+    "titulo": "Alumna cae a fosa séptica en colegio de Quemchi",
+    "resumen": "Una menor cayó a una fosa séptica en la Escuela Mil Paisajes de Quemchi tras ceder una tapa deteriorada. La estudiante fue trasladada al Cesfam estable y sin lesiones visibles, mientras el establecimiento y el SLEP Chiloé iniciaron investigaciones y medidas de seguridad.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "quemchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/07/alumna-de-primero-basico-cayo-a-una-de-las-fosas-septicas-de-su-colegio-en-quemchi.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T21:25:24.000Z",
+    "detectado_en": "2026-12-07T22:06:44.181Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-199e243578d9155f",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "755620dda94a94e8",
+    "titulo": "Congreso internacional sobre antimicrobianos en Puerto Varas este jueves 10",
+    "resumen": "SalmonChile y Monterey Bay Aquarium realizarán este jueves 10 de diciembre una conferencia sobre el uso responsable de antimicrobianos en la salmonicultura. El evento se desarrollará entre las 08:00 y las 13:00 horas en el Clubhouse del Hotel Cabaña del Lago.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/monterey-bay-aquarium-y-salmonchile-reuniran-a-expertos-en-congreso-internacional/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T21:24:35.000Z",
+    "detectado_en": "2026-12-07T22:06:44.181Z",
+    "vigente_desde": "2026-12-10T11:00:00.000Z",
+    "vigente_hasta": "2026-12-10T16:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "144cef4f45528250",
+    "titulo": "Bienes Nacionales implementa oficina de partes virtual en Los Lagos",
+    "resumen": "El Ministerio de Bienes Nacionales activó el ingreso exclusivamente digital de documentos y solicitudes ante la Seremi en la Región de Los Lagos. La plataforma asigna un número correlativo único y notifica por correo electrónico. La Seremi mantendrá apoyo presencial para quienes presenten dificultades.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/bienes-nacionales-implementa-oficina-de-partes-virtual-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T20:18:33.000Z",
+    "detectado_en": "2026-12-07T22:06:44.181Z",
+    "vigente_desde": "2026-12-07T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
     }
   }
 ]
