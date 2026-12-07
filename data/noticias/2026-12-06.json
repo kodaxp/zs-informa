@@ -853,6 +853,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTE9LbWZoX21LbXRZQmY2djJUa2htV1NYUU5sckFqS0RtLS1xMXV0d1NPYzVEZW00MDFrMlBXS09XV2Y4bTc4c1l4Y3RYREZlekdIRXB6a1BNeFBTQjJyZjBtcVpqVlNNdkpGdDJlTTlzYkczY3Y4aGRqLTFkYVlEeHM5ZTBRYUU5VlA1Ml9aNWg1UW02cUlyU2hFbXM0UzV6ekZpZUlsdGZ6bDFj?oc=5",
         "titulo": "CORE financia diseño de conectividad en Punta Gruesa para acercar Huequi a la Ruta 7"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Congresista",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNE1KemZPSHdIdmRIel9KRnM5Y0VhMUxYbkhMX1B4Qng4Z2JLbDM5RDNUTmRCcGFRX0ZycG1hdlh6dnc1U1VNRW1jSUE0eW9WZXJUNTZSaVlNN0kxTmxaWmV3UXpHYTdGc04zUTY1TDZudW1tTnlIU2kzNWNHUWEzRXB6dWd6U0QyQ1lqbnJTUHA0V1VIUnc?oc=5",
+        "titulo": "El Core de Los Lagos aprueba $107 millones para mejorar conectividad en Punta Gruesa, Chaitén."
       }
     ]
   },
@@ -1680,8 +1687,8 @@
   },
   {
     "id": "d731d575091f4b02",
-    "titulo": "Inician temporada de cruceros 2026-2027 en Puerto Montt y Castro con proyección de 76 mil visitantes",
-    "resumen": "La programación contempla 40 recaladas en Puerto Montt y 15 en Castro hasta fines de marzo de 2027. Las autoridades destacaron el impacto positivo para el comercio, la gastronomía, el transporte y el empleo local.",
+    "titulo": "Inicio de temporada de cruceros en Puerto Montt y Castro hasta marzo de 2027",
+    "resumen": "La medida afecta a la Región de Los Lagos con una proyección de 76 mil visitantes. Se contemplan 40 recaladas en Puerto Montt y 15 en Castro. La información fue dada a conocer por la Empresa Portuaria Puerto Montt y el delegado presidencial regional, Cristián Palma.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -1723,6 +1730,20 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKdFN3RlIwQ3JRcXNSOHRnRWdZa0o2X3NwUWt2eFVweW9mWHNQOUp0U1hrYk5lX21wMndKNTdpMXM5MWJiQW4wSllWMWFIWUZGS0VvOWtkVUxmenlyWEJqMDVla3Z5N19pRGpoNEQxd01zY0VUM3Nz?oc=5",
         "titulo": "Puerto Montt lanza temporada de cruceros 2026-2027 con 40 recaladas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/proyectan-llegada-de-mas-de-76-mil-pasajeros-y-tripulantes-a-la-region-de-los-lagos-durante-temporada-de-cruceros-2026-2027/",
+        "titulo": "Proyectan llegada de más de 76 mil pasajeros y tripulantes a la Región de Los Lagos durante temporada de cruceros 2026-2027"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Dimension Turistica Magazine",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmRDNG1rR3NfdXVocnBXcWc3MVFxNXR0dXE1bHFwN0hiaWNyYVFuZFFkOXlTcnNKRDJzRlFWVm5BcXI2QTlqYV9EOEJkb0d0YnlqSExrd0t4S0ljRzdWb3VVZnoxbkZFWGkzenl3ZC1FLW9HNC03SDNhT2ZmUzhTaWdLcGJxWjVSZnh6R2xoU1ozZmpDZ2RRSTI2U0wtam8tWlpIeWIzdE52WElFUkNoNmdIS3dveWJC?oc=5",
+        "titulo": "Puerto Montt inicia su temporada de cruceros con 40 escalas y casi 70 mil turistas."
       }
     ]
   }
