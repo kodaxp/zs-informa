@@ -1,0 +1,44 @@
+{
+  "id": "e-133e5d60c077d190",
+  "tipo": "otro",
+  "categoria": "seguridad",
+  "titulo": "Excursionistas encontradas en el volcán Casablanca, Puyehue",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-07T18:18:49.000Z"
+    }
+  ],
+  "comunas": [
+    "puyehue"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Las dos mujeres extraviadas fueron localizadas refugiadas en el cráter Raihuén tras un operativo de búsqueda que incluyó un puesto de comando en Antillanca y labores obstaculizadas por niebla. Personal de salud evaluó a las personas en el sitio. Así lo informaron BioBioChile y CLG Medios.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-07T11:54:49.000Z",
+      "texto": "Equipos de emergencia despliegan un operativo de búsqueda en el volcán Casablanca tras la desaparición de dos excursionistas que no regresaron. Un puesto de comando opera en el centro de esquí Antillanca, donde se encuentra el vehículo de los extraviados, mientras la densa niebla dificulta las labores de rastreo.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/07/buscan-a-dos-personas-que-se-extraviaron-en-ascenso-a-volcan-casablanca-en-puyehue.shtml",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-07T18:18:49.000Z",
+      "texto": "Equipos interinstitucionales localizaron a dos mujeres refugiadas en el cráter Raihuén del volcán Casablanca en Puyehue tras un operativo de búsqueda. Las excursionistas fueron evaluadas por personal de salud en el lugar para verificar su estado físico.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/equipos-interinstitucionales-encuentran-a-dos-excursionistas-en-crater-raihuen/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-07T11:54:49.000Z",
+  "actualizado_en": "2026-12-07T18:18:49.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-07T18:18:49.000Z"
+}

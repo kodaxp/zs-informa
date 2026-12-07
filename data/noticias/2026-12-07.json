@@ -154,7 +154,7 @@
     "detectado_en": "2026-12-07T12:04:13.550Z",
     "vigente_desde": "2026-12-07T11:54:00.000Z",
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-133e5d60c077d190",
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
@@ -647,6 +647,37 @@
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "133e5d60c077d190",
+    "titulo": "Encuentran a dos excursionistas extraviadas en el volcán Casablanca en Puyehue",
+    "resumen": "Equipos interinstitucionales localizaron a dos mujeres refugiadas en el cráter Raihuén del volcán Casablanca en Puyehue tras un operativo de búsqueda. Las excursionistas fueron evaluadas por personal de salud en el lugar para verificar su estado físico.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/equipos-interinstitucionales-encuentran-a-dos-excursionistas-en-crater-raihuen/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T18:18:49.000Z",
+    "detectado_en": "2026-12-07T18:25:17.437Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-133e5d60c077d190",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
       "alcance": 2
     }
   }
