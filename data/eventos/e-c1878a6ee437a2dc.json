@@ -1,0 +1,35 @@
+{
+  "id": "e-c1878a6ee437a2dc",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Congestión vial ante apertura del Hospital de Ancud",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-07T15:42:52.000Z"
+    }
+  ],
+  "comunas": [
+    "ancud"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Advierten problemas en el tránsito vehicular por la puesta en marcha del recinto asistencial. Se recomienda precaución a los conductores que transiten por el sector. Lo informó Periódico El Insular.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-07T15:42:52.000Z",
+      "texto": "Advierten congestión vial ante apertura del Hospital de Ancud",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMm0xMjlnaEZ3b19DYjZkN2JjUkFFcENrZlZ3VFU3bWRBZmtkUTJlcXdfb2FZMlBvSGU3ODZBT2lobjhrTEM4M0huU2xoRS1EWTNhSTdNMnE4N2FVdG1wdXpKUmc5TFQyNEREYnV0TF9uVktNc0lOdG9IamI4dDFJVGxsR2hoYTdkSUR2LU1oUVhqa1hVVlVfbzB3?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-07T15:42:52.000Z",
+  "actualizado_en": "2026-12-07T15:42:52.000Z",
+  "fijado": false
+}

@@ -437,5 +437,98 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "5b6187edf41df367",
+    "titulo": "Vecinos de Panitao denuncian turbiedad del agua potable rural en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOei1MTTRJVTlXdTE0QnFTd21ndEhrYXZlVXhiVl9EdDI0aHVlNmdDT205TkhObFRRenJuNDhlU0hWT21FNjJDaGdtSXRxSVRvWWw2RHZlQmtlWUZBWVlvNlByNmc2ZmIxemM2amdoakhkQmVOY0YtYUpCenE0OXY0dEcwbWM0am41QU5fTEZ1eXlMcUp0bUhoV3FpWXZnMjI1OU03Qjl6OUxfamU2c1VTRg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T15:43:49.000Z",
+    "detectado_en": "2026-12-07T15:44:59.650Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-5b6187edf41df367",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "c1878a6ee437a2dc",
+    "titulo": "Advierten congestión vial ante apertura del Hospital de Ancud",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMm0xMjlnaEZ3b19DYjZkN2JjUkFFcENrZlZ3VFU3bWRBZmtkUTJlcXdfb2FZMlBvSGU3ODZBT2lobjhrTEM4M0huU2xoRS1EWTNhSTdNMnE4N2FVdG1wdXpKUmc5TFQyNEREYnV0TF9uVktNc0lOdG9IamI4dDFJVGxsR2hoYTdkSUR2LU1oUVhqa1hVVlVfbzB3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T15:42:52.000Z",
+    "detectado_en": "2026-12-07T15:44:59.650Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-c1878a6ee437a2dc",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "1039ffb64946e283",
+    "titulo": "Alerta por loteos irregulares en Puerto Montt con querella municipal",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYzhwWXd2RTFfb19kd0ppcEtmMTVZLTkxMFlWQmdocTRDUDVZc3JQc2dsODAwc2VPRkpUUmlsVnJzdjhJQ3VUVnRiUnZ3bzB3MUZfWDRFNXN3SnEyOXQtb2d0N2l0TzFLVW9mNHJ6OWtjemhzRmJKN3BLQnY3Z1R5VTlEenNFc0JTNV9PUS1tajBQa0FSdmRHTVMwRUxWdTVkcThjbXo2MThvVUxnbzhkWDBOV000bUtVd3NtRTZkN0xoandadnFvaVFBQ0FqdHdhYlJwc1hrU0E0cGt4S3dRS0lTaUQySk90anpDYlJNOA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-07T15:23:00.000Z",
+    "detectado_en": "2026-12-07T15:34:48.364Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

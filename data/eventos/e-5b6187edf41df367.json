@@ -1,0 +1,35 @@
+{
+  "id": "e-5b6187edf41df367",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Turbiedad en agua potable rural de Panitao, Puerto Montt",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-07T15:43:49.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Vecinos denuncian problemas con el suministro en el sector. La situación afecta a los residentes del sector rural. Lo informó SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-07T15:43:49.000Z",
+      "texto": "Vecinos de Panitao denuncian turbiedad del agua potable rural en Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOei1MTTRJVTlXdTE0QnFTd21ndEhrYXZlVXhiVl9EdDI0aHVlNmdDT205TkhObFRRenJuNDhlU0hWT21FNjJDaGdtSXRxSVRvWWw2RHZlQmtlWUZBWVlvNlByNmc2ZmIxemM2amdoakhkQmVOY0YtYUpCenE0OXY0dEcwbWM0am41QU5fTEZ1eXlMcUp0bUhoV3FpWXZnMjI1OU03Qjl6OUxfamU2c1VTRg?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-07T15:43:49.000Z",
+  "actualizado_en": "2026-12-07T15:43:49.000Z",
+  "fijado": true
+}
