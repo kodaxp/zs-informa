@@ -145,7 +145,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMXlEMDZ6eXl4WldFampOQ1djTmJ3Ym91elBZZVJrT1N0WTl0ZGZYUkRLOHgzZmlaQVpGUmNBRUZjOUw3Zko0bFgwam4xeXlPWVhieXRzV2NNajU4VTZLOGN0ZWVYX3pvLW1BY2JURDNqYldrUnhla1FRX3hFSzljM3ZJTS1sNzZlUVpvVkhDU2VPTWdSbk1ocUhjODdpdjNSRkZrVFo2bDJOcmcxaEtWemRtcVBWeVRKOC1lak1aMDdDbnM?oc=5",
+        "titulo": "Equipos de búsqueda rastrean a dos personas desaparecidas durante el ascenso al volcán Casablanca en Puyehue"
+      }
+    ]
   },
   {
     "id": "def8cb1083517fc0",
