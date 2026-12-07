@@ -101,6 +101,7 @@ Stories told by several outlets that are not an incident (an announcement, a dec
 - The archive (`/historial/`) shows only what left the home page: news older than 48 hours or no longer in force, and finished events older than 48 hours, each once as its card on the day of its last update. Open events and their news stay on the home page.
 - A finished event that gets a later note (the cause, an investigation) comes back to the list, never pinned, as a Finalizado card with its whole thread, where its last note goes by level and time, for 48 hours; the note is not shown twice.
 - A news with a start date (`vigente_desde`) comes up on its day: from then it is ordered by its start, not by when it was announced. A scheduled water or power cut is also shown as Alto on its first day (only the first: "cortes el 5, 8 y 11" has no cut in between).
+- Inside Medio and Informativo the list goes by the AI urgency score (5 first), then newest; Alto and Crítico go by time. An event takes the urgency of its most urgent news, or of its latest news once finished.
 - Home page order: Alto and Crítico events not finished are pinned at the top; below them, the other open events and the news go in one list by level and then newest, so an Informativo never goes above a Medio.
 - Timelines show the date under the time for updates from another day.
 

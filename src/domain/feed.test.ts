@@ -67,6 +67,47 @@ function evento(over: Partial<Evento> = {}): Evento {
   };
 }
 
+describe('buildHome orders Medio and Informativo by urgency', () => {
+  const p = (urgencia: 1 | 2 | 3 | 4 | 5) => ({ urgencia, alcance: 3 as const });
+  it('puts the most urgent first and the newest first among equals; Alto stays by time', () => {
+    const noticias = [
+      noticia({ id: 'nueva', puntajes: p(2), publicado_en: '2026-12-04T17:50:00-03:00' }),
+      noticia({ id: 'urgente', puntajes: p(5), publicado_en: '2026-12-04T09:00:00-03:00' }),
+      noticia({ id: 'media', puntajes: p(3), publicado_en: '2026-12-04T12:00:00-03:00' }),
+      noticia({ id: 'media2', puntajes: p(3), publicado_en: '2026-12-04T14:00:00-03:00' }),
+      noticia({ id: 'info', nivel: 'informativo', puntajes: p(5), publicado_en: '2026-12-04T17:00:00-03:00' }),
+      noticia({ id: 'alto1', nivel: 'alto', puntajes: p(1), publicado_en: '2026-12-04T17:00:00-03:00' }),
+      noticia({ id: 'alto2', nivel: 'alto', puntajes: p(5), publicado_en: '2026-12-04T10:00:00-03:00' }),
+    ];
+    const home = buildHome({ eventos: [], noticias, now: NOW });
+    expect(home.news.map((x) => x.id)).toEqual(['alto1', 'alto2', 'urgente', 'media2', 'media', 'nueva', 'info']);
+  });
+
+  it('gives an event the urgency of its most urgent news', () => {
+    const ev = evento({ id: 'e-1', nivel: 'medio', estado: 'seguimiento', actualizado_en: '2026-12-04T08:00:00-03:00' });
+    const noticias = [
+      noticia({ id: 'suelta', puntajes: p(3), publicado_en: '2026-12-04T17:00:00-03:00' }),
+      noticia({ id: 'del-evento', evento_id: 'e-1', puntajes: p(4), publicado_en: '2026-12-04T08:00:00-03:00' }),
+    ];
+    const home = buildHome({ eventos: [ev], noticias, now: NOW });
+    expect(home.recent.map((x) => (x.tipo === 'evento' ? x.evento.id : x.noticia.id))).toEqual(['e-1', 'suelta']);
+  });
+
+  it('gives a finished event back on the list the urgency of its latest news, as with its level', () => {
+    const ev = evento({
+      id: 'e-1', nivel: 'medio', estado: 'finalizado', finalizado_en: '2026-12-04T09:00:00-03:00', actualizado_en: '2026-12-04T16:00:00-03:00',
+      actualizaciones: [{ hora: '2026-12-04T16:00:00-03:00', texto: 'Investigan causas.', fuente: 'X', url: 'https://x.cl/b', nivel: 'medio', oficial: false }],
+    });
+    const noticias = [
+      noticia({ id: 'suelta', puntajes: p(3), publicado_en: '2026-12-04T15:00:00-03:00' }),
+      noticia({ id: 'corte', evento_id: 'e-1', puntajes: p(5), publicado_en: '2026-12-04T08:00:00-03:00' }),
+      noticia({ id: 'causas', evento_id: 'e-1', puntajes: p(2), publicado_en: '2026-12-04T16:00:00-03:00' }),
+    ];
+    const home = buildHome({ eventos: [ev], noticias, now: NOW });
+    expect(home.recent.map((x) => (x.tipo === 'evento' ? x.evento.id : x.noticia.id))).toEqual(['suelta', 'e-1']);
+  });
+});
+
 describe('buildHome with dated news', () => {
   const ids = (h: ReturnType<typeof buildHome>) => h.news.map((x) => [x.id, x.nivel]);
   const otra = noticia({ id: 'otra', titulo: 'Abren postulación a subsidio', publicado_en: '2026-12-04T17:00:00-03:00' });

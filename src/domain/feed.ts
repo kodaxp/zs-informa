@@ -27,6 +27,20 @@ function byLevelThenNewest<T extends { nivel: Nivel }>(dateOf: (x: T) => string)
     LEVEL_RANK[a.nivel] - LEVEL_RANK[b.nivel] || time(dateOf(b)) - time(dateOf(a));
 }
 
+/** Levels where the list goes by urgency first; in Alto and Crítico the latest is what matters. */
+const BY_URGENCY: ReadonlySet<Nivel> = new Set(['medio', 'informativo']);
+/** Urgency of an item without scores (older news): the middle of the scale. */
+const NO_SCORE = 3;
+
+/** The list order: level, then urgency in Medio and Informativo, then newest. */
+function byLevelUrgencyThenNewest(a: { nivel: Nivel; urgencia: number; fecha: string }, b: { nivel: Nivel; urgencia: number; fecha: string }): number {
+  return (
+    LEVEL_RANK[a.nivel] - LEVEL_RANK[b.nivel] ||
+    (BY_URGENCY.has(a.nivel) ? b.urgencia - a.urgencia : 0) ||
+    time(b.fecha) - time(a.fecha)
+  );
+}
+
 export interface HomeInput {
   eventos: Evento[];
   noticias: Noticia[];
@@ -125,17 +139,31 @@ export function buildHome(input: HomeInput): Home {
   const followUp = [...open.filter((e) => !isPinned(e, input.now)), ...reopened].filter(inCategory).sort(byEventDate);
   // A finished event goes where its later note goes: by that note's level.
   const listLevel = (e: Evento): Nivel => (e.estado === 'finalizado' ? (e.actualizaciones.at(-1)?.nivel ?? e.nivel) : e.nivel);
+  // An event has no scores of its own: it takes the urgency of its most urgent news, or, once finished,
+  // of its latest news (as with its level: what is new about it is the later note).
+  const maxUrgency = new Map<string, number>();
+  const latest = new Map<string, Noticia>();
+  for (const n of input.noticias) {
+    if (!n.evento_id || !n.puntajes) continue;
+    maxUrgency.set(n.evento_id, Math.max(n.puntajes.urgencia, maxUrgency.get(n.evento_id) ?? 0));
+    const prev = latest.get(n.evento_id);
+    if (!prev || time(n.publicado_en) > time(prev.publicado_en)) latest.set(n.evento_id, n);
+  }
+  const eventUrgency = (e: Evento): number =>
+    (e.estado === 'finalizado' ? latest.get(e.id)?.puntajes?.urgencia : maxUrgency.get(e.id)) ?? NO_SCORE;
   const dated = input.noticias
     .filter((n) => allowed(n) && inCategory(n) && isNewsVisible(n, now) && !n.duplicada_de && !(n.evento_id && inOpenEvent.has(n.evento_id)))
     .map((n) => onItsDay(n, input.now))
-    .map((x) => ({ ...x, nivel: x.noticia.nivel }))
-    .sort(byLevelThenNewest((x) => x.fecha));
+    .map((x) => ({ ...x, nivel: x.noticia.nivel, urgencia: x.noticia.puntajes?.urgencia ?? NO_SCORE }))
+    .sort(byLevelUrgencyThenNewest);
   const news = dated.map((x) => x.noticia);
   const recent: RecentItem[] = [
-    ...followUp.map((evento) => ({ tipo: 'evento' as const, evento, nivel: listLevel(evento), fecha: evento.actualizado_en })),
-    ...dated.map(({ noticia, fecha }) => ({ tipo: 'noticia' as const, noticia, nivel: noticia.nivel, fecha })),
+    ...followUp.map((evento) => ({
+      tipo: 'evento' as const, evento, nivel: listLevel(evento), fecha: evento.actualizado_en, urgencia: eventUrgency(evento),
+    })),
+    ...dated.map(({ noticia, fecha, urgencia }) => ({ tipo: 'noticia' as const, noticia, nivel: noticia.nivel, fecha, urgencia })),
   ]
-    .sort(byLevelThenNewest((x) => x.fecha))
+    .sort(byLevelUrgencyThenNewest)
     .map((x) => (x.tipo === 'evento' ? { tipo: 'evento', evento: x.evento } : { tipo: 'noticia', noticia: x.noticia }));
 
   return {
