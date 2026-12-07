@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El siniestro en el recinto fue controlado y el lugar sigue operativo. Equipos mantienen vigilancia térmica en la zona. La información fue difundida por Cooperativa y Publimicro.",
+  "resumen_actual": "El recinto sigue operativo tras el siniestro. Mantienen vigilancia térmica y refuerzan la seguridad en el sector de La Laja. La información fue entregada por medios locales.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,10 +35,18 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ2U5VEdZUERYdFRiRTVDbHpYdTVWYWItN2RjUVhaMEhBa0RHNUlWVm9XTmVkNXc1bG1BOW02aUVLSFFsSWtJR2Z4VFhjeXRFSlYxdmhrWTlRS3c0U2R6YTV3bmNCQm9NWmpLVVNLMlBibEt4N0o3bXZ1SmN3Z3ZCU0l3anpNVE0wQlJ4cHJEUmd4cUpEOG9LZXlvMy1lYXFTTUdnWTNOaV9HSW9SbUlUdTVUb1Z3MVB5U054QUpmOUlpVHNNX1BwYw?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-07T18:08:00.000Z",
+      "texto": "Refuerzan vigilancia en relleno La Laja tras incendio en Puerto Varas",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GYllkdE9BQWRNY0Npb0ZVTWRwRFBsaC1LaXJZVnlpcjU5d2NfVGthU2M3M3p0ZlFSaEpMYlJ1TzhjSTNpQXRSYUtWdVZBUzhWNGs0ZDRnTTZKTEc2TUdkYm5mVUdtSWluR1JkY2JyQk8waW14a28tbXRn?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-06T19:23:00.000Z",
-  "actualizado_en": "2026-12-07T12:15:48.000Z",
+  "actualizado_en": "2026-12-07T18:08:00.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-06T19:23:00.000Z"
 }
