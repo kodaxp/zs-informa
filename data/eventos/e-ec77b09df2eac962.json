@@ -1,0 +1,35 @@
+{
+  "id": "e-ec77b09df2eac962",
+  "tipo": "otro",
+  "categoria": "comunidad",
+  "titulo": "Manifestación de trabajadores en puente sobre canal de Chacao, Ancud",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-08T17:17:01.000Z"
+    }
+  ],
+  "comunas": [
+    "ancud"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Los gremios realizaron una paralización tras dos accidentes recientes. Acordaron judicializar cualquier incidente y expresaron preocupación por los riesgos climáticos de la obra. La información fue difundida por BioBioChile.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-08T17:17:01.000Z",
+      "texto": "Trabajadores del puente sobre el canal de Chacao realizaron una manifestación de brazos caídos tras dos accidentes registrados en los últimos días. Los gremios acordaron judicializar cualquier incidente, incluso los de menor gravedad, y manifestaron su preocupación por los riesgos climáticos de la construcción.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/08/trabajadores-del-puente-chacao-realizan-manifestacion-de-brazos-caidos-tras-dos-accidentes-recientes.shtml",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-08T17:17:01.000Z",
+  "actualizado_en": "2026-12-08T17:17:01.000Z",
+  "fijado": false
+}
