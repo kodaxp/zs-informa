@@ -770,8 +770,8 @@
   },
   {
     "id": "716b1483dd1be62e",
-    "titulo": "Inauguran paseo en Maicolpué y camión recolector en San Juan de la Costa",
-    "resumen": "Se entregaron dos proyectos financiados por el Gobierno Regional de Los Lagos para mejorar la calidad de vida y el turismo local. Las obras incluyeron el mejoramiento de calle Tranallaquin con pavimentación, iluminación y mobiliario urbano. Informó Radio Sago y Paislobo Prensa.",
+    "titulo": "Inauguran paseo y camión recolector en San Juan de la Costa",
+    "resumen": "Se entregaron proyectos financiados por el Gobierno Regional para mejorar la infraestructura y el turismo local. Las obras incluyeron el mejoramiento de calle Tranallaquin y la incorporación de un camión recolector de residuos por 250 millones de pesos. Informaron Paislobo Prensa, Radio Sago y Soy de Osorno.",
     "categoria": "comunidad",
     "nivel": "medio",
     "comunas": [
@@ -805,6 +805,13 @@
         "tipo": "medio",
         "url": "https://www.radiosago.cl/gore-los-lagos-inaugura-renovado-paseo-turistico-en-maicolpue/",
         "titulo": "GORE Los Lagos inaugura renovado paseo turístico en Maicolpué"
+      },
+      {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/08/san-juan-de-la-costa-fortalece-sus-servicios-municipales-y-la-infraestructura-comunitaria-con-nuevas-inversiones-y-obras-en-el-litoral/",
+        "titulo": "San Juan de la Costa fortalece sus servicios municipales y la infraestructura comunitaria con nuevas inversiones y obras en el litoral"
       }
     ]
   },
