@@ -120,6 +120,15 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd3c5LWRCUWV1LVR1bTdCM1hqRm9LTUh4SzlkMjFiZHRiUWNPb1F6REpKS1hEOWwzSUg2WGtjS1pmZFlnamVzc3VtNThPWUFZY3ZhSnAyems5Q1Fyc28zWENKVDBid3ZBaldqaVJJREdDRUVpZm02RTJuS25jVnZqUndMOUVPbjZTQUFGazZRaFNkQ2cyRHU3WWhkRjBFb3RwRE5VQw?oc=5",
+        "titulo": "Trabajadores del puente Chacao paralizaron obras tras dos accidentes recientes"
+      }
+    ]
   }
 ]
