@@ -2,7 +2,7 @@
   "id": "e-ec77b09df2eac962",
   "tipo": "otro",
   "categoria": "comunidad",
-  "titulo": "Manifestación de trabajadores en puente sobre canal de Chacao, Ancud",
+  "titulo": "Manifestación de trabajadores en obras del puente Chacao, Ancud",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Los gremios realizaron una paralización tras dos accidentes recientes. Acordaron judicializar cualquier incidente y expresaron preocupación por los riesgos climáticos de la obra. La información fue difundida por BioBioChile.",
+  "resumen_actual": "Los trabajadores realizaron una movilización de brazos caídos y detuvieron temporalmente las labores la mañana del martes debido a la preocupación por las condiciones de seguridad tras dos accidentes recientes. Los gremios acordaron judicializar cualquier incidente futuro y señalaron que las condiciones climáticas del sector complican la continuidad de las obras, según informó BioBioChile y CLG Medios.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/08/trabajadores-del-puente-chacao-realizan-manifestacion-de-brazos-caidos-tras-dos-accidentes-recientes.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-08T20:18:19.000Z",
+      "texto": "Trabajadores del puente sobre el canal de Chacao realizaron una manifestación de brazos caídos y detuvieron temporalmente las labores la mañana del martes 8 de diciembre, debido a la preocupación por las condiciones de seguridad tras dos accidentes recientes. Los gremios acordaron analizar nuevas acciones, judicializar cualquier accidente futuro y señalaron que las condiciones climáticas del sector complican la continuidad de las obras.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/trabajadores-detienen-labores-en-puente-chacao-por-preocupaciones-de-seguridad/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-08T17:17:01.000Z",
-  "actualizado_en": "2026-12-08T17:17:01.000Z",
+  "actualizado_en": "2026-12-08T20:18:19.000Z",
   "fijado": false
 }
