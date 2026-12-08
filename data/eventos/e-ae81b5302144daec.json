@@ -3,7 +3,7 @@
   "tipo": "clima",
   "categoria": "clima",
   "titulo": "MeteoChile emite aviso por probables tormentas eléctricas en Los Lagos",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -59,5 +59,6 @@
   ],
   "creado_en": "2026-12-07T14:18:17.000Z",
   "actualizado_en": "2026-12-07T14:18:17.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-08T14:19:17.739Z"
 }
