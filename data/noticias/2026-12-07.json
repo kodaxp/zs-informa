@@ -862,8 +862,8 @@
   },
   {
     "id": "88f3f3e6c5c3d31f",
-    "titulo": "Delegación Provincial de Osorno revoca licitación de camiones aljibe para 2027",
-    "resumen": "",
+    "titulo": "Revocan licitación de camiones aljibe en Osorno para 2027",
+    "resumen": "La Delegación Presidencial Provincial de Osorno dejó sin efecto el proceso para el periodo del 1 de enero al 31 de marzo de 2027 debido a falencias técnicas que afectan la libre competencia y transparencia. El procedimiento será corregido antes de un nuevo llamado en Mercado Público. La medida fue informada por la Delegación Provincial de Osorno y CLG Medios.",
     "categoria": "servicios",
     "nivel": "medio",
     "comunas": [
@@ -890,6 +890,15 @@
       "urgencia": 2,
       "alcance": 4
     },
-    "duplicada_de": "7514fd24334d30f1"
+    "duplicada_de": "7514fd24334d30f1",
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/delegado-provincial-revoca-licitacion-de-camiones-aljibe-por-falencias-tecnicas/",
+        "titulo": "Delegado provincial revoca licitación de camiones aljibe por falencias técnicas"
+      }
+    ]
   }
 ]
