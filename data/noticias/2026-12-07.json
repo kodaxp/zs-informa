@@ -695,7 +695,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Puranoticia",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXBYWnUtTlpQUFZ6ZU51aElJVTVXYldKTmJKS0p1YUVqbkdNNjdIbl9Vb3dieE9xTjZ0VVQ5WG5pVXNTTnVzUXFuQ2hQQmxCM1NDOGJ0SHY0M1h4SEdKNXVsbVRWbmZRU1RBUkpVaEZXZ1BjZjMzdnR1MnZ1cEtxcTlHZlJmTUFib0pjcjFXbFdQOVI0a1NYX0hTLWdubFRja0VjeHlyLVZKUzI1Wnc?oc=5",
+        "titulo": "Rescatan a dos excursionistas extraviadas en volcán Casablanca en Puyehue: estaban con principio de hipotermia y deshidratadas"
+      }
+    ]
   },
   {
     "id": "199e243578d9155f",
