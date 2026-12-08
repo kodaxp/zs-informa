@@ -161,5 +161,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "9fe362042369a624",
+    "titulo": "Exhiben cuatro exposiciones gratuitas en la Casa del Arte Diego Rivera en Puerto Montt desde el 11 de diciembre",
+    "resumen": "La Casa del Arte Diego Rivera en Puerto Montt presenta cuatro exposiciones gratuitas con obras de Mary González, Eduardo Filún, Sebastián Hermosilla y Paloma Valdivia. Las muestras abren al público a partir del 11 de diciembre de 2026 con entrada liberada, según informó la Corporación Cultural de Puerto Montt.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/casa-del-arte-diego-rivera-cierra-el-ano-con-cuatro-nuevas-exposiciones-gratuitas-en-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-08T21:18:03.000Z",
+    "detectado_en": "2026-12-08T21:20:15.403Z",
+    "vigente_desde": "2026-12-11T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
