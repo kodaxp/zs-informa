@@ -1,0 +1,35 @@
+{
+  "id": "e-6d80cc3457624033",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio destruye una vivienda en Chonchi",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-08T21:47:59.000Z"
+    }
+  ],
+  "comunas": [
+    "chonchi"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El siniestro afectó a una casa en la comuna. Personal de emergencias trabajó en el lugar para controlar la situación. Así lo informó Periódico El Insular.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-08T21:47:59.000Z",
+      "texto": "Incendio destruyó una vivienda en Chonchi",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS3g1aGNwa3FybGRqb1FvLXpwMHRfNjFoSTN0c0hod2RuZG84SThnSDJ4cnc2VlVUNk0ycERRc2xaQVRKVG5QNm13Vlg3RExpMWFKX3pIY0JkNm9XVl9oa2lsbk95ZnNLaEN5VjJXamozYi1vT0RhYU5JSWFDMzlubElB?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-08T21:47:59.000Z",
+  "actualizado_en": "2026-12-08T21:47:59.000Z",
+  "fijado": true
+}
