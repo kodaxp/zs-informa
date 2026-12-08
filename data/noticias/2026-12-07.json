@@ -815,8 +815,8 @@
   },
   {
     "id": "35639ba83f5e04f9",
-    "titulo": "Puerto Montt celebrar# 50 a#os de Monte Verde con festival gratuito",
-    "resumen": "",
+    "titulo": "Festival de Monte Verde en Puerto Montt hasta el 15 de diciembre",
+    "resumen": "La comunidad accede a actividades gratuitas el 12 y 13 de diciembre con visitas guiadas, gastronomía y recreaciones prehistóricas. Los establecimientos educacionales participan en tours pedagógicos entre el 9 y el 15 de diciembre. El evento es organizado por fundaciones, juntas de vecinos y cuenta con apoyo municipal y financiamiento del Gobierno Regional de Los Lagos.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -842,7 +842,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/puerto-montt-celebrara-los-50-anos-de-monte-verde-con-el-primer-festival-internacional/",
+        "titulo": "Puerto Montt celebrará los 50 años de Monte Verde con el Primer Festival Internacional"
+      }
+    ]
   },
   {
     "id": "bffc2535fdf2e3cb",

@@ -1,0 +1,36 @@
+{
+  "id": "e-13cb764e4280c8aa",
+  "tipo": "otro",
+  "categoria": "seguridad",
+  "titulo": "Rescate de dos ciclistas extraviados en San Juan de la Costa",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-08T21:20:00.000Z"
+    }
+  ],
+  "comunas": [
+    "san-juan-de-la-costa"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Carabineros y el municipio rescatan a dos ciclistas que estaban extraviados en la zona. El operativo finaliza con la ubicación de las personas. La información es difundida por el Diario de Osorno.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-08T21:20:00.000Z",
+      "texto": "Carabineros y municipio rescatan a dos ciclistas extraviados en San Juan de la Costa",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdnVwSy1KSURoeWNMSUdNd3RLbE9SYm5rY2dCRTJUb2ZzeXFDejFjdVpMMFd0eC0tLWZHYmZCNDhaM2tUcG5kQ1A4amV2d2JNZk90RmxLUW43VkdmRE44al9OVUZhdzBXc1QwdmZiYkY4Nkx0Uzh3dTdjMDMtLUgyVUtrOERMLTFJMUJRRkpUUG5Wa3l5LXNBRmNCU0h0aHJkc29TMUJIOTk0N2JwRlRPWmRnblNsTW5DVW9INldpeVhkRnJDbDBtQzNxMVRDZms2ekxIN3lsNDY?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-08T21:20:00.000Z",
+  "actualizado_en": "2026-12-08T21:20:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-08T21:20:00.000Z"
+}

@@ -192,5 +192,69 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "13cb764e4280c8aa",
+    "titulo": "Carabineros y municipio rescatan a dos ciclistas extraviados en San Juan de la Costa",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdnVwSy1KSURoeWNMSUdNd3RLbE9SYm5rY2dCRTJUb2ZzeXFDejFjdVpMMFd0eC0tLWZHYmZCNDhaM2tUcG5kQ1A4amV2d2JNZk90RmxLUW43VkdmRE44al9OVUZhdzBXc1QwdmZiYkY4Nkx0Uzh3dTdjMDMtLUgyVUtrOERMLTFJMUJRRkpUUG5Wa3l5LXNBRmNCU0h0aHJkc29TMUJIOTk0N2JwRlRPWmRnblNsTW5DVW9INldpeVhkRnJDbDBtQzNxMVRDZms2ekxIN3lsNDY?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-08T21:20:00.000Z",
+    "detectado_en": "2026-12-08T21:30:07.966Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-13cb764e4280c8aa",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "a59678738017bd03",
+    "titulo": "Realizan 42 cirugías infantiles en tres hospitales de Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Electronico ELGONG.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVDg3RGE1QTk5VWZMclJSNnNfT2VHYzhobDBEZm9sMThFeGZXT0U2VG1uS3J4TTJ0cGZzcVZCMG5pR1ZORlFLLTdmMWsyN2lWMllJa1M2YktfaTJBNnA0V05fNHV3RDFHOFdVdm1WRlJ5bU5XZG9Gd1FWdjR5d05VNlJXMklXNWtGM2E0NmdFRQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-08T21:12:54.000Z",
+    "detectado_en": "2026-12-08T21:30:07.966Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
   }
 ]
