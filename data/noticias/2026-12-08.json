@@ -1,0 +1,94 @@
+[
+  {
+    "id": "202db1ce0c38b2f4",
+    "titulo": "Inicia periodo de matrícula escolar 2027 en Los Lagos desde este miércoles",
+    "resumen": "El proceso de matrícula escolar para el año académico 2027 se desarrollará entre el 9 y el 22 de diciembre de 2026 en la Región de Los Lagos. El trámite es presencial en el establecimiento asignado y se deben presentar las cédulas de identidad del estudiante y del apoderado. Informó el Ministerio de Educación.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/08/manana-miercoles-comienza-el-proceso-de-matricula-escolar-2027-revisa-los-plazos-y-documentos-obligatorios/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-08T15:26:41.000Z",
+    "detectado_en": "2026-12-08T15:29:13.099Z",
+    "vigente_desde": "2026-12-09T03:00:00.000Z",
+    "vigente_hasta": "2026-12-23T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "653d03b0cf4801ea",
+    "titulo": "Catastran rutas y beneficiarios de camiones aljibe en Osorno",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SRlgyQ2VCU0xTMDE1WVVmeUhpaWdwektDWndYWHMzSHBFN2w2bUxfUWFRVU94c2tjVFl4Ml8wSWJ3Y3ZNaGdJU2pkTnQ3cXJ2cFNuUWM0ZFBMWHdhaFU3ejAzejBBTUFCTzRhczlEb3lKalc5X09NMDFCUkhOZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-08T15:20:00.000Z",
+    "detectado_en": "2026-12-08T15:29:13.099Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2026-12-12T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "7514fd24334d30f1"
+  }
+]

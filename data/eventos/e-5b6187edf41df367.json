@@ -3,7 +3,7 @@
   "tipo": "corte_agua",
   "categoria": "servicios",
   "titulo": "Turbiedad en agua potable rural de Panitao, Puerto Montt",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-07T15:43:49.000Z",
   "actualizado_en": "2026-12-07T15:43:49.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-08T15:49:17.811Z"
 }
