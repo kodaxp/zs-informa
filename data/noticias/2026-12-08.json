@@ -287,5 +287,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "5a7d92092212f665",
+    "titulo": "Programan Semanas Musicales de Frutillar para enero y febrero de 2027",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xNEVNaUFRS29EUElfVUJrS1hXQ295WUlaR0IwQXJ6d01EdGxHdWhkeG02UURjSVdzZ3FvSl9NRDdpSTVpc1AtNHhmWjc3RHl5dEE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-08T22:15:20.000Z",
+    "detectado_en": "2026-12-08T22:20:18.270Z",
+    "vigente_desde": "2027-01-27T03:00:00.000Z",
+    "vigente_hasta": "2027-02-05T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
   }
 ]
