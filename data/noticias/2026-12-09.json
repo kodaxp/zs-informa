@@ -4,7 +4,7 @@
     "titulo": "Corte de agua en Puerto Montt",
     "resumen": "",
     "categoria": "servicios",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "puerto-montt"
     ],
@@ -24,8 +24,7 @@
     "vigente_desde": "2026-12-09T03:00:00.000Z",
     "vigente_hasta": null,
     "evento_id": "e-13b67a22b00b0ebd",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 4,
       "alcance": 2

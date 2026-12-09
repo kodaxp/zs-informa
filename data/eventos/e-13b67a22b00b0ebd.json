@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Corte de agua en Puerto Montt",
+  "resumen_actual": "La suspensión afecta a los habitantes de la zona. El hecho fue informado por El Repuertero.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -25,7 +25,7 @@
       "texto": "Corte de agua en Puerto Montt",
       "fuente": "El Repuertero",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQmZoTnhrVmRkLXQwNnZ1eGpzaXA4M0dLVUNkSkxWbjFXMkxqNm5yeFlYU0xnTHBzWkd4cEpTbzI2dW8zTVJ3RTNBdWVNaU5KUS1aa25VTldZNVF4UFV3aGpuOEtBVTBBSkMyZnhRWWo5T1p4YUxoRkd6VjUwaUpmSWpXN1RnUVliNm1uS3J0a1pMSXd3a1NtMFFtTE50bzFmVjBneU9qYVNQNkcxQ29TRmxkVEluaVNfZ0RRV0hCdw?oc=5",
-      "nivel": "medio",
+      "nivel": "alto",
       "oficial": false
     }
   ],
