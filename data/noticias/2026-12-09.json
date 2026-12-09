@@ -29,5 +29,130 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "0725650c7a4f4ca2",
+    "titulo": "Volcamiento de minibús en Ruta 5 Puerto Montt-Pargua deja siete lesionados",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "calbuco"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Chiloé",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSmxiWjlsbUE5WnpPSklNckl1SWlJR2tZUHdhdU1GQ1FJZmlsVUxDTEpLSDlvTVRHczRZVWFKTHdja18wY1dDdHc0VnVOQmk3cnBhU0JSa0U3SUtYVmVUOEt0ODV2MUkxNS1rZmpwMFB5TVJfYkM3RnhPRTlyc1JSQ095b1R4RGpObFJEVVZRSXlOMEhBdnc5MWJLUER3Q2VSanUzMXRXNlQySWFSMVFxejZXTVRHLWwzZXROU3l2aGpEdU85cXRqNkVkdWlMM0k2WGtLag?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T17:48:00.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "45282e82b5c17c20",
+    "titulo": "Corte de luz en Osorno el jueves 10 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Vacanudo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVJlUE9jaFR2bDdxWVNrMHMxQ1J3QUNPQVFtQ3lEbWZkSmxnY3d4X0pqdk5ibktZMmdYQkoyZ3dxT2R6TUVncDZaM2EtZ0NMelF2N2dkMjVYcHU4d3ZmTmhlcXhLbkVHUlhyZTkwZTBMYTBxbUFyT1dtc2RVVjMyaktLQjc3TVlrZGk4ZVhFMVFnZDdrZ1BMaVdNMjI5U1ZlbXNrVGFEVV95YnZjWXJEaW9pOHhLVUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T17:36:33.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-45282e82b5c17c20",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "3beeb0a14f2ce122",
+    "titulo": "Corte de agua en Osorno este miércoles por 8 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Vacanudo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEhjSnlfcUtTX2RxcXB0QXBPUVVwd2t5Q05FakVwZUJmWlQzOGxZZU9uQ19iNFRqVjlpT3BYSXllU3o1YkhWSTg2TzVBOVNDY0hCSV8wMVVNQ25peEVoQlU4aXk3VDBuZmN2X1QxcV9wRnFzWURaNnF5dHI2Y0RsREF5Ty1xWURZc0ZSR2piRkFST3JhZFM3M2ZGUVVZcTJkekpXdTRmcmMtYmdSLXRKQ2RR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T17:01:24.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-3beeb0a14f2ce122",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "15b9b6590891846a",
+    "titulo": "Camión derriba poste en sector Pilauco, Osorno, y provoca tránsito parcial",
+    "resumen": "Un incidente con un camión en el sector de Pilauco provocó la caída de un poste de telecomunicaciones y mantuvo el tránsito parcialmente habilitado sin dejar lesionados ni cortes eléctricos. La Delegación Presidencial Provincial de Osorno llamó a los conductores a circular con precaución.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/camion-derriba-poste-en-sector-pilauco-de-osorno-y-provoca-suspension-parcial-del-transito/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T15:09:03.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-15b9b6590891846a",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 1
+    }
   }
 ]

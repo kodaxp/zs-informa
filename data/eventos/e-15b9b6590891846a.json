@@ -1,0 +1,35 @@
+{
+  "id": "e-15b9b6590891846a",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Camión derriba poste en sector Pilauco, Osorno, y provoca tránsito parcial",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-09T15:09:03.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Un incidente con un camión en el sector de Pilauco provocó la caída de un poste de telecomunicaciones y mantuvo el tránsito parcialmente habilitado sin dejar lesionados ni cortes eléctricos. La Delegación Presidencial Provincial de Osorno llamó a los conductores a circular con precaución.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-09T15:09:03.000Z",
+      "texto": "Un incidente con un camión en el sector de Pilauco provocó la caída de un poste de telecomunicaciones y mantuvo el tránsito parcialmente habilitado sin dejar lesionados ni cortes eléctricos. La Delegación Presidencial Provincial de Osorno llamó a los conductores a circular con precaución.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/camion-derriba-poste-en-sector-pilauco-de-osorno-y-provoca-suspension-parcial-del-transito/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-09T15:09:03.000Z",
+  "actualizado_en": "2026-12-09T15:09:03.000Z",
+  "fijado": false
+}

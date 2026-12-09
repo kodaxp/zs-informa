@@ -1,0 +1,35 @@
+{
+  "id": "e-3beeb0a14f2ce122",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Corte de agua en Osorno este miércoles por 8 horas",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-09T17:01:24.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Corte de agua en Osorno este miércoles por 8 horas",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-09T17:01:24.000Z",
+      "texto": "Corte de agua en Osorno este miércoles por 8 horas",
+      "fuente": "El Vacanudo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEhjSnlfcUtTX2RxcXB0QXBPUVVwd2t5Q05FakVwZUJmWlQzOGxZZU9uQ19iNFRqVjlpT3BYSXllU3o1YkhWSTg2TzVBOVNDY0hCSV8wMVVNQ25peEVoQlU4aXk3VDBuZmN2X1QxcV9wRnFzWURaNnF5dHI2Y0RsREF5Ty1xWURZc0ZSR2piRkFST3JhZFM3M2ZGUVVZcTJkekpXdTRmcmMtYmdSLXRKQ2RR?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-09T17:01:24.000Z",
+  "actualizado_en": "2026-12-09T17:01:24.000Z",
+  "fijado": true
+}

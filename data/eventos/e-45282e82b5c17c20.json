@@ -1,0 +1,35 @@
+{
+  "id": "e-45282e82b5c17c20",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Corte de luz en Osorno el jueves 10 de diciembre por 6 horas",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-09T17:36:33.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Corte de luz en Osorno el jueves 10 de diciembre por 6 horas",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-09T17:36:33.000Z",
+      "texto": "Corte de luz en Osorno el jueves 10 de diciembre por 6 horas",
+      "fuente": "El Vacanudo",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVJlUE9jaFR2bDdxWVNrMHMxQ1J3QUNPQVFtQ3lEbWZkSmxnY3d4X0pqdk5ibktZMmdYQkoyZ3dxT2R6TUVncDZaM2EtZ0NMelF2N2dkMjVYcHU4d3ZmTmhlcXhLbkVHUlhyZTkwZTBMYTBxbUFyT1dtc2RVVjMyaktLQjc3TVlrZGk4ZVhFMVFnZDdrZ1BMaVdNMjI5U1ZlbXNrVGFEVV95YnZjWXJEaW9pOHhLVUE?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-09T17:36:33.000Z",
+  "actualizado_en": "2026-12-09T17:36:33.000Z",
+  "fijado": true
+}
