@@ -1,0 +1,34 @@
+[
+  {
+    "id": "13b67a22b00b0ebd",
+    "titulo": "Corte de agua en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQmZoTnhrVmRkLXQwNnZ1eGpzaXA4M0dLVUNkSkxWbjFXMkxqNm5yeFlYU0xnTHBzWkd4cEpTbzI2dW8zTVJ3RTNBdWVNaU5KUS1aa25VTldZNVF4UFV3aGpuOEtBVTBBSkMyZnhRWWo5T1p4YUxoRkd6VjUwaUpmSWpXN1RnUVliNm1uS3J0a1pMSXd3a1NtMFFtTE50bzFmVjBneU9qYVNQNkcxQ29TRmxkVEluaVNfZ0RRV0hCdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T10:05:33.000Z",
+    "detectado_en": "2026-12-09T10:11:57.891Z",
+    "vigente_desde": "2026-12-09T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-13b67a22b00b0ebd",
+    "validacion": "sin_verificar",
+    "nivel_propuesto": "alto",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  }
+]
