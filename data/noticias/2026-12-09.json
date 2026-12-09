@@ -338,7 +338,16 @@
       "urgencia": 2,
       "alcance": 5
     },
-    "duplicada_de": "144cef4f45528250"
+    "duplicada_de": "144cef4f45528250",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPLWVlN0JZbThGNEVzNTdvdTA2dnJmTXctVGNaUDBUNG02X01IWVBvSGx4aWl1VEo5aUZWV2k3UldZTE0zdnFybXYyakdMNHl0QW9IOUpJN0FDajJteE50dUxiOExZOHRIRFM2cU9sUGFMWGRJeFI1QUJKakNwZjZRQU0wMjJNcDZ2YWd0QkxQLVk4LW1WaTRSZklvQktINVNjeEE3R09ObkhCZi11WGNyY2JPYlpHRXM0Ynp1SjVCcGxVNnBBeFZVMHd3R0xKaWFHTXFsVWVjUWpTVGg4VFNDM0hvU05BOWdDa3lhcjJtVW5nQkh2V1RZbkFGbm8yY1RUblhIYWM4S0h2RmJ1YXZLdGJJd2fSAZoCQVVfeXFMT0VibWRBZk1oMng3NHNWdUxza1RZMWxuLUVmOUlDS2Rsc3VsQm52c1pKamRrdW1fSjEzcEdTLTZtY25HaFh4QVMyc0VCY2NiX3Jmam5tanNaQkNfbE15ZGk5V09tQ1QtQURscHFwaFpLVXI5TnNTNmhVUkhsNWlGeHJTX0U2UXpqdDZXMzNqd3h3RjZ3Nzl5RE5GOUx4cl9oR1NGT0lROUJfM0I3d191dzg2Sl9WT1hJV19TU1lPLXI0b0NUWjVkeFFfX2VYSTFMZ1FVRGY2dmhQX21ib1ZoT0pEYS1KMVA5dTExZFhTanpfaV9UZnhQRUc5dWh1cGJFTzZyaUdnQkNGZVp3SldUajVaeDZ4RENxWE5n?oc=5",
+        "titulo": "Bienes Nacionales implementa Oficina de Partes Virtual: ingreso de documentos será exclusivamente a través de plataforma digital en la Región de Los Lagos"
+      }
+    ]
   },
   {
     "id": "6adc7df75121604c",
@@ -459,6 +468,99 @@
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "0b6fcb17a1c0cc63",
+    "titulo": "Nuevo Hospital de Ancud inicia atenciones con ocho pacientes en Imagenología",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObnBmRjBPdmZqbnRGQkxER01MQTVtZWtTcFMzQ1Q3aG53eldkWWxpMWRRYlRHdm1pR1l6eFBONHNveEFhaVdpV1c0RVkzQXJFUXpHTldqMVkySHB6NEZLSUpBaDZUSnEwZFNjc0hCbFBwUjJkZTlfVU1fZ0pVOEI4QkxoZ1BLNXVVWjZUYzRTZ1YzX3hKMjljNHFqSVRaV3hzbEdKUzhn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T18:48:32.000Z",
+    "detectado_en": "2026-12-09T18:52:53.753Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "0208e2a39235631f",
+    "titulo": "Puerto Varas organiza la Regata Beach Sprint 2026 este sábado",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51SHU3VmVZRlZTbUR5WjF1dEpXMGhsRVFSdG1mT1VVY1lBcHRmMXRoWENzTmFrMmE5Qm5KVllOTVozYTdDWFFNOUxCU2dEc09ZNlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T17:36:57.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "2d6d262b6e73970c",
+    "titulo": "Reportan accidente minero con una persona involucrada en Mina Fresia",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "fresia"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "FM Plus",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkE1bEpJTjJkQnAwcDBHM25hYmtULWNyQURNcnI1M3p3dDllczVORlYyWkJLTy1KemJkeG5zZmFXMUNra3ZsMFpueHYxR3hTTmtqX3JDVm9mTzBaRE05WHNPUkhvQWdfRjJBdmNuZjR3VU5PS1JjOWlsM3ZFbUk4ekktNHp3SF9CZ0U5eEpTdHlmd1A1WEF5eWpMaDYyVnFpYkFCSkMxVQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-08T22:05:29.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
       "alcance": 2
     }
   }
