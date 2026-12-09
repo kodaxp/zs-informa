@@ -903,5 +903,36 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "3ced15c15b689784",
+    "titulo": "Pronóstico de niebla y lluvia para este jueves 10 de diciembre en Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXdKTnloeDNwOEc1YWpDUU5QTlJraUlDY1VINUwzRHdGYm40UlNKY1o2OElzUlhNV2pYV240SFlBTGtZODNabnFtRkZMTENLRXR1Q2VqRUU5eTJYOE93cnJfLUlPdjg0ZFd0aEN6R042b1VjWnRWbWRZNG1nZFp2NjVtMy1VeDNCUExSbEpwWTN1NHd3V3ZjQVB6em1hRTNrZDFhZmVUWEFxd2IwNkNlYlFuZTZGSmZlYmV2STRyNUZadi04?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T22:16:18.000Z",
+    "detectado_en": "2026-12-09T22:23:20.569Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
