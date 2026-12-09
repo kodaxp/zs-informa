@@ -368,5 +368,98 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "3b1798a10551ebd5",
+    "titulo": "Inauguran pavimento en calle Futaleufú",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "futaleufu"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "NoticiasNQN",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM2lQUDZZWC1PbEJzbUVVWkFMc0d5OWZjc3JLMVNndEl1YkdKVEYwZ21NMGI5QW5qaGc5RE1vM3hrQXlIM2VfdFhKeHdveFRNdzBQYWxDdzk1NnpRUDVzOFhFRVYya2RoWFU2dnJ3LUFaN2dOaVE1LUtGdGo2a0tjUTB3cEdfSGhjeTNFelAteUFudVJULTF1bjhsQm56SlotN0pNRXowQjhqVTZGM1Q4SGJEcTRFWVYwTmdGbTFYd1g1d1BnYXZZ0gHMAUFVX3lxTE5tYk9EMHhGYV9ZU2tFM1FqdTVMMTB6TWtDYl9YeklEQW1OMkFjb0t5U0F0V3FQN3hBamcxSFQ2UXhRekZUcWJqNFRwUFpxS1I5XzlxWXZId1ZMMVI3Nk8zcHV1N2JBcWFNQWIyTlVvLXdyRE1tRVJ0NnEtNkR3Qmt4TTlRblZITE9Hd0pkR2V0aXBUUDZlM2xNUGFnM1J0cmpVc1lGcnBYYXBUUjBqLV8zRDhXRDdNV3BYUVA3SzRIMk5QQnhONWR3V0tIaQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T13:05:27.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "7e797ce653495af9",
+    "titulo": "Implementan cámara hiperbárica para buzos artesanales en Quellón",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Revista AQUA",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaF9jTFNLS0d6MWZnY1ZHdU1TMTkySXNDdVZaaGhBel9LblJKYzgtMlBDOFc4N1RFQURhc1ZOYi1sUDJnZE9LNExfQ0xpRVRUV0JScXhfR0hMMFZTNmZLMGYxYkNRMzBwandjMWdzWnBlN2RQaGY1aXlwdGlVaERnSGg0aTd4bjRTdEhobTdpcTRQMlRPMDIzbjhHbkxpR21ydnhHMUt2TzVXZEk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T13:03:26.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "f710b02f78ba46ac",
+    "titulo": "Realizan traslado aeromédico de paciente crítico desde Puerto Montt a Santiago",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "| Fuerza Aérea de Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGtMVHQwY05jVXgwUU5XUDBma1U2dlY5S1ZIeWFGOEhyQy0tbUFkZUNZdGFMRFdqUldUbDhNanhSNUpzT2dNQS1GT1ozRHg1SXpocWkxdTVKTnVwc3dkcEJ1ek4zVmctOTlaTGxjcG5jZVlFeU5Kdm9Vai03ZHJIZFN3UlFNUG5tQi1CbVV1Yy1XenItR09N?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T12:36:00.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
