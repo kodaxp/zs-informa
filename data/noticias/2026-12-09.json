@@ -623,5 +623,68 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "cb3e87125e5f6460",
+    "titulo": "Tres productores de Chilot ganan medallas de plata en certamen CatadOr 2026",
+    "resumen": "Tres productores campesinos de Chonchi y Ancud obtuvieron medallas de plata en el concurso CatadOr 2026 con licor de cauchao y sidras artesanales. La delegacin particip con el respaldo de INDAP, que entrega asesora tcnica y canales de venta a los agricultores.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "chonchi",
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/indap-impulsa-a-productores-de-chiloe-y-logran-medallas-en-catador/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T20:18:24.000Z",
+    "detectado_en": "2026-12-09T20:23:00.151Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "eb3a7c99a98f025e",
+    "titulo": "UACh lanza proyecto de tres aos para anticipar brotes de caligidosis en la salmonicultura",
+    "resumen": "La Universidad Austral de Chile en Puerto Montt inici una iniciativa para anticipar brotes del parsito Caligus rogercresseyi mediante modelos predictivos. El proyecto cuenta con financiamiento del Gobierno Regional y busca reducir las prdidas y el uso de frmacos en la industria.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/salud/uach-inicia-proyecto-para-anticipar-brotes-de-caligidosis-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T20:18:11.000Z",
+    "detectado_en": "2026-12-09T20:23:00.151Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
