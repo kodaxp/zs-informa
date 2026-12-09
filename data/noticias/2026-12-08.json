@@ -349,5 +349,36 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "6788fe7141b23ce3",
+    "titulo": "Semanas Musicales de Frutillar 2027: tabla de nueve conciertos de las 19:30",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "DUPLOS.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3NvblBoTEF6M2JIZUt6RXBheEtHVG5ZNDI4WmxFb2pldnRCN1l0aWI5QzZHamRfTTZPMWt6SFIxdGU1VG5kUEZxNlhTYU14TFdfU2ZqUU1hV2dIZlJnZmhPNV9iUFFkWm1BQmQzdzdPM29kY1RnS3VJbE91YnNkVWpZcFEwbjFnb0hDTTd4N0FoR3dHRkZ0a0cxR3otUU9mT3lCQUdobmVzSGJsZEtIQnN6Vm5JT3FpY1VVMEwtMA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T00:57:00.000Z",
+    "detectado_en": "2026-12-09T01:20:46.124Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
   }
 ]
