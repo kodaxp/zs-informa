@@ -686,5 +686,36 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "2e4e90318bb328e6",
+    "titulo": "Destacan avance de la interconexión vial Alerce-Puerto Montt",
+    "resumen": "Las obras de la última etapa del proyecto vial entre Alerce y Puerto Montt avanzan con normalidad y según los plazos planificados, según destacaron autoridades del Minvu y Serviu Los Lagos. El proyecto contempla un plazo de ejecución de 630 días para mejorar la conectividad del sector nororiente.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/destacan-avance-del-proyecto-interconexion-vial-alerce-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T20:36:48.000Z",
+    "detectado_en": "2026-12-09T20:43:05.640Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
