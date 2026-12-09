@@ -348,7 +348,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "pulsoangelino.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOEFuN1liM2FBa2had2pIV2xjTkVGZkxjMjhuZE5fV3JZRXZtNF8tNV9iamdIbGkwUGFRcHhSRjZFODg4Q3BqUjRhYzhtZzA4akRaTW5jYVJpZy1qbmlyRFdCSENWaEZnMk54U1FaV2k5aHFxU2ttaFdqdEQtY1BtTTRTbTNzdXdxNGhoTjJxMGVONkFhcDIxU1pqRDNrTjg?oc=5",
+        "titulo": "Ante el alto desempleo, Puerto Montt solicitó al Gobierno agilizar…"
+      }
+    ]
   },
   {
     "id": "6788fe7141b23ce3",
