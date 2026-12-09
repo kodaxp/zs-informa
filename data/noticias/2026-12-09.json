@@ -154,5 +154,104 @@
       "urgencia": 3,
       "alcance": 1
     }
+  },
+  {
+    "id": "51fa3261ea134f50",
+    "titulo": "Consejo Regional solicita mejoramiento integral de la Ruta 5 en Chilo",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNREJ4Z3ZEYVBSLVFXcU9CQWJNcm92R2I1WUZoRjdPYkRIcG1fdUFXV2FaN0EyZWNsS2pwTGNwYVJ5TThEWm9lc25TRnlZOF9hek5QbjBLbC1CMExhSGNjeXhpZllZdGpRUFE3SkFQRjB2ZTc0T2FVTklHSFlGSVZVamJRRjBFWjRmUGo3bkRtMWR4NGZHVXcwZUJ4dG5wQWF3WjJ3Tkxn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T12:03:24.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "e7c679407fdedf48",
+    "titulo": "Primer encuentro provincial de familias de acogida en Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTNkQmZIMnZDNVJyWDI5Qm0wV0poX1pGc0w2NHozSWg3NU0zVTZENFpNX0ZHVDVFZ3dOeTJVRHI3OUZqZ3FCS1M1ZWFUSm5qT1FObHBNUjlsbFRYOHNGY3ZjbFhkR3dKS1dRMUhfVUVyNWhfTHBKTDRNWWxab2ptMEtzVXV2TXNXZGx3QkpEek9IQkcyUmllZGtxQ2tESjVBY2xiMlN3SV9uQUFLbHc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T18:00:41.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "0e6dd0491e24daab",
+    "titulo": "Licitan transporte marítimo de combustible para islas menores de Quinchao",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNDBSbGQyWWphMlRxWDd6SFlsRTJKa3FwV1VpRDhQOFdpU2ZhcWRNRXFkOFJ3eWFUTVhuNlBfMnN6Q1lSV3hMLVhLdk1IYmxTUXZVVDB4cFNBVlBFaFY3NzF1ZDM2SUZld2drOThpQzl6LWR1NENVYXpWYVcxY1BoMzRuMnhZenlPblNDbXRhS08xOVh6?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T17:55:36.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
   }
 ]
