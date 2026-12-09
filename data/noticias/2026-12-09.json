@@ -779,5 +779,98 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "2b7623884b2a31bb",
+    "titulo": "Corfo abre becas de formación en construcción naval en la Región de Los Lagos",
+    "resumen": "Corfo Los Lagos abrió la convocatoria a dos programas de formación en construcción y reparación naval, incluyendo un diplomado con la Universidad Austral de Chile. La iniciativa busca potenciar el empleo calificado y consolidar a Puerto Montt como polo industrial.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/09/corfo-los-lagos-fortalece-su-vocacion-naval-abren-becas-para-formar-especialistas-en-construccion-naval/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T21:52:11.000Z",
+    "detectado_en": "2026-12-09T21:53:08.423Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "d4864c068e8e3306",
+    "titulo": "Pronostican lluvias para este jueves 10 de diciembre en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFI1akpkY04zcUEtTnhpSHcwOUE3RGk1S2ZaUHIzUTFvLUctTmxyZXg2V0I4bGJMN1dfTEN2ZHYxVEhNVG5zeDVoR3BYY09FbjlmaDdIZERaQVJPS09lYWhBZFdObTczOEpycHRrY0ZyTXVTd2ZzU3Q5c3h5cWhjcTMzLWkwWThXX2w0NzZtSmQ4b0dDTERDdUhJZm5NTVdXMUxVcHNncWY2aWs4ZUxwX1VHNUJTRE8zeVlLSVIwWmxuY1VqSHlz?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T21:46:18.000Z",
+    "detectado_en": "2026-12-09T21:53:08.423Z",
+    "vigente_desde": "2026-12-10T03:00:00.000Z",
+    "vigente_hasta": "2026-12-11T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "95d851294ecfeffb",
+    "titulo": "Presentan show de Los Rancheros de Plata en MDS Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBncTduNmw4eTl0Mmc5OW9JM1Rldk96aWgtZEVaMWozSVlPVWFQd3M0Q3BOMmNBTmJaZlh6OHc2UjdaaTVCSUZGNjA5N3l0UVlnTEF4Q2JEQkFMYno1RGpxUVhGU2VlYlJTUW5MNXpxREJPVlV2OUkyTWltMk5FRm8?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T21:44:00.000Z",
+    "detectado_en": "2026-12-09T21:53:08.423Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
