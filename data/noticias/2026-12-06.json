@@ -1382,6 +1382,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT195YVZKN25YVXI0eHNKWHpKT0Z4V1lmbHdhUFZlV1hKUElBQjJoSnp5RlFBSXBxNWlGc2I2NDNnek15Xzg0d3BpVnBkdHZROFZaQjVJcGhWN21QeUdVSFRkOFN1RHQwTXdDM2M3UC05N1FtRkxsRDhZdmVhXzhTVVNKVko5QzRoY013VjhHSWlGVjlYMW5jc2kzaWh4N1RPa3FrWjVwMDFPTGpiWHNfN3FtbTM0UQ?oc=5",
         "titulo": "Operativo permitió realizar 42 cirugías infantiles en hospitales de Castro, Ancud y Quellón"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3RONWYzWlBIWS1DZTRURFVocDRiWVQtSS1qRjJQWVlWWHdobTl4UHFCN2hmVkVRSzg2cmxDaW1kOS1NLWQ2ZGNuNlJhQ1VIbi1RZ09VLUxKUm1fRFVONmM3aFFwS0FTOXhjakk2SktrTS1MVGFyOGRyNldwajBoek8xd2lUQWMzNEktRmluSFhCNUNRYi1iSlZTdjhHa3JLaXNQaXdubmVHYk9Sd182ampEcGlUY1N4aExWclhR?oc=5",
+        "titulo": "Operativo quirúrgico infantil permitió realizar 42 cirugías en tres hospitales de Chiloé"
       }
     ]
   },
@@ -1723,7 +1730,23 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRGtNcXJoRE96czJDTUU5SnF4N2hReXF3Zk90dkktOUEyeEliMUhVNFdjRVdMd1NBSERGdDlwMG9qdV8zZ1lzQ1NoNWZYN1pzYzJ3REE5TmlCS05lRXRkTkx3QTRlUWZtVHZCcnd5cll4TzNfbUM4a0FkZkNsZzhlZTJVb1dDTHF1d3FnOWJRVjRxb0Q4Z3E2X1lZbG9XN0M4UFE?oc=5",
+        "titulo": "[VIDEO] Reportan presencia de ballenas jorobadas en el borde costero de Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "La Cuarta",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbVlaOXFGQk84SExwZ0hnWFhSZEtkUU1TTzBkV2RCLWlnei1WV04xV292RlZBR1V6RmY3T3ppQVVsRThHRzNpOG94Zmp2UE5HaXBmVHpLNlB5cGJjSFNHUGhXSUNtbnMxQzJoU3FhQVlVSGU4NVRWSXB4bU5teURLTTJYeWJJdFJrUlVxb1o1RS1zLXZxdG4tMjJGbVdPTmdFeU1TVE42N0lRZUlOUnUtaGppN1ZpZw?oc=5",
+        "titulo": "Hermoso registro: Ballena jorobada fue avistada en la bahía de Puerto Montt"
+      }
+    ]
   },
   {
     "id": "40d17c783a642cea",

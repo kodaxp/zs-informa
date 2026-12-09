@@ -811,7 +811,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByZVlYcGNXaDNNNFp1anV3MFpJZmdPOGp4Q04tLV8yUHo0c21VbzVVV0tMXy1LYXNIWHpwNm94cnpnU1pZSkF6OGxHYnlGNWVCTWc?oc=5",
+        "titulo": "Bienes Nacionales implementa Oficina de Partes Virtual"
+      }
+    ]
   },
   {
     "id": "35639ba83f5e04f9",

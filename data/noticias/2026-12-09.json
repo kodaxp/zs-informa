@@ -60,7 +60,23 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMWxBMmVLSHg2emJseUYyX29SbEtXRl9CNnZla3JhNTl2ampmN1JLR1JvZUxFcXhBN2xOZ2Qtb0YxeFJIT2NlTEV2VS1wRjNTX2EtbGZJTzZSWTJHaEMzMlM1UlNJby1RM3VxOUsxbE9sRXdDTW5BWDViQTc5MVp4WFp1eWdCTjM3aDlOSzJZTkVDRzVfNnk3Z2JZQm9ybVlWQnVnN0pBMDNHbDA?oc=5",
+        "titulo": "Pasajero quedó lesionado en volcamiento de minibús en la Ruta 5 en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jdDVTRFhHNWJYZGE2LWRZNGl4YmFha2NNVFF6ZEdveGVTT3NxZ0VVVGRqd0NRME5vVm9XNHJWRERUaW5WS2NaRlRsVDQyVFhUdTFXTXRrMUprTlZlUE5TV3JzQW5fMUktSlRNUXZEYTVFazhLRjNralI0X3lsV2c?oc=5",
+        "titulo": "Microbús con 20 pasajeros volcó en la Ruta 5 Sur en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "45282e82b5c17c20",
@@ -252,6 +268,105 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 2
+    }
+  },
+  {
+    "id": "37004d5a77bb1ff7",
+    "titulo": "Encuentran prendas y objetos personales de Carlos Ancapichún en Puyehue",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "NoticiasNQN",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ1RVVlRmVW9ZcVRveEhaRkRoXzBDQUtYd2k3QWpZVHFZaWR1cTAzUVY3RTUxaWdmMWJtSWpldFZOamFCVFBuRy15dVJzblBWRUdvc2liQ1RhQmVOWGRqTGhpRmRrR21PSU9obkJxV0FrNE1GdndSU2dpUkZQQ2h4bEFoeGRvOVdRYkJ5VWNkWFgyY2laUF9TVDlTbTRqdEFZai1JQWFKSVJuYktlWk01QlI2NWF0MUR4X2JIblVwMWVhdVJ0WmlodWM1LTlfcUY1WmFsM09udlNqNUF4Z0JXNTV1Vi1SRmZWZHhUetIB8gFBVV95cUxPaF94dmo4MXdPQXhQdkNXeXRVNDFBVkR2bnZhcERvdTMxWnE4ZHZ5ZjBUUDJIdGwySzl1bVZteTJkTjRSM3otajk2QTh6cE9TdEd3T2dIakt1RGR1NVUzQ0QyMjF6anh2N1pHS0JOY2NoaGdkS2JIaXdmbXBSVmRsbWh1YUFlaTREaXR3UGlPYmVEaTlQY2ZFMUlCRV93TUpaUF9uXzNFTVI0Wktxcy10Ti0wQmtVbnNMZ29mZHlzNmNubUFxYnVXWXlZZ0N2LUhxN1BzalhwVVVxZ012MnZycnpnVmg2VjdiVV9XeUV2MHBOZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T17:21:12.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-37004d5a77bb1ff7",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "La Angostura Digital",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUEVUR2h6ZTZ4T1hzeGxUc1VEZUFQNlFNeXp4eHRLSTJfdnhPQnZpVDVjRDJDcm10UTk1M1MzbHlqTHlCeFdfaEU1SWF0ZWFCVVltOTFaSlZjUVo3UG9aMTJLQTJTMFFENmliOTM3ZWN0T0ZWbE5jUUxTelB6RDAxeTkxRDRua0I0Tk5WcUpZaEVsZlNUVUllT0xsMjhDT29mUGJ3MXZHNTFUYTFfaEdNY19Xb2M5NmNmcmRoX2JGSVhJNnlwRmIzRjBrd19vS2Z2YTNDdnNfU0trU3RMQ01B?oc=5",
+        "titulo": "Hallaron prendas en la zona de Puyehue donde desapareció un querido vecino de Villa La Angostura"
+      }
+    ]
+  },
+  {
+    "id": "22834cdba785c2f6",
+    "titulo": "Bienes Nacionales implementa Oficina de Partes Virtual",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByZVlYcGNXaDNNNFp1anV3MFpJZmdPOGp4Q04tLV8yUHo0c21VbzVVV0tMXy1LYXNIWHpwNm94cnpnU1pZSkF6OGxHYnlGNWVCTWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T16:45:45.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    },
+    "duplicada_de": "144cef4f45528250"
+  },
+  {
+    "id": "6adc7df75121604c",
+    "titulo": "Pronostican probables tormentas eléctricas para este miércoles en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3d2U3pMM3NOUlRnS1Nsa1hTTGRlYVVpa3VhRF9CMkNCaF9PeW1nNzQ0Tl9sT3ROeTNaN1V1R3pXUVRsREF3eDJrY1BhaWpUNGZTZUdvS3NyUTI0RFFpNlhGQ29JeUVWTHNaQmF5T0taaVhTRGRxTldkbXpNZFlMbklMMTJKcUJMcFlN?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T16:18:54.000Z",
+    "detectado_en": "2026-12-09T18:02:41.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
     }
   }
 ]
