@@ -748,5 +748,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "0b33f4b6552eaa96",
+    "titulo": "Colisión múltiple en Ruta El Tepual, Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWJRRmhYLTJqdnhoV0VUb2UtTVJJVFlIYV81MW5pcjBMc0NpQTJWWl9pbjJ2emRNV3dodlBGZS05Q29YaDFXYVBmUGJ5eldMMFd0M1F1QldPc3NZbnMwdGtBbTJsbWFXNlRZdkhDSUZNckpyMjNwSkZCMlJyQ1JsTC11U3liY1ExWVN5WnZBdE45NnFTVjUxNlZlSjIxSWFPc2hjb3o3TVBPUzhsOExDYzJwQ0wyQWxRbHZ1OHM5Zw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T21:11:00.000Z",
+    "detectado_en": "2026-12-09T21:23:05.678Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
