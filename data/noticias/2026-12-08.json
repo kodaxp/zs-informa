@@ -380,5 +380,36 @@
       "urgencia": 2,
       "alcance": 3
     }
+  },
+  {
+    "id": "7048e7fec41306a7",
+    "titulo": "Enero de 2027 sería clave para concretar el inicio de vuelos del puente aéreo Puerto Montt-Bariloche",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdzFrQUJmc1FOYXRibnJEVXJ5WEh1dnRiTS1GM3hKSEptbDZXR01JLXQ5bC0yRE9XTTZubWN1S1BzOEkzZHlnQy03dU5wZHpxQUxXaVlDSGJCRlNhRWl0cVJkVU01TWtKbHBmLXNBSUpjbmZTWlkwYkxGMGw0cWoxcFU2NHJUbnBpY0p4bmx6blNKLVkxRU5nOHBmRC1MdEdxaFZIWVA3SEQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T00:58:00.000Z",
+    "detectado_en": "2026-12-09T01:30:42.171Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
