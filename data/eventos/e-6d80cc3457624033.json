@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Incendio destruye una vivienda en Chonchi",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-08T21:47:59.000Z",
   "actualizado_en": "2026-12-08T21:47:59.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-09T21:53:13.689Z"
 }
