@@ -872,5 +872,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "14cf96991d866788",
+    "titulo": "Equipo de Los Lagos obtiene primer lugar en Nacional de Robótica",
+    "resumen": "Estudiantes de talleres al alero de la Universidad Austral en Puerto Montt ganaron la Final Nacional de Robótica y Videojuegos 2026 en Valparaíso. La delegación regional estuvo integrada por 32 estudiantes que participaron en distintas disciplinas científicas y tecnológicas.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/09/equipo-de-region-de-los-lagos-obtiene-primer-lugar-en-la-final-nacional-de-robotica-y-videojuegos-2026/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T22:10:29.000Z",
+    "detectado_en": "2026-12-09T22:13:15.665Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
