@@ -2,8 +2,8 @@
   "id": "e-15b9b6590891846a",
   "tipo": "ruta",
   "categoria": "servicios",
-  "titulo": "Camión derriba poste en sector Pilauco, Osorno, y provoca tránsito parcial",
-  "estado": "en_curso",
+  "titulo": "Tránsito habilitado en ambos sentidos en Pilauco, Osorno",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Un incidente con un camión en el sector de Pilauco provocó la caída de un poste de telecomunicaciones y mantuvo el tránsito parcialmente habilitado sin dejar lesionados ni cortes eléctricos. La Delegación Presidencial Provincial de Osorno llamó a los conductores a circular con precaución.",
+  "resumen_actual": "El tránsito fue restablecido tras el retiro del poste de telecomunicaciones derribado por un camión, incidente que no dejó lesionados ni cortes eléctricos. La Delegación Presidencial Provincial de Osorno llamó previamente a circular con precaución.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,18 @@
       "url": "https://www.radiosago.cl/camion-derriba-poste-en-sector-pilauco-de-osorno-y-provoca-suspension-parcial-del-transito/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-09T21:01:00.000Z",
+      "texto": "Habilitan tránsito en ambos sentidos en Pilauco tras retiro de poste derribado en Osorno",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZml1T1M5ZkRsekV1d0pFX1B6SFlQbDhpNm0tYnpfZWE1WmJSYWNnM0RIVWxyanpBQVlLdDhfQzRPUzJnVDlCU05Sc3dzWnVfUjRPS20wN1VqTEdhclNPN3FBeE1fRk84aWZKdGlVVnlrTFVWc3B3THJCMkFnb0xyNHFaNWJ5QVljYUwxVFByYmFHZzF6UnJFR0FGYWZHZWZFYmJ5MG56SlJEbUxXM1BDTmtaNHBTaFlOTmtZZnV2M2RHNVhtQU5fbnVGU1ZtVURfM3lXNzlHMGVQRTVDUEE?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-09T15:09:03.000Z",
-  "actualizado_en": "2026-12-09T15:09:03.000Z",
-  "fijado": false
+  "actualizado_en": "2026-12-09T21:01:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-09T21:01:00.000Z"
 }
