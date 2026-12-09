@@ -318,5 +318,36 @@
       "urgencia": 2,
       "alcance": 3
     }
+  },
+  {
+    "id": "a06f502e1e771887",
+    "titulo": "Puerto Montt solicita al Gobierno agilizar concesiones salmoneras ante desempleo",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSlB5VmMyd0s0VUdKSlV1NUE4cmloeXdoak4xTzVYZzJsNjg3N1pTUE5fVGVtTU1qVmRGSU54dGRaVXBVeGJXRVFlR21Pdkk0UmVqUHI2OEtnOVBlemhBOTEzcURiV19PcXpubThIQnBRdEdrMlF0TFJia0w5cC1kWlBzYlZ1Tm8xa3ZMc2gzbmxOQkUwRzlDY1Jrc1dxSUZQbXlseGNPandXSHpDdEtuZDdZdi1kUFhtZWFIelhvUW9NQ3VfOFNCYTAwSEMzd3FUb0lj0gGMAUFVX3lxTE1DZDhKZWg1UUxodm54RHF4OUVKbU9XR2dyYkJ3NEE0TEpHOFk3LUxIOUNoczBqQjFsOEg1X0V3c0VHcXVUTlJvZ2FNZHBRV1pxVXU0dDhxa1IyMFZGNGZybE1ydzd6bURsenZfODA4VEpkRktyT2tubzI4TnB2bl8wNDJHYlMtNXAzNnNp?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-08T23:56:00.000Z",
+    "detectado_en": "2026-12-09T00:20:36.747Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
