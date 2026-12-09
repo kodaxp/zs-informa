@@ -2,7 +2,7 @@
   "id": "e-3beeb0a14f2ce122",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Corte de agua en Osorno este miércoles por 8 horas",
+  "titulo": "Corte de agua en Rahue Alto, Osorno, por 8 horas",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Corte de agua en Osorno este miércoles por 8 horas",
+  "resumen_actual": "Afecta a vecinos del sector por trabajos en la red. Autoridades realizan Cogrid para coordinar la emergencia en la comuna. Informó El Vacanudo y SoyChile.cl.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEhjSnlfcUtTX2RxcXB0QXBPUVVwd2t5Q05FakVwZUJmWlQzOGxZZU9uQ19iNFRqVjlpT3BYSXllU3o1YkhWSTg2TzVBOVNDY0hCSV8wMVVNQ25peEVoQlU4aXk3VDBuZmN2X1QxcV9wRnFzWURaNnF5dHI2Y0RsREF5Ty1xWURZc0ZSR2piRkFST3JhZFM3M2ZGUVVZcTJkekpXdTRmcmMtYmdSLXRKQ2RR?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-09T22:31:25.000Z",
+      "texto": "Realizan Cogrid por corte de agua potable en Rahue Alto, Osorno",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYU9yUnkwWl9YVlVoVWFvX0ZZN0h2U3RTZENZMVpHWU85c1hMaGVQOWROV2pveEctYjNqNzVnNUYySmI2aS1rYUg4UE50cDJhcHdKYlZ6UEFlZ3c2ZU5RTGpEX2RRQ2NXSlBNMVo1ZDByZmFVTnJ3OXlja2Rnamk1WjQzMlFrLXhRdWxQekRB?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-09T17:01:24.000Z",
-  "actualizado_en": "2026-12-09T17:01:24.000Z",
+  "actualizado_en": "2026-12-09T22:31:25.000Z",
   "fijado": true
 }

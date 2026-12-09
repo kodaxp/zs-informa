@@ -934,5 +934,128 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "bf801ed081347b09",
+    "titulo": "Refuerzan prevención por altas temperaturas y riesgo de incendios en Los Lagos",
+    "resumen": "Gobierno regional refuerza recursos preventivos ante pronóstico de temperaturas de hasta 31 grados en zonas de la región. Autoridades recuerdan la prohibición vigente de quemas agrícolas hasta el 31 de marzo de 2027.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/09/refuerzan-medidas-preventivas-ante-altas-temperaturas-y-riesgo-de-incendios-forestales-en-la-region-de-los-lagos/"
+    },
+    "cita_oficial": "Una quema irresponsable, una fogata mal apagada o una chispa pueden poner en peligro",
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T22:29:40.000Z",
+    "detectado_en": "2026-12-09T22:33:19.545Z",
+    "vigente_desde": "2026-12-10T03:00:00.000Z",
+    "vigente_hasta": "2026-12-12T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "62fbb9171c9b946a",
+    "titulo": "Realizan Cogrid por corte de agua potable en Rahue Alto, Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYU9yUnkwWl9YVlVoVWFvX0ZZN0h2U3RTZENZMVpHWU85c1hMaGVQOWROV2pveEctYjNqNzVnNUYySmI2aS1rYUg4UE50cDJhcHdKYlZ6UEFlZ3c2ZU5RTGpEX2RRQ2NXSlBNMVo1ZDByZmFVTnJ3OXlja2Rnamk1WjQzMlFrLXhRdWxQekRB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T22:31:25.000Z",
+    "detectado_en": "2026-12-09T22:33:19.545Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-3beeb0a14f2ce122",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "16542da670c60f85",
+    "titulo": "Sence dispone 80 cupos para cursos de conductores profesionales en Ancud y Puerto Montt",
+    "resumen": "Iniciativa gratuita ofrece 60 cupos en Ancud y 20 en Puerto Montt para licencias Clase A-3 y A-5. Postulaciones disponibles en las oficinas OMIL de las provincias de Llanquihue y Chiloé para mayores de 20 años.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "ancud",
+      "puerto-montt"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/09/sence-los-lagos-dispone-de-80-cupos-gratuitos-para-formar-conductores-profesionales-en-ancud-y-puerto-montt-2/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T22:28:07.000Z",
+    "detectado_en": "2026-12-09T22:33:19.545Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
