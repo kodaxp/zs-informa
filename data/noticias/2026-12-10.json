@@ -61,5 +61,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "197d626f58569b17",
+    "titulo": "Encuentro de artesanos y productores en Puerto Varas hasta el 11 de diciembre",
+    "resumen": "La vigésima séptima edición del Encuentro de Creadores y Productores de Los Lagos reúne a más de 90 expositores en el centro de Puerto Varas. La feria abierta al público ofrece artesanía, hortalizas, miel y productos rurales hasta el viernes 11 de diciembre.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/puerto-varas-inaugura-encuentro-que-reune-a-mas-de-90-artesanas-artesanos-y-productores-rurales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T11:38:24.000Z",
+    "detectado_en": "2026-12-10T11:45:01.869Z",
+    "vigente_desde": "2026-12-09T03:00:00.000Z",
+    "vigente_hasta": "2026-12-12T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
