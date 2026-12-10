@@ -288,5 +288,66 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "8ccd3326d676cb89",
+    "titulo": "Seremi de Energía capacita a municipios para reducir brecha sin luz en Los Lagos",
+    "resumen": "La Seremi de Energía y la SEC realizaron un taller de electrificación rural dirigido a las 30 comunas de la región, con el fin de fortalecer capacidades técnicas en los municipios para reducir la brecha que afecta a más de 2 mil familias sin acceso a energía eléctrica.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/10/seremi-de-energia-realizo-taller-con-municipios-para-reducir-la-brecha-de-mas-de-2-mil-familias-que-no-cuentan-con-energia/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T14:19:02.000Z",
+    "detectado_en": "2026-12-10T14:25:24.493Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "0bcb1d25e9035b7d",
+    "titulo": "Nuevo Hospital de Ancud inicia apertura gradual con Unidad de Imagenología",
+    "resumen": "El recinto comenzó sus atenciones el miércoles 9 de diciembre con exámenes de scanner para usuarios en lista de espera. Una segunda etapa de traslado se realizará el martes 15 de diciembre con prestaciones ambulatorias y farmacia.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/hospital-de-ancud-incorpora-scanner-y-comienza-apertura-gradual/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T14:18:19.000Z",
+    "detectado_en": "2026-12-10T14:25:24.493Z",
+    "vigente_desde": "2026-12-09T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "0b6fcb17a1c0cc63"
   }
 ]
