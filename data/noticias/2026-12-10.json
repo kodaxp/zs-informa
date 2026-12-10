@@ -156,5 +156,68 @@
       "alcance": 4
     },
     "duplicada_de": "0b6fcb17a1c0cc63"
+  },
+  {
+    "id": "b4ae4cff646be0c8",
+    "titulo": "Pobladores protestan por mal estado del camino en sector Pablo Neruda, Castro",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3RTUXVUZzlVcVZYQ3lYeEZRZm9CZXJZc3pDdndCR1d6N3hsYXB5THlLWmJkOGNPb1FvV2RCcG1ncmt3X3k4WTdVRGNvRHowYk84eWVHYWZuRmlWb1A0OXZMb0NPVHcwaWFnRXZqRVJPelB0dkRpUUdZa3pNQThuVmF2ODBqcXNXUXpoX1l3c0poMmNNTzhNc25qZFFKV2tKU2RqWnhYT2FNeTg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T13:12:24.000Z",
+    "detectado_en": "2026-12-10T13:15:40.143Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-b4ae4cff646be0c8",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "9bc479b2067da26d",
+    "titulo": "Postergaron para 2028 el segundo tramo de la ruta entre Cochamó y Hualaihué",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "cochamo",
+      "hualaihue"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORGUwS3JtdU54LWpHN1ZsLVhQYkl0Wmc4T2RQWllOMERIVWxkNlRZOXg4azFkeUlmb28tV3dBVVVwUXVIWUo2RXFPQUR1Nl9PdE5UQTF1ODM2amU0a01vbnhnbmhvY1U5aGhmblA2QmJFVkNmbVZUNTJ1VG5mYTlHSlJCc0ZsZGN5VlQxQlRlNjBKdjNERFotS1N0UmhGeWZKQjVQZG9iLU5MSXZs?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T12:56:01.000Z",
+    "detectado_en": "2026-12-10T13:05:18.282Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-9bc479b2067da26d",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
   }
 ]

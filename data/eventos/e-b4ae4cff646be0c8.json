@@ -1,0 +1,35 @@
+{
+  "id": "e-b4ae4cff646be0c8",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Protesta de pobladores por mal estado del camino en sector Pablo Neruda, Castro",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-10T13:12:24.000Z"
+    }
+  ],
+  "comunas": [
+    "castro"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Vecinos manifiestan su descontento por las condiciones de la ruta. La situación genera atochamientos en el sector. Informa Periódico El Insular.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-10T13:12:24.000Z",
+      "texto": "Pobladores protestan por mal estado del camino en sector Pablo Neruda, Castro",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3RTUXVUZzlVcVZYQ3lYeEZRZm9CZXJZc3pDdndCR1d6N3hsYXB5THlLWmJkOGNPb1FvV2RCcG1ncmt3X3k4WTdVRGNvRHowYk84eWVHYWZuRmlWb1A0OXZMb0NPVHcwaWFnRXZqRVJPelB0dkRpUUdZa3pNQThuVmF2ODBqcXNXUXpoX1l3c0poMmNNTzhNc25qZFFKV2tKU2RqWnhYT2FNeTg?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-10T13:12:24.000Z",
+  "actualizado_en": "2026-12-10T13:12:24.000Z",
+  "fijado": false
+}

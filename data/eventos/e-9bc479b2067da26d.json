@@ -1,0 +1,36 @@
+{
+  "id": "e-9bc479b2067da26d",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Postergación para 2028 del segundo tramo de la ruta entre Cochamó y Hualaihué",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-10T12:56:01.000Z"
+    }
+  ],
+  "comunas": [
+    "cochamo",
+    "hualaihue"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La medida afecta al proyecto vial proyectado en la zona. Las autoridades reprogramaron los plazos de ejecución de las obras. Informa SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-10T12:56:01.000Z",
+      "texto": "Postergaron para 2028 el segundo tramo de la ruta entre Cochamó y Hualaihué",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORGUwS3JtdU54LWpHN1ZsLVhQYkl0Wmc4T2RQWllOMERIVWxkNlRZOXg4azFkeUlmb28tV3dBVVVwUXVIWUo2RXFPQUR1Nl9PdE5UQTF1ODM2amU0a01vbnhnbmhvY1U5aGhmblA2QmJFVkNmbVZUNTJ1VG5mYTlHSlJCc0ZsZGN5VlQxQlRlNjBKdjNERFotS1N0UmhGeWZKQjVQZG9iLU5MSXZs?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-10T12:56:01.000Z",
+  "actualizado_en": "2026-12-10T12:56:01.000Z",
+  "fijado": false
+}
