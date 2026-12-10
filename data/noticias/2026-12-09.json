@@ -593,7 +593,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY00zRFJ3R0VTdW91YkhkMlM1Sk9kT0VHNllBeF8xV1BmS3ZLT3o4dThKT3hPS2QtbUdVRkRRTk54MkR1b28yWUxvTGs0M0tUZUd5OXB2WDczZkktbW51SVpkY1R0TXBNVXhOSG5UR3psTXVJT0pRXzg3dU54VTJXblRqOVJrajBNNHpkbC1TQVhzYjZYajBxNW9LUFVVOGM?oc=5",
+        "titulo": "Entregan subsidios DS 49 y DS1 a doscientas veinticinco familias en Osorno"
+      }
+    ]
   },
   {
     "id": "52747e313a14982d",
