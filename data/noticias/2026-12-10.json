@@ -698,5 +698,37 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "f103f10a0aa53dbc",
+    "titulo": "Clínica Alemana Osorno inaugura nuevo Centro Médico en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "puerto-varas"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NdUFzaDdyUld0aXZ4Q3B4dmVRN0FRVE94QnhJRHJwUExxaEZ0MkpacnlSNUpfU0ljTC14clFyYUJVQzVuWFRHWmQzN05VZEQxaTRpb3lFclFOclZFUF85U2RVT3ZhVUZMcHVyNXpYNVdTdTJhWTBhaTFpU1BXdkE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T19:12:00.000Z",
+    "detectado_en": "2026-12-10T19:18:28.114Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
