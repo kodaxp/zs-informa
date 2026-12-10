@@ -219,5 +219,65 @@
       "urgencia": 2,
       "alcance": 3
     }
+  },
+  {
+    "id": "dcbe7ed08d6f0923",
+    "titulo": "27 Encuentro de Creadores y Productores de Los Lagos hasta el viernes 11",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OZ1cxejdwcHpjRkM1d2pQbGVCNUpBNnY2b2VoUUEwR3hWN25nUU4yUC1zcXJWRGhIU2trMHBmUFBBMlBHZXBqX19VT1pqQUQ2NUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T13:49:01.000Z",
+    "detectado_en": "2026-12-10T13:55:27.452Z",
+    "vigente_desde": "2026-12-10T03:00:00.000Z",
+    "vigente_hasta": "2026-12-12T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "914c619c17d15582",
+    "titulo": "Protesta de trabajadores portuarios frente a Empormontt en Puerto Montt",
+    "resumen": "Trabajadores portuarios agrupados en la Unión Portuaria del Sur protestaron la mañana de este jueves frente al frontis de la Empresa Portuaria Puerto Montt para exigir garantías sobre sus pensiones. Acusan discriminación del Ejecutivo por entregar el beneficio a un solo gremio y piden abrir instancias de diálogo con el Gobierno.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/10/trabajadores-portuarios-de-puerto-montt-protestan-por-pensiones-y-apuntan-a-subsecretaria-del-interior.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T13:47:30.000Z",
+    "detectado_en": "2026-12-10T13:55:27.452Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-914c619c17d15582",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]

@@ -1,0 +1,35 @@
+{
+  "id": "e-914c619c17d15582",
+  "tipo": "otro",
+  "categoria": "servicios",
+  "titulo": "Protesta de trabajadores portuarios frente a la Empresa Portuaria en Puerto Montt",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-10T13:47:30.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Los manifestantes exigen garantías sobre sus pensiones y acusan discriminación del Ejecutivo. Piden abrir instancias de diálogo con el Gobierno. La información fue difundida por BioBioChile.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-10T13:47:30.000Z",
+      "texto": "Trabajadores portuarios agrupados en la Unión Portuaria del Sur protestaron la mañana de este jueves frente al frontis de la Empresa Portuaria Puerto Montt para exigir garantías sobre sus pensiones. Acusan discriminación del Ejecutivo por entregar el beneficio a un solo gremio y piden abrir instancias de diálogo con el Gobierno.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/10/trabajadores-portuarios-de-puerto-montt-protestan-por-pensiones-y-apuntan-a-subsecretaria-del-interior.shtml",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-10T13:47:30.000Z",
+  "actualizado_en": "2026-12-10T13:47:30.000Z",
+  "fijado": false
+}
