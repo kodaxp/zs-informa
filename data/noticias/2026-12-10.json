@@ -247,7 +247,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Emprende",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVURFSzZMN0hRQlJ0UzJfV25palNBcXdFRExfUnFHT1laWEpNM1pMVmdwazJacE0zRGdFOHl0bFV5X2NUV2hRZGl3Tl8wNTM5Q0RhZ0ZSOTBmUVd1V2FPcnJGcTRCUWoyLXRQTXJCYXZpTFlWZlpwN3JNMEN0MFM2c180MUduMVhqbWRCOGpabkFNV0RFbXhzNkdmT0tSNHdLMlV3RUY2Z3hZYmpuWWRYcWI2eVV3anVSRGxxTjR1WUtieG9UeFFsR2VZZmQ?oc=5",
+        "titulo": "Inauguran Encuentro de Creadores y Productores de Los Lagos en Puerto Varas"
+      }
+    ]
   },
   {
     "id": "914c619c17d15582",
