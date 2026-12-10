@@ -1057,5 +1057,69 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "6c71674127b8f374",
+    "titulo": "Crearán Atlas de Turismo Náutico para potenciar rutas en Puerto Montt, Calbuco y Maullín",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "calbuco",
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Electronico ELGONG.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEFNQlJUWVl4d1ZnaDdTOTlxRWg3RFMxcjhtMXNXamduZFktNlVoaG1QMy1OYjdncURhQV9IQVYzSU9EcmlJWmtQOGlDbTFzNUVtd0hUQndhWkVDTWR6c2ZLTWQwdTFTLU8yUUZQelQ4NUI5SGJCOS1CbkxUTFFud05nWENpblViOU9WMkNlZjUzR2ZTeVBmdzU0NmNrRHFDZlJ3T2tEQzRtdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T00:21:31.000Z",
+    "detectado_en": "2026-12-10T00:33:34.575Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "bd97c8ec15c894f7",
+    "titulo": "Jornada gratuita de baile y entrenamiento en Puerto Montt con Rodrigo Díaz y Lucila Vit",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Corazón — La Número Uno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSDJlSXpWQmJ2cWFBRkNiSHBFNjd2YUxrazhMZEZicTRYaVZBYmlGdmdUZnpHSzM2dHc0cGJKWUJ3THdYaF9tLWtwSnVLUTZJVkFVUkQ4MUgtTWlnYUJNanhONkRHeFBvSnBhSVljMGRlR0FxUzR5aFJtMW5NX21DZ09zNl9IalFYTHlqLTdIbHRtU0J1dUR1MlZ4aVdHd0FuYld5R29CdVNzR0xEUm94amhUUVQ0ajF2cld4R0M2c2ktZkhwMk5rXzZyRlFtNnI4ZjFuS3A2aXQ0RkRZWFQybdIB5gFBVV95cUxNcmdkV3I3OE1NVkF4em1KdlBLU1RnSVFCcW14bXR3eDM3V0VQejc3dVhlQVJsQnY5eHNXNUNuTlYzaVJoZjBabTZ3eGZkejZtTkxub3hRZThBQnRGd2pyVXpBV3BuVlJybGRQQjdtem1ZZm1xSDBaeTNhd0Zic0c4RW5mRmZhRnJsTUg0LWoyYkZBSTUxRHljSDByNjc5a2VacEFGTFMwUlppZ1dMTXNobzVQY29JTy1fWW9OSk1VSkQ4dWhiQ1BpdXdMWTI2T1ppbUVodU12eGdtUXp3YXdPaTVIS1Z0UQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-09T21:31:30.000Z",
+    "detectado_en": "2026-12-10T00:43:43.155Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
