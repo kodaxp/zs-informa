@@ -108,6 +108,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EaktLeWs5TEozeUs3SUd1Z0x4TkVUVTVMRDA3ZjhvNGtjZnN3YV9idVBVXzEtRFl1RHFYbGgtREJ5WlNpOExUN2djamFubUIyYmc?oc=5",
         "titulo": "Encuentro de Creadores y Productores en Puerto Varas continúa hasta el viernes 11"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario Chiloé",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjVwVXJMRnNyNGY0bWh6ZDlHNF9fcXdRNWpDQVlZb2xfUXR5RDRpT29nRTBMU1ZZOGx2cm5GeFk2YjlsLUl0ZllxWWgyS1hWeHlyYkxudGJIUWZVaDIyU3c2c2VPZDJkNG1BdDlNZ2dXZUQ1cUVmMEZyQjFmYVVrdmNwUkhaUC1wTVRQZzdPc1FzUDZEQUVyOV9KUnMxVmNMTU9IS3NjRXF3dEc1TFJxbnR3aFpySW4zTUNV?oc=5",
+        "titulo": "Puerto Varas inaugura encuentro de artesanos y productores hasta el viernes"
       }
     ]
   },
@@ -1369,5 +1376,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "7291b8263c5cffe1",
+    "titulo": "Puerto Varas inaugura encuentro de artesanos y productores hasta el viernes",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Chiloé",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjVwVXJMRnNyNGY0bWh6ZDlHNF9fcXdRNWpDQVlZb2xfUXR5RDRpT29nRTBMU1ZZOGx2cm5GeFk2YjlsLUl0ZllxWWgyS1hWeHlyYkxudGJIUWZVaDIyU3c2c2VPZDJkNG1BdDlNZ2dXZUQ1cUVmMEZyQjFmYVVrdmNwUkhaUC1wTVRQZzdPc1FzUDZEQUVyOV9KUnMxVmNMTU9IS3NjRXF3dEc1TFJxbnR3aFpySW4zTUNV?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T23:15:01.000Z",
+    "detectado_en": "2026-12-10T23:28:57.135Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2026-12-12T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "197d626f58569b17"
   }
 ]
