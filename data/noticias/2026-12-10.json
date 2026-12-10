@@ -1408,5 +1408,36 @@
       "alcance": 2
     },
     "duplicada_de": "197d626f58569b17"
+  },
+  {
+    "id": "53f593b68156fb9c",
+    "titulo": "Puerto Montt: pronóstico del jueves 10 de diciembre de 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONjB2Q3FsX01GYm9IOU1zLXJMa0xkRWNtblNfSk5ES0M0TUxvRGQzMzdZY3lCNGVjQnJCYnV4aEpjeHFkWEswNkhSTTR2QThsUzE5RXlEdTNSbkFnMUtLeXdUTFR5ejEyRFVwMF83YkVPUUZQVEFFYm1GUUZxOXd3WkRrdFhhbzRPR2ViTjc3VmJ2VTd1bkRwZWttb2FPLW1taGpoLTREVjNyNW83WS1laVEwQlNiUFQ0RG95RHRkYnViQnl1YnBobHUwNWY?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T02:04:07.000Z",
+    "detectado_en": "2026-12-10T23:59:03.870Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
