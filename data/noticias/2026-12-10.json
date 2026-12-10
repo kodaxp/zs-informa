@@ -1095,5 +1095,38 @@
       "urgencia": 2,
       "alcance": 5
     }
+  },
+  {
+    "id": "53c11fa94f99a6fd",
+    "titulo": "Entregan derechos de agua a 29 familias indígenas en San Juan de la Costa, San Pablo y Los Muermos",
+    "resumen": "Veintinueve familias indígenas de San Juan de la Costa, San Pablo y Los Muermos recibieron sus escrituras de derechos de aprovechamiento de aguas tras años de espera. El trámite se realizó en el marco del convenio entre CONADI y la Seremi de Agricultura de Los Lagos.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "los-muermos"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/10/despues-de-anos-de-espera-29-familias-indigenas-de-la-region-concretan-sus-derechos-de-aprovechamiento-de-aguas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:58:10.000Z",
+    "detectado_en": "2026-12-10T20:58:42.167Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
