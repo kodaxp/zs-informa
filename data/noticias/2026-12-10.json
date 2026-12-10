@@ -454,8 +454,8 @@
   },
   {
     "id": "a14f310cf1c475ab",
-    "titulo": "Colegio Proyección Siglo XXI invita a concierto en Osorno el 14 de diciembre",
-    "resumen": "El establecimiento invita a toda la comunidad al concierto Armonías de nuestra tierra el lunes 14 de diciembre a las 19:00 horas en Santa María N.º 1412. La presentación incluirá un recorrido por el rock y la música popular chilena a cargo del Ensamble Proyección, el coro escolar y la banda invitada Insólitos. La actividad es abierta a todo público y de entrada liberada.",
+    "titulo": "Concierto en Colegio Proyección Siglo XXI, Osorno, el 14 de diciembre",
+    "resumen": "La actividad es abierta a la comunidad y de entrada liberada en Santa María 1412. La presentación incluye un recorrido por el rock y la música popular chilena a cargo del Ensamble Proyección, el coro escolar y la banda Insólitos. Lo informó el Colegio Proyección Siglo XXI.",
     "categoria": "comunidad",
     "nivel": "medio",
     "comunas": [
@@ -481,7 +481,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/colegio-proyeccion-siglo-xxi-invita-a-la-comunidad-osornina-al-concierto/",
+        "titulo": "Concierto abierto en Colegio Proyección Siglo XXI de Osorno el 14 de diciembre"
+      }
+    ]
   },
   {
     "id": "56c680b13585b064",
@@ -1025,5 +1034,66 @@
       "alcance": 5
     },
     "duplicada_de": "313162e6124f21f3"
+  },
+  {
+    "id": "c82818b46de810ea",
+    "titulo": "Concierto abierto en Colegio Proyección Siglo XXI de Osorno el 14 de diciembre",
+    "resumen": "El establecimiento invita a la comunidad a disfrutar del concierto ArmonÓas de nuestra tierra el lunes 14 de diciembre a las 19:00 horas en Santa María 1412. La actividad es abierta a todo pÓblico y de entrada liberada.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/colegio-proyeccion-siglo-xxi-invita-a-la-comunidad-osornina-al-concierto/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:33:38.000Z",
+    "detectado_en": "2026-12-10T20:38:46.673Z",
+    "vigente_desde": "2026-12-14T22:00:00.000Z",
+    "vigente_hasta": "2026-12-15T00:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "a14f310cf1c475ab"
+  },
+  {
+    "id": "4fd9a06b4f8b3765",
+    "titulo": "Gobierno Regional de Los Lagos lanza el Fondo Comunidad 2027",
+    "resumen": "El Gobierno Regional de Los Lagos lanzÓ el concurso que destinará 6.800 millones de pesos para financiar proyectos de organizaciones sociales y municipios. Las capacitaciones comenzarán durante diciembre en distintas comunas de la región.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/10/gobierno-regional-lanza-fondo-comunidad-2027-con-6-800-millones-para-financiar-proyectos-de-organizaciones-sociales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:30:55.000Z",
+    "detectado_en": "2026-12-10T20:38:46.673Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    }
   }
 ]
