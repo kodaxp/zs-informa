@@ -679,7 +679,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Frutícola",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMXp0T3p2RW1xeUl6Sjl4QktTQVpyQnJUZGowWVlFWER5Z2xzenEwdk9INWdpbzNVd0M0WG5IQnlMUXFRNGVBRUZPX3l6TWxocmNTSmJud01sWF9UTTBrVnpNRlEyUXlEdjl0WHVwQWcxLVh2VGxqZ2lPVXdsS3RLLWF1U1VLbFFPeDd1VGVYQ0pkbERVUkpzdXZCRHZ1SUYxSHdHVnhvMHFKS3RYQ1NnMGtKSTBwNVFQZklPV2JfWE1IUjd3QkNRdlVqaV9hdXFwUEw2d3JoMEZrdmEwQ0IxZnRNZmxES0JBRk5PUENLMk5lOG8?oc=5",
+        "titulo": "Mujeres rurales de Chiloé destacan en Catad’Or 2026 con licores y sidras de identidad territoria"
+      }
+    ]
   },
   {
     "id": "eb3a7c99a98f025e",
@@ -927,7 +936,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "noticiaslosrios.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdHZwcWk3bkJaMmd2eEdudDQ5ejZreFA0WHRSLURGSzBJMzdYRFFnYWIydktYN2Vua3N2aHNseEpjVDd3TVNGRHJsNkUtOVdQa0JvUVhMend0MWoydGJrSVM3elZPVG85RjJGcnBoR0NiWnVua0xjNXpkWW8xbURPS3Z0ZnpzVUZHaTdFWDB1ZWhaVW02Q3JoYlIzckFsVU1lb0hlUElCYk1Lcm52WXRPRlN1RlJwZDhBRzdyY0dDYmZuVkZpX0ZzT3V0U0NmbUtaa252dm9hOUVhY3R6cFE?oc=5",
+        "titulo": "Equipo de la región de Los Lagos obtiene primer lugar en la Final Nacional de Robótica y Videojuegos 2026"
+      }
+    ]
   },
   {
     "id": "3ced15c15b689784",
