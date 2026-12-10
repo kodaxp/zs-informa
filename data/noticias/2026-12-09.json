@@ -566,8 +566,8 @@
   },
   {
     "id": "8e8b02d40e383f35",
-    "titulo": "225 familias de la provincia de Osorno reciben subsidios habitacionales",
-    "resumen": "",
+    "titulo": "Entrega de subsidios habitacionales a 225 familias en Osorno",
+    "resumen": "La entrega de subsidios habitacionales DS49 y DS1 benefició a 225 familias en el Teatro Municipal de Osorno. Entre los beneficiados figuran 159 integrantes del Comité Nueva Ilusión para un proyecto en Rahue Bajo que iniciará obras hasta mayo de 2028, además de 66 subsidios individuales para Osorno, Puyehue y San Pablo. La información fue entregada por autoridades a través de Paislobo Prensa y CLG Medios.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -601,6 +601,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY00zRFJ3R0VTdW91YkhkMlM1Sk9kT0VHNllBeF8xV1BmS3ZLT3o4dThKT3hPS2QtbUdVRkRRTk54MkR1b28yWUxvTGs0M0tUZUd5OXB2WDczZkktbW51SVpkY1R0TXBNVXhOSG5UR3psTXVJT0pRXzg3dU54VTJXblRqOVJrajBNNHpkbC1TQVhzYjZYajBxNW9LUFVVOGM?oc=5",
         "titulo": "Entregan subsidios DS 49 y DS1 a doscientas veinticinco familias en Osorno"
+      },
+      {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/autoridades-entregan-subsidios-habitacionales-a-225-familias-en-osorno/",
+        "titulo": "Entregan subsidios habitacionales a 225 familias de la provincia de Osorno"
       }
     ]
   },
@@ -1130,5 +1137,39 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "878f4dbd0d732252",
+    "titulo": "Entregan subsidios habitacionales a 225 familias de la provincia de Osorno",
+    "resumen": "Autoridades entregaron subsidios habitacionales DS49 y DS1 a 225 familias en el Teatro Municipal de Osorno. Entre los beneficiados figuran 159 integrantes del Comité Nueva Ilusión para un proyecto en Rahue Bajo que iniciará obras hasta mayo de 2028, además de 66 subsidios individuales para Osorno, Puyehue y San Pablo.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "puyehue",
+      "san-pablo"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/autoridades-entregan-subsidios-habitacionales-a-225-familias-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T02:18:07.000Z",
+    "detectado_en": "2026-12-10T02:23:51.504Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    },
+    "duplicada_de": "8e8b02d40e383f35"
   }
 ]
