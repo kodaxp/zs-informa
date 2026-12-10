@@ -1338,5 +1338,36 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "8dc6b219f4192a50",
+    "titulo": "Derechos Humanos y Literatura: Frutillar tendrá tarde de cine, reflexión y diálogo este viernes",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Sureño.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFU0cEsxZEtpNGlRRXM2S3BPVG8zOWJJODNNSzNrRloxTDJfdmRHVjM3MEtHMXJxdEUzUUlwQU1jQTBQZS0tNWNEa3hWazNqXzZDRE01NjBoQ2RfbmU1MDlFNDFSb3RKcDNISzMzNGZRTmg0bmplMmRCOXQzVTdaaEhja0gzVW1UOWsxV1hwQkE2Ym1rMURxWEFCWGVoUXhGVjNfb1ZjOHFDNm0tRzhxdlg3Q2N0NWE0dlBkTFJkR3Vpekk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T22:43:12.000Z",
+    "detectado_en": "2026-12-10T22:48:59.275Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
