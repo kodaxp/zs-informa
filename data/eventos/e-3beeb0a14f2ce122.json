@@ -3,7 +3,7 @@
   "tipo": "corte_agua",
   "categoria": "servicios",
   "titulo": "Corte de agua en Rahue Alto, Osorno, por 8 horas",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -39,5 +39,6 @@
   ],
   "creado_en": "2026-12-09T17:01:24.000Z",
   "actualizado_en": "2026-12-09T22:31:25.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-10T22:39:12.017Z"
 }
