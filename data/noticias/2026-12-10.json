@@ -607,5 +607,65 @@
       "alcance": 2
     },
     "duplicada_de": "8811bc6bb58779bb"
+  },
+  {
+    "id": "313162e6124f21f3",
+    "titulo": "Carabineros lanza plan Navidad Segura 2026 en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Electronico ELGONG.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa2txSUdDSFJLOUkteWZVR05sT0dqNmJnQXJtdnFqUl92YXRpcmhOZFZXMHBHWEg0M3VXb2c5dEZkRndMUWtnZXF5T1g5QnBESmRTbmlNR0VEb3h6TUVnNlFRYWhzc1hubEtPd1g5dkVxZTMxSF9sT0tMU2E1MjRyTlBsd2dJYUtZcjNRT1dMU3pDSV9wLXlKaTNiMmdXSEVsNGVPX0xEU2NPRGRhUC1zZTY4MjVpdlQ3am1fQg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T17:56:59.000Z",
+    "detectado_en": "2026-12-10T18:08:19.985Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
