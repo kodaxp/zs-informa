@@ -561,7 +561,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "24horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWkdEWTZUcXQwQlRxSFhsWm9ZSTNEX1pZVDlwRVZRZXdKNjRXRlc4dGVUU1poQmtkQ0hnd1VyZnhwSHIxTW5zcUwwN05rUHJqay05V2xxU0xwNy01WEdDQnlsdDh1SjZFaktIR0l4TmZJMDhnZEdvMk5NQjBiamRjWkd5dF9QT2xoUk1yOTZBWVZIYVlQS0VsTGtQdlRiSTdMQUJSLU55ZWZKLVU1RkZLMU9QNDgyYWlOdFHSAb8BQVVfeXFMTUsxUkV1UUYzcFZCMkMtekJIQ2RESi1DM0R5TDVhQ3VJRFhRV3VnZnVYRko3d0ZFMUthQWRGaUZCQzRvQkJ2ZjhZNlVMaC1oODBITElJejVtbzFCbDFRdGt4NnVITHdMZzJTc1V5WlZZNTcwa3lsSG1hQ3ZMQ0oycjdLV0pKZU92SXpPbzNIQjQ4QVhuRE9DVEc3SjR3Ymx5N3hsdGpQQUlSTmdUZzRCTDVNWkg4TjNTaUhrUXIyZ1E?oc=5",
+        "titulo": "Vecinos bloquean calle Pablo Neruda en Castro por baches y falta de señalética"
+      }
+    ]
   },
   {
     "id": "17b3fc1414ae8836",
@@ -1204,6 +1213,37 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
+    }
+  },
+  {
+    "id": "392f9e00f20d23c3",
+    "titulo": "Prohíben funcionamiento de escuela Mil Paisajes de Quemchi por deficiencias sanitarias",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "quemchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN3lvS2MzMGNaUGlKaDgtVVVkQ21QRmhDTzVCeFFKMXVrdmZIZmtWZlFycmkxeThDa1g2bFhQdVltZVJhTURLdDRQcjlaYmV0SVNUV3ZuczRuVlBOeWFNOWhheVRDSjI4U0plRGxGVThIcDNJS2o4RUg0NFNYbUVyQmNWUkhTVXk5WTc3V29TSHpjNS1CWkxYRVN4ZTZuWGcyX1ZpcUVjc3BubndwVDdLekJCUWd1VkdfYlRJ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T22:07:47.000Z",
+    "detectado_en": "2026-12-10T22:08:48.628Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
     }
   }
 ]
