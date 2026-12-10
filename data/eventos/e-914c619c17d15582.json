@@ -2,7 +2,7 @@
   "id": "e-914c619c17d15582",
   "tipo": "otro",
   "categoria": "servicios",
-  "titulo": "Protesta de trabajadores portuarios en Puerto Montt por pensiones",
+  "titulo": "Protesta de trabajadores portuarios frente a la Empresa Portuaria Puerto Montt",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Los movilizados exigen garantías sobre sus pensiones frente al frontis de la Empresa Portuaria Puerto Montt. Acusan discriminación del Ejecutivo y piden abrir instancias de diálogo con el Gobierno. La información fue difundida por BioBioChile.",
+  "resumen_actual": "Más de 3.000 trabajadores agrupados en la Unión Portuaria del Sur protestaron para exigir garantías sobre sus pensiones y diálogo con el Gobierno tras denunciar la exclusión de gremios en beneficios previsionales. La manifestación se realizó frente al frontis de la Empresa Portuaria en Puerto Montt, según informó BioBioChile, federacionccu.cl, MiradaSurTV y CLG Medios.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -43,9 +43,17 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVlTbWQxVkk0UFlqR29Da2tINm5MTE1lYzVjTkt6aGlxWm5vOXBZaE16TVpJYXp3MmhBbjJJMlJJUjBqMGZxME0xNXN3SG9pZEJVNVFaLXlPRkwxZTVzWERVbThLQ096SUNCdjc2NU5XUjI5SnlUYV9EWXdTSHdLZDJyVDJWWHUxbHFKUUxFaThjTWh0ZUNVSDdKM3c2NzI1ZlIyNWR1SjhRVXVHRjREOUpUSkZYN3NM?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-10T22:18:05.000Z",
+      "texto": "Trabajadores portuarios protestaron frente a la Empresa Portuaria Puerto Montt para exigir al Gobierno diálogo y la revisión de beneficios previsionales que habrían excluido a algunos gremios del sector. Más de 3.000 trabajadores esperan una respuesta de las autoridades para abordar las demandas laborales.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/trabajadores-portuarios-exigen-dialogo-al-gobierno-por-beneficios-previsionales/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-10T13:47:30.000Z",
-  "actualizado_en": "2026-12-10T19:54:52.000Z",
+  "actualizado_en": "2026-12-10T22:18:05.000Z",
   "fijado": false
 }

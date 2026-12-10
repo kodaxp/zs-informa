@@ -1245,5 +1245,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "9255e93d7369ab0a",
+    "titulo": "Carabineros despliega personal administrativo para reforzar patrullajes en Osorno",
+    "resumen": "Carabineros suma personal administrativo a los patrullajes preventivos en ferias navideñas, centros comerciales y calles céntricas de Osorno hasta el 31 de diciembre. La medida forma parte del plan Navidad Segura, que incluye fiscalizaciones conjuntas y refuerzos en los barrios. Ante delitos, la comunidad debe llamar al nivel 133.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/carabineros-despliega-personal-administrativo-para-reforzar-patrullajes-en-osorno/"
+    },
+    "cita_oficial": "Denunciar al nivel 133 ante delitos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T22:18:17.000Z",
+    "detectado_en": "2026-12-10T22:18:52.966Z",
+    "vigente_desde": "2026-12-10T22:18:00.000Z",
+    "vigente_hasta": "2027-01-01T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "26302072722b775c",
+    "titulo": "Protesta de trabajadores portuarios frente a Empormontt en Puerto Montt",
+    "resumen": "Trabajadores portuarios protestaron frente a la Empresa Portuaria Puerto Montt para exigir al Gobierno diálogo y la revisión de beneficios previsionales que habrían excluido a algunos gremios del sector. Más de 3.000 trabajadores esperan una respuesta de las autoridades para abordar las demandas laborales.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/trabajadores-portuarios-exigen-dialogo-al-gobierno-por-beneficios-previsionales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T22:18:05.000Z",
+    "detectado_en": "2026-12-10T22:18:52.966Z",
+    "vigente_desde": "2026-12-10T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-914c619c17d15582",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
