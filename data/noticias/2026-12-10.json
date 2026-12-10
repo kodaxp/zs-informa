@@ -666,7 +666,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFd3SFBaTUtkRE5KMENhb3FNQjlGeVNpOXpLZkQxbUhZcXBmdEk1NVNYZnljRHlFY3lNdW8yZmNEdGhEMFdSS2h0NUJoZFVxSFh6bmp2MFlxZzE5ZHpGSHJIV3hyeTBWUHViNWJLbWV6bEg4RERhWEx6dFNtZHhYRTVPMGl2Y2VyblJZYUs2RDJoU01OT1JoNTdyOG5Jdzd6d1BGdjI5Yw?oc=5",
+        "titulo": "Operativo Navidad Segura deja infracciones y sumarios en Barrio República, Osorno"
+      }
+    ]
   },
   {
     "id": "d82b9552aa418456",
@@ -759,6 +768,69 @@
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "88c032f0717353fa",
+    "titulo": "Operativo Navidad Segura deja infracciones y sumarios en Barrio República, Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFd3SFBaTUtkRE5KMENhb3FNQjlGeVNpOXpLZkQxbUhZcXBmdEk1NVNYZnljRHlFY3lNdW8yZmNEdGhEMFdSS2h0NUJoZFVxSFh6bmp2MFlxZzE5ZHpGSHJIV3hyeTBWUHViNWJLbWV6bEg4RERhWEx6dFNtZHhYRTVPMGl2Y2VyblJZYUs2RDJoU01OT1JoNTdyOG5Jdzd6d1BGdjI5Yw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:06:13.000Z",
+    "detectado_en": "2026-12-10T20:08:48.185Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "313162e6124f21f3"
+  },
+  {
+    "id": "508d3ed26efdf380",
+    "titulo": "Protesta de trabajadores portuarios en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVlTbWQxVkk0UFlqR29Da2tINm5MTE1lYzVjTkt6aGlxWm5vOXBZaE16TVpJYXp3MmhBbjJJMlJJUjBqMGZxME0xNXN3SG9pZEJVNVFaLXlPRkwxZTVzWERVbThLQ096SUNCdjc2NU5XUjI5SnlUYV9EWXdTSHdLZDJyVDJWWHUxbHFKUUxFaThjTWh0ZUNVSDdKM3c2NzI1ZlIyNWR1SjhRVXVHRjREOUpUSkZYN3NM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T19:54:52.000Z",
+    "detectado_en": "2026-12-10T20:08:48.185Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-914c619c17d15582",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
       "alcance": 3
     }
   }

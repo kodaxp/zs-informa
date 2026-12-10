@@ -2,7 +2,7 @@
   "id": "e-914c619c17d15582",
   "tipo": "otro",
   "categoria": "servicios",
-  "titulo": "Protesta de trabajadores portuarios frente a la Empresa Portuaria en Puerto Montt",
+  "titulo": "Protesta de trabajadores portuarios en Puerto Montt por pensiones",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Protesta de trabajadores portuarios de Puerto Montt frente a demandas laborales",
+  "resumen_actual": "Los movilizados exigen garantías sobre sus pensiones frente al frontis de la Empresa Portuaria Puerto Montt. Acusan discriminación del Ejecutivo y piden abrir instancias de diálogo con el Gobierno. La información fue difundida por BioBioChile.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNGxUTHpFaWdFZl9BODludEtRLUpEWWhzVEhFdF9acHZJTXlKVGtWMUJNZ19Tcjg1eEFpRlliNm11U25BMFVqMkNNc1R6SEs5LWF2djdGT1NmR3BWUjFjSVdfU3ZldldtSUl5OFdvNWFjUDNwU0xveklpY1phMkxXT1h4bnI0dXJpck1zZXNkcHBiLTFoWXhYNG1Yd1U4ejFzeTBMbFloQ29zWEE0RkJXenlJa0pScjdfTHRMc0NxSXlSUlFnWXJUM0ticV91cTRrcURKYlFvUUlRYTZPRGhGcg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-10T19:54:52.000Z",
+      "texto": "Protesta de trabajadores portuarios en Puerto Montt",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcVlTbWQxVkk0UFlqR29Da2tINm5MTE1lYzVjTkt6aGlxWm5vOXBZaE16TVpJYXp3MmhBbjJJMlJJUjBqMGZxME0xNXN3SG9pZEJVNVFaLXlPRkwxZTVzWERVbThLQ096SUNCdjc2NU5XUjI5SnlUYV9EWXdTSHdLZDJyVDJWWHUxbHFKUUxFaThjTWh0ZUNVSDdKM3c2NzI1ZlIyNWR1SjhRVXVHRjREOUpUSkZYN3NM?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-10T13:47:30.000Z",
-  "actualizado_en": "2026-12-10T16:28:10.000Z",
+  "actualizado_en": "2026-12-10T19:54:52.000Z",
   "fijado": false
 }
