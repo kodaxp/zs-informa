@@ -1307,5 +1307,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "0a35bf58a870759f",
+    "titulo": "Castro será sede de Navega Fest para impulsar el emprendimiento y la innovación en Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Chiloé",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0FqVXNMMmlDRG5ZOEhQcXQ1d055RDNNT0J5dW92dlFIZjJoa2RGNGZ1LUlwVVRlQkNBekwxSXhUVnhpUmtCUGJVUlJ3YmdJRW5XUVZZTnl3TGxlVThoUlFxcDlSb3cxeVF6NTBWaFhmMHhhMWVBSjFJQlpPeVJGSnR5OWZ1Q2FkeWpLUFlnRlBqeVI3a1c0cTlTaDFEX3hiR3ROV2JLWm5BVlltbDIyWnVDNFNSdWs?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T22:15:01.000Z",
+    "detectado_en": "2026-12-10T22:28:52.223Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
