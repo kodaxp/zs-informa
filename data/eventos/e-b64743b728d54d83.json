@@ -1,0 +1,36 @@
+{
+  "id": "e-b64743b728d54d83",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Corte de luz en Puerto Montt el lunes 14 de diciembre por 6 horas",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-10T15:01:30.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Afecta a sectores de Puerto Montt el lunes 14 de diciembre durante 6 horas. Informa El Repuertero.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-10T15:01:30.000Z",
+      "texto": "Corte de luz en Puerto Montt el lunes 14 de diciembre por 6 horas",
+      "fuente": "El Repuertero",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd2w5ZWdFWnFtT2g0cjFMSzNGRThtUEVkcmVVN0tnTHFwc3o3Q25wSy0tQTJoVy1NVlRmS3VkeWE0dmh6UGRtOGVxNjVCSUhwR2tSRTQwNHNwRUhWQ3dKQi1zUzVWTUxSMWlxU0pRV2wtNS16OWV0QnJHNlF0ZEY3RmNzekhXanN2NDBDUFpleGNtV0Fsb3ZyMGJnN0hkMkFTeGY1eURrdjZGMTJDVVFDS3JpMWNqN3ZGNEZ2bA?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-10T15:01:30.000Z",
+  "actualizado_en": "2026-12-10T15:01:30.000Z",
+  "fijado": true,
+  "hasta": "2026-12-15T02:59:00.000Z"
+}

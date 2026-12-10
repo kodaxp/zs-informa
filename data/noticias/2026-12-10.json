@@ -349,5 +349,67 @@
       "alcance": 4
     },
     "duplicada_de": "0b6fcb17a1c0cc63"
+  },
+  {
+    "id": "b64743b728d54d83",
+    "titulo": "Corte de luz en Puerto Montt el lunes 14 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd2w5ZWdFWnFtT2g0cjFMSzNGRThtUEVkcmVVN0tnTHFwc3o3Q25wSy0tQTJoVy1NVlRmS3VkeWE0dmh6UGRtOGVxNjVCSUhwR2tSRTQwNHNwRUhWQ3dKQi1zUzVWTUxSMWlxU0pRV2wtNS16OWV0QnJHNlF0ZEY3RmNzekhXanN2NDBDUFpleGNtV0Fsb3ZyMGJnN0hkMkFTeGY1eURrdjZGMTJDVVFDS3JpMWNqN3ZGNEZ2bA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T15:01:30.000Z",
+    "detectado_en": "2026-12-10T15:05:38.179Z",
+    "vigente_desde": "2026-12-14T03:00:00.000Z",
+    "vigente_hasta": "2026-12-15T02:59:00.000Z",
+    "evento_id": "e-b64743b728d54d83",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "c2fe4889042a1177",
+    "titulo": "Cortes de luz en Osorno el viernes 11 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0dSSl9SNGdiZ2Z2M2RLNzY3UDdEblVQQXJPMGd4ajAzZVlpOHhDaFllT210NUNaTFV2aDkyUk9KbFY5QXVpTk8tenRBbTZSQ3hKWlNXWkZMZU56czQtMUdPUWZLMHUyaW90MVFGM2NjQ2RyVDF0eEZGcEZ4SUlEV01kaVRJZzdiaUhURUJVM3I0UmREMHhtNWZxcm9sTUl2WHAzZHNxbzVXX0kwSExCM0JhMVAtVnZL?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T14:51:28.000Z",
+    "detectado_en": "2026-12-10T15:05:38.179Z",
+    "vigente_desde": "2026-12-11T03:00:00.000Z",
+    "vigente_hasta": "2026-12-12T02:59:00.000Z",
+    "evento_id": "e-45282e82b5c17c20",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

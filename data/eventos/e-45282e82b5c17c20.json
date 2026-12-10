@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Corte de luz en Osorno el jueves 10 de diciembre por 6 horas",
+  "resumen_actual": "Afecta a clientes de Osorno el jueves 10 de diciembre por 6 horas y se programan nuevos cortes el viernes 11 de diciembre. Informa El Vacanudo.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,18 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVJlUE9jaFR2bDdxWVNrMHMxQ1J3QUNPQVFtQ3lEbWZkSmxnY3d4X0pqdk5ibktZMmdYQkoyZ3dxT2R6TUVncDZaM2EtZ0NMelF2N2dkMjVYcHU4d3ZmTmhlcXhLbkVHUlhyZTkwZTBMYTBxbUFyT1dtc2RVVjMyaktLQjc3TVlrZGk4ZVhFMVFnZDdrZ1BMaVdNMjI5U1ZlbXNrVGFEVV95YnZjWXJEaW9pOHhLVUE?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-10T14:51:28.000Z",
+      "texto": "Cortes de luz en Osorno el viernes 11 de diciembre",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0dSSl9SNGdiZ2Z2M2RLNzY3UDdEblVQQXJPMGd4ajAzZVlpOHhDaFllT210NUNaTFV2aDkyUk9KbFY5QXVpTk8tenRBbTZSQ3hKWlNXWkZMZU56czQtMUdPUWZLMHUyaW90MVFGM2NjQ2RyVDF0eEZGcEZ4SUlEV01kaVRJZzdiaUhURUJVM3I0UmREMHhtNWZxcm9sTUl2WHAzZHNxbzVXX0kwSExCM0JhMVAtVnZL?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-09T17:36:33.000Z",
-  "actualizado_en": "2026-12-09T17:36:33.000Z",
-  "fijado": true
+  "actualizado_en": "2026-12-10T14:51:28.000Z",
+  "fijado": true,
+  "hasta": "2026-12-12T02:59:00.000Z"
 }
