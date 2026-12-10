@@ -730,5 +730,36 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "950d0d5bc11ab9f1",
+    "titulo": "Concurso de vitrinas navideñas destaca el comercio céntrico en Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmZPaHc2VEFpbXhUNG5WR0poTE9EUHNiR0o2MW9mT29IR0RQWGprNGp2NndTMWs0ZVloSFEtNjlvRTNwazluZldlbnhBWi12amFLMzNKT1BTSk1POUJNS3d1RjZIcDF3M0NHRFhFSWVfT2k0Qi1vY05RNDU1a3NMbWpIR29sX0FidUdiMGs5N2dPckU1QjBLM1RkM003ZTdlamc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T19:14:27.000Z",
+    "detectado_en": "2026-12-10T19:28:27.856Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
