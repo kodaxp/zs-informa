@@ -60,7 +60,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iM1BDcE0tbDQ4ZC1KSDdOSUZMdUpUTjhZaGdsUTRTQmplQzVtWklYQ050OV8wUW9QdjBCZ2o4b05Wc2dQU2FURldMZi1EVnUtZkE?oc=5",
+        "titulo": "Servicio veterinario móvil inicia su despliegue territorial en Puerto Varas"
+      }
+    ]
   },
   {
     "id": "197d626f58569b17",
@@ -566,5 +575,37 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "f3f7a2736c497dca",
+    "titulo": "Servicio veterinario móvil inicia su despliegue territorial en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iM1BDcE0tbDQ4ZC1KSDdOSUZMdUpUTjhZaGdsUTRTQmplQzVtWklYQ050OV8wUW9QdjBCZ2o4b05Wc2dQU2FURldMZi1EVnUtZkE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T15:59:12.000Z",
+    "detectado_en": "2026-12-10T16:05:42.347Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "8811bc6bb58779bb"
   }
 ]
