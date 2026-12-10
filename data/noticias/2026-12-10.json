@@ -1,0 +1,65 @@
+[
+  {
+    "id": "458b4a75b1eb7f09",
+    "titulo": "Nuevo Hospital de Ancud inicia sus primeras atenciones",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObUpIOE5GRUFJNmpjUWxHN2pycEtUZnlaMGlrR1RHZmQtaU84Q21SOVdMTlh3Sjd0M0ZQcTdwRG0yNmlfQy1FLUY5UU0yaDhOZDJqMlVyYjNSMWRaenZwWXl3SmhUVzFDZERQVk5HN2UtNjdxVlZUcUgxcms4clE5MTY2Mi1CWmpMTlg1SFVpMVE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T11:02:36.000Z",
+    "detectado_en": "2026-12-10T11:05:01.384Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "0b6fcb17a1c0cc63"
+  },
+  {
+    "id": "8811bc6bb58779bb",
+    "titulo": "Veterinario móvil inicia recorrido por sectores urbanos y rurales en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUkhwcjZPR2hzRlVESjlGWmp6TFNGbzdSbDZtcTJqNzN2cjZuZTZLM0k1WXFhWENLRzBUaENDTF9MLWMyd3JMT201Y1BOZEdIZURXMUxFa1ZzdVFyeFFuSUFyOVhYaEtQdVFGRkd3cGpHaEh6UTVsYkZkSzBJWVc5QWVBamR2c0FBX21IQ3lYUGZMdWRGZXRVMDFvYVlwZjVtNlpzZFYwb2s3S2IzUld0STNyTTU5aTVsYUxYUFVDanRDZExpMmZ3OHlDUmlndVl3VlllNDdjXzJHMkoxQVJ5TVRB0gHnAUFVX3lxTE1IeXNHeHZMX2N3VEVTbXBrRWZWNjN1MTJyajZuRzV2bDZzdkxBTVM3X0pzbU9qczd2bmpUZTdjU1ZfdTVLcTZ1MnRxb2FuM0lLTnlWYmxJLXQ2SDN0eExpRk9LbFRvelNBVnRWamdxbkkwMzFwS3hzN2lwaVkwTlZRNy1xRm82d2Z4S3B2WDV1RVVlUGpZcU1tZ1VXLTd5bWQwZFV4cWMwUG9VSk52TzFnVE1BMU1uTjQ4VVU0bld0R2hoV28tdW83MTNHSXVKVXdWakF0MlA3ZWFTQTRoNWlQTENtYVRPRQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T09:27:00.000Z",
+    "detectado_en": "2026-12-10T11:25:10.127Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  }
+]

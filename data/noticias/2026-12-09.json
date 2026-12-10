@@ -500,7 +500,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObUpIOE5GRUFJNmpjUWxHN2pycEtUZnlaMGlrR1RHZmQtaU84Q21SOVdMTlh3Sjd0M0ZQcTdwRG0yNmlfQy1FLUY5UU0yaDhOZDJqMlVyYjNSMWRaenZwWXl3SmhUVzFDZERQVk5HN2UtNjdxVlZUcUgxcms4clE5MTY2Mi1CWmpMTlg1SFVpMVE?oc=5",
+        "titulo": "Nuevo Hospital de Ancud inicia sus primeras atenciones"
+      }
+    ]
   },
   {
     "id": "0208e2a39235631f",
