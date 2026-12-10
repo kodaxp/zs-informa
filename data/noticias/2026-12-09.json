@@ -508,6 +508,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObUpIOE5GRUFJNmpjUWxHN2pycEtUZnlaMGlrR1RHZmQtaU84Q21SOVdMTlh3Sjd0M0ZQcTdwRG0yNmlfQy1FLUY5UU0yaDhOZDJqMlVyYjNSMWRaenZwWXl3SmhUVzFDZERQVk5HN2UtNjdxVlZUcUgxcms4clE5MTY2Mi1CWmpMTlg1SFVpMVE?oc=5",
         "titulo": "Nuevo Hospital de Ancud inicia sus primeras atenciones"
+      },
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUVVMk5YYmVOU3Q1Uko1ZkItd0JkN00tZ2YxYlN0VTQwOGh2c2VxUWhTdHVIdkgxZVFZRTVDNV80dXdnUXp4V2lRUWFmaUMtS0g0Z3lPZFp6Wlk4U1Bfbkt6Tzl4LVFGMllpNDFiUzNQSVZjQlN6MW5JNmNLUVRPMDFpbXJ2UldiUnFnZzZpaFBiS2hRYjRISkNJV3ZpeF9TVzZ4NDNWMmc?oc=5",
+        "titulo": "Nuevo Hospital de Ancud abre sus puertas con servicio de Imagenología"
       }
     ]
   },

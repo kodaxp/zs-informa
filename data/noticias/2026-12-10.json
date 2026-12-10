@@ -124,5 +124,37 @@
       "alcance": 4
     },
     "duplicada_de": "a06f502e1e771887"
+  },
+  {
+    "id": "fcd93e44144b9b99",
+    "titulo": "Nuevo Hospital de Ancud abre sus puertas con servicio de Imagenología",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOUVVMk5YYmVOU3Q1Uko1ZkItd0JkN00tZ2YxYlN0VTQwOGh2c2VxUWhTdHVIdkgxZVFZRTVDNV80dXdnUXp4V2lRUWFmaUMtS0g0Z3lPZFp6Wlk4U1Bfbkt6Tzl4LVFGMllpNDFiUzNQSVZjQlN6MW5JNmNLUVRPMDFpbXJ2UldiUnFnZzZpaFBiS2hRYjRISkNJV3ZpeF9TVzZ4NDNWMmc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T12:36:20.000Z",
+    "detectado_en": "2026-12-10T12:45:12.239Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "0b6fcb17a1c0cc63"
   }
 ]
