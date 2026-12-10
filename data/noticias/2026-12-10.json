@@ -100,7 +100,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EaktLeWs5TEozeUs3SUd1Z0x4TkVUVTVMRDA3ZjhvNGtjZnN3YV9idVBVXzEtRFl1RHFYbGgtREJ5WlNpOExUN2djamFubUIyYmc?oc=5",
+        "titulo": "Encuentro de Creadores y Productores en Puerto Varas continúa hasta el viernes 11"
+      }
+    ]
   },
   {
     "id": "a5da9f822943a241",
@@ -1128,5 +1137,37 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "905541ce8a1b4fd9",
+    "titulo": "Encuentro de Creadores y Productores en Puerto Varas continúa hasta el viernes 11",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EaktLeWs5TEozeUs3SUd1Z0x4TkVUVTVMRDA3ZjhvNGtjZnN3YV9idVBVXzEtRFl1RHFYbGgtREJ5WlNpOExUN2djamFubUIyYmc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T21:06:36.000Z",
+    "detectado_en": "2026-12-10T21:18:50.145Z",
+    "vigente_desde": "2026-12-09T03:00:00.000Z",
+    "vigente_hasta": "2026-12-12T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "197d626f58569b17"
   }
 ]
