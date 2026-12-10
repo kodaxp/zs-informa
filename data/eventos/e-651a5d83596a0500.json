@@ -1,0 +1,35 @@
+{
+  "id": "e-651a5d83596a0500",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Corte de calle por obras del estero La Toma en Ancud",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-10T15:17:24.000Z"
+    }
+  ],
+  "comunas": [
+    "ancud"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Una empresa mantiene cerrada la vía debido a los trabajos en el sector. La medida fue informada por Periódico El Insular.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-10T15:17:24.000Z",
+      "texto": "Empresa cierra calle por obras del estero La Toma en Ancud",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbUptdEVwMHhfdndrSkgtR0hTOV9iQW5HRmRXVngwazB3WDlpTVptWEstMWxxdHdxVWpKX044ZDdvTS1kT0VfX19QT2RxcXdTQVRnR1FpTEw0SE9sSWhLTWlURENDR2dUTktCRTNyTzBlSHdOQlhUZVJTZ01ucHlOczl3X1BCc1RSUHRnUHI3bHRKUTB4bVlmb1ZJMkpoZDg?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-10T15:17:24.000Z",
+  "actualizado_en": "2026-12-10T15:17:24.000Z",
+  "fijado": false
+}

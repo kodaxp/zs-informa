@@ -411,5 +411,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "651a5d83596a0500",
+    "titulo": "Empresa cierra calle por obras del estero La Toma en Ancud",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbUptdEVwMHhfdndrSkgtR0hTOV9iQW5HRmRXVngwazB3WDlpTVptWEstMWxxdHdxVWpKX044ZDdvTS1kT0VfX19QT2RxcXdTQVRnR1FpTEw0SE9sSWhLTWlURENDR2dUTktCRTNyTzBlSHdOQlhUZVJTZ01ucHlOczl3X1BCc1RSUHRnUHI3bHRKUTB4bVlmb1ZJMkpoZDg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T15:17:24.000Z",
+    "detectado_en": "2026-12-10T15:25:34.295Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-651a5d83596a0500",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "a14f310cf1c475ab",
+    "titulo": "Colegio Proyección Siglo XXI invita a concierto en Osorno el 14 de diciembre",
+    "resumen": "El establecimiento invita a toda la comunidad al concierto Armonías de nuestra tierra el lunes 14 de diciembre a las 19:00 horas en Santa María N.º 1412. La presentación incluirá un recorrido por el rock y la música popular chilena a cargo del Ensamble Proyección, el coro escolar y la banda invitada Insólitos. La actividad es abierta a todo público y de entrada liberada.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/10/colegio-proyeccion-siglo-xxi-invita-a-la-comunidad-osornina-al-concierto-armonias-de-nuestra-tierra/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T14:56:14.000Z",
+    "detectado_en": "2026-12-10T15:05:38.179Z",
+    "vigente_desde": "2026-12-14T22:00:00.000Z",
+    "vigente_hasta": "2026-12-15T00:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
