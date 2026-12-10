@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Vecinos manifiestan su descontento por las condiciones de la ruta. La situación genera atochamientos en el sector. Informa Periódico El Insular.",
+  "resumen_actual": "Vecinos de Pablo Neruda bloquearon camino en Castro para exigir reparaciones",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN3RTUXVUZzlVcVZYQ3lYeEZRZm9CZXJZc3pDdndCR1d6N3hsYXB5THlLWmJkOGNPb1FvV2RCcG1ncmt3X3k4WTdVRGNvRHowYk84eWVHYWZuRmlWb1A0OXZMb0NPVHcwaWFnRXZqRVJPelB0dkRpUUdZa3pNQThuVmF2ODBqcXNXUXpoX1l3c0poMmNNTzhNc25qZFFKV2tKU2RqWnhYT2FNeTg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-10T16:21:06.000Z",
+      "texto": "Vecinos de Pablo Neruda bloquearon camino en Castro para exigir reparaciones",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHlTNS1qVjhaVXhVRHdNYmdHdGN6akhsMFc4OHJ5dlJDM2ZvdDZBM05fUmVtUFRfcGFndU1nMzk0Z0Y3aHFFUS1LM1Vwdk9tdDZWTURPTnVhS2F1Y1JYbG5MbU9jam13Q25PcW5ZeTA4T3dJTDlUSGZocWI2RFZ5YXFGSVRaRDRrZGZaNkJhX0lOZ2w5NE44bld1Q3hYd043?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-10T13:12:24.000Z",
-  "actualizado_en": "2026-12-10T13:12:24.000Z",
+  "actualizado_en": "2026-12-10T16:21:06.000Z",
   "fijado": false
 }

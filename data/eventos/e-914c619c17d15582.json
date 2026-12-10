@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Los manifestantes exigen garantías sobre sus pensiones y acusan discriminación del Ejecutivo. Piden abrir instancias de diálogo con el Gobierno. La información fue difundida por BioBioChile.",
+  "resumen_actual": "Protesta de trabajadores portuarios de Puerto Montt frente a demandas laborales",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/10/trabajadores-portuarios-de-puerto-montt-protestan-por-pensiones-y-apuntan-a-subsecretaria-del-interior.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-10T16:28:10.000Z",
+      "texto": "Protesta de trabajadores portuarios de Puerto Montt frente a demandas laborales",
+      "fuente": "federacionccu.cl",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNGxUTHpFaWdFZl9BODludEtRLUpEWWhzVEhFdF9acHZJTXlKVGtWMUJNZ19Tcjg1eEFpRlliNm11U25BMFVqMkNNc1R6SEs5LWF2djdGT1NmR3BWUjFjSVdfU3ZldldtSUl5OFdvNWFjUDNwU0xveklpY1phMkxXT1h4bnI0dXJpck1zZXNkcHBiLTFoWXhYNG1Yd1U4ejFzeTBMbFloQ29zWEE0RkJXenlJa0pScjdfTHRMc0NxSXlSUlFnWXJUM0ticV91cTRrcURKYlFvUUlRYTZPRGhGcg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-10T13:47:30.000Z",
-  "actualizado_en": "2026-12-10T13:47:30.000Z",
+  "actualizado_en": "2026-12-10T16:28:10.000Z",
   "fijado": false
 }

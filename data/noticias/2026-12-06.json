@@ -1002,7 +1002,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV18wZFBGeWVPNTl3RkNIbG5XWHo5VjhJS245U1plS0wyOF9HVUxPUmt4ckItbkVGUnZWRzZMZjNUSEVrQ3Q3TGM5Y3p5STNWbjVhRlhZMThHQjBWcllhdVBOekFDeDNfNVN6VTZzYzgxZVhYYzVWVHVoc2Q3MDl3a0NITENoS2ctQl9XSlZYTmkzMEgwSnBVTmZ5RXUwRzFLdDc5aXRid3JDaE5CbThtNFRyMFJGVGJzYzdUb0lFZk9CQWh3eGNBRGRxa2FwWkZYd0lQT1Fn?oc=5",
+        "titulo": "Clínica Alemana y Servicio de Salud Osorno firman acuerdo para reducir listas de espera"
+      }
+    ]
   },
   {
     "id": "2e015c451dbf265f",

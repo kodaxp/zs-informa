@@ -473,5 +473,98 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "56c680b13585b064",
+    "titulo": "Protesta de trabajadores portuarios de Puerto Montt frente a demandas laborales",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "federacionccu.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNGxUTHpFaWdFZl9BODludEtRLUpEWWhzVEhFdF9acHZJTXlKVGtWMUJNZ19Tcjg1eEFpRlliNm11U25BMFVqMkNNc1R6SEs5LWF2djdGT1NmR3BWUjFjSVdfU3ZldldtSUl5OFdvNWFjUDNwU0xveklpY1phMkxXT1h4bnI0dXJpck1zZXNkcHBiLTFoWXhYNG1Yd1U4ejFzeTBMbFloQ29zWEE0RkJXenlJa0pScjdfTHRMc0NxSXlSUlFnWXJUM0ticV91cTRrcURKYlFvUUlRYTZPRGhGcg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T16:28:10.000Z",
+    "detectado_en": "2026-12-10T16:35:40.825Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-914c619c17d15582",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "87d7ab840ce9e6a8",
+    "titulo": "Vecinos de Pablo Neruda bloquearon camino en Castro para exigir reparaciones",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHlTNS1qVjhaVXhVRHdNYmdHdGN6akhsMFc4OHJ5dlJDM2ZvdDZBM05fUmVtUFRfcGFndU1nMzk0Z0Y3aHFFUS1LM1Vwdk9tdDZWTURPTnVhS2F1Y1JYbG5MbU9jam13Q25PcW5ZeTA4T3dJTDlUSGZocWI2RFZ5YXFGSVRaRDRrZGZaNkJhX0lOZ2w5NE44bld1Q3hYd043?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T16:21:06.000Z",
+    "detectado_en": "2026-12-10T16:25:45.430Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-b4ae4cff646be0c8",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "17b3fc1414ae8836",
+    "titulo": "Fedeleche advierte que costos laborales limitan nuevas contrataciones en campos",
+    "resumen": "La Federación Nacional de Productores de Leche advirtió ante la Cámara de Diputados que los costos laborales y la Ley de 40 horas limitan las contrataciones en los campos. Los productores reportan alza de costos y reorganización de faenas. Informado por CLG Medios.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/fedeleche-advierte-que-costos-laborales-estan-limitando-nuevas-contrataciones-en-campos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T16:18:20.000Z",
+    "detectado_en": "2026-12-10T16:25:45.430Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
