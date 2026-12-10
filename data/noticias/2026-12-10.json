@@ -667,5 +667,36 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "d82b9552aa418456",
+    "titulo": "Alternativas para nivelar estudios y mejorar ingresos en Los Lagos",
+    "resumen": "Un informe de la OCDE detalla que no completar la enseñanza media genera una menor percepción salarial y menor empleabilidad en el país, ubicando a la Región de Los Lagos entre las zonas con menor escolaridad. Para enfrentar esta brecha, el sistema permite certificar estudios a través de exámenes libres del Ministerio de Educación y plataformas de Sence. La información fue difundida por medios locales.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "los-muermos"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/economia/ocde-revela-perdida-salarial-por-no-completar-ensenanza-media-en-chile/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T18:18:23.000Z",
+    "detectado_en": "2026-12-10T18:28:21.734Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
