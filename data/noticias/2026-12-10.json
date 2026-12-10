@@ -610,8 +610,8 @@
   },
   {
     "id": "313162e6124f21f3",
-    "titulo": "Carabineros lanza plan Navidad Segura 2026 en la Región de Los Lagos",
-    "resumen": "",
+    "titulo": "Carabineros lanza plan Navidad Segura en Puerto Montt, Osorno y Chiloé",
+    "resumen": "La medida afecta a los ejes comerciales de la región durante todo diciembre e incluye patrullajes reforzados, controles vehiculares y fiscalizaciones, además de personal administrativo patrullando en Osorno. Las autoridades llaman a preferir el comercio establecido y resguardar las pertenencias, según informó Carabineros.",
     "categoria": "seguridad",
     "nivel": "medio",
     "comunas": [
@@ -674,6 +674,20 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFd3SFBaTUtkRE5KMENhb3FNQjlGeVNpOXpLZkQxbUhZcXBmdEk1NVNYZnljRHlFY3lNdW8yZmNEdGhEMFdSS2h0NUJoZFVxSFh6bmp2MFlxZzE5ZHpGSHJIV3hyeTBWUHViNWJLbWV6bEg4RERhWEx6dFNtZHhYRTVPMGl2Y2VyblJZYUs2RDJoU01OT1JoNTdyOG5Jdzd6d1BGdjI5Yw?oc=5",
         "titulo": "Operativo Navidad Segura deja infracciones y sumarios en Barrio República, Osorno"
+      },
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNEV5R0tyeGlhT3ZCYVgwRHNQSk5QY2lJLXdaTG83TWlhbHktRFYtcW8yRENPVUQyUXZrMkZyYlB3WEs0NGNLSGt4RTVZcE9Od1padGp5RnVZN0JHVlJ6Sm5scEdSaFBKNEpqay05Vm40c3M3NXA1TEpHTUpyWk9VTjdRSS0wOEVHZDVDMDdudkJmXzZPay1SblBBcWlnOTBxQUxEa2gxUVRMczdYQ2t5aUNxMVRKYk1ralE?oc=5",
+        "titulo": "Navidad Segura en Osorno: Carabineros saca a su personal administrativo a patrullar el comercio"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/carabineros-lanza-plan-navidad-segura-2026-en-la-region-de-los-lagos/",
+        "titulo": "Carabineros lanza plan Navidad Segura 2026 en la Región de Los Lagos"
       }
     ]
   },
@@ -769,7 +783,8 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "duplicada_de": "b09388da0a2f1497"
   },
   {
     "id": "88c032f0717353fa",
@@ -833,5 +848,182 @@
       "urgencia": 4,
       "alcance": 3
     }
+  },
+  {
+    "id": "6772fac372cc70a6",
+    "titulo": "Pronostican lluvias de hasta 30 milímetros y posibles tormentas eléctricas en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDh3TkdzNVdXX0M4bkQtMTVnbzNtVnNkZDVKdWd1Q1FUeTdjNjc5ekdtcG9yVHFGaVZJXzd4c0xvUmtGMlR6U0NPd3l6a3EwallFV2ZMMkN0am55Q2tPaFhCekVTcWE1ODQ1WHFNcjFUdkM0Y2E1aUkzN0lMdmN3MEZsNzVCY0Zac1dpMVc3MUJYSzVmRTI5Qk5YdjRtckdHbmFodU5R?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:11:04.000Z",
+    "detectado_en": "2026-12-10T20:18:35.821Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6772fac372cc70a6",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "a3f829f7c7c78635",
+    "titulo": "Bomberos de Osorno recibirán escala mecánica de 42 metros en marzo de 2027",
+    "resumen": "El Cuerpo de Bomberos de Osorno incorporará una escala mecánica Rosenbauer L42A-XS con 42 metros de alcance operativo para la Cuarta Compañía, cuya llegada está prevista para marzo de 2027. La adquisición requirió una inversión conjunta del Gobierno Regional, la Municipalidad de Osorno, el Cuerpo de Bomberos y la Junta Nacional de Bomberos.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/bomberos-de-osorno-recibiran-escala-mecanica-de-42-metros-en-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:18:27.000Z",
+    "detectado_en": "2026-12-10T20:18:35.821Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN3h1RENvMlhGUU1CQ2ROdTR3bG5oQWFSTGk2T1ByT01mZlNMcHZSeVdYaGRUYXJMQjJUU3J6aHYtVFlLc3kwMWNiTDNMMmIzM2V3OWZGd3Y4QmY1R0xuSnpZSmVGQVlMMWlrYlBLc05kVnF2UEdxZFNLVEZHZEprS0lmY0wzbkFibkZ2TkEyb0l6bUZWNW5FRzh2a0Y5U0tfTW9ZTGJDOHE0UHhmU3ljOGxjYWgxLVcwUExyeGJkLTI0NjYxYUxRUVAydERBaGhXMk0ydHBMSENKZWNRbXRSWlREZjE5UQ?oc=5",
+        "titulo": "Bomberos de Osorno incorporará moderna escala mecánica de 42 metros para emergencias en altura"
+      }
+    ]
+  },
+  {
+    "id": "b09388da0a2f1497",
+    "titulo": "Municipio y Cámara lanzan concurso de vitrinas navideñas en Osorno hasta el 11 de diciembre",
+    "resumen": "La Municipalidad de Osorno y la Cámara de Comercio impulsan el concurso Vitrinas Navideñas 2026 para incentivar las compras en el comercio establecido entre calle O'Higgins y el cruce Lynch. Las inscripciones vencen el viernes 11 de diciembre a las 13:30 horas en la Oficina del Departamento de Turismo, y la premiación será el 18 de diciembre.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/municipio-y-camara-lanzan-concurso-para-embellecer-vitrinas-centricas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:18:16.000Z",
+    "detectado_en": "2026-12-10T20:18:35.821Z",
+    "vigente_desde": "2026-12-10T20:18:00.000Z",
+    "vigente_hasta": "2026-12-11T16:30:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmZPaHc2VEFpbXhUNG5WR0poTE9EUHNiR0o2MW9mT29IR0RQWGprNGp2NndTMWs0ZVloSFEtNjlvRTNwazluZldlbnhBWi12amFLMzNKT1BTSk1POUJNS3d1RjZIcDF3M0NHRFhFSWVfT2k0Qi1vY05RNDU1a3NMbWpIR29sX0FidUdiMGs5N2dPckU1QjBLM1RkM003ZTdlamc?oc=5",
+        "titulo": "Concurso de vitrinas navideñas destaca el comercio céntrico en Osorno"
+      }
+    ]
+  },
+  {
+    "id": "ad57718f054bd197",
+    "titulo": "Lanzan atlas náutico para potenciar rutas en Puerto Montt, Calbuco y Maullín",
+    "resumen": "Corfo Los Lagos, el Gobierno Regional y la Universidad San Sebastián impulsan el proyecto Atlas de Turismo Náutico Patagonia Costa para reunir información sobre navegación en Puerto Montt, Calbuco y Maullín durante 24 meses. La iniciativa incluirá un catálogo de rutas, atractivos naturales e infraestructura disponible.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "calbuco",
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/corfo-y-la-universidad-san-sebastian-lanzan-atlas-nautico-para-patagonia-costa/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:18:06.000Z",
+    "detectado_en": "2026-12-10T20:18:35.821Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    },
+    "duplicada_de": "6c71674127b8f374"
+  },
+  {
+    "id": "5845fd98fafc7c40",
+    "titulo": "Carabineros lanza plan Navidad Segura 2026 en la Región de Los Lagos",
+    "resumen": "Carabineros de la Zona Los Lagos dio inicio a los servicios preventivos Navidad Segura 2026 con patrullajes reforzados, controles vehiculares y fiscalizaciones en ejes comerciales de Puerto Montt, Osorno y Chiloé. Las autoridades llamaron a la ciudadanía a preferir el comercio establecido y resguardar sus pertenencias durante todo diciembre.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "osorno",
+      "castro"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/carabineros-lanza-plan-navidad-segura-2026-en-la-region-de-los-lagos/"
+    },
+    "cita_oficial": "Hacemos un llamado a la comunidad al autocuidado, a resguardar sus pertenencias y preferir el comercio establecido para evitar ser víctimas de ilícitos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T20:12:45.000Z",
+    "detectado_en": "2026-12-10T20:18:35.821Z",
+    "vigente_desde": "2026-12-10T03:00:00.000Z",
+    "vigente_hasta": "2027-01-01T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    },
+    "duplicada_de": "313162e6124f21f3"
   }
 ]

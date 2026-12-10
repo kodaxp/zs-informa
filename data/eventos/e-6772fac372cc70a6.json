@@ -1,0 +1,33 @@
+{
+  "id": "e-6772fac372cc70a6",
+  "tipo": "clima",
+  "categoria": "clima",
+  "titulo": "Pronostican lluvias de hasta 30 milímetros y posibles tormentas eléctricas en la Región de Los Lagos",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-10T20:11:04.000Z"
+    }
+  ],
+  "comunas": [],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Pronostican lluvias de hasta 30 milímetros y posibles tormentas eléctricas en la Región de Los Lagos",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-10T20:11:04.000Z",
+      "texto": "Pronostican lluvias de hasta 30 milímetros y posibles tormentas eléctricas en la Región de Los Lagos",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDh3TkdzNVdXX0M4bkQtMTVnbzNtVnNkZDVKdWd1Q1FUeTdjNjc5ekdtcG9yVHFGaVZJXzd4c0xvUmtGMlR6U0NPd3l6a3EwallFV2ZMMkN0am55Q2tPaFhCekVTcWE1ODQ1WHFNcjFUdkM0Y2E1aUkzN0lMdmN3MEZsNzVCY0Zac1dpMVc3MUJYSzVmRTI5Qk5YdjRtckdHbmFodU5R?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-10T20:11:04.000Z",
+  "actualizado_en": "2026-12-10T20:11:04.000Z",
+  "fijado": false
+}

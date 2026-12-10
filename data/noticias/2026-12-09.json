@@ -1117,8 +1117,8 @@
   },
   {
     "id": "6c71674127b8f374",
-    "titulo": "Crearán Atlas de Turismo Náutico para potenciar rutas en Puerto Montt, Calbuco y Maullín",
-    "resumen": "",
+    "titulo": "Crean Atlas de Turismo Náutico en Puerto Montt, Calbuco y Maullín",
+    "resumen": "La iniciativa durará 24 meses e incluirá un catálogo de rutas, atractivos naturales e infraestructura disponible. El proyecto es impulsado por Corfo Los Lagos, el Gobierno Regional y la Universidad San Sebastián.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -1161,6 +1161,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGZ0TXM4WGh6MGttTWVvTW4ycVUtTmxyWWZudlhqOEFsQ0g2TktoeGs2VDRrWjNVd01zM3hiWGN2cGE3SUU4RDNBS3hMNHh2Q3hpMW9aUmJSUVhuTzdQMXA4ZUFvSWlqYjdwak9ra250Rkdsd1I3MmNGVmhOMllianNOUG9RYVF1V1ZqWVJ0UlNpdmtFUHRQdDJuUFlzSWdLcmUxSU9B?oc=5",
         "titulo": "Puerto Montt, Calbuco y Maullín tendrán un atlas náutico con rutas, kayak y buceo"
+      },
+      {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/corfo-y-la-universidad-san-sebastian-lanzan-atlas-nautico-para-patagonia-costa/",
+        "titulo": "Lanzan atlas náutico para potenciar rutas en Puerto Montt, Calbuco y Maullín"
       }
     ]
   },
