@@ -1176,5 +1176,34 @@
       "alcance": 2
     },
     "duplicada_de": "197d626f58569b17"
+  },
+  {
+    "id": "cae8f6c82303350a",
+    "titulo": "29 familias indígenas de la Región de Los Lagos obtienen derechos de agua",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUEUzR1BQdTh4SmVrbkF5TEVRcnlZNlU1cVp0YTJVQmtlSi1JRUhONlFwbGNrNVdFcGJYODM5cy1CN1FEZDJUQmFSQnh1WEhNNVBubVY2V2NHUDBrc0JzMXNoTFpLSllZalJmRnFPckVkOFJnM0JQUnlaODFwT1U?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-10T21:36:00.000Z",
+    "detectado_en": "2026-12-10T21:48:50.641Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
