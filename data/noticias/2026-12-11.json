@@ -1005,5 +1005,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "4ce6e38f9b07cf12",
+    "titulo": "Posibles tormentas y ráfagas en Osorno para este sábado 12 de diciembre",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdk1uUENFd1VQU2dsbE1TOUhPZ05xSHBiX3RUa2lBMVMwV0FIVW1ibGROVWh6YzVCcGs3TmhNQmdPb1RIUnUyX1pYbElmUm10S2xIR3ZfZzVXWHlCbVFCMEgwaHVicXRFb2ZmajUyT1B0enVkWWdfbmt4bk13cXVPUVR6R3VKSzZOSVFESGJudXUzdFRxcTRVRmhkMzVTMmRvTmp3bzdXcUNwYmpiS0ZiSDkyTzRXYWg0aFFXRHhLelNaa3hf?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T22:00:24.000Z",
+    "detectado_en": "2026-12-11T22:31:58.384Z",
+    "vigente_desde": "2026-12-12T03:00:00.000Z",
+    "vigente_hasta": "2026-12-13T02:59:00.000Z",
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

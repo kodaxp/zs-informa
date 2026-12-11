@@ -2,7 +2,7 @@
   "id": "e-755ba0289cdcacd3",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Monitoreo eléctrico en Llanquihue por alerta meteorológica",
+  "titulo": "Alerta por tormentas y ráfagas en Osorno para este sábado 12 de diciembre",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -46,7 +46,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa eléctrica mantiene seguimiento permanente de redes y equipos ante alertas meteorológicas en la zona. La comunidad debe evitar acercarse a cables cortados y reportar situaciones de riesgo. Así lo informó Francisco Fernández Droghetti, jefe de Servicio al Cliente de Saesa en la provincia de Llanquihue.",
+  "resumen_actual": "La empresa eléctrica mantiene seguimiento de redes ante alertas meteorológicas entre Ñuble y Los Lagos. Se llama a evitar acercarse a cables cortados y reportar riesgos. Así lo informó Francisco Fernández Droghetti de Saesa en Llanquihue.",
   "cita_oficial": "Evitando acercarse a cables cortados, postes dañados o instalaciones eléctricas afectadas",
   "actualizaciones": [
     {
@@ -56,9 +56,17 @@
       "url": "https://www.elcalbucano.cl/2026/12/saesa-mantiene-monitoreo-preventivo-de-la-red-electrica-ante-alertas-meteorologicas/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-11T22:00:24.000Z",
+      "texto": "Posibles tormentas y ráfagas en Osorno para este sábado 12 de diciembre",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdk1uUENFd1VQU2dsbE1TOUhPZ05xSHBiX3RUa2lBMVMwV0FIVW1ibGROVWh6YzVCcGs3TmhNQmdPb1RIUnUyX1pYbElmUm10S2xIR3ZfZzVXWHlCbVFCMEgwaHVicXRFb2ZmajUyT1B0enVkWWdfbmt4bk13cXVPUVR6R3VKSzZOSVFESGJudXUzdFRxcTRVRmhkMzVTMmRvTmp3bzdXcUNwYmpiS0ZiSDkyTzRXYWg0aFFXRHhLelNaa3hf?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-11T19:21:27.000Z",
-  "actualizado_en": "2026-12-11T19:21:27.000Z",
+  "actualizado_en": "2026-12-11T22:00:24.000Z",
   "fijado": false
 }
