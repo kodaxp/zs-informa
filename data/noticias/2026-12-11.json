@@ -906,5 +906,36 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "2dba8f4a1bd9033d",
+    "titulo": "Pronóstico de tormentas para este sábado 12 de diciembre en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUFFGTjRCNUFOOE81emc0NFFTN1lnMG9BX243MDlPNjdOXzdzUWJqOWtfbXJqUTEybVU1WWdqT0F1bElnQ1pDY1dNUWppODdtTEdpa0dLRFF1Rjg3YUxmVkFEbmphdXl1M1h3bkhEMWdxQjRZWnlPSkZPV29OQjJpRzhvLVhzVi1xbjhVd1JaajBMOGJ3dndwRWd4Um5qZGJmdWhJaG5MN3VvVlAtcFE3TVhtWmdBdWVxaFFZclhvcWZpRFZUN2U0?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T21:45:19.000Z",
+    "detectado_en": "2026-12-11T21:51:49.942Z",
+    "vigente_desde": "2026-12-12T03:00:00.000Z",
+    "vigente_hasta": "2026-12-13T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
