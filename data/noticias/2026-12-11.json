@@ -192,5 +192,76 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "fafb668cb8f6f63f",
+    "titulo": "Incendio en Rahue Alto, Osorno, deja dos lesionados y cinco damnificados",
+    "resumen": "Un incendio en calle Los Andes destruyó una vivienda, afectó un local comercial y dejó un segundo inmueble con daños en su entretecho la noche del jueves. Dos personas resultaron lesionadas y fueron trasladadas por SAMU al Hospital Base, mientras cinco residentes quedaron damnificados. Bomberos y Carabineros atendieron la emergencia.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbUZMR1RYeUtWeHJidmgzTEoza0FxWUU2N3BOWTZjRnpGaXR3dktBWEdsWEF1MjlKU3Vuc1ROX3A0ZV9zZ3ltd2hzTmtkZldRYmFnQ052Wlp4c3FzVEJSblhnelpQaS0wbHhrTG43Q05XS1pfTmJONk1OcXBUV09kVGJKT1hUR3J0dXVmWTVYZXlvcXltUVdTMjd4Q3RnbTdBWkVXR1EyVnRJczFXQjBRWXN3eldualo4MUp4RlNDX0hpRW54d1FPRWI4SS0xamZ1YW9UVEdRSV9jMkhaTGZqRnNtQjVOQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T13:20:00.000Z",
+    "detectado_en": "2026-12-11T13:40:51.454Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-727f12d6067eaf99",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/bomberos-controla-incendio-en-rahue-alto-y-registra-dos-viviendas-danadas/",
+        "titulo": "Bomberos controla incendio en Rahue Alto y registra dos viviendas dañadas"
+      }
+    ]
+  },
+  {
+    "id": "134193d2824acf77",
+    "titulo": "Realizan triatlón Triseries Frutillar 2026 este domingo 13 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LdEtwOTJRbzlUQ2g4VzQxWkN4NHVtcnN6ZWlrc3pRbDc3N2FaUTZRSmc2Tnpqc2h5akJnb3lYTWZhbHhEYmNXclRlRjBZSWtoR1E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T13:02:51.000Z",
+    "detectado_en": "2026-12-11T13:10:53.559Z",
+    "vigente_desde": "2026-12-13T03:00:00.000Z",
+    "vigente_hasta": "2026-12-14T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Incendio controlado en Rahue Alto, Osorno",
-  "estado": "seguimiento",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Cinco personas resultaron damnificadas y dos lesionadas tras el fuego que afectó a dos viviendas y un local comercial en calle Los Andes. Bomberos controló las llamas y el SAMU trasladó a las personas heridas al Hospital Base de Osorno, según informó CLG Medios y SoyChile.",
+  "resumen_actual": "El fuego destruyó una vivienda, afectó un local comercial y un segundo inmueble en calle Los Andes. Cinco personas resultaron damnificadas y dos lesionadas fueron trasladadas por el SAMU al Hospital Base de Osorno. Bomberos, Carabineros y SAMU atendieron la emergencia informada por diversos medios.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -43,9 +43,18 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMkRid255LWVMQXRvV2xPYTM2V1VLQ19sRkxoaGh2ZDlJcHA0MUpDTUQ1aEZybEVuVVczYXA1RG5wbFBsTUZjYl8wSC1KZmpMc1pQWTkyRVhVSnNmZWVsZmc4WDh6Rjl4a2xvbVpIcVBFVzBtal9hS2NoWm45YTJoMlJiellacXBPWDQzZzFzdDlya1RaSjd2SzR5UnRBLTJiVDJWTm5B?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-11T13:20:00.000Z",
+      "texto": "Un incendio en calle Los Andes destruyó una vivienda, afectó un local comercial y dejó un segundo inmueble con daños en su entretecho la noche del jueves. Dos personas resultaron lesionadas y fueron trasladadas por SAMU al Hospital Base, mientras cinco residentes quedaron damnificados. Bomberos y Carabineros atendieron la emergencia.",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbUZMR1RYeUtWeHJidmgzTEoza0FxWUU2N3BOWTZjRnpGaXR3dktBWEdsWEF1MjlKU3Vuc1ROX3A0ZV9zZ3ltd2hzTmtkZldRYmFnQ052Wlp4c3FzVEJSblhnelpQaS0wbHhrTG43Q05XS1pfTmJONk1OcXBUV09kVGJKT1hUR3J0dXVmWTVYZXlvcXltUVdTMjd4Q3RnbTdBWkVXR1EyVnRJczFXQjBRWXN3eldualo4MUp4RlNDX0hpRW54d1FPRWI4SS0xamZ1YW9UVEdRSV9jMkhaTGZqRnNtQjVOQQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-11T02:43:00.000Z",
-  "actualizado_en": "2026-12-11T12:41:09.000Z",
-  "fijado": true
+  "actualizado_en": "2026-12-11T13:20:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-11T13:20:00.000Z"
 }

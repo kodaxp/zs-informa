@@ -1081,7 +1081,16 @@
       "urgencia": 3,
       "alcance": 5
     },
-    "duplicada_de": "313162e6124f21f3"
+    "duplicada_de": "313162e6124f21f3",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOE9TOWxCclNvVGlzY2FjMC03bFR5dUhRVDN0X3d2V2lqMXZZY1piSjl3dlRLQzBwYl9kbEFDbjF4RGljTndfY1JMRVNZenF0akVEc1hYemRROGc1N0hRamo2d1FtdksxWFlpVmVMQnZ4NUZ6N2hTNXRJbW0tLU9MMg?oc=5",
+        "titulo": "Despliegan plan \"Navidad Segura 2026\" en la provincia de Osorno"
+      }
+    ]
   },
   {
     "id": "c82818b46de810ea",
@@ -1525,6 +1534,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUk4T1plS3htcTd0aGFnRDlKczR3b0o5RjNkbWZGX09DamZscEN4REFUWlhveTI4YjlLa0JTNFhrNmpxOUVjWjdySjVfYzBjTU1fWW5uMkpXS3BMT3A5VHhGaXVWYXFJYzNPSFJSbldIR09SZGVJLUgzeTVZYmRSUm43VWhoV1E4QmNmbE82SGMxMnA3TV9z?oc=5",
         "titulo": "Purranque: prohíben el baño y actividades recreativas en Bahía San Pedro por presencia de Fragata Portuguesa"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUDFNR0V1a201UERhSVcxaHZPTVhsazBzMEpFNTkzM0pzNEJtYUFkVjVXYmpZZlNhY0NpLVhGLWszTnR2XzhNdVd0VTNwSzJXdS1HeVFyYzJqYU5qRmJZY0RjZERWZTFwNy1HQUZiTU9RM2M4UExLUlY5NEVQVlJFVXRfejNrZkdGSkRua1BTaGdDV0F2VmNReGI4OVVvZjJwWnhIcEhkS053YnVTODFjQTJzd1dZVU5MdGg3bWFsdFA4VHV5RXdIdUVYcHFOYTFaazYwRERjSUFYa0Exc1FLRzZTMjZoY3Jtbnp4ZzI0ZzYwLVgxMzlqOA?oc=5",
+        "titulo": "Alerta en la costa de Purranque: prohíben el baño en Bahía San Pedro por presencia de fragata portuguesa"
       }
     ]
   },
