@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "servicios",
   "titulo": "Protesta de pobladores por mal estado del camino en sector Pablo Neruda, Castro",
-  "estado": "en_curso",
+  "estado": "seguimiento",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Vecinos de Pablo Neruda bloquearon camino en Castro para exigir reparaciones",
+  "resumen_actual": "Municipio de Castro acuerda reparar calle Pablo Neruda tras movilización",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaHlTNS1qVjhaVXhVRHdNYmdHdGN6akhsMFc4OHJ5dlJDM2ZvdDZBM05fUmVtUFRfcGFndU1nMzk0Z0Y3aHFFUS1LM1Vwdk9tdDZWTURPTnVhS2F1Y1JYbG5MbU9jam13Q25PcW5ZeTA4T3dJTDlUSGZocWI2RFZ5YXFGSVRaRDRrZGZaNkJhX0lOZ2w5NE44bld1Q3hYd043?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-10T21:41:04.000Z",
+      "texto": "Municipio de Castro acuerda reparar calle Pablo Neruda tras movilización",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEpORW9xWlVDbGJKbmpkQ29LOG5hZDFuejUydGMyM3Z5anpYNzhpU0VFMkVxc0J6UEp2VUtGQmloc3g1X1hLb29zY2pWQkIxMlhHNldXWVE0N01vRWdaY3VwdGNKeV9fOVhDX2pKclUycjlUbmlzSkVJRWJsdDUzMFFZaTZJMkFYalJCZ01raGstMFdWa3B3dFV3b2NjQXM?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-10T13:12:24.000Z",
-  "actualizado_en": "2026-12-10T16:21:06.000Z",
+  "actualizado_en": "2026-12-10T21:41:04.000Z",
   "fijado": false
 }
