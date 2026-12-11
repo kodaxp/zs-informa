@@ -29,5 +29,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "48acc90c69397ad0",
+    "titulo": "Clínica Alemana Osorno llega a Puerto Varas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZW4wRG8yNUVZMEwtanhPSjhpUHI3bzFGWjIwQi1mY3E3dFRQUE5KSUU3Y3lVNk8wcUtla29nMk5RbHZDUGVWeEFzd0hNNjE0UFUzeVRjX1hxSkVSYWl2eDlKdWpHdHhjMXEycmx6V3h5ZEdFQ3JtRWtDcXctNjRwRU0yYXNKdEVXSi14WUJ4NW9KTlo5c2ZNbUV3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T10:52:00.000Z",
+    "detectado_en": "2026-12-11T11:10:35.682Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    },
+    "duplicada_de": "f103f10a0aa53dbc"
   }
 ]

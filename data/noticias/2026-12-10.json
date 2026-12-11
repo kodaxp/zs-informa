@@ -800,7 +800,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Patagonia Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZW4wRG8yNUVZMEwtanhPSjhpUHI3bzFGWjIwQi1mY3E3dFRQUE5KSUU3Y3lVNk8wcUtla29nMk5RbHZDUGVWeEFzd0hNNjE0UFUzeVRjX1hxSkVSYWl2eDlKdWpHdHhjMXEycmx6V3h5ZEdFQ3JtRWtDcXctNjRwRU0yYXNKdEVXSi14WUJ4NW9KTlo5c2ZNbUV3?oc=5",
+        "titulo": "Clínica Alemana Osorno llega a Puerto Varas"
+      }
+    ]
   },
   {
     "id": "950d0d5bc11ab9f1",
