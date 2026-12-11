@@ -1478,5 +1478,36 @@
       "alcance": 2
     },
     "duplicada_de": "8811bc6bb58779bb"
+  },
+  {
+    "id": "2d406d5885641839",
+    "titulo": "Prohíben baño y actividades recreativas en Bahía San Pedro, Purranque, por Fragata Portuguesa",
+    "resumen": "La Seremi de Salud decretó la prohibición temporal del baño y actividades recreativas en Bahía San Pedro tras detectarse 12 ejemplares de Fragata Portuguesa. La autoridad llamó a no ingresar al mar ni tocar a los organismos, incluso fuera del agua, para evitar lesiones cutáneas.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "purranque"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/prohiben-el-bano-y-actividades-recreativas-en-bahia-san-pedro-de-purranque-por-presencia-de-fragata-portuguesa/"
+    },
+    "cita_oficial": "No ingresar al mar y, especialmente, no tocar ni manipular ejemplares de Fragata Portuguesa, incluso si se encuentran fuera del agua, ya que pueden provocar lesiones",
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T01:13:20.000Z",
+    "detectado_en": "2026-12-11T01:19:18.541Z",
+    "vigente_desde": "2026-12-11T01:13:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
