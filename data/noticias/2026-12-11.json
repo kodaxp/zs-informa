@@ -711,7 +711,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFA2cUdkOEY4TGFrSzM2cGg4VUhDY1hGX2R2VGhIaEF2VDVkU09iSW1QRG9ZaG9tTElmUkk0TkI1Sjd6QXRKLVg5UTNlMERWZldaSjZ3b08xazNGYzUwTUU3UXo1QmRnQmxjR3UxRFJDazNQYkxTOGxEakNIUmJBQg?oc=5",
+        "titulo": "Concejo de Puerto Montt aprueba compra de artículos deportivos para niños y jóvenes"
+      }
+    ]
   },
   {
     "id": "5ce4a38e35609049",
