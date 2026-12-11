@@ -1509,5 +1509,34 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "7bbd419b3bc5d9e3",
+    "titulo": "Más de 116 mil hogares de la Región de Los Lagos beneficiados con Subsidio Eléctrico",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "elgong.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRHFxYkdrTy13b3JjaGxZTEdzX0IzTmlaeGtVQ1l5cklaWldWcFAwRVdVSVBtSjZRTGlNdHo4SHhQTHI2WEktdE9LbW1PQWRKYmZ5NkJ1aEZtZkY0UnI3ZmRtekRPLXNsalRyeWNNWVkyblUtMVBOTFU2Y21DRldydFNQWDgyckJpLUh1dTlzVXAwWXFPU2dUWTY0OUdpMmxzZVpJU0tLV2xudWdwQmxJWkpHbUsyd0JjMW5NblZzWkRGNklzc2E4OXNpT21vUW4weDRQd1NLenBFcGJ2cUxIcw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T01:57:18.000Z",
+    "detectado_en": "2026-12-11T01:59:22.187Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
