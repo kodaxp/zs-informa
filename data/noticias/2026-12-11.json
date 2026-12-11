@@ -325,5 +325,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "87d099d74b1ebbe7",
+    "titulo": "Instalan reductores de velocidad en tres puntos de Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZDlfR0RCN2hKT0dvUmlpMlNTM0h1VDBlaVlVOVoyeFNwU1o0VjduTHhXWll0S0xBYzhJeDlEYWZhcGhhU0VJY3hUMUVOd21UeHdxaVh2QlNZQXJOTmNGbDRielVxdnl1cDNFakJvLUN3ZjZPVzNmMHVaZVNwWElqcVIxdjVyakNpeUFTb1I0dUtDTDZYUmlMNzl5dTNzVnNaejdISjQ0cE1RbHd6VUJDTW55VUtvdEdNWXRCRFlZYnE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T15:06:08.000Z",
+    "detectado_en": "2026-12-11T15:11:07.276Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
