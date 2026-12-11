@@ -1,0 +1,35 @@
+{
+  "id": "e-727f12d6067eaf99",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio en dos viviendas y local comercial en Rahue, Osorno",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-11T02:43:00.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El fuego afecta dos casas y un local comercial en el sector de Rahue en Osorno. La emergencia fue informada por Paislobo Prensa.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-11T02:43:00.000Z",
+      "texto": "Incendio afecta dos viviendas y local comercial en Rahue, Osorno",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDZQMnhVYTdxQXNsRnhTd21sWXRRdENuMURleHpRSHJHVW9PbF9mQ0dJM0oyUm9tcWFQTnFlY0EyZ0hCbUE0R0pQcVMyN3ltVGFvVVhrWE03eWdCdjdQZVNPRS03UXlaNm9DcE9nRFpOak15ZjU0bXhpUDZaTGhXUg?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-11T02:43:00.000Z",
+  "actualizado_en": "2026-12-11T02:43:00.000Z",
+  "fijado": true
+}
