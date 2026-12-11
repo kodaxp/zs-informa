@@ -1036,5 +1036,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "411c5a582061a49e",
+    "titulo": "Chuyaca Fest celebrará este fin de semana en Osorno con 100 litros de cerveza gratis",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOd29HT1hUN0VtSmpJYTc2YThaelJwdHpVV3pkWE4zQU5VT0FqTkI1aWY5X3pCM2V2czZ0Z3Z5YTlndmx0SkVIZkdMcTlpQ19VOEdDYWdkSGVVcFZKU2Y2QnUzSUhwaExQaGpjempXRzJEcXAwV1JEMTJXVURETk85ei1aSGxwbU9acFFDVFdKOUtGTW1GX2Zjd0J5Tm5NQklVVDdmamREelhQTmk1NGdEelBEZHFnS0tXS1k3UV9iSG1pcEc0Mlh4dVhaWDZmOXpIdHdZSFh5cWw5VFV5UGhpRHRTZks?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T23:17:00.000Z",
+    "detectado_en": "2026-12-11T23:32:07.775Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
