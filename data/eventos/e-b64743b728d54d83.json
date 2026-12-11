@@ -2,7 +2,7 @@
   "id": "e-b64743b728d54d83",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Corte de luz en Puerto Montt el lunes 14 de diciembre por 6 horas",
+  "titulo": "Cortes de luz en Puerto Montt los días 14, 15, 17 y 21 de diciembre",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Afecta a sectores de Puerto Montt el lunes 14 de diciembre durante 6 horas. Informa El Repuertero.",
+  "resumen_actual": "La interrupción del suministro eléctrico en la comuna de Puerto Montt durará 6 horas por jornada. Los cortes se realizarán en las fechas programadas de diciembre. La información fue informada por El Repuertero.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,10 +27,18 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd2w5ZWdFWnFtT2g0cjFMSzNGRThtUEVkcmVVN0tnTHFwc3o3Q25wSy0tQTJoVy1NVlRmS3VkeWE0dmh6UGRtOGVxNjVCSUhwR2tSRTQwNHNwRUhWQ3dKQi1zUzVWTUxSMWlxU0pRV2wtNS16OWV0QnJHNlF0ZEY3RmNzekhXanN2NDBDUFpleGNtV0Fsb3ZyMGJnN0hkMkFTeGY1eURrdjZGMTJDVVFDS3JpMWNqN3ZGNEZ2bA?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-11T13:44:36.000Z",
+      "texto": "Cortes de luz en Puerto Montt los días 14, 15, 17 y 21 de diciembre",
+      "fuente": "El Repuertero",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPck1DaVhUM2lOTVc4WEYxWHp2YmtSbzY2WENmQzVUWk1TbXJtUEEycGhEWTlISUk1OU9GcjlBYkw1REltUWJoaGF0TlJUSDNJRVJLVm56R0hvSUlaMkU5N0dyZEhVSWFWd1NNRjZKcG9OS1hVSHFzaDkzWGJoV1lfTTkyRFJuTHFuZGZxczZQZjBOdjdZeEFEbzhfa0JwTU8tdVVBbjBKSkxGSVh2TTBVaFpOU1l2TDZPUUVJWlBZM2NNVHhLSUxZ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-10T15:01:30.000Z",
-  "actualizado_en": "2026-12-10T15:01:30.000Z",
+  "actualizado_en": "2026-12-11T13:44:36.000Z",
   "fijado": true,
-  "hasta": "2026-12-15T02:59:00.000Z"
+  "hasta": "2026-12-22T02:59:00.000Z"
 }
