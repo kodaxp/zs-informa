@@ -447,5 +447,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "3774f3c7b9e4c82a",
+    "titulo": "Monte Verde abre sus puertas este fin de semana con festival gratuito para toda la familia en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTVVX1o2Tm1lQlI5RU1OVzN4eEdaMVRZaUhLaFFZVldIeDgzTXY2cFI0aTdKNUFTbVNEZF8tNHVRYWNudTRYd3VyR1I3c21mVllPNXNXblBSZlQwRDZIVjE3bWc4VWJicWhnOC1uLUxodFdmVVNXSEFrV0xOSllkNXRtcklrQTZ1Z0d0WHQzLXpCenMwd2NxdVNBRzF5YWtBWWR5ZHpkMnFzR25HNmh4UDc4bw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T13:41:00.000Z",
+    "detectado_en": "2026-12-11T18:31:41.860Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
