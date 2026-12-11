@@ -1517,7 +1517,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdUk4T1plS3htcTd0aGFnRDlKczR3b0o5RjNkbWZGX09DamZscEN4REFUWlhveTI4YjlLa0JTNFhrNmpxOUVjWjdySjVfYzBjTU1fWW5uMkpXS3BMT3A5VHhGaXVWYXFJYzNPSFJSbldIR09SZGVJLUgzeTVZYmRSUm43VWhoV1E4QmNmbE82SGMxMnA3TV9z?oc=5",
+        "titulo": "Purranque: prohíben el baño y actividades recreativas en Bahía San Pedro por presencia de Fragata Portuguesa"
+      }
+    ]
   },
   {
     "id": "7bbd419b3bc5d9e3",
