@@ -719,6 +719,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdFA2cUdkOEY4TGFrSzM2cGg4VUhDY1hGX2R2VGhIaEF2VDVkU09iSW1QRG9ZaG9tTElmUkk0TkI1Sjd6QXRKLVg5UTNlMERWZldaSjZ3b08xazNGYzUwTUU3UXo1QmRnQmxjR3UxRFJDazNQYkxTOGxEakNIUmJBQg?oc=5",
         "titulo": "Concejo de Puerto Montt aprueba compra de artículos deportivos para niños y jóvenes"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV21UOThuUWRBeXJrZlFUckk0Q2RfUFVpNzQ2ZDZDeU9fMGNHREdIQ2FGTHRfczlqVHNvRTF4OTFPTWExUDZoR3FEVEhoSFBuV0xHdmZkMW5IUXNkV1JRRXBhdDFQMFkzSjJHNmU1OTV6d0FJNW1kaktHanRxc0RiZWRfTURuZFZwVjhia0c5NzlaaVFnMmdXc3ZmLUsyWTRSRnliWU9MUWk4aFZVMkxQZGV0cnNvcGpWRDNHN3FKSE9nVk1GRC1oNFlXVjNRRlE?oc=5",
+        "titulo": "Aprueban licitación de artículos deportivos para 16 mil niños en Puerto Montt"
       }
     ]
   },
@@ -937,5 +944,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "81bd75719210c854",
+    "titulo": "Aprueban licitación de artículos deportivos para 16 mil niños en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV21UOThuUWRBeXJrZlFUckk0Q2RfUFVpNzQ2ZDZDeU9fMGNHREdIQ2FGTHRfczlqVHNvRTF4OTFPTWExUDZoR3FEVEhoSFBuV0xHdmZkMW5IUXNkV1JRRXBhdDFQMFkzSjJHNmU1OTV6d0FJNW1kaktHanRxc0RiZWRfTURuZFZwVjhia0c5NzlaaVFnMmdXc3ZmLUsyWTRSRnliWU9MUWk4aFZVMkxQZGV0cnNvcGpWRDNHN3FKSE9nVk1GRC1oNFlXVjNRRlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T21:57:00.000Z",
+    "detectado_en": "2026-12-11T22:01:51.538Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "9cd6a7f54f1714f8"
   }
 ]
