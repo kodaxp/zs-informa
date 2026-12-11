@@ -681,5 +681,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "9cd6a7f54f1714f8",
+    "titulo": "Concejo aprueba licitación de artículos deportivos para 16 mil niños en Puerto Montt",
+    "resumen": "El Concejo Municipal aprobó 60 millones de pesos para la adquisición de implementos deportivos y juegos didácticos destinados a más de 16 mil niños de Puerto Montt. Los artículos serán entregados en cinco actividades navideñas en sectores urbanos y rurales.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/concejo-aprobo-licitacion-para-la-entrega-de-articulos-deportivos-a-ninos-y-jovenes/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T19:34:58.000Z",
+    "detectado_en": "2026-12-11T19:41:36.333Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "5ce4a38e35609049",
+    "titulo": "Declaran desierta la licitación del Terminal Municipal de Castro",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVS1DR1ZiN0FKdWtMV1RYLTFldDcxdjJsVE85R0ZMZFR3UEViZWFzZ2ljMGlSOUFsMUxTVTJkcmx1UU83ZjNNZzgtQ2lGalpELUFrcG1UUC15akRTSjBxVWgzeEJvQjVMQmR3S3ZpbU53SFBNNlhzNFJXd2U3akNORmpOcllKMDJMSExZZnliTjRBM2ljYWRsSGJqenkyX3JWck9ZZjFMV1JEOGZ5X2NoZQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T19:33:09.000Z",
+    "detectado_en": "2026-12-11T19:41:36.333Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
   }
 ]
