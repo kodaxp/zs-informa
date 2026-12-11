@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "servicios",
   "titulo": "Corte de calle por obras del estero La Toma en Ancud",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-10T15:17:24.000Z",
   "actualizado_en": "2026-12-10T15:17:24.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-11T15:21:11.421Z"
 }
