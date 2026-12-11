@@ -416,5 +416,36 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "6e99ca8d9047b3b9",
+    "titulo": "Pago de pensiones IPS en San Juan de la Costa este lunes 14 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaFBxQUkxTVdqX2FJeXpma0tHQ3VmWDhPS0NFbGFiaHUxNmtrczM3OUpEUGxPX2tmbjljUkdYUDJqNG1JYmVvdGFYNW4ydDF6Smk3THpaSm9NQ3k2UlpjZFN6djUyNjZtdEdUdThNVzZNYjNHcDJQdXJOcTU0a3pibWln?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T17:02:00.000Z",
+    "detectado_en": "2026-12-11T17:11:23.418Z",
+    "vigente_desde": "2026-12-14T03:00:00.000Z",
+    "vigente_hasta": "2026-12-15T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
