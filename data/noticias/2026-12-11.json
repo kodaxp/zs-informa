@@ -875,5 +875,36 @@
       "urgencia": 2,
       "alcance": 5
     }
+  },
+  {
+    "id": "02946ad333bc22c9",
+    "titulo": "Solicitan que paso Cardenal Samoré permanezca abierto las 24 horas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNem9hZGZLUVpjck9vaFktT1VudmdnUDBXOFMzdlhSdnZVckZ1WTZTN0trTzFORlY4bWVOeHZQMTh5OGZsQ09KbGJqZ2xHVi1RYW4ySmk4X1YtbWhodW55NXd6c1pscGRpVmNVVW1MeTZTRE9rbnlqbkh5c2xYcTFpbVBMcUlWV0RJTGVTc2hibFRoWV9veDNRc2ZaVVZyTE0zczJIYnVmUm1ZOVRzeDlRZXJPQ0xwZThnbHlHV2xrX082ZEFZRWV6aw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T21:30:01.000Z",
+    "detectado_en": "2026-12-11T21:42:01.270Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]

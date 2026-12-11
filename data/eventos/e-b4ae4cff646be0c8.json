@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "servicios",
   "titulo": "Protesta de pobladores por mal estado del camino en sector Pablo Neruda, Castro",
-  "estado": "seguimiento",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -47,5 +47,6 @@
   ],
   "creado_en": "2026-12-10T13:12:24.000Z",
   "actualizado_en": "2026-12-10T21:41:04.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-11T21:42:15.956Z"
 }
