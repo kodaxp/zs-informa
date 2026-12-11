@@ -1,0 +1,64 @@
+{
+  "id": "e-755ba0289cdcacd3",
+  "tipo": "clima",
+  "categoria": "clima",
+  "titulo": "Monitoreo eléctrico en Llanquihue por alerta meteorológica",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-11T19:21:27.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno",
+    "puerto-octay",
+    "purranque",
+    "puyehue",
+    "rio-negro",
+    "san-juan-de-la-costa",
+    "san-pablo",
+    "puerto-montt",
+    "calbuco",
+    "cochamo",
+    "fresia",
+    "frutillar",
+    "los-muermos",
+    "llanquihue",
+    "maullin",
+    "puerto-varas",
+    "castro",
+    "ancud",
+    "chonchi",
+    "curaco-de-velez",
+    "dalcahue",
+    "puqueldon",
+    "queilen",
+    "quellon",
+    "quemchi",
+    "quinchao",
+    "chaiten",
+    "futaleufu",
+    "hualaihue",
+    "palena"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La empresa eléctrica mantiene seguimiento permanente de redes y equipos ante alertas meteorológicas en la zona. La comunidad debe evitar acercarse a cables cortados y reportar situaciones de riesgo. Así lo informó Francisco Fernández Droghetti, jefe de Servicio al Cliente de Saesa en la provincia de Llanquihue.",
+  "cita_oficial": "Evitando acercarse a cables cortados, postes dañados o instalaciones eléctricas afectadas",
+  "actualizaciones": [
+    {
+      "hora": "2026-12-11T19:21:27.000Z",
+      "texto": "La empresa eléctrica mantiene seguimiento permanente de sus redes y equipos ante las alertas meteorológicas vigentes entre Ñuble y Los Lagos. La compañía llama a la comunidad a evitar acercarse a cables cortados y a reportar situaciones de riesgo. Así lo informó Francisco Fernández Droghetti, jefe de Servicio al Cliente de Saesa en la provincia de Llanquihue.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/saesa-mantiene-monitoreo-preventivo-de-la-red-electrica-ante-alertas-meteorologicas/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-11T19:21:27.000Z",
+  "actualizado_en": "2026-12-11T19:21:27.000Z",
+  "fijado": false
+}

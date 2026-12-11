@@ -446,7 +446,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlZLblByNVJ0N2VZUjhud1Vyb2t4LXo2cE43UHVnY29STktnempFSmY0dFZoM0ZZaUkwWW40U0NlMHlEcVU5Q0tZOXpoMFdjYXFib1hQSTU1QnE0MDlvUHZWWXFzMWNTdEhtUVV4S1JZRUQ1ZnAxTzFDaUR2dU4yOVlmanNUTHYxQ3hVZE9KV2ZBNVRCVzY0YTZzNkQ1T0JNdUJpY2VIdFdFamVyNUtSajdWT0xpUW9HZXZBZFZIQjdYdlhVU2c?oc=5",
+        "titulo": "San Juan de la Costa reforzará atención del IPS y extenderá horario de pago de pensiones en Bahía Mansa"
+      }
+    ]
   },
   {
     "id": "3774f3c7b9e4c82a",
@@ -470,6 +479,200 @@
     "ubicacion": null,
     "publicado_en": "2026-12-11T13:41:00.000Z",
     "detectado_en": "2026-12-11T18:31:41.860Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "755ba0289cdcacd3",
+    "titulo": "Saesa mantiene monitoreo preventivo de la red eléctrica ante alertas meteorológicas en la Región de Los Lagos",
+    "resumen": "La empresa eléctrica mantiene seguimiento permanente de sus redes y equipos ante las alertas meteorológicas vigentes entre Ñuble y Los Lagos. La compañía llama a la comunidad a evitar acercarse a cables cortados y a reportar situaciones de riesgo. Así lo informó Francisco Fernández Droghetti, jefe de Servicio al Cliente de Saesa en la provincia de Llanquihue.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/saesa-mantiene-monitoreo-preventivo-de-la-red-electrica-ante-alertas-meteorologicas/"
+    },
+    "cita_oficial": "Evitando acercarse a cables cortados, postes dañados o instalaciones eléctricas afectadas",
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T19:21:27.000Z",
+    "detectado_en": "2026-12-11T19:21:31.763Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "862d92e4a844b38b",
+    "titulo": "Servicio de Salud Chiloé y COSOC proyectan trabajo conjunto y visitas territoriales para 2027",
+    "resumen": "El director del Servicio de Salud Chiloé, José Cárdenas, se reunió con la directiva del Consejo de la Sociedad Civil para realizar un balance anual y coordinar futuras visitas territoriales a las comunas de la provincia. La instancia busca fortalecer la participación ciudadana y recoger las necesidades de las comunidades locales.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/servicio-de-salud-chiloe-y-cosoc-fortalecen-el-dialogo-y-proyectan-trabajo-conjunto-para-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T19:18:49.000Z",
+    "detectado_en": "2026-12-11T19:21:31.763Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "be6ec0bef1bd0101",
+    "titulo": "Gobierno Regional y UACh lanzan Estuario Lab con 80 becas gratuitas en Puerto Montt",
+    "resumen": "La iniciativa de innovación cuenta con una inversión de más de 281 millones de pesos e incorpora perspectiva de género para beneficiar a 160 personas en 30 meses. El programa es ejecutado por la Universidad Austral de Chile y financiado a través del Fondo Regional para la Productividad y el Desarrollo.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/gobierno-regional-y-uach-lanzan-estuario-lab/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T19:16:23.000Z",
+    "detectado_en": "2026-12-11T19:21:31.763Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "0387bce14f3f01f0",
+    "titulo": "San Juan de la Costa reforzará atención del IPS y extenderá horario de pago de pensiones en Bahía Mansa",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMlZLblByNVJ0N2VZUjhud1Vyb2t4LXo2cE43UHVnY29STktnempFSmY0dFZoM0ZZaUkwWW40U0NlMHlEcVU5Q0tZOXpoMFdjYXFib1hQSTU1QnE0MDlvUHZWWXFzMWNTdEhtUVV4S1JZRUQ1ZnAxTzFDaUR2dU4yOVlmanNUTHYxQ3hVZE9KV2ZBNVRCVzY0YTZzNkQ1T0JNdUJpY2VIdFdFamVyNUtSajdWT0xpUW9HZXZBZFZIQjdYdlhVU2c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T19:12:41.000Z",
+    "detectado_en": "2026-12-11T19:21:31.763Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "6e99ca8d9047b3b9"
+  },
+  {
+    "id": "c6571bf6de878066",
+    "titulo": "Inician obras de conservación del Gimnasio Fiscal de Ancud con inversión de 240 millones de pesos",
+    "resumen": "Autoridades comunales y regionales realizaron una visita inspectiva para dar inicio a los trabajos financiados por el Ministerio del Deporte a través del IND. Las obras consideran la reposición total del piso de madera del recinto deportivo para beneficio de la comunidad local.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/con-una-inversion-cercana-a-los-240-millones-se-inician-las-obras-de-conservacion-del-gimnasio-fiscal/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T19:12:02.000Z",
+    "detectado_en": "2026-12-11T19:21:31.763Z",
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": null,
