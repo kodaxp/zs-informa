@@ -61,5 +61,105 @@
       "alcance": 3
     },
     "duplicada_de": "f103f10a0aa53dbc"
+  },
+  {
+    "id": "05c58fea3649e091",
+    "titulo": "Bomberos controla incendio en Rahue Alto, Osorno, con dos viviendas dañadas",
+    "resumen": "Cinco personas resultaron damnificadas y dos lesionadas tras un incendio en calle Los Andes que afectó a dos viviendas y un local comercial. Bomberos controló las llamas y el SAMU trasladó a las heridas al Hospital Base de Osorno.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/bomberos-controla-incendio-en-rahue-alto-y-registra-dos-viviendas-danadas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T12:18:15.000Z",
+    "detectado_en": "2026-12-11T12:20:42.699Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-727f12d6067eaf99",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeWNJTGVETDZzRkY0Q3VIbV82dkNlUXdGWWotN0NEaFJocXo0QnZqaGZrRC04X1poZEZtckR1U2JtMG1ZZUlqcVV2eFVzMjhhSllCc3hSb2pHc1FCdnZZTG1tcWw0bXJzQnRkNXdnd1VNS1A5aXBJcFBDbURERnp0U2ZReHBMa1huenRMRVJjaUp1UlFQNHVQTTJR?oc=5",
+        "titulo": "Incendio en Rahue Alto deja dos viviendas dañadas y cinco damnificados"
+      }
+    ]
+  },
+  {
+    "id": "cd2eaf93554c76b3",
+    "titulo": "Feria Laboral +Energía ofrece 150 cupos de empleo en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0lxcFhLbkthZWVSMWRuaGtORFVjTHo0RHJlZXY3TDZYZ2lqek40Zmx4emxsQzdLZENCVDQ1X0NYYnlBOFZvdy1rY2xFSzN3eDFQVUo2Z2RDRHpmUVB6SU1NdklWbldka2tGeHdwRkhpbGNiMFBBX2dOWDVNcDVFRA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T12:26:00.000Z",
+    "detectado_en": "2026-12-11T12:30:44.636Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "3e454765da781bfd",
+    "titulo": "Invitan a exposición fotográfica de Richard Engel en Osorno hasta el 15 de enero de 2027",
+    "resumen": "La muestra con archivos visuales inéditos de Osorno y la zona se puede visitar hasta el viernes 15 de enero de 2027, de 10:00 a 13:00 y de 15:00 a 18:00 hrs. La entrada es liberada en el Centro Cultural Sofía Hott, ubicado en Avenida Juan Mackenna 1011.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/invitan-a-disfrutar-de-exposicion-de-fotografias-ineditas-de-osorno-entre-los-anos-1967-y-1972/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T11:59:57.000Z",
+    "detectado_en": "2026-12-11T12:10:48.686Z",
+    "vigente_desde": "2026-12-11T13:00:00.000Z",
+    "vigente_hasta": "2027-01-15T21:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

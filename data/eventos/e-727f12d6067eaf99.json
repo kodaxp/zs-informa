@@ -2,8 +2,8 @@
   "id": "e-727f12d6067eaf99",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio en dos viviendas y local comercial en Rahue, Osorno",
-  "estado": "en_curso",
+  "titulo": "Incendio controlado en sector Rahue, Osorno",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El fuego afecta dos casas y un local comercial en el sector de Rahue en Osorno. La emergencia fue informada por Paislobo Prensa.",
+  "resumen_actual": "Cinco personas resultaron damnificadas y dos lesionadas tras la emergencia que afectó a dos viviendas y un local comercial en calle Los Andes. Bomberos extinguió las llamas y el SAMU trasladó a las personas heridas al Hospital Base de Osorno. Informó CLG Medios.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRDZQMnhVYTdxQXNsRnhTd21sWXRRdENuMURleHpRSHJHVW9PbF9mQ0dJM0oyUm9tcWFQTnFlY0EyZ0hCbUE0R0pQcVMyN3ltVGFvVVhrWE03eWdCdjdQZVNPRS03UXlaNm9DcE9nRFpOak15ZjU0bXhpUDZaTGhXUg?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-11T12:18:15.000Z",
+      "texto": "Cinco personas resultaron damnificadas y dos lesionadas tras un incendio en calle Los Andes que afectó a dos viviendas y un local comercial. Bomberos controló las llamas y el SAMU trasladó a las heridas al Hospital Base de Osorno.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/bomberos-controla-incendio-en-rahue-alto-y-registra-dos-viviendas-danadas/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-11T02:43:00.000Z",
-  "actualizado_en": "2026-12-11T02:43:00.000Z",
+  "actualizado_en": "2026-12-11T12:18:15.000Z",
   "fijado": true
 }
