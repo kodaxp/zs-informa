@@ -815,5 +815,65 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "01dd9b07312b1250",
+    "titulo": "Constituyen en Puerto Montt la primera Asociación Nacional de Usuarios del Transporte Público",
+    "resumen": "Representantes de seis regiones del país conformaron en Puerto Montt la primera Asociación Nacional de Usuarios del Transporte Público y Seguridad Vial para visibilizar necesidades de movilidad. La directiva quedó encabezada por el dirigente de la agrupación regional, Jordi Valenzuela.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/se-constituye-la-primera-asociacion-nacional-de-usuarios-del-transporte-publico-y-seguridad-vial/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T21:09:36.000Z",
+    "detectado_en": "2026-12-11T21:11:47.603Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "23c5cdb4ddbf7569",
+    "titulo": "Corfo abre 35 cupos en IA y economía circular para emprendedores de la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hLTVUeHVDRERqYS1IOTl3NG5kcEtMcFZOREZTY2N2cDFGYVdVX0U4cUdfR3c0RTJBd2lzUGhDQWs3ZGxOdmZfOFJSMWRMSDBzdC1NVWh5R2labFFQdmhxWXViNGdRV2NlQks4c0loNDNvRjZBUnliNGFRaDhZdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T21:00:00.000Z",
+    "detectado_en": "2026-12-11T21:11:47.603Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    }
   }
 ]
