@@ -976,5 +976,34 @@
       "alcance": 4
     },
     "duplicada_de": "9cd6a7f54f1714f8"
+  },
+  {
+    "id": "eddd5771f57a7d6b",
+    "titulo": "Convocan a empresas de la Región de Los Lagos a postular al Sello Trabaja Seguro",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rcHl2SkdFREI4bElic2lwUGpMMzRJN1BuSDdWQ2p2cVRtWmtOSzlkdUJycC1lUmtrN1Y0N181S3FxT1MxVnFjWHpKUWszaTFxU0VDLXJIVTc2ZmM4NGh2R3F3ZDBWaTRYczlIMnBMbDF3ZjlaSElLMUhpSEpXYUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T21:54:00.000Z",
+    "detectado_en": "2026-12-11T22:11:55.545Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
