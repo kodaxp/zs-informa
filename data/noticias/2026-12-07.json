@@ -859,6 +859,13 @@
         "tipo": "medio",
         "url": "https://www.elcalbucano.cl/2026/12/puerto-montt-celebrara-los-50-anos-de-monte-verde-con-el-primer-festival-internacional/",
         "titulo": "Puerto Montt celebrará los 50 años de Monte Verde con el Primer Festival Internacional"
+      },
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmNHT0tsS3ZHZmNBcmpnTEhHNDF0TnVsRUR4R050SnQ1QVo5bVEyd3lpNWV4aXJuVGF2SDRLMkZMdzA2S0cwRjNmMGhmRWxRVFdLMFQya2N5WW93MnB4TU1FaWJHMVVJUW1jR2VtNnBMRGVMd1liWGJpQlBwSnU0Qnh6amJFY29KYVcxUFZ2aFM1WHMxU3JxSWxBNndXdFdt?oc=5",
+        "titulo": "Monte Verde reabre con festival gratuito este fin de semana en Puerto Montt"
       }
     ]
   },

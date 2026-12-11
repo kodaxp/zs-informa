@@ -385,5 +385,36 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "c0bcf91b471030a0",
+    "titulo": "Autoridades impulsan medidas tras pérdida de 4.372 empleos en Los Lagos",
+    "resumen": "El Observatorio Laboral de la Subsecretaría del Trabajo informó que la ocupación en la Región de Los Lagos cayó un 1,1% en el trimestre móvil agosto-octubre de 2026, con una tasa de desocupación regional situada en el 7,8%. Los mayores retrocesos se registraron en la industria manufacturera y la construcción, mientras que la informalidad aumentó al 28,3%. El seremi del Trabajo anunció acciones como Empleo 360° para impulsar la creación de puestos formales.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/autoridades-impulsan-medidas-tras-perdida-de-4-372-empleos-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T16:18:20.000Z",
+    "detectado_en": "2026-12-11T16:21:19.502Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]

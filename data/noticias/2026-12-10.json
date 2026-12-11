@@ -1369,7 +1369,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Mundoacuicola",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56aG9OUlBkQVBtQTROeXY2ZzVybFAxcXZFNEdxdjN3Y19sZG1nMWpJOTJJbXhQcFdqWHItelk0amRUSXMyNXJZUWxLQUxOeV93aVEzMUV4aC1aMF9HWV9CWFhQOUJqT0RVWU10QU5hRmcyRE1YWEhBS1JuVjZ6NUU?oc=5",
+        "titulo": "Chiloé se prepara para vivir Navega Fest"
+      }
+    ]
   },
   {
     "id": "8dc6b219f4192a50",
