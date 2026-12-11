@@ -3,7 +3,7 @@
   "tipo": "otro",
   "categoria": "servicios",
   "titulo": "Protesta de trabajadores portuarios frente a la Empresa Portuaria Puerto Montt",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -55,5 +55,6 @@
   ],
   "creado_en": "2026-12-10T13:47:30.000Z",
   "actualizado_en": "2026-12-10T22:18:05.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-11T22:22:19.501Z"
 }
