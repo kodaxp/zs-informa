@@ -356,5 +356,34 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "03e2268f07818253",
+    "titulo": "Capacitan a municipios de Los Lagos para impulsar electrificación rural",
+    "resumen": "Representantes de las 30 municipalidades participaron en un taller de electrificación rural organizado por la Seremi de Energía y la SEC. La instancia buscó fortalecer capacidades para reducir brechas de acceso al suministro que afectan a más de dos mil familias en la región.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/municipios-reciben-capacitacion-para-impulsar-electrificacion-rural-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T14:18:28.000Z",
+    "detectado_en": "2026-12-11T14:21:01.340Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
