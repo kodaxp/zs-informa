@@ -68,6 +68,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iM1BDcE0tbDQ4ZC1KSDdOSUZMdUpUTjhZaGdsUTRTQmplQzVtWklYQ050OV8wUW9QdjBCZ2o4b05Wc2dQU2FURldMZi1EVnUtZkE?oc=5",
         "titulo": "Servicio veterinario móvil inicia su despliegue territorial en Puerto Varas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Repuertero",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSHExNThVeEhXVFFuUDJEV0Zvd0FWa2hpVTN0TFYxQ1V6Tmw0ejBRVFhqTUxqMlV3cGFBMzJnbFNOZUh0MjF0dXJ0cWNtcTNodWhYNzVES1llc0hNc2JyaDV6ZEdaRTBiTHp1NTdOcGpidTE0ZmtaX2cxTEVHbms5M0lOal9PQmRXV2wwTFkyMXRnS2xGeFNsRFUzSWhwUVpTMHh1RXd3UTY5MkFLNDExRnU5aU9yOG1paWpHVEozcFpmQkdFQUNr?oc=5",
+        "titulo": "Recorrido del Trineo Navideño del Viejito Pascuero en Puerto Varas"
       }
     ]
   },
@@ -1439,5 +1446,37 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "0bfe3a5840b51c9f",
+    "titulo": "Recorrido del Trineo Navideño del Viejito Pascuero en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSHExNThVeEhXVFFuUDJEV0Zvd0FWa2hpVTN0TFYxQ1V6Tmw0ejBRVFhqTUxqMlV3cGFBMzJnbFNOZUh0MjF0dXJ0cWNtcTNodWhYNzVES1llc0hNc2JyaDV6ZEdaRTBiTHp1NTdOcGpidTE0ZmtaX2cxTEVHbms5M0lOal9PQmRXV2wwTFkyMXRnS2xGeFNsRFUzSWhwUVpTMHh1RXd3UTY5MkFLNDExRnU5aU9yOG1paWpHVEozcFpmQkdFQUNr?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T01:06:37.000Z",
+    "detectado_en": "2026-12-11T01:09:21.748Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "8811bc6bb58779bb"
   }
 ]
