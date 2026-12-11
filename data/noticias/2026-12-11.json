@@ -784,5 +784,36 @@
       "alcance": 2
     },
     "duplicada_de": "392f9e00f20d23c3"
+  },
+  {
+    "id": "41810b531466f171",
+    "titulo": "Tannenbaum Fest en Puerto Varas el 15 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15azM1VmQ2YUxQM3lSeHBoNGl6LUtvcHpSNjZuMElSaWd1eGZJZVpyVlFaNGNUVkYybU96OXpWaHVnSnlzcU9MRnh1QnllT01iMFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T20:36:30.000Z",
+    "detectado_en": "2026-12-11T20:41:45.902Z",
+    "vigente_desde": "2026-12-15T22:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
