@@ -288,7 +288,7 @@
     "detectado_en": "2026-12-12T16:44:04.835Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-71817af929e66ac4",
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
@@ -616,6 +616,37 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
+    }
+  },
+  {
+    "id": "71817af929e66ac4",
+    "titulo": "Exigen investigar a Suralis por vertimiento de aguas servidas al río Rahue en Osorno",
+    "resumen": "La Superintendencia de Servicios Sanitarios y la autoridad sanitaria fiscalizan una falla en una planta elevadora del sector Francke que provocó un vertimiento al río Rahue. Autoridades exigen responsabilidades a Suralis tras la emergencia sanitaria, la segunda registrada en la comuna en menos de un mes, según informó la Delegación Presidencial.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/12/exigen-investigar-a-empresa-tras-nuevo-vertimiento-de-aguas-servidas-al-rio-rahue-en-osorno.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T21:27:05.000Z",
+    "detectado_en": "2026-12-12T21:34:39.281Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-71817af929e66ac4",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
     }
   }
 ]

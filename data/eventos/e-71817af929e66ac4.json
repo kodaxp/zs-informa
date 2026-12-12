@@ -1,0 +1,43 @@
+{
+  "id": "e-71817af929e66ac4",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Vertimiento de aguas servidas al río Rahue en Francke, Osorno",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-12T21:27:05.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La Superintendencia de Servicios Sanitarios y la autoridad sanitaria fiscalizan una falla en una planta elevadora que provocó un vertimiento de aguas servidas. Autoridades exigen responsabilidades a Suralis tras la emergencia sanitaria, la segunda registrada en la comuna en menos de un mes. La situación fue informada por la Delegación Presidencial.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-12T16:38:00.000Z",
+      "texto": "Aguas servidas llegan al río Rahue en Osorno",
+      "fuente": "Radio Pauta 100.5",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ0NaN0dfd2RwdWRjQUdqOEFtQ2dTWEZxR1ZhTXJYeW9RWFc3MG5SRWl4TTNkQnMtTnQzRWtBSHR0NWFVU3hIbWh1YjE2bFU1RE9WakVQV1Npd1MtS1Z6dmhscXE0MXFSVzBHeFVlRHpuQUhtTVZleVVxSnZFWkdfbVktREgyYTFGUzZrZW5xN2prZVFrOEM2d0wwaUFoejQ1dDJNRnlPTHFrak1NdGtiNU5YS094MHFqdkpnNC1XRERhLVRrVU80dnFGZHQtNzJtbjNzUVlVRGhaTXlsTmJXd2ZEZw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-12T21:27:05.000Z",
+      "texto": "La Superintendencia de Servicios Sanitarios y la autoridad sanitaria fiscalizan una falla en una planta elevadora del sector Francke que provocó un vertimiento al río Rahue. Autoridades exigen responsabilidades a Suralis tras la emergencia sanitaria, la segunda registrada en la comuna en menos de un mes, según informó la Delegación Presidencial.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/12/exigen-investigar-a-empresa-tras-nuevo-vertimiento-de-aguas-servidas-al-rio-rahue-en-osorno.shtml",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-12T16:38:00.000Z",
+  "actualizado_en": "2026-12-12T21:27:05.000Z",
+  "fijado": true
+}
