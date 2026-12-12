@@ -940,7 +940,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "VLN Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUNhSUt3VzFJa3VhV2hDYUZpYTJ2TUpRVndXY281d25NZEJWbDZUSjN6bmttY2o3Mnc1ZDI0U3NHM1NCWjlLUWRVei1MZnZ1VTJpUEhsRnhwZlJtdU5RejRlR1pWVFg4cVFhOTJxUlpzakM4dXNyRUNfZENvd0VObHBmcDJkdnh4YTVzMUpfYndmbnN1Nk83VHdaX1ZZeGh1bU16MzFsQVA3N18wbEVlMTc1VkFFWW9fWnFYOXdmakd5OXJ4ZmgyTTcwdGVOQQ?oc=5",
+        "titulo": "Puerto Montt | tiempo hoy, 11 de diciembre: pronóstico completo"
+      }
+    ]
   },
   {
     "id": "a3f829f7c7c78635",
