@@ -4,11 +4,15 @@
   "categoria": "clima",
   "titulo": "Tormentas y vientos en Osorno y Río Negro hasta la tarde del 12 de diciembre",
   "estado": "en_curso",
-  "nivel": "medio",
+  "nivel": "alto",
   "historial_nivel": [
     {
       "nivel": "medio",
       "desde": "2026-12-11T19:21:27.000Z"
+    },
+    {
+      "nivel": "alto",
+      "desde": "2026-12-12T20:39:40.000Z"
     }
   ],
   "comunas": [
@@ -46,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Fuertes ráfagas y granizos provocaron la caída de árboles en Osorno y en el acceso a Río Negro, además de un accidente en la Ruta 5. Se pronostican chubascos y tormentas eléctricas para la tarde. La empresa eléctrica mantiene seguimiento y llama a evitar acercarse a cables cortados.",
+  "resumen_actual": "El sistema frontal provocó daños en la feria de emprendedores en la costanera de Quemchi, además de cortes de luz y la caída de un rayo en el sector de Aucho. A nivel regional, la Superintendencia de Electricidad y Combustibles reportó más de 10 mil clientes sin suministro eléctrico, siendo Osorno y Fresia las comunas más afectadas.",
   "cita_oficial": "Evitando acercarse a cables cortados, postes dañados o instalaciones eléctricas afectadas",
   "actualizaciones": [
     {
@@ -88,9 +92,17 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzlDTWJramdXNzhPYmlLZWhlTFQxb1RYazZlei1lN05hVkF4b0dPTUVNU2hyM01YOFFBVFFPZW1lZWc3RzdWMFJCLVVBVHRIMVRZeE1JZndVb3lFcnNUdGg5YVAxZ281TWpndnIxcENPUURvcmhFWWd0bjB2TFBFQXRsSzVscmVJQ0hieDB3bUlHa0dISjZSSnFHNVFJUjZDMEhVNmNOWHZFMWx4Nl9Nd3I0SE5vTWVzVG56TTZPdw?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-12T20:39:40.000Z",
+      "texto": "El sistema frontal provocó daños en la feria de emprendedores en la costanera de Quemchi, además de cortes de luz y la caída de un rayo en el sector de Aucho. A nivel regional, la Superintendencia de Electricidad y Combustibles reportó más de 10 mil clientes sin suministro eléctrico, siendo Osorno y Fresia las comunas más afectadas.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/12/sistema-frontal-genera-cortes-de-luz-y-causa-danos-en-feria-de-emprendedores-en-quemchi.shtml",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-11T19:21:27.000Z",
-  "actualizado_en": "2026-12-12T19:00:02.000Z",
-  "fijado": false
+  "actualizado_en": "2026-12-12T20:39:40.000Z",
+  "fijado": true
 }

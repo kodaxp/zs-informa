@@ -553,5 +553,38 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "8c9ef3205a2974cc",
+    "titulo": "Sistema frontal causa daños en feria de Quemchi y deja más de 10 mil clientes sin luz",
+    "resumen": "El sistema frontal provocó daños en la feria de emprendedores en la costanera de Quemchi, además de cortes de luz y la caída de un rayo en el sector de Aucho. A nivel regional, la Superintendencia de Electricidad y Combustibles reportó más de 10 mil clientes sin suministro eléctrico, siendo Osorno y Fresia las comunas más afectadas.",
+    "categoria": "clima",
+    "nivel": "alto",
+    "comunas": [
+      "quemchi",
+      "osorno",
+      "fresia"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/12/sistema-frontal-genera-cortes-de-luz-y-causa-danos-en-feria-de-emprendedores-en-quemchi.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T20:39:40.000Z",
+    "detectado_en": "2026-12-12T20:44:27.324Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
