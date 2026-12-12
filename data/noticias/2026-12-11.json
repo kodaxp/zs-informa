@@ -859,7 +859,7 @@
   {
     "id": "23c5cdb4ddbf7569",
     "titulo": "Corfo abre 35 cupos en IA y economía circular para emprendedores de la Región de Los Lagos",
-    "resumen": "",
+    "resumen": "La iniciativa gratuita está dirigida a emprendedores de las provincias de Llanquihue, Osorno, Chiloé y Palena. El programa contempla 40 horas lectivas en cinco jornadas intensivas, mentorías especializadas y un Demo Day. Así lo informó Corfo a través del Comité de Desarrollo Productivo Regional.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [],
@@ -883,7 +883,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/12/inteligencia-artificial-y-economia-circular-corfo-abre-35-cupos-para-transformar-los-emprendimientos-de-los-lagos/",
+        "titulo": "Inteligencia artificial y economía circular: Corfo abre 35 cupos para transformar los emprendimientos de Los Lagos"
+      }
+    ]
   },
   {
     "id": "02946ad333bc22c9",

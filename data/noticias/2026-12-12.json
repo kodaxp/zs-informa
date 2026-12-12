@@ -109,5 +109,65 @@
         "titulo": "Monte Verde abre sus puertas este fin de semana con festival gratuito para toda la familia en Puerto Montt"
       }
     ]
+  },
+  {
+    "id": "53cf4f5bd9de67eb",
+    "titulo": "Adultos mayores deben solicitar exención de contribuciones hasta el 31 de diciembre",
+    "resumen": "Los adultos mayores de 65 años propietarios de su vivienda principal tienen plazo hasta el 31 de diciembre de 2026 para postular a la exención del pago total de contribuciones. El trámite gratuito se realiza en la web del Servicio de Impuestos Internos mediante Clave Única o Clave Tributaria, o de forma presencial en sus oficinas regionales. La información fue entregada por la Seremi de Economía de la Región de Los Lagos y el SII.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/12/gobierno-hace-llamado-para-que-adultos-mayores-soliciten-la-exencion-de-contribuciones-antes-del-31-de-diciembre/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T12:50:55.000Z",
+    "detectado_en": "2026-12-12T12:53:34.604Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2027-01-01T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
