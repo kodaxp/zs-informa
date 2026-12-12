@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Cortes de luz en Puerto Montt los días 14, 15, 17 y 21 de diciembre",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -39,6 +39,7 @@
   ],
   "creado_en": "2026-12-10T15:01:30.000Z",
   "actualizado_en": "2026-12-11T13:44:36.000Z",
-  "fijado": true,
-  "hasta": "2026-12-22T02:59:00.000Z"
+  "fijado": false,
+  "hasta": "2026-12-22T02:59:00.000Z",
+  "finalizado_en": "2026-12-12T13:53:45.464Z"
 }
