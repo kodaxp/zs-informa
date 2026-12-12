@@ -169,5 +169,36 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "cecd0a6089062b7c",
+    "titulo": "Terremoto leve magnitud 3.7 al oeste de Castro, Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Volcano Discovery",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONFg2dk9aR0syTDZXN2F5THBTNFlyNllPbklDVlJ2azFybHlqY2N5XzgwYzU3el9VRHdhT2VGaFBUVzVkUm5oM1ZXUDBnNDFXaTVFZkxQdkZLR2gxOHAtMzk0Ulg4bmRsQnhOcEo2N25qTDFVaGE2WnlzcW1fTHhoYlE0NzdSYUdlYVFZZFpKb1NpeHpqWEJnbmRzcmU0RVdXOXFhdEVTSTA5NWlZWGtDMTVZYnZqSXB1T2hFLQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T13:55:25.000Z",
+    "detectado_en": "2026-12-12T14:03:44.729Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
   }
 ]
