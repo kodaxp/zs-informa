@@ -1,0 +1,42 @@
+[
+  {
+    "id": "afda9914d9b5f6fd",
+    "titulo": "Renovación del Terminal Municipal de Castro deberá esperar tras irregularidades en licitación",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEt6N3pwWG02SGZZR0hEM0g1RkNvT0htOUtsZ3lEdklvX09VTmxsdllleWgwTzUzbEFYN0VJRHhZYk5lWHJBRUs2bjk1bndQU3dpSS03b0NCTFFZc2ozSExIVFdlYy0zZy1NZWplOEE5aFc3T29hNEEtUzVlYnZPeHNWcGFnU3AtTjBQeTBIV053SVBSVFBpMmlzNTRtOVh2di1mZV90UzFuNGV0U2RyTHZGcGVZQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-11T18:16:09.000Z",
+    "detectado_en": "2026-12-12T07:32:59.392Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVS1DR1ZiN0FKdWtMV1RYLTFldDcxdjJsVE85R0ZMZFR3UEViZWFzZ2ljMGlSOUFsMUxTVTJkcmx1UU83ZjNNZzgtQ2lGalpELUFrcG1UUC15akRTSjBxVWgzeEJvQjVMQmR3S3ZpbU53SFBNNlhzNFJXd2U3akNORmpOcllKMDJMSExZZnliTjRBM2ljYWRsSGJqenkyX3JWck9ZZjFMV1JEOGZ5X2NoZQ?oc=5",
+        "titulo": "Declaran desierta la licitación del Terminal Municipal de Castro"
+      }
+    ]
+  }
+]
