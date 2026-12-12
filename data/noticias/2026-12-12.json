@@ -200,5 +200,36 @@
       "urgencia": 2,
       "alcance": 3
     }
+  },
+  {
+    "id": "5435112cfcfafc68",
+    "titulo": "Ruta del Trineo, villancicos y ferias: revisa la programación navideña de Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Chiloé",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNblZiZjlvZlk5LXRSdXRtMjlFZURiZFQ2T1FWR1JlQ0ZVRDYyWU9OclotQkRvZFBvNkdUMzduZVltWlhVQlhwdHRxbHJYc1dlMjVINzhnWUZMYU85dXk0MW9jaUFrM0hPSXF5bGJ6R2J1OWVsbDl6UFByUWFkSGFWNS1ZZTk1UjJTUTBHR3VjSzRqcVhaN2FsWTZ6bFB0eVI3Z2hQUHp3eTVxVXVySHZoazF4Zk5sTFhHVTZQb185bkY?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T14:30:01.000Z",
+    "detectado_en": "2026-12-12T14:43:42.842Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
