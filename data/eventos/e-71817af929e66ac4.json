@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Superintendencia de Servicios Sanitarios y la autoridad sanitaria fiscalizan una falla en una planta elevadora que provocó un vertimiento de aguas servidas. Autoridades exigen responsabilidades a Suralis tras la emergencia sanitaria, la segunda registrada en la comuna en menos de un mes. La situación fue informada por la Delegación Presidencial.",
+  "resumen_actual": "La Superintendencia de Servicios Sanitarios y la autoridad sanitaria fiscalizan la falla en una planta elevadora de Suralis. Autoridades exigen responsabilidades tras la emergencia sanitaria, la segunda en menos de un mes en la comuna, según la Delegación Presidencial.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/12/exigen-investigar-a-empresa-tras-nuevo-vertimiento-de-aguas-servidas-al-rio-rahue-en-osorno.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-12T23:11:09.000Z",
+      "texto": "Una falla en una planta elevadora de Suralis en Francke provocó la descarga de aguas servidas al río Rahue en Osorno. La Delegación Presidencial y la Superintendencia de Servicios Sanitarios fiscalizan la contingencia y evalúan sanciones.",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmp5RU9zTWZtbGpxNndjSVJFaXFFd3ktYVlOZ3VMeDhkQzlOb2g1NHN2WmxpTzdNdnJ1a0UxVHlXbmRFV3paOFZXQkNJelVVRzE2M2lRR2V3RGYtX1g0Mm5KblluaUdwMzk2TXNDSUtMZ3N0WlNaSU1OUGgxMklYUzBxaHp5NUFBQ1gwMVNvTU9ydlN6R3hFNE96Y3pIZw?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-12T16:38:00.000Z",
-  "actualizado_en": "2026-12-12T21:27:05.000Z",
+  "actualizado_en": "2026-12-12T23:11:09.000Z",
   "fijado": true
 }

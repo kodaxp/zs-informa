@@ -2,8 +2,8 @@
   "id": "e-755ba0289cdcacd3",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Corte de luz y caída de árboles en Osorno, Río Negro, Quemchi y Fresia",
-  "estado": "en_curso",
+  "titulo": "Corte de luz y daños por sistema frontal en Osorno, Quemchi y Fresia",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El sistema frontal dejó a 38 mil clientes sin suministro eléctrico en la región. Se reportaron ráfagas de viento de entre 40 y 60 km/h, granizos, un accidente vehicular en la Ruta 5 y daños en ferias de Osorno y Quemchi. Lo informó la Superintendencia de Electricidad y Combustibles.",
+  "resumen_actual": "Treinta y ocho mil clientes están sin suministro eléctrico y se registran ráfagas, granizos y caída de árboles debido al sistema frontal. La Superintendencia de Electricidad y Combustibles reporta los daños, mientras la empresa eléctrica mantiene seguimiento de las redes.",
   "cita_oficial": "Evitando acercarse a cables cortados, postes dañados o instalaciones eléctricas afectadas",
   "actualizaciones": [
     {
@@ -108,9 +108,17 @@
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcU5pcXJpVnRjQTlqV1NvSV9kOFhqYmY2UTBZQkl0eDl3ZjlwQkhNTlM3VWpwbXg3Yzl1aUo3VnQ2dWVUR1ltRWE5UkpzNjFQY20tLTJvTE5FZVhLMkNMeDFjUEhhaHl6U1k1bWRWUENtcW04bTF6dUpuQ0hGMnFybUl4cEhDemF5VzR4ODIyNU9SZFVicXZ1am1FbnMyNUVydDZFa1RqMDFxYlhPUG9SYzA4VVFaMGFXVGF5OF8yVUdRZ1ptY3JKdWlnbHl5cHlhdjZ6ZG5pdTNnR0hwS2o4eVcyQ0hzZ19rMThGX1oyRWtSYTZQck5aWTNMblhzUQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-12T23:22:53.000Z",
+      "texto": "Fuertes ráfagas causaron destrucción en costanera de Quemchi",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1JwQ1NMNkhnU2U0YjVzeWI0RlpxY0w4d0N6WlhCZ1pfbl81UWJ0MlRMTDNLR0dwMlVZcDlEM25MUnp4N0NHZkVOTEo1b0pnNUNRWFdHaE9WUl9aS09adTVtOE90aWd5S1hWZlVHU1JQaExxQW1qUHBjR1A3VjVmajlfSjZPVklRNENjY0JNS2JlUm40RUUwbQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-11T19:21:27.000Z",
-  "actualizado_en": "2026-12-12T21:22:52.000Z",
+  "actualizado_en": "2026-12-12T23:22:53.000Z",
   "fijado": true
 }

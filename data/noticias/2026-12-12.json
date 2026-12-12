@@ -648,5 +648,76 @@
       "urgencia": 4,
       "alcance": 3
     }
+  },
+  {
+    "id": "32a8e3391e2aa315",
+    "titulo": "Fuertes ráfagas causaron destrucción en costanera de Quemchi",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "quemchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1JwQ1NMNkhnU2U0YjVzeWI0RlpxY0w4d0N6WlhCZ1pfbl81UWJ0MlRMTDNLR0dwMlVZcDlEM25MUnp4N0NHZkVOTEo1b0pnNUNRWFdHaE9WUl9aS09adTVtOE90aWd5S1hWZlVHU1JQaExxQW1qUHBjR1A3VjVmajlfSjZPVklRNENjY0JNS2JlUm40RUUwbQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T23:22:53.000Z",
+    "detectado_en": "2026-12-12T23:24:51.574Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4638fef13fb4cce2",
+    "titulo": "Vertimiento de aguas servidas al r o Rahue en Francke, Osorno",
+    "resumen": "Una falla en una planta elevadora de Suralis en Francke provocó la descarga de aguas servidas al río Rahue en Osorno. La Delegación Presidencial y la Superintendencia de Servicios Sanitarios fiscalizan la contingencia y evalúan sanciones.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmp5RU9zTWZtbGpxNndjSVJFaXFFd3ktYVlOZ3VMeDhkQzlOb2g1NHN2WmxpTzdNdnJ1a0UxVHlXbmRFV3paOFZXQkNJelVVRzE2M2lRR2V3RGYtX1g0Mm5KblluaUdwMzk2TXNDSUtMZ3N0WlNaSU1OUGgxMklYUzBxaHp5NUFBQ1gwMVNvTU9ydlN6R3hFNE96Y3pIZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T23:11:09.000Z",
+    "detectado_en": "2026-12-12T23:24:51.574Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-71817af929e66ac4",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/12/exigen-investigar-a-empresa-tras-nuevo-vertimiento-de-aguas-servidas-al-rio-rahue-en-osorno.shtml",
+        "titulo": "Exigen investigar a empresa tras nuevo vertimiento de aguas servidas al río Rahue en Osorno"
+      }
+    ]
   }
 ]
