@@ -69,5 +69,45 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "761e08cccb248df6",
+    "titulo": "Sitio arqueológico Monte Verde abre gratis este fin de semana en Puerto Montt",
+    "resumen": "El sitio arqueológico abrirá con entrada liberada este sábado 12 y domingo 13 de diciembre de 2026 en el kilómetro 9 de la Ruta V-830, en Puerto Montt. La programación incluye visitas guiadas, demostraciones de oficios y artesanías, cuentacuentos, charlas y excursiones al parque temático, en el marco del Primer Festival Internacional Vive la Prehistoria y los 50 años del descubrimiento del lugar.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/organizaciones-coordinan-apertura-gratuita-de-monte-verde-durante-festival-patrimonial/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T12:37:54.000Z",
+    "detectado_en": "2026-12-12T12:43:33.671Z",
+    "vigente_desde": "2026-12-12T03:00:00.000Z",
+    "vigente_hasta": "2026-12-14T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Patagonia Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTVVX1o2Tm1lQlI5RU1OVzN4eEdaMVRZaUhLaFFZVldIeDgzTXY2cFI0aTdKNUFTbVNEZF8tNHVRYWNudTRYd3VyR1I3c21mVllPNXNXblBSZlQwRDZIVjE3bWc4VWJicWhnOC1uLUxodFdmVVNXSEFrV0xOSllkNXRtcklrQTZ1Z0d0WHQzLXpCenMwd2NxdVNBRzF5YWtBWWR5ZHpkMnFzR25HNmh4UDc4bw?oc=5",
+        "titulo": "Monte Verde abre sus puertas este fin de semana con festival gratuito para toda la familia en Puerto Montt"
+      }
+    ]
   }
 ]
