@@ -520,5 +520,38 @@
       "alcance": 3
     },
     "duplicada_de": "0c8e7dcc1f60cba0"
+  },
+  {
+    "id": "60f34bcd720b5199",
+    "titulo": "Mujeres mapuche-huilliche se capacitan en aceites esenciales en Osorno",
+    "resumen": "Veinticuatro mujeres mapuche-huilliche de la provincia de Osorno participaron en talleres de elaboración de aceites esenciales e hidrolatos con plantas nativas. La iniciativa, impulsada por la Corporación Nacional Forestal, entregó equipos de destilación a las comunidades para fomentar nuevos emprendimientos.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/12/mujeres-mapuche-huilliche-de-la-provincia-de-osorno-se-capacitan-en-elaboracion-de-aceites-esenciales-con-plantas-nativas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T20:22:11.000Z",
+    "detectado_en": "2026-12-12T20:24:32.060Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
