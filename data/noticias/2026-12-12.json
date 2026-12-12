@@ -293,7 +293,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wRGg5Yk5mcTFSd056b0lLMmo1U0VtdlB1bmlnNER3dHRBQ0xsUmxlS1MtYzVlQzRQT2FJVVM3bnZ4dDFvZTA5V04xN1V0VXp2QXNCM2ZFRGQxQ1kyaDJMMjgzUmlFams4a1JEUHY0a1V6OTFray13MVl0Z3dOM1k?oc=5",
+        "titulo": "Rotura de tubería provoca descarga de aguas servidas al río Rahue en Osorno"
+      }
+    ]
   },
   {
     "id": "03ac80fe1a4cf0da",
@@ -479,5 +488,37 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "4c1f5c52430d7290",
+    "titulo": "Rotura de tubería provoca descarga de aguas servidas al río Rahue en Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wRGg5Yk5mcTFSd056b0lLMmo1U0VtdlB1bmlnNER3dHRBQ0xsUmxlS1MtYzVlQzRQT2FJVVM3bnZ4dDFvZTA5V04xN1V0VXp2QXNCM2ZFRGQxQ1kyaDJMMjgzUmlFams4a1JEUHY0a1V6OTFray13MVl0Z3dOM1k?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T20:07:00.000Z",
+    "detectado_en": "2026-12-12T20:14:30.377Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    },
+    "duplicada_de": "0c8e7dcc1f60cba0"
   }
 ]
