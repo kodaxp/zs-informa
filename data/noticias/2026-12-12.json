@@ -325,5 +325,68 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "55b1b56bf6e0417d",
+    "titulo": "Fuertes ráfagas de viento y granizos provocan caída de árboles en Osorno",
+    "resumen": "Fuertes ráfagas de viento de entre 40 y 60 km/h y granizos provocaron la caída de árboles en diversos sectores de Osorno y en el acceso a Río Negro, además de un accidente vehicular en la Ruta 5. Para la tarde de este sábado se pronostican chubascos y probables tormentas eléctricas.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "rio-negro"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/video-fuertes-rafagas-de-viento-provocan-caida-de-arboles-en-diversos-sectores-de-la-provincia-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T17:05:55.000Z",
+    "detectado_en": "2026-12-12T17:14:04.987Z",
+    "vigente_desde": "2026-12-12T16:00:00.000Z",
+    "vigente_hasta": "2026-12-13T02:59:00.000Z",
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "2d3d81be8a9e5f16",
+    "titulo": "Reportan caída de árbol en feria de Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdlUzUzZjbmp5R1ktTHNlZHdTM1VYelZkZHluLXk3MkRjV0VseXdrcDN0RmJCZk5yTTk2UTlwR3o2U1NrS2xMYXJPVjJBUXQtR09WREZBdTQ5bEk1WmloeXFVVGJLU1dqeG53a29WdExJckt3cTRfcUlCOGRObWlKYUlDU1JBU0c5RV9nTkN0U1pXNDFDVF9XV1JiaDBNcmZ3amc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T16:54:00.000Z",
+    "detectado_en": "2026-12-12T17:04:02.250Z",
+    "vigente_desde": "2026-12-12T16:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
