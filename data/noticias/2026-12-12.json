@@ -419,5 +419,65 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "01e56cf31fb15797",
+    "titulo": "Anuncian probables tormentas eléctricas en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzlDTWJramdXNzhPYmlLZWhlTFQxb1RYazZlei1lN05hVkF4b0dPTUVNU2hyM01YOFFBVFFPZW1lZWc3RzdWMFJCLVVBVHRIMVRZeE1JZndVb3lFcnNUdGg5YVAxZ281TWpndnIxcENPUURvcmhFWWd0bjB2TFBFQXRsSzVscmVJQ0hieDB3bUlHa0dISjZSSnFHNVFJUjZDMEhVNmNOWHZFMWx4Nl9Nd3I0SE5vTWVzVG56TTZPdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T19:00:02.000Z",
+    "detectado_en": "2026-12-12T19:14:15.259Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]

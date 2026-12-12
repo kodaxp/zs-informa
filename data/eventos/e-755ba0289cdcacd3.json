@@ -2,7 +2,7 @@
   "id": "e-755ba0289cdcacd3",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tormentas y caída de árboles en Osorno y Río Negro",
+  "titulo": "Tormentas y vientos en Osorno y Río Negro hasta la tarde del 12 de diciembre",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -46,7 +46,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Fuertes ráfagas de viento, granizos y chubascos afectan a la comunidad con caída de árboles en diversos sectores de Osorno y en el acceso a Río Negro, además de un accidente vehicular en la Ruta 5. Para la tarde se pronostican chubascos y probables tormentas eléctricas. La empresa eléctrica mantiene seguimiento de sus redes y llama a evitar acercarse a cables cortados, según informó Saesa.",
+  "resumen_actual": "Fuertes ráfagas y granizos provocaron la caída de árboles en Osorno y en el acceso a Río Negro, además de un accidente en la Ruta 5. Se pronostican chubascos y tormentas eléctricas para la tarde. La empresa eléctrica mantiene seguimiento y llama a evitar acercarse a cables cortados.",
   "cita_oficial": "Evitando acercarse a cables cortados, postes dañados o instalaciones eléctricas afectadas",
   "actualizaciones": [
     {
@@ -80,9 +80,17 @@
       "url": "https://www.radiosago.cl/video-fuertes-rafagas-de-viento-provocan-caida-de-arboles-en-diversos-sectores-de-la-provincia-de-osorno/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-12T19:00:02.000Z",
+      "texto": "Anuncian probables tormentas eléctricas en la Región de Los Lagos",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzlDTWJramdXNzhPYmlLZWhlTFQxb1RYazZlei1lN05hVkF4b0dPTUVNU2hyM01YOFFBVFFPZW1lZWc3RzdWMFJCLVVBVHRIMVRZeE1JZndVb3lFcnNUdGg5YVAxZ281TWpndnIxcENPUURvcmhFWWd0bjB2TFBFQXRsSzVscmVJQ0hieDB3bUlHa0dISjZSSnFHNVFJUjZDMEhVNmNOWHZFMWx4Nl9Nd3I0SE5vTWVzVG56TTZPdw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-11T19:21:27.000Z",
-  "actualizado_en": "2026-12-12T17:05:55.000Z",
+  "actualizado_en": "2026-12-12T19:00:02.000Z",
   "fijado": false
 }
