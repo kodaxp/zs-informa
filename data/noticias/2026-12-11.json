@@ -1067,5 +1067,36 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "39b4987d6dbce179",
+    "titulo": "Pronóstico del tiempo para la Provincia de Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFFLWFljNnhtSUU3Tk9vQVJ2MmladDBSYnRtYWpUOVFNLVBhR2hEMHctMVliSEwzLWVzaDFORWNObG55MVNFbk05WGNCamlobFZlTTJ3N1NRRHlOMUYzcDdkY0NfU0dsNkJ1N3JMTXR2X29ZWHdQS3d0TFpMREZDMlUya1NYRmRZc3dHb05fYUQ4T0s0S3RSSXRkemNYWm1Hako2eUI1MUJWUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T00:30:01.000Z",
+    "detectado_en": "2026-12-12T00:42:13.761Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
