@@ -263,5 +263,36 @@
       "alcance": 4
     },
     "duplicada_de": "be6ec0bef1bd0101"
+  },
+  {
+    "id": "0c8e7dcc1f60cba0",
+    "titulo": "Aguas servidas llegan al río Rahue en Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Pauta 100.5",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ0NaN0dfd2RwdWRjQUdqOEFtQ2dTWEZxR1ZhTXJYeW9RWFc3MG5SRWl4TTNkQnMtTnQzRWtBSHR0NWFVU3hIbWh1YjE2bFU1RE9WakVQV1Npd1MtS1Z6dmhscXE0MXFSVzBHeFVlRHpuQUhtTVZleVVxSnZFWkdfbVktREgyYTFGUzZrZW5xN2prZVFrOEM2d0wwaUFoejQ1dDJNRnlPTHFrak1NdGtiNU5YS094MHFqdkpnNC1XRERhLVRrVU80dnFGZHQtNzJtbjNzUVlVRGhaTXlsTmJXd2ZEZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T16:38:00.000Z",
+    "detectado_en": "2026-12-12T16:44:04.835Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
