@@ -388,5 +388,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "5683f99a69e493b4",
+    "titulo": "Fiscalizan venta de guirnaldas navideñas con Sello SEC en Puerto Montt",
+    "resumen": "La Seremi de Energía y la SEC realizaron una fiscalización en locales comerciales de calle Antonio Varas para verificar que las guirnaldas navideñas cuenten con la certificación obligatoria. Las autoridades llamaron a la ciudadanía a comprar en el comercio establecido para prevenir accidentes eléctricos e incendios en los hogares.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/seremi-de-energia-participa-en-fiscalizacion-de-guirnaldas-navidenas/"
+    },
+    "cita_oficial": "Comprar sólo guirnaldas navideñas en comercio establecido",
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T17:40:57.000Z",
+    "detectado_en": "2026-12-12T17:44:04.337Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
