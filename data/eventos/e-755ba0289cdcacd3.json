@@ -2,7 +2,7 @@
   "id": "e-755ba0289cdcacd3",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tormentas y vientos en Osorno y Río Negro hasta la tarde del 12 de diciembre",
+  "titulo": "Corte de luz y caída de árboles en Osorno, Río Negro, Quemchi y Fresia",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El sistema frontal provocó daños en la feria de emprendedores en la costanera de Quemchi, además de cortes de luz y la caída de un rayo en el sector de Aucho. A nivel regional, la Superintendencia de Electricidad y Combustibles reportó más de 10 mil clientes sin suministro eléctrico, siendo Osorno y Fresia las comunas más afectadas.",
+  "resumen_actual": "El sistema frontal dejó a 38 mil clientes sin suministro eléctrico en la región. Se reportaron ráfagas de viento de entre 40 y 60 km/h, granizos, un accidente vehicular en la Ruta 5 y daños en ferias de Osorno y Quemchi. Lo informó la Superintendencia de Electricidad y Combustibles.",
   "cita_oficial": "Evitando acercarse a cables cortados, postes dañados o instalaciones eléctricas afectadas",
   "actualizaciones": [
     {
@@ -100,9 +100,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/12/sistema-frontal-genera-cortes-de-luz-y-causa-danos-en-feria-de-emprendedores-en-quemchi.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-12T21:22:52.000Z",
+      "texto": "Granizos en Osorno y 38 mil clientes sin luz por sistema frontal",
+      "fuente": "The Clinic",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcU5pcXJpVnRjQTlqV1NvSV9kOFhqYmY2UTBZQkl0eDl3ZjlwQkhNTlM3VWpwbXg3Yzl1aUo3VnQ2dWVUR1ltRWE5UkpzNjFQY20tLTJvTE5FZVhLMkNMeDFjUEhhaHl6U1k1bWRWUENtcW04bTF6dUpuQ0hGMnFybUl4cEhDemF5VzR4ODIyNU9SZFVicXZ1am1FbnMyNUVydDZFa1RqMDFxYlhPUG9SYzA4VVFaMGFXVGF5OF8yVUdRZ1ptY3JKdWlnbHl5cHlhdjZ6ZG5pdTNnR0hwS2o4eVcyQ0hzZ19rMThGX1oyRWtSYTZQck5aWTNMblhzUQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-11T19:21:27.000Z",
-  "actualizado_en": "2026-12-12T20:39:40.000Z",
+  "actualizado_en": "2026-12-12T21:22:52.000Z",
   "fijado": true
 }

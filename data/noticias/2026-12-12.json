@@ -586,5 +586,36 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "1cd3ec1be4008de9",
+    "titulo": "Granizos en Osorno y 38 mil clientes sin luz por sistema frontal",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "The Clinic",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcU5pcXJpVnRjQTlqV1NvSV9kOFhqYmY2UTBZQkl0eDl3ZjlwQkhNTlM3VWpwbXg3Yzl1aUo3VnQ2dWVUR1ltRWE5UkpzNjFQY20tLTJvTE5FZVhLMkNMeDFjUEhhaHl6U1k1bWRWUENtcW04bTF6dUpuQ0hGMnFybUl4cEhDemF5VzR4ODIyNU9SZFVicXZ1am1FbnMyNUVydDZFa1RqMDFxYlhPUG9SYzA4VVFaMGFXVGF5OF8yVUdRZ1ptY3JKdWlnbHl5cHlhdjZ6ZG5pdTNnR0hwS2o4eVcyQ0hzZ19rMThGX1oyRWtSYTZQck5aWTNMblhzUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T21:22:52.000Z",
+    "detectado_en": "2026-12-12T21:24:46.287Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
