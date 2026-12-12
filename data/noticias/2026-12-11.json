@@ -618,7 +618,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SUUhnV2FCeHdMUXh2MjBNZFdtNUJiT3ZOTkt6Q2xwV1F4MG0zb0VwQXBQekJOVlZvY2NEbE81b1pWUGxlVEdPZ3oxcU83eGZ5a0E?oc=5",
+        "titulo": "Lanzan Estuario Lab en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "0387bce14f3f01f0",

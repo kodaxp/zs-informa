@@ -231,5 +231,37 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "3a5da9589ced4898",
+    "titulo": "Lanzan Estuario Lab en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SUUhnV2FCeHdMUXh2MjBNZFdtNUJiT3ZOTkt6Q2xwV1F4MG0zb0VwQXBQekJOVlZvY2NEbE81b1pWUGxlVEdPZ3oxcU83eGZ5a0E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T15:15:23.000Z",
+    "detectado_en": "2026-12-12T15:23:51.386Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "be6ec0bef1bd0101"
   }
 ]
