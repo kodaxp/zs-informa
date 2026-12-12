@@ -38,5 +38,36 @@
         "titulo": "Declaran desierta la licitación del Terminal Municipal de Castro"
       }
     ]
+  },
+  {
+    "id": "d4dbe0f2bed3fa12",
+    "titulo": "Concierto de tributo a Pink Floyd en Dreams Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcWYwdk1ZMXliWGVuYUM3VUNhVHVDZHdaX09ZTUdxOVUwSGphOEJYMFdSemtXTlRXU0VWd0VuVlpReWtKNmFVQTUyQloxR0dqZGhiWDh1TS1VV19LYjFHYzEzMGlKcTh2aFpnUkI3c1E3Z0R6TmtWbFV2cUNMeWxLek5OT0FNT2tJb011RDlsRVJMSXh6QXVkcjR4OXVySFNiVUtwbjhQQWN5UEZzMEVoX2hZQdIBuAFBVV95cUxOMDhSeEFqYkV4YzBLa0Q1azE5VlFncEozQWlNcmkyOXJjQmZwcktaMnNaODM0bmpDamdUVzRlN1ZNR0VsaGpYVGdZZVJnS2VjWUxQRmZHUGRKbWkybUpCZlRLcC1seDBFcTVOQXdlVWUwZ1Nnc01OMXdNMktRNTJzV1hWUVA5Zzk0aTR0MHp1NGhHbS0zSGVkVVdwVWtPRmNSc0ZSVmtZRVgxUnhZaURyR1drWHVEUmFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T09:20:00.000Z",
+    "detectado_en": "2026-12-12T11:33:21.774Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
