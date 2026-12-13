@@ -1,0 +1,35 @@
+{
+  "id": "e-4bd3ec9fe1885593",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Corte de agua en 13 calles de Puerto Montt",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-13T15:34:00.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La interrupción del suministro afecta a residentes de trece calles en la comuna de Puerto Montt. La información fue difundida por Patagonia Radio.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-13T15:34:00.000Z",
+      "texto": "Corte de agua afecta a 13 calles de Puerto Montt",
+      "fuente": "Patagonia Radio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVGh2RGs2cFdWQmEzM2lZczEwQW9HSGtDVWdaRjZSaDZFaXV4UDFDZFJmS2JIZXgtRlkyQjc3Qm8temhNQl9PdmxPNmp2bXg3T3M1d0o1a3cxU2UzSG5EYTJWTUx0cjhfLTRMRGpjbFFRSUZOOGlyZ21mbmp2RlRtSExCQ0taaWVmM25DSmJndkhUajl1andqc0dpR2c4WTNlWTk3enFPTXFNd08xekZMeA?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-13T15:34:00.000Z",
+  "actualizado_en": "2026-12-13T15:34:00.000Z",
+  "fijado": true
+}

@@ -103,5 +103,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "4bd3ec9fe1885593",
+    "titulo": "Corte de agua afecta a 13 calles de Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVGh2RGs2cFdWQmEzM2lZczEwQW9HSGtDVWdaRjZSaDZFaXV4UDFDZFJmS2JIZXgtRlkyQjc3Qm8temhNQl9PdmxPNmp2bXg3T3M1d0o1a3cxU2UzSG5EYTJWTUx0cjhfLTRMRGpjbFFRSUZOOGlyZ21mbmp2RlRtSExCQ0taaWVmM25DSmJndkhUajl1andqc0dpR2c4WTNlWTk3enFPTXFNd08xekZMeA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T15:34:00.000Z",
+    "detectado_en": "2026-12-13T15:56:42.054Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4bd3ec9fe1885593",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
