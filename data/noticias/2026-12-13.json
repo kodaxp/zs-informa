@@ -165,5 +165,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "3e4fbfc1bc7288ec",
+    "titulo": "Hospital Base de Osorno realiza su primera biopsia cerebral por neuronavegación",
+    "resumen": "El Hospital Base San José de Osorno realizó su primera biopsia cerebral guiada por neuronavegación para abordar tumores cerebrales y lesiones profundas con mayor precisión. Este procedimiento evita trasladar a pacientes a Concepción y forma parte de una planificación estratégica para aumentar las prestaciones de alta complejidad del recinto. La información fue dada a conocer por la dirección del centro asistencial.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/13/hospital-de-osorno-hizo-su-primera-biopsia-por-neuronavegacion-sirve-para-abordar-tumores-cerebrales.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T17:03:04.000Z",
+    "detectado_en": "2026-12-13T17:06:53.307Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
