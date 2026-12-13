@@ -134,5 +134,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "94975717510da788",
+    "titulo": "Osorno supera los 4 mil clientes sin electricidad y lidera los cortes en Los Lagos",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXRoTEg0bXA4VnBlSWNVdjRtUXU2cHN3cWtTSGlNbDhaWlZFeUZDeHZBaFJXa1IwTWJma0JNcC0wejYydmVUMXRnNVF4ZWVJU3NMdnF3dWxzbzlMWHRzbkNYZnVrNWtvOXVmNXdEUGRmaW5ibE5CWEpjLWNXM1RVd1JYSm5IR1Z3WTdLVGFLTVBENWo0alAzQVM3X2owTFk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T15:49:00.000Z",
+    "detectado_en": "2026-12-13T16:06:45.907Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-94975717510da788",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
