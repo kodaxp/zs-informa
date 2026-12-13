@@ -2,7 +2,7 @@
   "id": "e-3bfb5233af9aee42",
   "tipo": "ruta",
   "categoria": "servicios",
-  "titulo": "Corte de tránsito en la Ruta U-410 a San Juan de la Costa por retiro de puente mecano",
+  "titulo": "Corte de tránsito en Ruta U-410, San Juan de la Costa, hasta el 15 de diciembre",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,8 +17,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La medida afecta a los conductores que transitan por la zona debido a los trabajos de retiro de la estructura. Se recomienda buscar vías alternativas para los desplazamientos. La información fue difundida por Diario de Osorno y Paislobo Prensa.",
-  "cita_oficial": null,
+  "resumen_actual": "La suspensión total vehicular comienza este lunes 14 a las 08:00 y se extiende hasta el martes 15 de diciembre, manteniendo solo paso peatonal por los costados. Las faenas corresponden al retiro y desmontaje del puente mecano a cargo del Ejército. Así lo informaron la Delegación Presidencial Provincial y el MOP.",
+  "cita_oficial": "Removeremos el puente mecano para establecer la ruta definitiva para este verano",
   "actualizaciones": [
     {
       "hora": "2026-12-13T18:21:00.000Z",
@@ -35,9 +35,17 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xYkJ5b3FHUzdhNTQzRzRhaHpvMlNiNno5UmhleFRiR0JPb2JLRjlzY3paSlRLRUZpSmwtVmNDcm4tSVBqZlJfbmtYaDF6cnBmc0NVRlRlX2VIMlhySUN4ZXQ1VDRXaEl5cUxqMzgySTZUSTNrdDlNQTRpMi0?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-13T22:19:44.000Z",
+      "texto": "La Delegación Presidencial Provincial y el MOP anunciaron la suspensión total del tránsito vehicular en la Ruta U-410 en San Juan de la Costa desde este lunes 14 a las 08:00 hasta el martes 15 de diciembre. Solo habrá paso peatonal por los costados debido a las faenas de desmontaje del puente mecano a cargo del Ejército.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/este-lunes-y-martes-suspenderan-transito-entre-bahia-mansa-y-maicolpue-por-retiro-de-puente-mecano/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-13T18:21:00.000Z",
-  "actualizado_en": "2026-12-13T22:10:00.000Z",
+  "actualizado_en": "2026-12-13T22:19:44.000Z",
   "fijado": false
 }

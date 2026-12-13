@@ -354,5 +354,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "87e828540c996b6b",
+    "titulo": "Suspenden tránsito entre Bahía Mansa y Maicolpué por retiro de puente mecano hasta el martes",
+    "resumen": "La Delegación Presidencial Provincial y el MOP anunciaron la suspensión total del tránsito vehicular en la Ruta U-410 en San Juan de la Costa desde este lunes 14 a las 08:00 hasta el martes 15 de diciembre. Solo habrá paso peatonal por los costados debido a las faenas de desmontaje del puente mecano a cargo del Ejército.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/este-lunes-y-martes-suspenderan-transito-entre-bahia-mansa-y-maicolpue-por-retiro-de-puente-mecano/"
+    },
+    "cita_oficial": "Removeremos el puente mecano para establecer la ruta definitiva para este verano",
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T22:19:44.000Z",
+    "detectado_en": "2026-12-13T22:28:14.893Z",
+    "vigente_desde": "2026-12-14T11:00:00.000Z",
+    "vigente_hasta": "2026-12-16T02:59:00.000Z",
+    "evento_id": "e-3bfb5233af9aee42",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
