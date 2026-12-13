@@ -719,5 +719,38 @@
         "titulo": "Exigen investigar a empresa tras nuevo vertimiento de aguas servidas al río Rahue en Osorno"
       }
     ]
+  },
+  {
+    "id": "241eddde60002395",
+    "titulo": "Masiva convocatoria en Puerto Montt por el nuevo Pasaporte Desafío Carretera Austral",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "chaiten",
+      "hualaihue"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOREd0MHhxMTYyTkZpU25IUWpZSEs1eF9DOGFZdWxOS3lwWG1QMXdJcFUtYzRKbThzUFpLSzc4WGJYS3p3OHpMSkhSMzQxOTdqOC1BLXJIZG9mNC1pS05qNG1ZMEtIN0lxUWI3VVpKZlJTdTFrSjBuOFBtcWJEdnhJVFRBSnp6VGtJY1NaWkJicWRsRF9mZlhiQ0lsdTB2V05nSnB1VnFkdXhnQktseDFzNU5iS3NOenJrR1VQSUE1TzQ3Zk9adXBQSXhWNkpzRUxfZ3Z0dtIBjAFBVV95cUxOTkFHT0hXV05KU2Qzejh5NXY3T1ZGNnJ1Skhtd0R6QnBFajZVaVhfVEFmcVJRMklPMHk5WEVpNXFxS1U3YVpTclpjRGZVWmRtMnA2X0hYMUhCR1luVGl0UC1YQjFMRUlncEV4b09PV1p4d3NwSUNaWVA1MW12NHdra01QUWthRlo0QkJ6Tw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T23:56:00.000Z",
+    "detectado_en": "2026-12-13T00:04:56.385Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
