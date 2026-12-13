@@ -323,5 +323,36 @@
       "alcance": 4
     },
     "duplicada_de": "241eddde60002395"
+  },
+  {
+    "id": "48bec19a9afc36c3",
+    "titulo": "Corte de tránsito en Ruta U-410 San Juan de la Costa por retiro de puente mecano",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xYkJ5b3FHUzdhNTQzRzRhaHpvMlNiNno5UmhleFRiR0JPb2JLRjlzY3paSlRLRUZpSmwtVmNDcm4tSVBqZlJfbmtYaDF6cnBmc0NVRlRlX2VIMlhySUN4ZXQ1VDRXaEl5cUxqMzgySTZUSTNrdDlNQTRpMi0?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T22:10:00.000Z",
+    "detectado_en": "2026-12-13T22:18:13.160Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-3bfb5233af9aee42",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
