@@ -41,5 +41,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "9a074598ada4e254",
+    "titulo": "Seis bomberos lesionados tras volcamiento de carro bomba en Frutillar",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "noticiaslosrios.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV1p2elRRS2ZqM21UdmFkTDNKeGlFQzFOanJ5d0o2S3RxcnVISzhDYWpUZTY2dDgtVG5PZ0VSRTF3ckFzeFJSR2tXZmdJbG8zNnRva2xTZnFKMEVoUUFoVFU2QmxwQjdlVnBiWVNoSHRnRVNvWTZYRHNsWVpmZll1S01IMHZ0SDQ1emJiNDZDZ004NjdILTlqXzc3QTFHUTB1RkpmTU8yR0lHR04tSkVPR2daY0RCV18zN2p6TGFCcGdzM2lCakZlaUM4aDNMYWJ6TS0yRy1DVy1CNmw1OHRXZFJB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T13:56:37.000Z",
+    "detectado_en": "2026-12-13T14:06:29.825Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-9a074598ada4e254",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

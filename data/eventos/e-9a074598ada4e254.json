@@ -1,0 +1,35 @@
+{
+  "id": "e-9a074598ada4e254",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Seis bomberos lesionados tras volcamiento de carro bomba en Frutillar",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-13T13:56:37.000Z"
+    }
+  ],
+  "comunas": [
+    "frutillar"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Seis voluntarios resultaron heridos tras el volcamiento de una máquina de emergencia en la comuna. La información fue difundida por noticiaslosrios.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-13T13:56:37.000Z",
+      "texto": "Seis bomberos lesionados tras volcamiento de carro bomba en Frutillar",
+      "fuente": "noticiaslosrios.cl",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV1p2elRRS2ZqM21UdmFkTDNKeGlFQzFOanJ5d0o2S3RxcnVISzhDYWpUZTY2dDgtVG5PZ0VSRTF3ckFzeFJSR2tXZmdJbG8zNnRva2xTZnFKMEVoUUFoVFU2QmxwQjdlVnBiWVNoSHRnRVNvWTZYRHNsWVpmZll1S01IMHZ0SDQ1emJiNDZDZ004NjdILTlqXzc3QTFHUTB1RkpmTU8yR0lHR04tSkVPR2daY0RCV18zN2p6TGFCcGdzM2lCakZlaUM4aDNMYWJ6TS0yRy1DVy1CNmw1OHRXZFJB?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-13T13:56:37.000Z",
+  "actualizado_en": "2026-12-13T13:56:37.000Z",
+  "fijado": true
+}
