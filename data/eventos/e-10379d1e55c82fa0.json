@@ -2,7 +2,7 @@
   "id": "e-10379d1e55c82fa0",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Servicio eléctrico repuesto en el 99% de Llanquihue y Palena tras tormenta",
+  "titulo": "Servicio eléctrico normalizado en noventa y nueve por ciento en Llanquihue y Palena",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -14,14 +14,32 @@
   "comunas": [
     "puerto-montt",
     "fresia",
-    "maullin"
+    "maullin",
+    "calbuco",
+    "cochamo",
+    "frutillar",
+    "los-muermos",
+    "llanquihue",
+    "puerto-varas",
+    "chaiten",
+    "futaleufu",
+    "hualaihue",
+    "palena"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Los equipos técnicos trabajan en Puerto Montt, Fresia y Maullín para normalizar el servicio restante. Los clientes electrodependientes mantienen respaldo energético monitoreado permanentemente. Así lo informó Saesa.",
+  "resumen_actual": "Equipos técnicos se despliegan en Puerto Montt, Fresia y Maullín tras una tormenta eléctrica. Los clientes electrodependientes cuentan con respaldo energético monitoreado permanentemente. La información fue entregada por la empresa distribuidora.",
   "cita_oficial": null,
   "actualizaciones": [
+    {
+      "hora": "2026-12-12T22:46:20.000Z",
+      "texto": "Saesa normaliza servicio en 99% de clientes en provincias de Llanquihue y Palena",
+      "fuente": "Diario Electronico ELGONG.CL",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT3d1MTdjQTRLZVJMN09XMUlTWXJmcFJSMEk0cXZYTGQyMy1HYlhaU2k2cnJLNHNqQm5HdjdXTXdMQy1EZGp4WVVfV3RnY0hhVVFfbjc5YkdWcHpVT0lUSUNRbkJXeVJLSWQyOC03LVJvZVFRQkU5THRZQkFGWkV2OFNKNWNJYlctUnBaMXR1UHBIdjdUMzNOeWE3U1BhN21iNzVhV2NxWUlfMjRrOGd5ZG45SVZ6VTJnRWNKcFhQVGxHdzExR3U2RTdR?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
     {
       "hora": "2026-12-13T00:10:04.000Z",
       "texto": "Saesa informó que el 99% de los clientes en las provincias de Llanquihue y Palena cuentan con servicio normal tras una fuerte tormenta eléctrica, mientras equipos técnicos se despliegan en Puerto Montt, Fresia y Maullín. Los clientes electrodependientes cuentan con respaldo energético monitoreado permanentemente.",

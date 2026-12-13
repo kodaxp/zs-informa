@@ -1,0 +1,45 @@
+[
+  {
+    "id": "943e8b73ebf80716",
+    "titulo": "Saesa normaliza servicio en 99% de clientes en provincias de Llanquihue y Palena",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Electronico ELGONG.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT3d1MTdjQTRLZVJMN09XMUlTWXJmcFJSMEk0cXZYTGQyMy1HYlhaU2k2cnJLNHNqQm5HdjdXTXdMQy1EZGp4WVVfV3RnY0hhVVFfbjc5YkdWcHpVT0lUSUNRbkJXeVJLSWQyOC03LVJvZVFRQkU5THRZQkFGWkV2OFNKNWNJYlctUnBaMXR1UHBIdjdUMzNOeWE3U1BhN21iNzVhV2NxWUlfMjRrOGd5ZG45SVZ6VTJnRWNKcFhQVGxHdzExR3U2RTdR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-12T22:46:20.000Z",
+    "detectado_en": "2026-12-13T04:55:31.587Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-10379d1e55c82fa0",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  }
+]
