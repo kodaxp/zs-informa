@@ -72,5 +72,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "698a2347be0cb728",
+    "titulo": "Temporal provoca caída de árboles y cortes en Osorno",
+    "resumen": "El sistema frontal y las tormentas eléctricas provocan la caída de árboles en diversos sectores de Osorno, afectando el tránsito. La Dirección Meteorológica mantiene un aviso vigente y Senapred llama a evitar desplazamientos innecesarios.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/temporal-afecta-a-osorno-y-provoca-caida-de-arboles-en-distintos-sectores-de-la-ciudad/"
+    },
+    "cita_oficial": "Extremar las medidas de precaución, evitar desplazamientos innecesarios durante las tormentas eléctricas y mantenerse alejada de árboles y tendidos eléctricos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T15:34:55.000Z",
+    "detectado_en": "2026-12-13T15:46:37.334Z",
+    "vigente_desde": "2026-12-13T03:00:00.000Z",
+    "vigente_hasta": "2026-12-14T02:59:00.000Z",
+    "evento_id": "e-755ba0289cdcacd3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

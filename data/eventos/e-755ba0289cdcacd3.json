@@ -2,8 +2,8 @@
   "id": "e-755ba0289cdcacd3",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Corte de luz y daños por sistema frontal en Osorno, Quemchi y Fresia",
-  "estado": "seguimiento",
+  "titulo": "Corte de luz y daños por sistema frontal en Osorno, Río Negro, Quemchi y Fresia",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -50,8 +50,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Treinta y ocho mil clientes están sin suministro eléctrico y se registran ráfagas, granizos y caída de árboles debido al sistema frontal. La Superintendencia de Electricidad y Combustibles reporta los daños, mientras la empresa eléctrica mantiene seguimiento de las redes.",
-  "cita_oficial": "Evitando acercarse a cables cortados, postes dañados o instalaciones eléctricas afectadas",
+  "resumen_actual": "Miles de clientes permanecen sin suministro eléctrico debido a un sistema frontal con vientos, granizos y tormentas eléctricas que causaron caída de árboles y daños en ferias. La Dirección Meteorológica mantiene un aviso vigente y Senapred llama a evitar desplazamientos innecesarios. Así lo informaron la Superintendencia de Electricidad y Combustibles, Saesa, Radio Sago y BioBioChile.",
+  "cita_oficial": "Extremar las medidas de precaución, evitar desplazamientos innecesarios durante las tormentas eléctricas y mantenerse alejada de árboles y tendidos eléctricos",
   "actualizaciones": [
     {
       "hora": "2026-12-11T19:21:27.000Z",
@@ -116,9 +116,17 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1JwQ1NMNkhnU2U0YjVzeWI0RlpxY0w4d0N6WlhCZ1pfbl81UWJ0MlRMTDNLR0dwMlVZcDlEM25MUnp4N0NHZkVOTEo1b0pnNUNRWFdHaE9WUl9aS09adTVtOE90aWd5S1hWZlVHU1JQaExxQW1qUHBjR1A3VjVmajlfSjZPVklRNENjY0JNS2JlUm40RUUwbQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-13T15:34:55.000Z",
+      "texto": "El sistema frontal y las tormentas eléctricas provocan la caída de árboles en diversos sectores de Osorno, afectando el tránsito. La Dirección Meteorológica mantiene un aviso vigente y Senapred llama a evitar desplazamientos innecesarios.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/temporal-afecta-a-osorno-y-provoca-caida-de-arboles-en-distintos-sectores-de-la-ciudad/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-11T19:21:27.000Z",
-  "actualizado_en": "2026-12-12T23:22:53.000Z",
+  "actualizado_en": "2026-12-13T15:34:55.000Z",
   "fijado": true
 }
