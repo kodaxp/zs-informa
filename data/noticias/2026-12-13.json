@@ -385,5 +385,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "d7095fdf4f700b4e",
+    "titulo": "Rescatan a excursionista en zona cordillerana de Futaleufú",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "futaleufu"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KNk1JME9OcEZTVVMtQlVfLTk0a25XWDhGaUMzYVd4OFpMbkJQV0twa0dBYTFWLXIzbW9qMndValZua0hadUIxb2pWVFNjMzlvdloyNEdtZkJ5NG9SZ2J1a0s1ZV9EeWVvckJ2em1zdEt6NHRxaGc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T23:44:00.000Z",
+    "detectado_en": "2026-12-13T23:58:25.258Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
