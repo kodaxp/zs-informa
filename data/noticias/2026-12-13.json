@@ -196,5 +196,36 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "70e48a839c78856d",
+    "titulo": "Bomberos de Osorno atiende 10 emergencias en menos de 24 horas",
+    "resumen": "El Cuerpo de Bomberos de Osorno contabilizó 10 salidas de emergencia entre la tarde del sábado y este domingo, incluyendo incendios, rescates y caídas de árboles debido al sistema frontal. Entre los procedimientos destacó el rescate exitoso de un perro atrapado en el alcantarillado en la intersección de las calles 12 de Octubre y Asturias. La institución entregó este balance tras una intensa jornada de trabajo en la comuna.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/bomberos-de-osorno-ha-atendido-10-emergencias-en-menos-de-24-horas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T17:14:55.000Z",
+    "detectado_en": "2026-12-13T17:26:50.558Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-71817af929e66ac4",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
