@@ -1,0 +1,37 @@
+{
+  "id": "e-10379d1e55c82fa0",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Servicio eléctrico repuesto en el 99% de Llanquihue y Palena tras tormenta",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-13T00:10:04.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt",
+    "fresia",
+    "maullin"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Los equipos técnicos trabajan en Puerto Montt, Fresia y Maullín para normalizar el servicio restante. Los clientes electrodependientes mantienen respaldo energético monitoreado permanentemente. Así lo informó Saesa.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-13T00:10:04.000Z",
+      "texto": "Saesa informó que el 99% de los clientes en las provincias de Llanquihue y Palena cuentan con servicio normal tras una fuerte tormenta eléctrica, mientras equipos técnicos se despliegan en Puerto Montt, Fresia y Maullín. Los clientes electrodependientes cuentan con respaldo energético monitoreado permanentemente.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/saesa-cuenta-con-99-de-sus-clientes-con-servicio-normal-en-las-provincias-de-llanquihue-y-palena/",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-13T00:10:04.000Z",
+  "actualizado_en": "2026-12-13T00:10:04.000Z",
+  "fijado": true
+}

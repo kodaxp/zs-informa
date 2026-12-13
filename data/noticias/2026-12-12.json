@@ -72,8 +72,8 @@
   },
   {
     "id": "761e08cccb248df6",
-    "titulo": "Sitio arqueológico Monte Verde abre gratis este fin de semana en Puerto Montt",
-    "resumen": "El sitio arqueológico abrirá con entrada liberada este sábado 12 y domingo 13 de diciembre de 2026 en el kilómetro 9 de la Ruta V-830, en Puerto Montt. La programación incluye visitas guiadas, demostraciones de oficios y artesanías, cuentacuentos, charlas y excursiones al parque temático, en el marco del Primer Festival Internacional Vive la Prehistoria y los 50 años del descubrimiento del lugar.",
+    "titulo": "Apertura gratuita del sitio arqueológico Monte Verde en Puerto Montt",
+    "resumen": "El recinto recibe a las familias este sábado 12 y domingo 13 de diciembre de 2026 en el kilómetro 9 de la Ruta V-830. La programación incluye visitas guiadas, demostraciones de oficios, artesanías, cocina ancestral, talleres, charlas y excursiones por los 50 años del descubrimiento. La información fue difundida por medios locales.",
     "categoria": "comunidad",
     "nivel": "medio",
     "comunas": [
@@ -107,6 +107,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTVVX1o2Tm1lQlI5RU1OVzN4eEdaMVRZaUhLaFFZVldIeDgzTXY2cFI0aTdKNUFTbVNEZF8tNHVRYWNudTRYd3VyR1I3c21mVllPNXNXblBSZlQwRDZIVjE3bWc4VWJicWhnOC1uLUxodFdmVVNXSEFrV0xOSllkNXRtcklrQTZ1Z0d0WHQzLXpCenMwd2NxdVNBRzF5YWtBWWR5ZHpkMnFzR25HNmh4UDc4bw?oc=5",
         "titulo": "Monte Verde abre sus puertas este fin de semana con festival gratuito para toda la familia en Puerto Montt"
+      },
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/festival-internacional-vive-la-prehistoria-abrio-sus-puertas-a-las-familias-en-monte-verde/",
+        "titulo": "Inauguran Festival Internacional Vive la Prehistoria en Monte Verde, Puerto Montt"
       }
     ]
   },
@@ -752,5 +759,70 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "10379d1e55c82fa0",
+    "titulo": "Corte de luz afecta a comunas de Puerto Montt, Fresia y Maull n por sistema frontal",
+    "resumen": "Saesa informó que el 99% de los clientes en las provincias de Llanquihue y Palena cuentan con servicio normal tras una fuerte tormenta eléctrica, mientras equipos técnicos se despliegan en Puerto Montt, Fresia y Maullín. Los clientes electrodependientes cuentan con respaldo energético monitoreado permanentemente.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt",
+      "fresia",
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/saesa-cuenta-con-99-de-sus-clientes-con-servicio-normal-en-las-provincias-de-llanquihue-y-palena/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T00:10:04.000Z",
+    "detectado_en": "2026-12-13T00:14:57.994Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-10379d1e55c82fa0",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "8e5a65d95493cdde",
+    "titulo": "Inauguran Festival Internacional Vive la Prehistoria en Monte Verde, Puerto Montt",
+    "resumen": "El encuentro que conmemora los 50 años del descubrimiento de Monte Verde abrió sus puertas a las familias con artesanías, cocina ancestral, visitas guiadas, talleres, danza y títeres. La actividad reóne a investigadores, cultores y organizaciones en el entorno del sitio arqueológico.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/festival-internacional-vive-la-prehistoria-abrio-sus-puertas-a-las-familias-en-monte-verde/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T00:13:09.000Z",
+    "detectado_en": "2026-12-13T00:14:57.994Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "761e08cccb248df6"
   }
 ]
