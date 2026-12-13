@@ -259,5 +259,36 @@
       "urgencia": 5,
       "alcance": 4
     }
+  },
+  {
+    "id": "3bfb5233af9aee42",
+    "titulo": "Suspenderán tránsito en la ruta a San Juan de la Costa por retiro de puente mecano",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaE5xanRrZjlsYmFfdl9iWGV5UUp0WVlSUzJRTGlzQmdEUnVNUW5PM2NOaDlsbEEwdi1MZmstZFFnMl80eUtVWndMN0FDZWZwWmRqZWF1eU5rc09UM1pCUHNQMXZLRFFKVHJQT1hwNEw3RUQ3S29LVjMtNWUyN0JleTZPeWkxZXBfd0ZxNGJtMXlCZFVDLXpTel9fLUpUb0tKOE1mMElQZC1aSlJkTGdibXZzTEFiOWRNT1BFbnhFRUZhdkpiYlREajdoNGhqLVpKZlgzZXpn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T18:21:00.000Z",
+    "detectado_en": "2026-12-13T19:07:13.216Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-3bfb5233af9aee42",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

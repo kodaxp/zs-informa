@@ -1,0 +1,35 @@
+{
+  "id": "e-3bfb5233af9aee42",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Suspensión de tránsito en la ruta a San Juan de la Costa por retiro de puente",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-13T18:21:00.000Z"
+    }
+  ],
+  "comunas": [
+    "san-juan-de-la-costa"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Se suspenderá el tránsito vehicular en la ruta hacia San Juan de la Costa debido a faenas de retiro de un puente mecano. La información fue difundida por el Diario de Osorno.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-13T18:21:00.000Z",
+      "texto": "Suspenderán tránsito en la ruta a San Juan de la Costa por retiro de puente mecano",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaE5xanRrZjlsYmFfdl9iWGV5UUp0WVlSUzJRTGlzQmdEUnVNUW5PM2NOaDlsbEEwdi1MZmstZFFnMl80eUtVWndMN0FDZWZwWmRqZWF1eU5rc09UM1pCUHNQMXZLRFFKVHJQT1hwNEw3RUQ3S29LVjMtNWUyN0JleTZPeWkxZXBfd0ZxNGJtMXlCZFVDLXpTel9fLUpUb0tKOE1mMElQZC1aSlJkTGdibXZzTEFiOWRNT1BFbnhFRUZhdkpiYlREajdoNGhqLVpKZlgzZXpn?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-13T18:21:00.000Z",
+  "actualizado_en": "2026-12-13T18:21:00.000Z",
+  "fijado": false
+}
