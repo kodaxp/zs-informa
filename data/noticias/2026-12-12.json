@@ -765,7 +765,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "CNN Chile",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnhtUmZHMkhTa0k5RjNiTHlPT0RGOTFKekZZQlgwWU1TVklLV2JYTzQxb3Q3eG0ySTE5cnpnUkVpa2dCTTQ5d1RxRTBwZ1JaQk5EaWlfbXRkV1RHN0FQS3NWdkduWDRmbTNFRENEbFFlOXZyYWVNdGE2blZFQ2pPaG9LLTFja1IzRnV5cDYyMFVxUWpub2tUQzhjekpGOW5UbWtrOFJjTG1Qc3oxa0J0QXlfaG1KcVBqNXNtSElB?oc=5",
+        "titulo": "Pasaporte de la Carretera Austral: Cómo obtenerlo y visitar 16 comunas"
+      }
+    ]
   },
   {
     "id": "10379d1e55c82fa0",
