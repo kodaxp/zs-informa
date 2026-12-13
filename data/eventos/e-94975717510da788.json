@@ -2,7 +2,7 @@
   "id": "e-94975717510da788",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Corte de luz afecta a más de 4 mil clientes en Osorno",
+  "titulo": "Corte de luz afecta a más de 7 mil clientes en la provincia de Osorno",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -12,13 +12,14 @@
     }
   ],
   "comunas": [
-    "osorno"
+    "osorno",
+    "puerto-octay"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La comuna lidera los cortes de electricidad en la región de Los Lagos. La situación afecta a miles de hogares y sectores productivos. La información fue difundida por Patagonia Radio.",
-  "cita_oficial": null,
+  "resumen_actual": "El sistema frontal provoca caída de árboles y daños en el tendido eléctrico. Equipos de emergencia trabajan en la reparación de las redes. El municipio habilita el número 411 para reportar emergencias y llama a evitar zonas de riesgo, según informó Saesa y el municipio.",
+  "cita_oficial": "Evitar zonas de riesgo, no acercarse a cables eléctricos caídos y reportar nuevas emergencias",
   "actualizaciones": [
     {
       "hora": "2026-12-13T15:49:00.000Z",
@@ -27,9 +28,17 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVXRoTEg0bXA4VnBlSWNVdjRtUXU2cHN3cWtTSGlNbDhaWlZFeUZDeHZBaFJXa1IwTWJma0JNcC0wejYydmVUMXRnNVF4ZWVJU3NMdnF3dWxzbzlMWHRzbkNYZnVrNWtvOXVmNXdEUGRmaW5ibE5CWEpjLWNXM1RVd1JYSm5IR1Z3WTdLVGFLTVBENWo0alAzQVM3X2owTFk?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-13T18:21:25.000Z",
+      "texto": "El sistema frontal provoca caída de árboles, cortes de tránsito y daños en el tendido eléctrico en la provincia de Osorno. Saesa mantiene a más de 7 mil clientes sin suministro eléctrico y despliega equipos de emergencia para reparar las redes. El municipio llama a evitar zonas de riesgo y habilitó el número 411 para reportar emergencias.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/13/sistema-frontal-provoca-caida-de-arboles-y-cortes-de-luz-en-la-provincia-de-osorno.shtml",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-13T15:49:00.000Z",
-  "actualizado_en": "2026-12-13T15:49:00.000Z",
+  "actualizado_en": "2026-12-13T18:21:25.000Z",
   "fijado": true
 }

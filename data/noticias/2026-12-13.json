@@ -227,5 +227,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "d8ecc37ef45f23b6",
+    "titulo": "Sistema frontal deja más de 7 mil clientes sin luz en la provincia de Osorno",
+    "resumen": "El sistema frontal provoca caída de árboles, cortes de tránsito y daños en el tendido eléctrico en la provincia de Osorno. Saesa mantiene a más de 7 mil clientes sin suministro eléctrico y despliega equipos de emergencia para reparar las redes. El municipio llama a evitar zonas de riesgo y habilitó el número 411 para reportar emergencias.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno",
+      "puerto-octay"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/13/sistema-frontal-provoca-caida-de-arboles-y-cortes-de-luz-en-la-provincia-de-osorno.shtml"
+    },
+    "cita_oficial": "Evitar zonas de riesgo, no acercarse a cables eléctricos caídos y reportar nuevas emergencias",
+    "ubicacion": null,
+    "publicado_en": "2026-12-13T18:21:25.000Z",
+    "detectado_en": "2026-12-13T18:26:50.919Z",
+    "vigente_desde": "2026-12-13T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-94975717510da788",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]
