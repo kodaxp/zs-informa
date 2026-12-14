@@ -29,5 +29,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "cd067b26badf07d2",
+    "titulo": "Complejo Fronterizo Cardenal Samoré habilitado para todo tipo de vehículos",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42Z3QyMVBnUTVoQTFqZWd3TE8tczA1cWZNY3puMjhvdmdOd2VlcHlBYzdYbXZKMjFSeTU5djBoNmNveWo4SkNudnNUdXJIS3k0em1WMkszRzRPWmVYTUs5Sld2NU0ydTFGbk5iS043SnM2UndhWW44NkZxV3M?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T10:37:00.000Z",
+    "detectado_en": "2026-12-14T10:49:44.119Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cd067b26badf07d2",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "3836df8a10c9a610",
+    "titulo": "Niños de Aldeas Infantiles SOS de Puerto Varas piden ayuda ante eventual cierre de su hogar",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnlPeTc3OGEwODl1Q01oOXN2Y2x5aDFlUDJpWk1qN0NON2lUT2VnWFhGdDNRbjJSNFNvUmNuTF9mUFcwRy12b25aME5jc3JhR2I5MTZDMGVsZ19hem9heGtzM1M1UnBpek1IZjhsVjBiTFZraWc4SGdpZXJ0RW9uQzdLYVpuOFVGWVhtazhzWndMYkNocGZueTNkNnJQaWppNEIxd0FUS1lGbFBB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T10:29:00.000Z",
+    "detectado_en": "2026-12-14T10:49:44.119Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
