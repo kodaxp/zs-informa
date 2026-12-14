@@ -811,5 +811,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "4e76d251bfdc5775",
+    "titulo": "Aprueban prórroga por tres años de la concesión del terminal rodoviario de Osorno",
+    "resumen": "El concejo municipal aprobó por amplia mayoría la licitación para mantener la concesión del terminal de buses de Osorno por tres periodos anuales más. La infraestructura actual opera desde 1974 y recibe diariamente a quince mil usuarios y seiscientos buses, lo que generó reparos y llamados a una fiscalización más estricta.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/se-prolongo-la-concesion-por-tres-anos-mas-del-terminal-rodoviario-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T20:01:18.000Z",
+    "detectado_en": "2026-12-14T20:11:08.261Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
