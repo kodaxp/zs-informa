@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Seis bomberos lesionados tras volcamiento de carro bomba en Frutillar",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-13T13:56:37.000Z",
   "actualizado_en": "2026-12-13T13:56:37.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-14T14:00:16.228Z"
 }
