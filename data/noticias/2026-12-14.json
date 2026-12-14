@@ -636,7 +636,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oY05xNHRBMmRTTlRRdGRTZHduUGFBUzdJT2lEeFZJcEhFWnMyTU0tTHlQdjBIcjN2ZkNNbS1UY25VZlFZY29xUWI5SzNfRV8wQTgzTFJvNHAwTDlEazBTMkxqcW1OVldYSFc0anFnMUtucHd2UTFjbXdZcm1Ndw?oc=5",
+        "titulo": "Región de Los Lagos lanza Empleo 360°"
+      }
+    ]
   },
   {
     "id": "c87cc711b97a2c24",
