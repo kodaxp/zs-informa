@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "servicios",
   "titulo": "Corte de tránsito en Ruta U-410, San Juan de la Costa, hasta el 15 de diciembre",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -47,5 +47,6 @@
   ],
   "creado_en": "2026-12-13T18:21:00.000Z",
   "actualizado_en": "2026-12-13T22:19:44.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-14T22:21:43.098Z"
 }
