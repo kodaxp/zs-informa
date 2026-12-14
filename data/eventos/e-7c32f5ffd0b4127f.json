@@ -1,0 +1,36 @@
+{
+  "id": "e-7c32f5ffd0b4127f",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Rescatan a excursionista tras descompensación en sector El Espolón, Futaleufú",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-14T12:01:31.000Z"
+    }
+  ],
+  "comunas": [
+    "futaleufu"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El afectado de 32 años fue entregado a personal de salud tras un operativo en terreno montañoso que duró varias horas. Informaron Carabineros y Bomberos.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-14T12:01:31.000Z",
+      "texto": "Un excursionista de 32 aaos fue rescatado tras sufrir una descompensacicn en el sector rural El Espolón, en Futaleufa. El operativo duró varias horas en terreno montañoso y el afectado fue entregado a personal de salud. Informaron Carabineros y Bomberos.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/carabineros-y-bomberos-rescatan-a-excursionista-descompensado-en-zona-cordillerana-de-futaleufu/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-14T12:01:31.000Z",
+  "actualizado_en": "2026-12-14T12:01:31.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-14T12:01:31.000Z"
+}

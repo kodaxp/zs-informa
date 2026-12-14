@@ -91,5 +91,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "7c32f5ffd0b4127f",
+    "titulo": "Carabineros y Bomberos rescatan a excursionista en zona cordillerana de Futaleufa",
+    "resumen": "Un excursionista de 32 aaos fue rescatado tras sufrir una descompensacicn en el sector rural El Espolón, en Futaleufa. El operativo duró varias horas en terreno montañoso y el afectado fue entregado a personal de salud. Informaron Carabineros y Bomberos.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "futaleufu"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/carabineros-y-bomberos-rescatan-a-excursionista-descompensado-en-zona-cordillerana-de-futaleufu/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T12:01:31.000Z",
+    "detectado_en": "2026-12-14T12:09:59.169Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-7c32f5ffd0b4127f",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
