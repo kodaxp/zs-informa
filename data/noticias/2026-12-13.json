@@ -416,5 +416,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "dfaefe2f959da8da",
+    "titulo": "Tributo al Bloque Depresivo en el Teatro Diego Rivera de Puerto Montt",
+    "resumen": "El concierto se realiza este martes 22 de diciembre de 2026 a las 20:00 horas en el Teatro Diego Rivera, ubicado en Quillota 116. Las entradas están disponibles en Passline por un valor general de 5.000 pesos.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/puerto-montt-vivira-una-noche-unica-de-bohemia-y-desamor/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T02:39:43.000Z",
+    "detectado_en": "2026-12-14T02:48:56.248Z",
+    "vigente_desde": "2026-12-22T23:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
