@@ -544,5 +544,36 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "29dc349be80152dc",
+    "titulo": "SAR de Alerce reanuda servicio de Rayos X tras reparaciones",
+    "resumen": "El Servicio de Atención Primaria de Urgencia de Alta Resolutividad de Alerce retomó el servicio de Rayos X tras finalizar reparaciones eléctricas y del equipo. Las instalaciones vuelven a operar las 24 horas para realizar cerca de 900 radiografías mensuales a vecinos del sector. Lo informó la Municipalidad de Puerto Montt.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/sar-de-alerce-reanuda-servicio-de-rayos-x-tras-reparacion-y-mejoramiento-de-instalaciones/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T16:48:00.000Z",
+    "detectado_en": "2026-12-14T17:00:37.608Z",
+    "vigente_desde": "2026-12-14T16:48:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
