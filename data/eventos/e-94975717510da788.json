@@ -13,12 +13,14 @@
   ],
   "comunas": [
     "osorno",
-    "puerto-octay"
+    "puerto-octay",
+    "rio-negro",
+    "san-pablo"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Corte de luz en Osorno el miércoles 16 de diciembre por 6 horas",
+  "resumen_actual": "Miles de clientes permanecen sin electricidad en la provincia de Osorno tras el temporal. La empresa distribuidora mantiene equipos en terreno para reparar las redes dañadas por la caída de árboles. Se recomienda evitar zonas de riesgo y utilizar el número 411 para reportar emergencias, según informó el municipio y Saesa.",
   "cita_oficial": "Evitar zonas de riesgo, no acercarse a cables eléctricos caídos y reportar nuevas emergencias",
   "actualizaciones": [
     {
@@ -60,10 +62,18 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWpKUC1PSWItX29WRnY2WThrNHdTZ2llOFBlOFhhVl96MDAzRkRUd05FX2wyZTR0amp1bnBUcUIwaHVPNkVNZjdaZUhLQ0hiWEc5SUtSa2NIYl83MWNXR0l0a195ZXhwSHFKb1hYNlRyMXI1d3ZmQlhZdlVNVGxEVVhpUWl4NjV6OWpTU09oNGlkTDQxcVFrc2F2aTNqUlF1MTh3M0JxaENvMTF0T3JibFZSbkFleFE?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-14T16:29:47.000Z",
+      "texto": "Saesa mantiene trabajos en Osorno, Río Negro y San Pablo tras los daños provocados por el sistema frontal del fin de semana. La empresa reforzó sus equipos con un incremento del 82% en la dotación para agilizar las reparaciones en los sectores afectados. Lo informó la distribuidora eléctrica.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/14/saesa-refuerza-despliegue-de-brigadas-para-avanzar-en-la-recuperacion-del-suministro-electrico-tras-intenso-temporal/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-13T15:49:00.000Z",
-  "actualizado_en": "2026-12-14T15:16:04.000Z",
+  "actualizado_en": "2026-12-14T16:29:47.000Z",
   "fijado": true,
   "hasta": "2026-12-17T02:59:00.000Z"
 }

@@ -511,5 +511,38 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "583a0462ff0358c8",
+    "titulo": "Saesa despliega 140 brigadas para reponer suministro eléctrico en la provincia de Osorno",
+    "resumen": "Saesa mantiene trabajos en Osorno, Río Negro y San Pablo tras los daños provocados por el sistema frontal del fin de semana. La empresa reforzó sus equipos con un incremento del 82% en la dotación para agilizar las reparaciones en los sectores afectados. Lo informó la distribuidora eléctrica.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno",
+      "rio-negro",
+      "san-pablo"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/14/saesa-refuerza-despliegue-de-brigadas-para-avanzar-en-la-recuperacion-del-suministro-electrico-tras-intenso-temporal/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T16:29:47.000Z",
+    "detectado_en": "2026-12-14T16:30:34.134Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-94975717510da788",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
