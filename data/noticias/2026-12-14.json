@@ -606,5 +606,67 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "dbb86fe94c274a65",
+    "titulo": "Lanzan Empleo 360° en Los Lagos para conectar empresas y trabajadores",
+    "resumen": "El Ministerio del Trabajo y Previsión Social lanzó la iniciativa Empleo 360° en Puerto Montt para articular la coordinación entre los sectores público y privado. El programa busca vincular las necesidades de contratación de las empresas con las capacidades de las personas mediante capacitación y certificación.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/14/region-de-los-lagos-lanza-empleo-360-iniciativa-que-busca-conectar-las-necesidades-de-las-empresas-con-las-oportunidades-laborales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T18:30:37.000Z",
+    "detectado_en": "2026-12-14T18:30:44.126Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "c87cc711b97a2c24",
+    "titulo": "Buscan a joven de 22 años desaparecido tras salir de discoteca en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Canal 9 Bío Bío Televisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdHktS3lJQllMWGxWOVhXYV9SX0VxU1htejFxTU5RWmVCZV96dXdLS3IwVGVYY0xONllyQkNXM25OYVNrOGlZUktVSld2THRJVDFIWncwREZrRmdEMTIzbXdJcUg5Ylo0bzNHUG5UaHRJU18zaTRESmx3aHliTlFrRHlySWx4MnFyTkRqblVaaXJYOXJQa28xLUxBYjBudm9YcmRGYThEclNCY1BCOGZybTItMTRESmpzMG5pdjVTZldVUl9udFNyUWJrQklvV09HX211ZmhiV25mc1U?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T18:05:29.000Z",
+    "detectado_en": "2026-12-14T18:10:45.576Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
