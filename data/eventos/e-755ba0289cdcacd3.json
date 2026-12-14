@@ -3,7 +3,7 @@
   "tipo": "clima",
   "categoria": "clima",
   "titulo": "Corte de luz y daños por sistema frontal en Osorno, Río Negro, Quemchi y Fresia",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -128,5 +128,6 @@
   ],
   "creado_en": "2026-12-11T19:21:27.000Z",
   "actualizado_en": "2026-12-13T15:34:55.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-14T15:40:33.223Z"
 }

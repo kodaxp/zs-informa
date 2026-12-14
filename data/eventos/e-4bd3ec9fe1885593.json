@@ -3,7 +3,7 @@
   "tipo": "corte_agua",
   "categoria": "servicios",
   "titulo": "Corte de agua en 13 calles de Puerto Montt",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-13T15:34:00.000Z",
   "actualizado_en": "2026-12-13T15:34:00.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-14T15:40:33.223Z"
 }
