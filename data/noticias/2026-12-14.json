@@ -160,5 +160,160 @@
       "alcance": 5
     },
     "duplicada_de": "241eddde60002395"
+  },
+  {
+    "id": "99c08464310798bb",
+    "titulo": "Principio de incendio en el centro de Puerto Montt resultó ser alarma con humo antirrobos",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUplVlJHVERJLVFpTjFTN29pR0g2aUFNRkZleldzYkY5NHJ3aE1yNDRiOWFJeEEwTmdhbHptbEpBaGNYT083MU9iT29PbF9yNXVBOTFCdjBOUnpxV2J3NGR6VjE5c1pNXzZGNUk2R0NSaUliTG9IUHl4MFc5NlJSUVl6UUVoYlhSV3hJUjN5VFdKN3VjLVpaa1Baa3lWaUtEY3NWQVR0TV96dw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T13:24:57.000Z",
+    "detectado_en": "2026-12-14T13:40:10.162Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-7b68e1c627ca30e3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "135365254ea7a4ec",
+    "titulo": "Saesa despliega 140 brigadas para reponer suministro eléctrico en Osorno tras temporal",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BbTc1TmVmTkkxemdvUTkxNUtwajhhRE5ycnlULWVHSnFCTmh2OEdVMDZlTVhyV2YyaUpBNEZ2alZILTQ5TGt3OU1acHJsZDU4bDNIbE5CSm9OY240dmdFQVlaVktKNEtHVUJhZmFNS1JJdDFuY0tjRzNR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T13:08:00.000Z",
+    "detectado_en": "2026-12-14T13:20:03.045Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-94975717510da788",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "5b9aeb895da5c213",
+    "titulo": "Restablecen atención en complejo internacional Cardenal Samoré en Puyehue",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONHhLYVQ4TE01dE1Qc2xtaGpoY1Q2ZFF3UDAzRTgwR0xMOHdLRHNYU2diaW5LSlBGMnRoOVhlb0w2ZlZudDg5eU1TazlUdl9ncGNfeks5dk1xOGkyV3BQdHJ3SHlCTGFpbTRNSFNNbm1jSHlQa0c4THptbGtzOVdPLWJtbDA4ZHEyZHZuWUhGX1Bzdy1zRjRpVjdWQ2xtT3hzZ1Z1MlN5VkNlUzNmbmx2T0wtQU9CMjdVd0ZKczJ3cGdxUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T12:42:00.000Z",
+    "detectado_en": "2026-12-14T13:00:08.135Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cd067b26badf07d2",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "8a00d92a103f856a",
+    "titulo": "Conaf y Municipalidad de Puerto Montt firman convenio para Baños de Naturaleza",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Infogate.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUpFSk9VdWNFbmg5Mmt1eFhYNzIzRXpYUEpnZGhWMlYwMXFNUUY0NDhNTWYxckxDbHdtRkZaSC1NVkY5Yk5qTHY4LVpHRmhTTnoxcjc1Mm84blRSemU3XzBIa3hhdGVISnExRVVCcjJLTGdPdnZNNGZGVm01S2VzenhyWEdFMUZNYXQ4TmdvZ0RENE9CNHZyQnRjUVpuOWl6OFh3eXRFWkpraEZYUHNWOUNLaWJjazd1dnVaQ2pzSUNiSjlwMnUwWg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T13:43:00.000Z",
+    "detectado_en": "2026-12-14T13:50:11.255Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "d2ceac7aaf529f8d",
+    "titulo": "Puerto Montt refuerza seguridad y define zonas prioritarias de intervención en Navidad",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlk4MldlMDltNEVaVUhLbEg2bVJoRjBsUHp5VXdyN1ozUklpZkFrS3hrQzdOYlctTTlLVjNqMHBTTFIxZlVJYnNzdklZRDROM0ZaVzQwb2VZbGo3TVk0NzBMbDI0RVg0SHVpLURJbTA3OThlX2ZRc0E0SndLbnVZQU52UGpKTTVwd0o3TDc1R1FOV1BKMEsxOGNLLW56c1BzOHZkdDBfNkdqbVJQX2VfamFkd0lfenV6aTA0NFVsVy0ta3VQcTdv?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T13:40:45.000Z",
+    "detectado_en": "2026-12-14T13:50:11.255Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]

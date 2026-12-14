@@ -18,7 +18,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El sistema frontal provoca caída de árboles y daños en el tendido eléctrico. Equipos de emergencia trabajan en la reparación de las redes. El municipio habilita el número 411 para reportar emergencias y llama a evitar zonas de riesgo, según informó Saesa y el municipio.",
+  "resumen_actual": "Saesa despliega 140 brigadas para reponer suministro eléctrico en Osorno tras temporal",
   "cita_oficial": "Evitar zonas de riesgo, no acercarse a cables eléctricos caídos y reportar nuevas emergencias",
   "actualizaciones": [
     {
@@ -36,9 +36,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/13/sistema-frontal-provoca-caida-de-arboles-y-cortes-de-luz-en-la-provincia-de-osorno.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-14T13:08:00.000Z",
+      "texto": "Saesa despliega 140 brigadas para reponer suministro eléctrico en Osorno tras temporal",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BbTc1TmVmTkkxemdvUTkxNUtwajhhRE5ycnlULWVHSnFCTmh2OEdVMDZlTVhyV2YyaUpBNEZ2alZILTQ5TGt3OU1acHJsZDU4bDNIbE5CSm9OY240dmdFQVlaVktKNEtHVUJhZmFNS1JJdDFuY0tjRzNR?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-13T15:49:00.000Z",
-  "actualizado_en": "2026-12-13T18:21:25.000Z",
+  "actualizado_en": "2026-12-14T13:08:00.000Z",
   "fijado": true
 }

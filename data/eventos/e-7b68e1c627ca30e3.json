@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia fue controlada por cuatro unidades de Bomberos tras la activación del sistema de seguridad por una bengala. El hecho generó humo al interior del recinto. La información fue difundida por BioBioChile.",
+  "resumen_actual": "Principio de incendio en el centro de Puerto Montt resultó ser alarma con humo antirrobos",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,10 +27,18 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/14/activacion-de-alarma-moviliza-a-bomberos-hasta-la-sandwicheria-plancha-de-lorenzo-en-puerto-montt.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-14T13:24:57.000Z",
+      "texto": "Principio de incendio en el centro de Puerto Montt resultó ser alarma con humo antirrobos",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUplVlJHVERJLVFpTjFTN29pR0g2aUFNRkZleldzYkY5NHJ3aE1yNDRiOWFJeEEwTmdhbHptbEpBaGNYT083MU9iT29PbF9yNXVBOTFCdjBOUnpxV2J3NGR6VjE5c1pNXzZGNUk2R0NSaUliTG9IUHl4MFc5NlJSUVl6UUVoYlhSV3hJUjN5VFdKN3VjLVpaa1Baa3lWaUtEY3NWQVR0TV96dw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-14T04:28:18.000Z",
-  "actualizado_en": "2026-12-14T04:28:18.000Z",
+  "actualizado_en": "2026-12-14T13:24:57.000Z",
   "fijado": false,
-  "finalizado_en": "2026-12-14T04:28:18.000Z"
+  "finalizado_en": "2026-12-14T13:24:57.000Z"
 }
