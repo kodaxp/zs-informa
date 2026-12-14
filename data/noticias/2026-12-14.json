@@ -749,5 +749,67 @@
       "alcance": 2
     },
     "duplicada_de": "3836df8a10c9a610"
+  },
+  {
+    "id": "b27c5feea43b4ba4",
+    "titulo": "ULagos inicia talleres gratuitos de plantas medicinales en Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iOS1QYUdNczJqQ3lSRGtRMUZ6VHV5LXkycGtzTEoxN3ZWeFNmSEpuRVUzUWw0eTVsMk8ybFVZZkp2WXV5T0NOOVBuNkhtRDJXSUVZSFNsN0ZhbXNLbkN4dDBaVVIzNzRhbDBPY0EtNHBseWRFWms0d29Zbi0?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T19:30:00.000Z",
+    "detectado_en": "2026-12-14T19:50:58.852Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "892e676d63d762d5",
+    "titulo": "Entregan carpetas de vivienda a 20 familias de San Juan de la Costa",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3lPQ2dlc2RISEk2ckpWYi1famdkSExBb2FoTjBXRjhzN2JkX3BTenY2Y0xZdjUzTUkzYTlEX0std0Y2Q2d5WXFoeldJSDZsandGMjZJSEtzeGZ4UGFVVVJWcmRWWWhGdGZ0Vzd3STlFaHVxa0FJYzhINXJnUzZjZFJBNHEyZWlTRjVvQkswMUE4QVNMaXJiTUdBNWtiV2k4WXhnQWcwaEJHRVBaN29la0QwdGtGQWJReXozUTM2TDhEZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T19:15:01.000Z",
+    "detectado_en": "2026-12-14T19:20:52.974Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
