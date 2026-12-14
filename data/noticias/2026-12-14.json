@@ -1,0 +1,33 @@
+[
+  {
+    "id": "7b68e1c627ca30e3",
+    "titulo": "Activación de alarma moviliza a Bomberos en Puerto Montt",
+    "resumen": "La caída de una bengala activó el sistema de seguridad de un local comercial en calle Illapel, generando humo al interior. Cuatro unidades de Bomberos concurrieron al lugar y controlaron la emergencia.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/14/activacion-de-alarma-moviliza-a-bomberos-hasta-la-sandwicheria-plancha-de-lorenzo-en-puerto-montt.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T04:28:18.000Z",
+    "detectado_en": "2026-12-14T04:48:55.478Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-7b68e1c627ca30e3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  }
+]
