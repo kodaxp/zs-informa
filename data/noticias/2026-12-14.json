@@ -98,6 +98,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByeVpBOEMxUmlKVkFxRkJER1hMTzE0OExvekE5SFAzeUtOQTVVd3NFSGt2S2s5VkhxNjh3YTNZZktZWDZyYjBEMF8zMUN6ZmwxRGc?oc=5",
         "titulo": "Alcalde de Puerto Varas se reúne por cierre de Aldeas Infantiles SOS"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2VRQmVPdEFsVW9ENGZ1eXZvZG9OVXdLaGZhLWpZM1FnVG1JNWl3RkdNWHY3cmNxSmtCcGNfT196cF9BUGxNUGlRaXpVZzBvajJLZWl2RkhvdWwyOGFsZWxyZHpUNnFJNXZiTE9icEdfTUxTZzZQUXotb1loeGF4anlKUmZaUGhSdWcwVnVUSENJQXJNeVFOZDJGeEZzbnMzbl91TVhR?oc=5",
+        "titulo": "Aldeas Infantiles SOS piden ayuda para conservar hogar en Puerto Varas tras aviso de cierre"
       }
     ]
   },
@@ -859,6 +866,15 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PVGRMYTBmRW5WT0FYcW9VeTZUS19zOEUzdzFIekNhVFdfQmZiVm9NT3dGUUNBU2NmTXd6NmlhSmxwaXJiVHZnNWkzLWtWR2RDc05jZDBsMk1KbmxGdWJDaVA3cm5JejhiOHl6S0padXVCM0xzWklkQjRLZFE?oc=5",
+        "titulo": "Terminal de Buses de Osorno renueva concesión por 3 años"
+      }
+    ]
   }
 ]
