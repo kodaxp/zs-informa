@@ -292,7 +292,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Conaf",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFp0c2FZODVXbzhPRTFaSWk3STMycG5aVUk0ZWp5ZmRwQktYb2pkOE0tdjkxYm5xWl9DUUZ0NHh6S0k4Sld3aklhVlQxZVFuS0tKUklLdlFYVVN5WWZFNndSdVVWZU9fdmVWY1ZMMGRYSGxCOEtkUWtOeXAwS0p3Sk5PUkVDNnJuRlQ1R2Njb0I?oc=5",
+        "titulo": "“Baños de Naturaleza” al servicio de la comunidad en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "d2ceac7aaf529f8d",
