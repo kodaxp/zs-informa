@@ -876,5 +876,37 @@
         "titulo": "Terminal de Buses de Osorno renueva concesión por 3 años"
       }
     ]
+  },
+  {
+    "id": "5c87e063bcebef3c",
+    "titulo": "Inician trabajos de mantención en el Mirador Desagüe Rupanco, Puyehue",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue",
+      "puerto-octay"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOazJZNHAtOWRuaWJNNGxVdzhCa050WVBWVXY3R0h5Sk5NYkVJNTZVX2lIbnFiRUx2SEx3N2EyUmsyTUwyVzNpalprN2lFR1hOLUR2YS1reUFwemIzaW82QmJySlEyRzZaTDRjX01qaTh2aVQ3bU9DTmQ2dm84Zzh0UTduSGYtdmx2di1QSDdqcURYZXlQalhQUzdxVWM0RFQtMlJiUk82YzlybVRmUjNfOTJPUmxGdm4wTlVKYzRSZFMtYVhQY3pTeVpKOXlVLTJuM2VJM2dpLXQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T21:30:01.000Z",
+    "detectado_en": "2026-12-14T21:41:18.126Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
