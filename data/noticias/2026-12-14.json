@@ -575,5 +575,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "172b44c9163dfad7",
+    "titulo": "Rescatan a adulto mayor atrapado bajo un árbol en San Pablo",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "san-pablo"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbF9pbFdBczBIa0ZWOHpoUmtDcEt4QjJtUS02ZzVMMGRhb29jbDl2WDhUMWdXeGlOcDBhOVRacmhlLVREQmpzZFROMkxyN2p5Qk5hVVpza0xURlRZckJrNFUxME5OTklfNjd4Q3RETTFnZjRXS2J6QXJkU1Fvb2oxVWZVV3RWTlIxb3hLN3ZQTjBzS0FHNWJVQk1VUFdkZWlPVXdvTkYwdjVPMW54b0E0WlZUZjR3bnBwaUVfSmQ0dEdwZjJWakpJ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T17:46:00.000Z",
+    "detectado_en": "2026-12-14T18:20:44.826Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-172b44c9163dfad7",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

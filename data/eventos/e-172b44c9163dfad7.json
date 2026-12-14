@@ -1,0 +1,36 @@
+{
+  "id": "e-172b44c9163dfad7",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Rescate de adulto mayor atrapado bajo un árbol en San Pablo",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-14T17:46:00.000Z"
+    }
+  ],
+  "comunas": [
+    "san-pablo"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Personal de emergencia rescató a un adulto mayor que quedó atrapado bajo un árbol en la comuna de San Pablo. La situación fue informada por el Diario de Osorno.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-14T17:46:00.000Z",
+      "texto": "Rescatan a adulto mayor atrapado bajo un árbol en San Pablo",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbF9pbFdBczBIa0ZWOHpoUmtDcEt4QjJtUS02ZzVMMGRhb29jbDl2WDhUMWdXeGlOcDBhOVRacmhlLVREQmpzZFROMkxyN2p5Qk5hVVpza0xURlRZckJrNFUxME5OTklfNjd4Q3RETTFnZjRXS2J6QXJkU1Fvb2oxVWZVV3RWTlIxb3hLN3ZQTjBzS0FHNWJVQk1VUFdkZWlPVXdvTkYwdjVPMW54b0E0WlZUZjR3bnBwaUVfSmQ0dEdwZjJWakpJ?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-14T17:46:00.000Z",
+  "actualizado_en": "2026-12-14T17:46:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-14T17:46:00.000Z"
+}
