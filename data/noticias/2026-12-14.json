@@ -668,5 +668,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "5452a6e1589814c2",
+    "titulo": "Choque de camioneta con caballos sueltos en la Carretera Austral en Hualaihué",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "hualaihue"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2JlQnhKb0xRNzROQ3hhdk1TYnJhUTZJbXYtdTFqQ3JMWkdCWkx5SUlXLWJReVl5NFY0MnFSQk5kSTExaGZZV25ramhBX094WmlLVzFsbjNjZWY1Wkt5YjZKSmNnSzN1QWxQRS1KNHkxLXNHOHhXa2dsS0M3b3hHZjRhSFhUWFFRMDJMeVo2WDFVNkpaVFQ2UWVoYVY4WWRyVndVMlRibzBlYzVCVEVvNkln?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T18:53:51.000Z",
+    "detectado_en": "2026-12-14T19:00:56.091Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-5452a6e1589814c2",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

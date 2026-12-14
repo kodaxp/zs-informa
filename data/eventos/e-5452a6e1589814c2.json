@@ -1,0 +1,35 @@
+{
+  "id": "e-5452a6e1589814c2",
+  "tipo": "ruta",
+  "categoria": "emergencias",
+  "titulo": "Choque de camioneta con caballos en Carretera Austral, Hualaihu",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-14T18:53:51.000Z"
+    }
+  ],
+  "comunas": [
+    "hualaihue"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El accidente involucra a una camioneta que colision con animales en la v. La informacin fue dada a conocer por SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-14T18:53:51.000Z",
+      "texto": "Choque de camioneta con caballos sueltos en la Carretera Austral en Hualaihué",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2JlQnhKb0xRNzROQ3hhdk1TYnJhUTZJbXYtdTFqQ3JMWkdCWkx5SUlXLWJReVl5NFY0MnFSQk5kSTExaGZZV25ramhBX094WmlLVzFsbjNjZWY1Wkt5YjZKSmNnSzN1QWxQRS1KNHkxLXNHOHhXa2dsS0M3b3hHZjRhSFhUWFFRMDJMeVo2WDFVNkpaVFQ2UWVoYVY4WWRyVndVMlRibzBlYzVCVEVvNkln?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-14T18:53:51.000Z",
+  "actualizado_en": "2026-12-14T18:53:51.000Z",
+  "fijado": true
+}
