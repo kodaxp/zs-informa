@@ -1,0 +1,35 @@
+{
+  "id": "e-9cd2fd7d97a5de3c",
+  "tipo": "clima",
+  "categoria": "clima",
+  "titulo": "Fuertes lluvias y granizo en Osorno",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-14T03:47:34.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Fuertes lluvias y granizo en Osorno",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-14T03:47:34.000Z",
+      "texto": "Fuertes lluvias y granizo en Osorno",
+      "fuente": "TV Azteca Baja California",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeXhLeE1zVmtNeXRycFNsWGh0NjNBbzM5WmFSM2FLRjhHUXFaXzYwVWE1ekVMdFJlMGtjUnJEN2theHdkSjRKM3FoZjYzQ014bnl3eF9yY2h6aDFMNlc4b2V2bzEyU2JLaGRkOUJaYXBaMWd4T3F3N0RGWUpRVFp0UUx4aEhha2h2TUZrMV9aX2ZUaV9lUXpjM2g4Y2RLUGpjQnA0SGVaVnlQd1ZRU0pNWC0wYjZFM0IxblU3a1RlZnB1QQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-14T03:47:34.000Z",
+  "actualizado_en": "2026-12-14T03:47:34.000Z",
+  "fijado": false
+}

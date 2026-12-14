@@ -18,7 +18,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Más de 7 mil clientes permanecen sin electricidad en la provincia de Osorno debido a la caída de árboles y daños en el tendido eléctrico. Se despliegan 140 brigadas para reponer el suministro y el municipio habilita el número 411 para reportar emergencias, según Saesa y el municipio.",
+  "resumen_actual": "Corte de luz en Osorno el miércoles 16 de diciembre por 6 horas",
   "cita_oficial": "Evitar zonas de riesgo, no acercarse a cables eléctricos caídos y reportar nuevas emergencias",
   "actualizaciones": [
     {
@@ -52,9 +52,18 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcGNuSW5CUHJ0S1lxTWRFU1VCWDdUVUV2cXlYX2hseV9aMklscjdvb284SzNJdFBjdHR0cW5CemJPRVBoTUtVRG5uVkp0ZG96Q1B3blBCclZhdEpUN3FNbGwwX0g5UFJsUlduZlkwTFU1NklPVnZ4YjZ3ZnFzajNJR3BqeVJ5dHNXZUh0Vkc3a1hHaEZ6UnhSdTVIRzkwUHV2MjVNX2NNTGFoMk8zU0VObU5xeGU5Q3AwRENSZjBaU25URnRXOURad09KWkgtNzg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-14T15:16:04.000Z",
+      "texto": "Corte de luz en Osorno el miércoles 16 de diciembre por 6 horas",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWpKUC1PSWItX29WRnY2WThrNHdTZ2llOFBlOFhhVl96MDAzRkRUd05FX2wyZTR0amp1bnBUcUIwaHVPNkVNZjdaZUhLQ0hiWEc5SUtSa2NIYl83MWNXR0l0a195ZXhwSHFKb1hYNlRyMXI1d3ZmQlhZdlVNVGxEVVhpUWl4NjV6OWpTU09oNGlkTDQxcVFrc2F2aTNqUlF1MTh3M0JxaENvMTF0T3JibFZSbkFleFE?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-13T15:49:00.000Z",
-  "actualizado_en": "2026-12-14T15:06:47.000Z",
-  "fijado": true
+  "actualizado_en": "2026-12-14T15:16:04.000Z",
+  "fijado": true,
+  "hasta": "2026-12-17T02:59:00.000Z"
 }

@@ -377,5 +377,108 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "bb0166fc50d4022a",
+    "titulo": "Corte de luz en Osorno el miércoles 16 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWpKUC1PSWItX29WRnY2WThrNHdTZ2llOFBlOFhhVl96MDAzRkRUd05FX2wyZTR0amp1bnBUcUIwaHVPNkVNZjdaZUhLQ0hiWEc5SUtSa2NIYl83MWNXR0l0a195ZXhwSHFKb1hYNlRyMXI1d3ZmQlhZdlVNVGxEVVhpUWl4NjV6OWpTU09oNGlkTDQxcVFrc2F2aTNqUlF1MTh3M0JxaENvMTF0T3JibFZSbkFleFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T15:16:04.000Z",
+    "detectado_en": "2026-12-14T15:40:29.080Z",
+    "vigente_desde": "2026-12-16T03:00:00.000Z",
+    "vigente_hasta": "2026-12-17T02:59:00.000Z",
+    "evento_id": "e-94975717510da788",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "9cd2fd7d97a5de3c",
+    "titulo": "Fuertes lluvias y granizo en Osorno",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "TV Azteca Baja California",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeXhLeE1zVmtNeXRycFNsWGh0NjNBbzM5WmFSM2FLRjhHUXFaXzYwVWE1ekVMdFJlMGtjUnJEN2theHdkSjRKM3FoZjYzQ014bnl3eF9yY2h6aDFMNlc4b2V2bzEyU2JLaGRkOUJaYXBaMWd4T3F3N0RGWUpRVFp0UUx4aEhha2h2TUZrMV9aX2ZUaV9lUXpjM2g4Y2RLUGpjQnA0SGVaVnlQd1ZRU0pNWC0wYjZFM0IxblU3a1RlZnB1QQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T03:47:34.000Z",
+    "detectado_en": "2026-12-14T15:40:29.080Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-9cd2fd7d97a5de3c",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "6e8cc242698686e6",
+    "titulo": "Implementan el Registro Poblacional de Cáncer en la Región de Los Lagos",
+    "resumen": "La Seremi de Salud implementa el Registro Poblacional de Cáncer en la Región de Los Lagos para fortalecer la vigilancia epidemiológica y orientar estrategias de prevención. La iniciativa cuenta con el reconocimiento del Ministerio de Salud e integra la experiencia de los hospitales de Puerto Montt y Osorno, además de la Clínica Alemana de Osorno.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "osorno"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/14/seremi-de-salud-impulsa-implementacion-del-registro-poblacional-de-cancer-para-fortalecer-la-vigilancia-epidemiologica-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T15:35:53.000Z",
+    "detectado_en": "2026-12-14T15:40:29.080Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdXhCYS1sYmNJWjg0MURWRTVXNk56TFNFUmhqZXdtQzdfbFlYZjA4R3M5TFB2Sm1fOHBhOUJCaVR2QlIySllQc2I3d1lpTjFkUFBBd2w4aWREODZMOVNmRkUyRlNQVGxGSFg1akMwNGFmdnZhU2tIZnd3aGpzOHZPOWVpczB2RzB1NjFzbFBLVDVoaWhIVnB6bVhORnQwdlVyZEZsOXJyZ2I4dXFLVktkMU9xck1sRjdDQTN1cFk0bVNZa1VHWHktMUF4MDlqUQ?oc=5",
+        "titulo": "Región de Los Lagos avanza en la creación de una herramienta para orientar la prevención y control del cáncer"
+      }
+    ]
   }
 ]
