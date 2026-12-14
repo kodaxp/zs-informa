@@ -424,7 +424,23 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSjR4TUhMdUN3bVFHejZlUTJUbVNLN2lCLWxyR3NjemRfSnRfSTJtMGRvcE83d1liclEzUlN3MXRBc2tUYi1PQnBPRy1DVW5NN0dfZ19pNFVhS2NvbzQ0bERLNldNendFdVl3TW1Ocm9adFdCMmZRdzF1YmE3XzZ2Tl9Ra1hwTEt4b2FQX3gwOUQ3YktWVjRxZl9aLVk2SGNhb0RWX002dE56TEJnNF9RS0d1QUpQeDl2RGdqVDREQk5UU21ObDJnVG1Oa1U5c3BRMzFJb25tN2J6ZjNwY2ZDR3ZmSVk2MGRkbW95WU43M1F0S0dSVl9EYzNqaXB3VDhi?oc=5",
+        "titulo": "Excursionista sufre emergencia en la cordillera de Futaleufú: equipos debieron recorrer 7 km para auxiliarlo"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario Chiloé",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNU0dBY1U3dFVkZ1lmTG1IR3MxSS1SYXlSaEZDSjJPSXRxRG4zOGo4aC1EQzF2S2Y5cm1EZWtra0ZSazVkX2VubERPT21KWGxLbUc4NzVfOHY4UmlleURadWhWNTVNNnRURF81ZW5JRmd3VnZKbHBnWElZVXJUQUhLZUhSMHVYU0NmS3RnRVIxc3hoWlBXWm9VMlhOLXVEbEd5V0NsX1hRZjJMTHVtVVRLcmFaNE51eGlXZU8zWldua0lIVVE0a1NFTm9yWkRFck5TMVpXejJpTjNTblItd0NLZGEtY1hUWEJtZ1hUaUFXXzhrTzZ1VFZF?oc=5",
+        "titulo": "Excursionista sufre emergencia en la cordillera de Futaleufú: equipos recorrieron 7 kilómetros para auxiliarlo"
+      }
+    ]
   },
   {
     "id": "dfaefe2f959da8da",

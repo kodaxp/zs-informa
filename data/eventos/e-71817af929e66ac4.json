@@ -3,7 +3,7 @@
   "tipo": "otro",
   "categoria": "emergencias",
   "titulo": "Vertimiento de aguas servidas al río Rahue en Francke, Osorno",
-  "estado": "seguimiento",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia sanitaria afectó al sector tras una falla en una planta elevadora de Suralis. La Superintendencia de Servicios Sanitarios, la autoridad sanitaria y la Delegación Presidencial fiscalizan la situación para evaluar responsabilidades y posibles sanciones.",
+  "resumen_actual": "Afecta a la comunidad por una falla en una planta elevadora de Suralis. La Superintendencia de Servicios Sanitarios y la autoridad sanitaria fiscalizan la emergencia. Así lo informó la Delegación Presidencial.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -51,9 +51,17 @@
       "url": "https://www.radiosago.cl/bomberos-de-osorno-ha-atendido-10-emergencias-en-menos-de-24-horas/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-14T16:10:17.000Z",
+      "texto": "Buscan a joven de 22 años desaparecido en Osorno tras salir de discoteque",
+      "fuente": "BioBioChile",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaXZDbUFjdm5oYjRjeVhjVUhZczl6VU9PeERCQTI2MDhqMUVHb281emdyNmhkUXBuWGxNMjJudFpIdjZta3VKSjNYNWVfUVFFR2ZqWVYxdUxqT0ZYWlM4aVBBWkxTcUFnQ3AyaUtmMExCYUtVRFFQTHpJZEd5U0hLQ3NvN0hZR3VoS1BRWHFNNjM3RVliaFc2ZkM2M1lnVDdKVnRsNl92UlI5MFFIa1BSYlN2ZFhzR0J1SEFVVmdKcF9lUDFZUlRYSnVUeUk2MTdfNlNsaUwxQUhEN0xKM0FqakdodVYtaGZNbEZvUk03YWJPT3dId2tqTzF6c0ZOdGVCbXNteVA1S3lLVW8xNlg4?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-12T16:38:00.000Z",
-  "actualizado_en": "2026-12-13T17:14:55.000Z",
+  "actualizado_en": "2026-12-14T16:10:17.000Z",
   "fijado": true
 }
