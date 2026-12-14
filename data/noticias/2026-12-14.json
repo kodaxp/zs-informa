@@ -592,7 +592,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ1dRU0NOVFc5LVdIVXA5LWQ2Q0RrUnExTVh2YXJOZWZUQ2dSdmF2N2ZqRzdiWXJOT3FvWlJId1N6TXNRbEZIT3B1NHpsZEZiLTlDazVWMDVqNW9RanRuR2d0QUpMb1JEY2NyYmF6TVJQZy1saG43LVg5TUVOQVJ2TXIzbXl4UUR0bjZvR3gydmN1V2N4UlZZaDA0VQ?oc=5",
+        "titulo": "SAR de Alerce reanudó servicio de Rayos X tras reparación y mejoramiento de instalaciones"
+      }
+    ]
   },
   {
     "id": "172b44c9163dfad7",
