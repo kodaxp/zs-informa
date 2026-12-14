@@ -315,5 +315,67 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "978634fccdc62a77",
+    "titulo": "Refuerzan cuadrillas de emergencia tras temporal en Osorno",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcGNuSW5CUHJ0S1lxTWRFU1VCWDdUVUV2cXlYX2hseV9aMklscjdvb284SzNJdFBjdHR0cW5CemJPRVBoTUtVRG5uVkp0ZG96Q1B3blBCclZhdEpUN3FNbGwwX0g5UFJsUlduZlkwTFU1NklPVnZ4YjZ3ZnFzajNJR3BqeVJ5dHNXZUh0Vkc3a1hHaEZ6UnhSdTVIRzkwUHV2MjVNX2NNTGFoMk8zU0VObU5xeGU5Q3AwRENSZjBaU25URnRXOURad09KWkgtNzg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T15:06:47.000Z",
+    "detectado_en": "2026-12-14T15:10:31.108Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-94975717510da788",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "6e0a56d41b7350ee",
+    "titulo": "Corte de luz en Puerto Montt el martes 15 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM01KWHhmTkZjaDVGakVsRGVRU08xTlZNVm9OSzAzVVA4RXlDcHdfbjVDMjE5cXI2N0g4VG83eW9ZeEpXUUZMcmFETWVycmZiMjEyaG5WRVNueHIxYmdVeXF4VDV3TURjZ2RYUW5CTVJvdnZsTmVORDFzWElEbU1sX3Rwb3N1Qi1pWVl3c3FiZ2gtYWRLTGJzSDhDdG5USHZBb29oOU1heEV6LTNYZWYyb2VuSXZoZ0hOajhNM0RR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T15:11:14.000Z",
+    "detectado_en": "2026-12-14T15:20:21.684Z",
+    "vigente_desde": "2026-12-15T03:00:00.000Z",
+    "vigente_hasta": "2026-12-16T02:59:00.000Z",
+    "evento_id": "e-6e0a56d41b7350ee",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

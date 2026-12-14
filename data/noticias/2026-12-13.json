@@ -195,7 +195,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT1hFRjRhR2ZyNjdDZV9tc3pmQXB5SnFSeVUweHdYSUNfRDdYMEJXWjlEU2NRbjRBWWRVamlrLTBJUUJuemNvWGhwemVJZXI0cEt4UlZyZ3lwTE1IS3dwR0ZuSVYtZV9pcllzMUdIdmExSHhzOXdBMmJpTlAwMk94dVdyRm4yZFVBNkpKT3h0bDdndW1HcnAwS1N1ZzB6UjdON2gxNzNwYWNNNXpVYmU3WDZUWGNsTm11U3YzdWlvSktFZ0V0WVpFNWhRRQ?oc=5",
+        "titulo": "Hospital Base de Osorno incorpora tecnología para realizar biopsias de tumores cerebrales de difícil acceso"
+      }
+    ]
   },
   {
     "id": "70e48a839c78856d",

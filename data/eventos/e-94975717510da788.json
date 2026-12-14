@@ -2,7 +2,7 @@
   "id": "e-94975717510da788",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Corte de luz afecta a más de 7 mil clientes en la provincia de Osorno",
+  "titulo": "Corte de luz en Osorno por sistema frontal",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -18,7 +18,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Saesa despliega 140 brigadas para reponer suministro eléctrico en Osorno tras temporal",
+  "resumen_actual": "Más de 7 mil clientes permanecen sin electricidad en la provincia de Osorno debido a la caída de árboles y daños en el tendido eléctrico. Se despliegan 140 brigadas para reponer el suministro y el municipio habilita el número 411 para reportar emergencias, según Saesa y el municipio.",
   "cita_oficial": "Evitar zonas de riesgo, no acercarse a cables eléctricos caídos y reportar nuevas emergencias",
   "actualizaciones": [
     {
@@ -44,9 +44,17 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BbTc1TmVmTkkxemdvUTkxNUtwajhhRE5ycnlULWVHSnFCTmh2OEdVMDZlTVhyV2YyaUpBNEZ2alZILTQ5TGt3OU1acHJsZDU4bDNIbE5CSm9OY240dmdFQVlaVktKNEtHVUJhZmFNS1JJdDFuY0tjRzNR?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-14T15:06:47.000Z",
+      "texto": "Refuerzan cuadrillas de emergencia tras temporal en Osorno",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcGNuSW5CUHJ0S1lxTWRFU1VCWDdUVUV2cXlYX2hseV9aMklscjdvb284SzNJdFBjdHR0cW5CemJPRVBoTUtVRG5uVkp0ZG96Q1B3blBCclZhdEpUN3FNbGwwX0g5UFJsUlduZlkwTFU1NklPVnZ4YjZ3ZnFzajNJR3BqeVJ5dHNXZUh0Vkc3a1hHaEZ6UnhSdTVIRzkwUHV2MjVNX2NNTGFoMk8zU0VObU5xeGU5Q3AwRENSZjBaU25URnRXOURad09KWkgtNzg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-13T15:49:00.000Z",
-  "actualizado_en": "2026-12-14T13:08:00.000Z",
+  "actualizado_en": "2026-12-14T15:06:47.000Z",
   "fijado": true
 }
