@@ -104,8 +104,8 @@
   },
   {
     "id": "cd2eaf93554c76b3",
-    "titulo": "Feria Laboral +Energía ofrece 150 cupos de empleo en la Región de Los Lagos",
-    "resumen": "",
+    "titulo": "Feria Laboral +Energía ofrece 150 cupos en Puerto Montt",
+    "resumen": "La instancia ofrece empleos y prácticas profesionales en el rubro energético para la Región de Los Lagos. Las postulaciones se realizan a través de la plataforma virtual de la Bolsa Nacional de Empleo. La información fue comunicada por el Ministerio de Energía, Sence y la Seremi del Trabajo y Previsión Social.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [],
@@ -129,7 +129,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/feria-laboral-energia-ofrece-150-cupos-de-empleo-y-practicas-en-el-rubro-energetico/",
+        "titulo": "Feria Laboral +Energía ofrece 150 cupos de empleo y prácticas en el rubro energético"
+      }
+    ]
   },
   {
     "id": "3e454765da781bfd",
