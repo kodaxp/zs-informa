@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Servicio eléctrico normalizado en noventa y nueve por ciento en Llanquihue y Palena",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -51,5 +51,6 @@
   ],
   "creado_en": "2026-12-13T00:10:04.000Z",
   "actualizado_en": "2026-12-13T00:10:04.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-14T00:18:44.402Z"
 }
