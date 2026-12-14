@@ -122,5 +122,43 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "67860555a252f429",
+    "titulo": "Lanzan Pasaporte de la Carretera Austral para recorrer 16 comunas en Los Lagos y Aysén",
+    "resumen": "Dieciséis municipalidades de las regiones de Los Lagos y Aysén impulsan un pasaporte turístico para recorrer la Ruta 7 y registrar los destinos visitados. Los interesados pueden retirar el documento en la Oficina de Informaciones de la Municipalidad de Puerto Montt, ubicada en San Felipe 80, de lunes a viernes entre 09:00 y 16:00 horas.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "puerto-varas",
+      "cochamo",
+      "hualaihue",
+      "chaiten",
+      "futaleufu",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/14/lanzan-pasaporte-de-la-carretera-austral-iniciativa-invita-a-recorrer-16-comunas-de-los-lagos-y-aysen/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T12:42:06.000Z",
+    "detectado_en": "2026-12-14T12:49:59.705Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    },
+    "duplicada_de": "241eddde60002395"
   }
 ]

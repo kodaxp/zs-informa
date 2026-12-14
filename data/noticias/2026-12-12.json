@@ -736,8 +736,8 @@
   },
   {
     "id": "241eddde60002395",
-    "titulo": "Masiva convocatoria en Puerto Montt por el nuevo Pasaporte Desafío Carretera Austral",
-    "resumen": "",
+    "titulo": "Lanzamiento de pasaporte turístico para la Carretera Austral en Puerto Montt",
+    "resumen": "La iniciativa involucra a dieciséis comunas de las regiones de Los Lagos y Aysén para registrar destinos visitados. Los interesados deben retirar el documento en la Oficina de Informaciones de la Municipalidad de Puerto Montt, en San Felipe 80, de lunes a viernes entre 09:00 y 16:00 horas, según informaron Soy de Osorno y Cooperativa.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -773,6 +773,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdnhtUmZHMkhTa0k5RjNiTHlPT0RGOTFKekZZQlgwWU1TVklLV2JYTzQxb3Q3eG0ySTE5cnpnUkVpa2dCTTQ5d1RxRTBwZ1JaQk5EaWlfbXRkV1RHN0FQS3NWdkduWDRmbTNFRENEbFFlOXZyYWVNdGE2blZFQ2pPaG9LLTFja1IzRnV5cDYyMFVxUWpub2tUQzhjekpGOW5UbWtrOFJjTG1Qc3oxa0J0QXlfaG1KcVBqNXNtSElB?oc=5",
         "titulo": "Pasaporte de la Carretera Austral: Cómo obtenerlo y visitar 16 comunas"
+      },
+      {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/14/lanzan-pasaporte-de-la-carretera-austral-iniciativa-invita-a-recorrer-16-comunas-de-los-lagos-y-aysen/",
+        "titulo": "Lanzan Pasaporte de la Carretera Austral para recorrer 16 comunas en Los Lagos y Aysén"
       }
     ]
   },
