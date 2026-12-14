@@ -90,7 +90,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByeVpBOEMxUmlKVkFxRkJER1hMTzE0OExvekE5SFAzeUtOQTVVd3NFSGt2S2s5VkhxNjh3YTNZZktZWDZyYjBEMF8zMUN6ZmwxRGc?oc=5",
+        "titulo": "Alcalde de Puerto Varas se reúne por cierre de Aldeas Infantiles SOS"
+      }
+    ]
   },
   {
     "id": "7c32f5ffd0b4127f",
@@ -708,5 +717,37 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "29d24794e8cac895",
+    "titulo": "Alcalde de Puerto Varas se reúne por cierre de Aldeas Infantiles SOS",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByeVpBOEMxUmlKVkFxRkJER1hMTzE0OExvekE5SFAzeUtOQTVVd3NFSGt2S2s5VkhxNjh3YTNZZktZWDZyYjBEMF8zMUN6ZmwxRGc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T19:18:21.000Z",
+    "detectado_en": "2026-12-14T19:20:52.974Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "3836df8a10c9a610"
   }
 ]
