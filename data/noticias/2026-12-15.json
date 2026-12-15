@@ -101,5 +101,37 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "b9a877ae07921009",
+    "titulo": "Impulsan creación de registro poblacional de cáncer con Hospital Base de Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTI5c2NJR0c5cmY4dTh4eDRTM2V4V2l4U2dlc05FZzQwSWZxMVVaSXZOVGtYYjJFeWZvSzV6QkZhRzZmVl9oczNDY1pLd00wcEs4M2EzUVdxdXhWRnVlQlZ3NTkxUWdEc19hd2FNZVJKZEFwOVBQTWtUM3lncWcza0Nmc3RCdF8tNmNMSVZid2tJeF9oM3VrMkdkbnJrVnhpNVNkbXRn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T12:36:12.000Z",
+    "detectado_en": "2026-12-15T12:43:09.694Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    },
+    "duplicada_de": "3e4fbfc1bc7288ec"
   }
 ]
