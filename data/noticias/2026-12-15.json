@@ -509,6 +509,13 @@
         "tipo": "medio",
         "url": "https://soydeosorno.cl/2026/12/15/cinco-escuelas-municipales-de-osorno-alcanzan-categoria-de-desempeno-alto-y-reflejan-la-excelencia-de-la-educacion-publica/",
         "titulo": "CINCO ESCUELAS MUNICIPALES DE OSORNO ALCANZAN CATEGORÍA DE DESEMPEÑO ALTO Y REFLEJAN LA EXCELENCIA DE LA EDUCACIÓN PÚBLICA."
+      },
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3B4cW5naTFCX0FNbXZvd0NRYWc2YzUzRHhfV2xPMDdUOElERjVoZllxR3czUmtaRmJvc1FQbDlmX2FCZENwSVpvWVRUeXZReFIyRHR4UE14VWZnR3VqanozenllWDNCQi1PXzZtTzlGVlUxdXhhZ01qeFdTdldBTlJleWh6dnYxMVNMcHB5M1IyMEhBNFVwMnlyek9mTG5fZmJNandXTDc?oc=5",
+        "titulo": "Cinco escuelas municipales de Osorno alcanzan la Categoría de Desempeño Alto"
       }
     ]
   },
@@ -844,7 +851,46 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc0MxbXpfcHFPb1ZlNW02Tjh1TGh5RnVMaEpCZHV4V2YtWHRDand2ci1vWTB6elBIb09WUkJmV1RBd0VkdVpvbkR5aWJOMmpJWE1QRHpKbmhrX1liSlplSmFta0M3OTlZUVdfQmlmakdPTFI2SjhIVjQ4X1dTcU4tMURuWGJMZC03MlF3MnhTWnpmUGtzYno1UjEwQ011UWFxTVVPbE55QlNSdmtIWk9pc3BJOU9mUDN6NWZHUjI2MFk5dHEwbTQ4?oc=5",
         "titulo": "Dos personas fallecen tras violenta colisión entre camiones en la Ruta 5 Sur en Ancud"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Página 7",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMG9xcDRmMS12NmszMzhEYktwV2wyemVmajVQTU5zZ2ozVXBCWElGcEJIelIwREEtZmwtTkRUZDJxVmQyd1VnQUxuVHhTdWcxLXB2M21vamYwU2JfTUdnZDM5Uy1Sb1VSakdYTVloV0UwNXRJUVdsQ2RWOXZUWkNjd3lOSlpBV1hOSUVVY2Y1UW5nLWRXdm1JTWNSNkhZZGxmaDNEOTBqMVRXUWhnRk1wZGZrSlNDUzlCRC1r0gHAAUFVX3lxTFBYWWpRSUU4SFA0QzF3dnhNRUY4RHc1UGQyRUFxUEVhcDlCTjRtdW9UNkw2WmhSbFBsSHctcVVqYWNRdlM0amJZenZ6Wi0xRnJfV3IzQmlUYmthY1VZdDk0Rm5tMlZYSEVYd1hReFpLYVJER3NNVnpKUkpMY05SR2J5SmFuSmZmTVNXRjA5V0VVcDczMnU3S3VVcTU1Sm9qVzA4LVZqWjJJSFY0blRBaGVINGhZeS1iQ3AwVXY3UGVydw?oc=5",
+        "titulo": "Dos conductores murieron y un camión terminó incendiado tras colisión en Ancud"
       }
     ]
+  },
+  {
+    "id": "c501e08ec1952db9",
+    "titulo": "Cinco escuelas municipales de Osorno alcanzan la Categoría de Desempeño Alto",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3B4cW5naTFCX0FNbXZvd0NRYWc2YzUzRHhfV2xPMDdUOElERjVoZllxR3czUmtaRmJvc1FQbDlmX2FCZENwSVpvWVRUeXZReFIyRHR4UE14VWZnR3VqanozenllWDNCQi1PXzZtTzlGVlUxdXhhZ01qeFdTdldBTlJleWh6dnYxMVNMcHB5M1IyMEhBNFVwMnlyek9mTG5fZmJNandXTDc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T18:12:19.000Z",
+    "detectado_en": "2026-12-15T18:13:44.712Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    },
+    "duplicada_de": "033e8c972ddd2b7b"
   }
 ]
