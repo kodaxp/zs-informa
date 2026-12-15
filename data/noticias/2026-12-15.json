@@ -1492,5 +1492,36 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "392f9c020d87676c",
+    "titulo": "Inician segunda etapa de apertura progresiva del nuevo Hospital de Ancud",
+    "resumen": "El Servicio de Salud Chiloé coordinó la incorporación de nuevas prestaciones ambulatorias, consultas de especialidades del Centro de Atención de Especialidades y la Farmacia de Atención Abierta en el nuevo recinto asistencial.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/servicio-de-salud-chiloe-coordina-detalles-para-segunda-etapa-de-apertura-progresiva-del-nuevo-hospital-de-ancud/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T23:40:30.000Z",
+    "detectado_en": "2026-12-15T23:44:30.987Z",
+    "vigente_desde": "2026-12-15T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
