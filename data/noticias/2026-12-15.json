@@ -666,5 +666,139 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "a4b95db26ec0f2f3",
+    "titulo": "Camión en llamas en Pupelde, Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOenV0NGM4dENkNERGWldDWXluYVpKaGlIazFLTXJsM3BhcDZyLWNGbmx6dnUzX0lKcmpjcHkxQ2x6cEY4ZU15b1NQWUdldGJOVkpaQ3dyOUlQUkp1TkNCUy1rOWVpc3RNY1N5VG82QkNzUkhTNmFvWWQtTGRZb25acm9ZaVBWRWJJYkR6NWpjVzFRaVBPVktDT1otOTZfWmZ0ZHo4?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T17:04:22.000Z",
+    "detectado_en": "2026-12-15T17:13:43.819Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-a4b95db26ec0f2f3",
+    "validacion": "sin_verificar",
+    "nivel_propuesto": "alto",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "9593533736a2804e",
+    "titulo": "SISS evalúa sanciones a Suralis por vertimiento de aguas servidas al río Rahue en Osorno",
+    "resumen": "La Superintendencia de Servicios Sanitarios investiga la descarga de aguas servidas tras la rotura de una tubería en la planta elevadora Pampa Alegre en Osorno. La falla detuvo la instalación por unas 27 horas y la investigación podría derivar en sanciones para la empresa sanitaria.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/15/siss-evalua-procedimiento-sancionatorio-a-suralis-por-descarga-de-aguas-servidas-a-rio-rahue-en-osorno.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T17:06:24.000Z",
+    "detectado_en": "2026-12-15T17:13:43.819Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-71817af929e66ac4",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "0ce87a90db8bda9c",
+    "titulo": "Estrenan ópera contemporánea en la Casa del Arte Diego Rivera en Puerto Montt el 21 de diciembre",
+    "resumen": "La Universidad de Los Lagos presentará el estreno de la ópera contemporánea Perder la Lengua el lunes 21 de diciembre a las 19:00 horas en la sala Teatro de la Casa del Arte Diego Rivera en Puerto Montt, con entrada liberada para la comunidad.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/teatro-municipal-diego-rivera-acogera-el-estreno-de-perder-la-lengua/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T15:42:05.000Z",
+    "detectado_en": "2026-12-15T15:43:29.510Z",
+    "vigente_desde": "2026-12-21T22:00:00.000Z",
+    "vigente_hasta": "2026-12-22T00:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/puerto-montt-vivira-una-noche-unica-de-bohemia-y-desamor/",
+        "titulo": "Tributo al Bloque Depresivo en el Teatro Diego Rivera de Puerto Montt"
+      }
+    ]
+  },
+  {
+    "id": "e53e62b40bee175c",
+    "titulo": "Ingresan proyecto de ley para tipificar deepfakes sexuales y endurecer sanciones",
+    "resumen": "El Ministerio de la Mujer y la Equidad de Género ingresó un proyecto de ley que tipifica el uso de inteligencia artificial para crear material sexual falso, estableciendo penas de hasta cinco presidio y multas para fortalecer la protección de la intimidad.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/ingresa-proyecto-de-ley-que-tipifica-los-deepfakes-sexuales-y-endurece-sanciones/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T15:36:54.000Z",
+    "detectado_en": "2026-12-15T15:43:29.510Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    }
   }
 ]

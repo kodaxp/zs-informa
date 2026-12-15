@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Afecta a la comunidad por una falla en una planta elevadora de Suralis. La Superintendencia de Servicios Sanitarios y la autoridad sanitaria fiscalizan la emergencia. Así lo informó la Delegación Presidencial.",
+  "resumen_actual": "La Superintendencia de Servicios Sanitarios investiga la descarga de aguas servidas tras la rotura de una tubería en la planta elevadora Pampa Alegre en Osorno. La falla detuvo la instalación por unas 27 horas y la investigación podría derivar en sanciones para la empresa sanitaria.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -59,10 +59,18 @@
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaXZDbUFjdm5oYjRjeVhjVUhZczl6VU9PeERCQTI2MDhqMUVHb281emdyNmhkUXBuWGxNMjJudFpIdjZta3VKSjNYNWVfUVFFR2ZqWVYxdUxqT0ZYWlM4aVBBWkxTcUFnQ3AyaUtmMExCYUtVRFFQTHpJZEd5U0hLQ3NvN0hZR3VoS1BRWHFNNjM3RVliaFc2ZkM2M1lnVDdKVnRsNl92UlI5MFFIa1BSYlN2ZFhzR0J1SEFVVmdKcF9lUDFZUlRYSnVUeUk2MTdfNlNsaUwxQUhEN0xKM0FqakdodVYtaGZNbEZvUk03YWJPT3dId2tqTzF6c0ZOdGVCbXNteVA1S3lLVW8xNlg4?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-15T17:06:24.000Z",
+      "texto": "La Superintendencia de Servicios Sanitarios investiga la descarga de aguas servidas tras la rotura de una tubería en la planta elevadora Pampa Alegre en Osorno. La falla detuvo la instalación por unas 27 horas y la investigación podría derivar en sanciones para la empresa sanitaria.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/15/siss-evalua-procedimiento-sancionatorio-a-suralis-por-descarga-de-aguas-servidas-a-rio-rahue-en-osorno.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-12T16:38:00.000Z",
-  "actualizado_en": "2026-12-14T16:10:17.000Z",
+  "actualizado_en": "2026-12-15T17:06:24.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-15T16:13:35.857Z"
 }

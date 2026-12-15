@@ -1,0 +1,35 @@
+{
+  "id": "e-a4b95db26ec0f2f3",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Camión en llamas en Pupelde, Ancud",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-15T17:04:22.000Z"
+    }
+  ],
+  "comunas": [
+    "ancud"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Camión en llamas en Pupelde, Ancud",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-15T17:04:22.000Z",
+      "texto": "Camión en llamas en Pupelde, Ancud",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOenV0NGM4dENkNERGWldDWXluYVpKaGlIazFLTXJsM3BhcDZyLWNGbmx6dnUzX0lKcmpjcHkxQ2x6cEY4ZU15b1NQWUdldGJOVkpaQ3dyOUlQUkp1TkNCUy1rOWVpc3RNY1N5VG82QkNzUkhTNmFvWWQtTGRZb25acm9ZaVBWRWJJYkR6NWpjVzFRaVBPVktDT1otOTZfWmZ0ZHo4?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-15T17:04:22.000Z",
+  "actualizado_en": "2026-12-15T17:04:22.000Z",
+  "fijado": false
+}
