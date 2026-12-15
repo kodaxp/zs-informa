@@ -1,0 +1,35 @@
+{
+  "id": "e-4508d88b40cae273",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Reportan presencia de fuego en casa en el sector poniente de Osorno",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-15T21:56:00.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Reportan presencia de fuego en casa en el sector poniente de Osorno",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-15T21:56:00.000Z",
+      "texto": "Reportan presencia de fuego en casa en el sector poniente de Osorno",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTdnbHdsa0xXMkp5dVJBVEYtTlpSZ1dBcTNtM3Y4Q2gzb2xraXJzUEhJb1I5VVFTOGJnRTNmVFltaUZjSFVxSlBsY256M0NwRldDb2FpQmRMV1daQTFEb050TnM0N0Z0akQ2N2pIbjdWWmlWZVU3WDZ0X3dKMmVza2oxYy1sNGRoLXR6QjFwemVNUEZUQ3JtYWtxV3BFLUFiNzc5Y1c3RFJiQk5UcnpiNlB2QWhNdzI1SjRjTHRDclc?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-15T21:56:00.000Z",
+  "actualizado_en": "2026-12-15T21:56:00.000Z",
+  "fijado": true
+}

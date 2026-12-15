@@ -1284,5 +1284,67 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "4508d88b40cae273",
+    "titulo": "Reportan presencia de fuego en casa en el sector poniente de Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTdnbHdsa0xXMkp5dVJBVEYtTlpSZ1dBcTNtM3Y4Q2gzb2xraXJzUEhJb1I5VVFTOGJnRTNmVFltaUZjSFVxSlBsY256M0NwRldDb2FpQmRMV1daQTFEb050TnM0N0Z0akQ2N2pIbjdWWmlWZVU3WDZ0X3dKMmVza2oxYy1sNGRoLXR6QjFwemVNUEZUQ3JtYWtxV3BFLUFiNzc5Y1c3RFJiQk5UcnpiNlB2QWhNdzI1SjRjTHRDclc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T21:56:00.000Z",
+    "detectado_en": "2026-12-15T22:04:19.306Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4508d88b40cae273",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "ae1612314c30ce52",
+    "titulo": "Cochamó inaugura su primer Centro de Comercialización Rural en Llanada Grande",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "cochamo"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xSm9VaGhpSTJSU1RIbU1GY0ljUDRhd2tXVHlWdVZvSzJFam1hbmhzalZTbFowQmRrN0NwbTY0YXNyd2VtRmhHZEZ6bFF4bTZlRFdxbG5HejczYWV6cTFqdDJveUNidmxGU1NkVWpFQmdmUThkRnRqa1V5Y0tkZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T21:40:00.000Z",
+    "detectado_en": "2026-12-15T21:54:19.451Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
