@@ -928,7 +928,16 @@
       "urgencia": 1,
       "alcance": 3
     },
-    "duplicada_de": "033e8c972ddd2b7b"
+    "duplicada_de": "033e8c972ddd2b7b",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "quintadimension.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekszYjlvX2llSTlUWWxHZXp2d0hQOEh6SFo3QnV2WXZpcVJ1VVlrUVRsUks2WnlkQmZOZ1lyQWFUdEk4MGEtNWk0OWxLNmtYRW9qU0dZTWlQdEpvd3hOZUgzSHNwckU2MWhJRFpwVHV6cU4yZTlnalRNdGZwNlNlRGJka0NYbjUySk9xZXFXUkFFSUxRN1BCNUVGRTlOdDBzeUJEOWMwMnhVOWU2T1c4TjhrbmpNY0k?oc=5",
+        "titulo": "CINCO ESCUELAS MUNICIPALES DE OSORNO ALCANZAN CATEGORÍA DE DESEMPEÑO ALTO"
+      }
+    ]
   },
   {
     "id": "79ecfc21779fc511",
