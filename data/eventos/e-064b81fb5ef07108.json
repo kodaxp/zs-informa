@@ -1,0 +1,36 @@
+{
+  "id": "e-064b81fb5ef07108",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio afecta casa en sector Mirador de la Bahía en Puerto Montt",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-15T14:36:12.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Incendio afecta casa en sector Mirador de la Bahía en Puerto Montt",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-15T14:36:12.000Z",
+      "texto": "Incendio afecta casa en sector Mirador de la Bahía en Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTBiM2FBUVU5UVBuNF9TQUJnUHJlWlFXR05YZ0VKd09MRFd3Qjh0emRVYnNMTUF1alA0aHZRbmxoNzZ5ekVlVHJqYk1zdmxrdElKeTRMQ3o3V1VIOGpwYzRPRGt4ZWxMVTZwazIxcmpwV1EzMWxUUnhGX0RSQmIzblpZM3F1ODNPazlIRllJVllobS1oUDVRTDBiaE91UHhfS2ZKUExQaw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-15T14:36:12.000Z",
+  "actualizado_en": "2026-12-15T14:36:12.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-15T14:36:12.000Z"
+}

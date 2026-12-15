@@ -1,0 +1,36 @@
+{
+  "id": "e-8f34397f824f9219",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Fuerza Aérea realiza evacuación aeromédica nocturna desde Ayacara, Chaitén",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-15T11:52:00.000Z"
+    }
+  ],
+  "comunas": [
+    "chaiten"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Fuerza Aérea realiza evacuación aeromédica nocturna desde Ayacara, Chaitén",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-15T11:52:00.000Z",
+      "texto": "Fuerza Aérea realiza evacuación aeromédica nocturna desde Ayacara, Chaitén",
+      "fuente": "| Fuerza Aérea de Chile",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUXNudG0yaFN3eHVmUE52VnZIX0k0c3l6R1BoZTlwVkVhY0RuQmd4Q2VaM3VrWDQ1d3M5ZlNnVkpfRkhETUJ6TjdvYUhVVUdVUVZMRVJJOFpuSl9PMnZXUTRpU05oT3p6R29SR3hMLXdDMWt4LXpCVV9wTVI2eFp5aVBCakZ3NmlhaWhBR1FrMzk?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-15T11:52:00.000Z",
+  "actualizado_en": "2026-12-15T11:52:00.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-15T11:52:00.000Z"
+}

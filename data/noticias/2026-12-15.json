@@ -316,5 +316,129 @@
       "alcance": 4
     },
     "duplicada_de": "4e76d251bfdc5775"
+  },
+  {
+    "id": "064b81fb5ef07108",
+    "titulo": "Incendio afecta casa en sector Mirador de la Bahía en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTBiM2FBUVU5UVBuNF9TQUJnUHJlWlFXR05YZ0VKd09MRFd3Qjh0emRVYnNMTUF1alA0aHZRbmxoNzZ5ekVlVHJqYk1zdmxrdElKeTRMQ3o3V1VIOGpwYzRPRGt4ZWxMVTZwazIxcmpwV1EzMWxUUnhGX0RSQmIzblpZM3F1ODNPazlIRllJVllobS1oUDVRTDBiaE91UHhfS2ZKUExQaw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T14:36:12.000Z",
+    "detectado_en": "2026-12-15T14:43:21.138Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-064b81fb5ef07108",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "8f34397f824f9219",
+    "titulo": "Fuerza Aérea realiza evacuación aeromédica nocturna desde Ayacara, Chaitén",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "chaiten"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "| Fuerza Aérea de Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUXNudG0yaFN3eHVmUE52VnZIX0k0c3l6R1BoZTlwVkVhY0RuQmd4Q2VaM3VrWDQ1d3M5ZlNnVkpfRkhETUJ6TjdvYUhVVUdVUVZMRVJJOFpuSl9PMnZXUTRpU05oT3p6R29SR3hMLXdDMWt4LXpCVV9wTVI2eFp5aVBCakZ3NmlhaWhBR1FrMzk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T11:52:00.000Z",
+    "detectado_en": "2026-12-15T14:43:21.138Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-8f34397f824f9219",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "37fea0b9cafba65b",
+    "titulo": "Programa Revive Castro canaliza más de 1.500 millones de pesos para proyectos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN1NfeXE4Wmk5d0FfRFR6cnk4QmwyWV8xelBlRzRLLWZUQ21lOVJ0b01sSk5oTS0yTkFGWkFrbFNNZnU0bWRmODY4ekhwZXo1ZXM1aGpSMDZaVVBQd3BpcGVOZi1WcTlKOG5SRk5rSVU0VXNKYWhQOG4yZUxJWFFtNU8yV0xLeXFjdHMtTTFNZVpvNjBnMzVFdkdxS1ZValRJUGw3WEZNZTMyalowNWxyUXpsaHdFU191YWxYamtGVERGZ0lGbkJ3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T15:03:50.000Z",
+    "detectado_en": "2026-12-15T15:13:25.580Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "8dd74a0f5bc793f0",
+    "titulo": "Gobierno Regional y Minsal acuerdan cofinanciar construcción del CESFAM de Puqueldón",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puqueldon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbERFSG9LZlRZeFFZcmVrVnczRVlHV1BUblBuVWF2bzRjNWtlMVZiMmJXV0tneTUxTkVsRDNyS3liNHV6ZHZvM3NCNTRXOVp0U3V4S0VKblVyUzh3a3d1cG1CRVNuc0VzZ1RSRDk4UmZtRG1uN2lNczlkVGZvU3ctbXBhcm1lajhEblRnTzFOLVNOQVBiV2ZEV2hCVmpQd1YyUzRmSU5Ra1NwSXRG?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T14:48:48.000Z",
+    "detectado_en": "2026-12-15T14:53:24.837Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
