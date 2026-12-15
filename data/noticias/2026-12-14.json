@@ -105,6 +105,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNV2VRQmVPdEFsVW9ENGZ1eXZvZG9OVXdLaGZhLWpZM1FnVG1JNWl3RkdNWHY3cmNxSmtCcGNfT196cF9BUGxNUGlRaXpVZzBvajJLZWl2RkhvdWwyOGFsZWxyZHpUNnFJNXZiTE9icEdfTUxTZzZQUXotb1loeGF4anlKUmZaUGhSdWcwVnVUSENJQXJNeVFOZDJGeEZzbnMzbl91TVhR?oc=5",
         "titulo": "Aldeas Infantiles SOS piden ayuda para conservar hogar en Puerto Varas tras aviso de cierre"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TOWtJVXppNldVeWgwZjNtck50S0g0UGtzaHBlQkk2b1llRW1BUllZcWZzWGh3T29JcGJaLXFNQnlneVlGY0lSMDRzZWpqNlMtVlE?oc=5",
+        "titulo": "Aldea Infantil SOS de Puerto Varas cierra definitivamente tras cinco décadas"
       }
     ]
   },

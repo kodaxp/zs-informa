@@ -1,0 +1,34 @@
+[
+  {
+    "id": "fecb3a3a6b31a01d",
+    "titulo": "Aldea Infantil SOS de Puerto Varas cierra definitivamente tras cinco décadas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TOWtJVXppNldVeWgwZjNtck50S0g0UGtzaHBlQkk2b1llRW1BUllZcWZzWGh3T29JcGJaLXFNQnlneVlGY0lSMDRzZWpqNlMtVlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T10:02:49.000Z",
+    "detectado_en": "2026-12-15T10:12:55.443Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "3836df8a10c9a610"
+  }
+]
