@@ -440,5 +440,200 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "b3f9a0fe0bfdd1f6",
+    "titulo": "Traslado aeromédico nocturno de paciente con infarto desde la provincia de Palena",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "palena"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMlhRd2lrYnk2cHlNamFwQ3hVT0pjYkxXblE4VjhhVXFiLXJUNWw3MTlKaUl0WVYzaFV2cmp2dmlHeVhZOF9tTDAxMzVFSzhfOVBwbTRqaHZfaFRLRkVQU19hcHlCb3JQZzlydkItQkVqZGNRcDBWYUsyWVFtQ0pzUzRKbWI4OWlLZ0dKWTZmaUVBOTladzlEcUNIcllWQ2I4dkh6TWJId0pOalRUZFlJaGpWa3A1eFdBZFA5UHBjcDhjcWVOOUFnYmx5Q3NPSFNMbVJvU29xU0pQOW5zZlZkSXc3SFY2LXk0RWN2R2Rn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T14:58:00.000Z",
+    "detectado_en": "2026-12-15T15:13:25.580Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-b3f9a0fe0bfdd1f6",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "033e8c972ddd2b7b",
+    "titulo": "Cinco escuelas municipales de Osorno logran Categoría de Desempeño Alto",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wUXd6emNtdG1fR3pFT3JaSXBESmVrdUVPSGtHSEUtS0hVMHRfOFJXRmdFSW96eDZIT2JpN09Ya2RJMVNCSW4zbGVlWDZySXpOOVZDdGJUbWtFMVNGMGxIb2I0T3V3OEh3RTRDaVR0UDBMeXNQVEFtMEpvVjRaUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T15:29:00.000Z",
+    "detectado_en": "2026-12-15T15:33:28.008Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/15/cinco-escuelas-municipales-de-osorno-alcanzan-categoria-de-desempeno-alto-y-reflejan-la-excelencia-de-la-educacion-publica/",
+        "titulo": "CINCO ESCUELAS MUNICIPALES DE OSORNO ALCANZAN CATEGORÍA DE DESEMPEÑO ALTO Y REFLEJAN LA EXCELENCIA DE LA EDUCACIÓN PÚBLICA."
+      }
+    ]
+  },
+  {
+    "id": "3665fe1a67a8ad63",
+    "titulo": "Reciclan 400 toneladas de materiales a un año de la Ley REP en Llanquihue",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Sureño.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRDlocUx6bGR3TjkzbDUxWEN2XzZwUjRjRF9CaDNldTZScnhTY1dlTEtkLW81NTRzcjdIdndWbEhQZWlWR1dmNVhHdk1sdXNyNjlJcnZsaG5WWG5lRlUzRVdJS1hINDlRRGppeld1czJlbjg1MncxTHB6OFdrTHluOThQY3RnMkF1YlhNcVVyb2owSEY2UndVdThZUVFwWS1MaWM4dUFPeDItRHJmX05sZFZpTnV2R3hhcFp0cWsyLVRtVmU5bEtQRnBmQkFBV3VSMi1ONVFQNFUwNnZCN1E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T14:45:16.000Z",
+    "detectado_en": "2026-12-15T14:53:24.837Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "ce97d6de7a76916f",
+    "titulo": "Puente Chacao abrirá una vía terrestre inédita para la fauna silvestre en Ancud",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Austerra Society",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53aktfdXJBenJXaGJsTFJWOVgyZndTcld2RHBFY1BFcGF3UFZRcXI0eTBHM0FqZHZCQ2o3eXQzMFp0dTE1UnVaSjN1MnBoOTFaR2tIaWJkZE5fWWloWHN4T1hhRE5yeU8tM1owenktVmhTV0NNY1hBX1ZmUjhldw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T14:42:03.000Z",
+    "detectado_en": "2026-12-15T15:13:25.580Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "851f41ce56384788",
+    "titulo": "TER ordena continuar proceso de remoción contra alcaldesa de Curaco de Vélez",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "curaco-de-velez"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMURvOFhKYlIyQ2IzSFpvT3RqcUl2ZUJlak1kVHhuQmVTM2FUT0VRVXpKOUJWOFpzWUN6c2ZCR0xHUGlwOFNBTWgyNDV1VE9nMFBoUi1Ga3BmTlhSMEZDaERwcFVpZ1JVREVWVHQ2QlRKalpmTmxnY0F1bm9JZUhvT3pjcEhyOEJyWVQzVk1HRjc5SlhHbThVZTdjbmlmQ19jd3BVRW1sZVU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T14:31:12.000Z",
+    "detectado_en": "2026-12-15T14:33:27.058Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "22fee539720f009f",
+    "titulo": "Concejo de Osorno adjudica la concesión y la Contraloría podría revisar el proceso",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHViV0JVWkRRT1pxSEd6d3dLSDJ0OGVKV29wakViUU92OFBfcm9iam16VXczZVItckZXUEFHMm1BX010MFBVWkNqcDFrTUpPWTNfai1vRE50SUw1UVRyZnVHNXFtbVVTaUdHc2xXZldBNFNkUWh0TW11Q2NlZVdJc1RwRnNKR2FISW9jRjVvYUhkeUZtLVBwSWl0NW9zcFlkR0YxRVpqdm8tZ1lNMjV5alVmVFhMY2dKb255WDgzbUQ1TVdsMkxuN1h2Wm9KcXFwVUZMQktB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T13:28:00.000Z",
+    "detectado_en": "2026-12-15T14:33:27.058Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
