@@ -377,7 +377,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario El Huemul",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdE5ESlVpLTcxRkM1a0dxWHRsbjF1X3FDOTZzYTNZUTlGdzhkSERrczhFUlJYUUZ3NHJIMlotUTF1V1FPUkljZlJHSk9FdG1ISFhSY0F2Sjl0MjVQdkJjUVZMZFE2MlVISmZIRzA4UkFaUHExc0xjalo1c0J6NFJvWURDem4?oc=5",
+        "titulo": "FACH Realiza evacuación aremédica desde Ayacara"
+      }
+    ]
   },
   {
     "id": "37fea0b9cafba65b",
@@ -1085,6 +1094,35 @@
     "ubicacion": null,
     "publicado_en": "2026-12-15T18:52:47.000Z",
     "detectado_en": "2026-12-15T18:53:48.838Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "62f6f7ea35938b16",
+    "titulo": "SMA formula cargos a nueve centros de mitílidos en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yMElCX0pBaEpHSnJ1dkVBb2VJRldraTBBNlRJNTdQTzdQSzVvQXpGZmZpcEstNVFlOTBlajhRS1lreUVYRDZCTWs0RGgyczlEZl96U3I5QkM5YVhZN29kVkR3c3kwenhubzYwTkJBRXJoNk85VUJZQm84alI?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T20:30:00.000Z",
+    "detectado_en": "2026-12-15T20:34:03.426Z",
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": null,
