@@ -70,5 +70,36 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "8f1e930446d6f2c8",
+    "titulo": "Cortes de luz en la provincia de Osorno el 15 y 16 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGVIb0RRX0FQYjZ5VnQ1Z3hvNGl3amVPRXlBbXQ5a1JFdWNRR3VXWU1ta1JOVzZjOU1MMTE1YWhIa0k4enctclVhVmFCNjYtZTM1MVFhV0V4dmIzRk5WZDBpTElKVGg0R2tfcVlFODkwSW9QS2RRWXFWYmlud2NRbGdRYmVFNGViazJ2QllkRWJFRWRXX0ZXWHJRZXhuZ0wxQUN4cHNVdk9CNE9kNWYyYWZ3UmtxYTVyQ09STmdfWkpMWWk4?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T12:22:36.000Z",
+    "detectado_en": "2026-12-15T12:32:58.257Z",
+    "vigente_desde": "2026-12-15T03:00:00.000Z",
+    "vigente_hasta": "2026-12-17T02:59:00.000Z",
+    "evento_id": "e-94975717510da788",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
