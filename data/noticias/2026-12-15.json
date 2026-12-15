@@ -1420,5 +1420,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "8e36d8715873030d",
+    "titulo": "Nuevo transbordador asegura continuidad del Cruce Maullín – La Pasada",
+    "resumen": "Desde el 16 de diciembre, la naviera Deralpacific asume el servicio manteniendo horarios, frecuencias y tarifas. La nueva embarcación cuenta con doble portalón y una sala con 30 asientos para pasajeros, según informó el gerente de Operaciones, Carlos Ampuero.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/nuevo-transbordador-asegura-continuidad-del-cruce-maullin-la-pasada/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T23:23:21.000Z",
+    "detectado_en": "2026-12-15T23:24:28.378Z",
+    "vigente_desde": "2026-12-16T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
