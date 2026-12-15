@@ -934,6 +934,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYVdqSks4dWVnX09zSHdmYkYyRHNMZmtVdHhsdjZkemxRTklseWdKNWJSM3JCQUZmdDhua0UxT1ZUa1Z6OE9XcDZ1bjcxOEx0aFZQWEFfZkQyTmJKblRLQk94bnN2R0dkS2tjUXdsdmRBUEFNcFhsVnFmcjYwY2g2UkMxOFNhb045emViSzVEdVVzaVV3czlhZlFkZURjeE9QbjVVVGpSMEUzdjRSRkV0MzZHcjdDM0JZaFh4ay1uX3FSRlFIcWxvd25yWmpwRDdzQlJNSFRYYw?oc=5",
         "titulo": "Colisión de camiones y automóvil, con posterior incendio, deja dos conductores fallecidos en Ancud"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Repuertero",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2h5SGZ4V1o4SXhVY3hoY1lFOU1DZXBoOXFxaHhYRGx0NTNtZmUteUhvWjljQ0NNM25oVWZheW5IMFMzdTVySzA0LS1zOFowYlU3M085UmZjMGY5SllVYUIxMVlndW5fSHc3S0hPMGM5LVd3YUVPSnR0Q25kQ0Vsc1VjYnJRSXRpTHlpT3ZhSmw1WkFKNGJNOFdvd0Nmbmd4Z20taXlBS1JjWnFPZ0RkWG1DSW0yOVFKNmtKdjRMT1B5V3VGdkxj?oc=5",
+        "titulo": "Videos | Trágico accidente en la Ruta 5 Sur: Conductores mueren y camión se incendia en Chiloé"
       }
     ]
   },
@@ -1352,6 +1359,35 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
+    }
+  },
+  {
+    "id": "f4d71762be87f9e3",
+    "titulo": "Región de Los Lagos mantiene menor desempleo pero la desocupación sigue al alza",
+    "resumen": "La Región de Los Lagos registró una tasa de desocupación de 7,7% en el trimestre julio-septiembre, mostrando un alza respecto al año anterior. El informe de CLAPES UC proyecta una contracción del PIB nacional de 0,4% para 2026 y un crecimiento de entre 2,5% y 3,5% para 2027.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/economia/los-lagos-mantiene-menor-desempleo-pero-la-desocupacion-sigue-al-alza/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T22:53:09.000Z",
+    "detectado_en": "2026-12-15T22:54:22.125Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
     }
   }
 ]
