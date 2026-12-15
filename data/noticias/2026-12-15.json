@@ -635,5 +635,36 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "7c20fb130292bd35",
+    "titulo": "Funcionarios de jardines infantiles marchan por calles de Osorno",
+    "resumen": "Funcionarios de jardines infantiles y salas cuna VTF de Junji realizaron una marcha pacífica por el centro de Osorno en demanda de su descanso laboral. La movilización provocó cortes de tránsito regulados por Carabineros y afectó la atención de los recintos por la jornada.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/funcionarios-de-jardines-infantiles-y-salas-cunas-realizaron-masiva-marcha-de-protesta-por-calles-centricas-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T16:16:28.000Z",
+    "detectado_en": "2026-12-15T16:23:32.679Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
