@@ -672,7 +672,7 @@
     "titulo": "Camión en llamas en Pupelde, Ancud",
     "resumen": "",
     "categoria": "emergencias",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "ancud"
     ],
@@ -692,8 +692,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-a4b95db26ec0f2f3",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
