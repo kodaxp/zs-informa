@@ -2,7 +2,7 @@
   "id": "e-6e0a56d41b7350ee",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Corte de luz en Puerto Montt el martes 15 de diciembre",
+  "titulo": "Corte de luz en Puerto Montt el jueves 17 de diciembre por 6 horas",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Se registra un corte de luz programado para el martes 15 de diciembre en Puerto Montt, según informó El Repuertero.",
+  "resumen_actual": "La interrupción afecta a los clientes de la comuna. El servicio será suspendido durante seis horas. La información fue publicada por El Repuertero.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,10 +27,18 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM01KWHhmTkZjaDVGakVsRGVRU08xTlZNVm9OSzAzVVA4RXlDcHdfbjVDMjE5cXI2N0g4VG83eW9ZeEpXUUZMcmFETWVycmZiMjEyaG5WRVNueHIxYmdVeXF4VDV3TURjZ2RYUW5CTVJvdnZsTmVORDFzWElEbU1sX3Rwb3N1Qi1pWVl3c3FiZ2gtYWRLTGJzSDhDdG5USHZBb29oOU1heEV6LTNYZWYyb2VuSXZoZ0hOajhNM0RR?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-15T12:44:25.000Z",
+      "texto": "Corte de luz en Puerto Montt el jueves 17 de diciembre por 6 horas",
+      "fuente": "www.elrepuertero.cl",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHpfS203SV9aUjNMd3I0YldKLS10Wm1LU2x6WHlKMGtHNU9jZHRtemFYQThDT1BJVDN6TnBDUUk2WkpYYk14LTlTb0tpamVPRF9ReTNmanVkbm9nel94eU9DSU1HZ2pGYm5nVDh1bHVjTExrOXEwSkRVWFRVa1NDX3VUMDBkTzVEQlhYQkRZWlczNHZWZG4tUG9RcDhhY3gyZHhSX1VjQ0haeFlJUHZCYWdyLXZwWGgxdlMtNnhqa0lHZw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-14T15:11:14.000Z",
-  "actualizado_en": "2026-12-14T15:11:14.000Z",
+  "actualizado_en": "2026-12-15T12:44:25.000Z",
   "fijado": true,
-  "hasta": "2026-12-16T02:59:00.000Z"
+  "hasta": "2026-12-18T02:59:00.000Z"
 }

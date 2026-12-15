@@ -133,5 +133,36 @@
       "alcance": 5
     },
     "duplicada_de": "3e4fbfc1bc7288ec"
+  },
+  {
+    "id": "65bb5575c4b97639",
+    "titulo": "Corte de luz en Puerto Montt el jueves 17 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHpfS203SV9aUjNMd3I0YldKLS10Wm1LU2x6WHlKMGtHNU9jZHRtemFYQThDT1BJVDN6TnBDUUk2WkpYYk14LTlTb0tpamVPRF9ReTNmanVkbm9nel94eU9DSU1HZ2pGYm5nVDh1bHVjTExrOXEwSkRVWFRVa1NDX3VUMDBkTzVEQlhYQkRZWlczNHZWZG4tUG9RcDhhY3gyZHhSX1VjQ0haeFlJUHZCYWdyLXZwWGgxdlMtNnhqa0lHZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T12:44:25.000Z",
+    "detectado_en": "2026-12-15T12:52:59.397Z",
+    "vigente_desde": "2026-12-17T03:00:00.000Z",
+    "vigente_hasta": "2026-12-18T02:59:00.000Z",
+    "evento_id": "e-6e0a56d41b7350ee",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
