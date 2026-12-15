@@ -1,0 +1,35 @@
+{
+  "id": "e-fc4ba49c8d81a90b",
+  "tipo": "ruta",
+  "categoria": "emergencias",
+  "titulo": "Dos conductores mueren en colisión de camiones y camioneta en Ruta 5, Ancud",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-15T17:34:24.000Z"
+    }
+  ],
+  "comunas": [
+    "ancud"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Dos conductores mueren en colisión de camiones y camioneta en Ruta 5, Ancud",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-15T17:34:24.000Z",
+      "texto": "Dos conductores mueren en colisión de camiones y camioneta en Ruta 5, Ancud",
+      "fuente": "BioBioChile",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORjJWZnh6b0UyTVZWN19WOW85OW8zNm95SGVyRHBnX3U2d29OR1FLUlRUVExZNlBLYzdtbVA0S1J6NnJjNjU3WWc4SC1nRngzNVAtZjlLTXFYemw1UGZhWDE0QzRiS2Z5UXBmbnJUOVZfWXJPMEppU2FGZW45QlNjbXBMS1RUWjZKV2tmT3RCMUd5ZVZwUmw0dWlYR0VKQVdZQy1kcEotdXZzS1hLM25sY1hWTXRsNVhjX1B6eF9vUDhhZTFEMFhPSjhrX29sd2tRejFwYlZDbG9pTzMwek9FUW9YVDVnQ3FXSlM1TmNTR1JoQ2dOOTFZd0xMQV9KMEtJc2c?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-15T17:34:24.000Z",
+  "actualizado_en": "2026-12-15T17:34:24.000Z",
+  "fijado": true
+}

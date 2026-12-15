@@ -799,5 +799,45 @@
       "urgencia": 2,
       "alcance": 5
     }
+  },
+  {
+    "id": "fc4ba49c8d81a90b",
+    "titulo": "Dos conductores mueren en colisión de camiones y camioneta en Ruta 5, Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORjJWZnh6b0UyTVZWN19WOW85OW8zNm95SGVyRHBnX3U2d29OR1FLUlRUVExZNlBLYzdtbVA0S1J6NnJjNjU3WWc4SC1nRngzNVAtZjlLTXFYemw1UGZhWDE0QzRiS2Z5UXBmbnJUOVZfWXJPMEppU2FGZW45QlNjbXBMS1RUWjZKV2tmT3RCMUd5ZVZwUmw0dWlYR0VKQVdZQy1kcEotdXZzS1hLM25sY1hWTXRsNVhjX1B6eF9vUDhhZTFEMFhPSjhrX29sd2tRejFwYlZDbG9pTzMwek9FUW9YVDVnQ3FXSlM1TmNTR1JoQ2dOOTFZd0xMQV9KMEtJc2c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T17:34:24.000Z",
+    "detectado_en": "2026-12-15T17:43:39.573Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fc4ba49c8d81a90b",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1Yyam1MbjRMNW9tM0hKVW4tNTZwazZNRlJlQlh3Rm5mU00xd3Rxbjlsb3VwbmhQYW1MVGxPbmpYMGd6VDlQRDlaaTBxQVdvY19RZFA1cWdDYzNuVm5velMyZktGZXR3eHY3M0xlWDB5R2Y3aDZPZnBJYktwWDlFNDVfZ0dQMEMzeHR6U2NJdkc?oc=5",
+        "titulo": "Fatal colisión dejó dos fallecidos en Pupelde en Ancud"
+      }
+    ]
   }
 ]
