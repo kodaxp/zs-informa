@@ -1,8 +1,8 @@
 [
   {
     "id": "fecb3a3a6b31a01d",
-    "titulo": "Aldea Infantil SOS de Puerto Varas cierra definitivamente tras cinco décadas",
-    "resumen": "",
+    "titulo": "Cierre de Aldea Infantil SOS en Puerto Varas tras cinco décadas",
+    "resumen": "La medida afecta a los programas de la institución en la comuna y se desarrollará de forma progresiva hasta 2027, con una entrega física de instalaciones fijada para el 30 de junio. Autoridades locales llaman a buscar alternativas para mantener la labor de protección a la infancia. La información fue comunicada por la Dirección Nacional de Aldeas Infantiles SOS, el consejero regional Luis Becerra y medios locales.",
     "categoria": "comunidad",
     "nivel": "medio",
     "comunas": [
@@ -29,7 +29,16 @@
       "urgencia": 3,
       "alcance": 2
     },
-    "duplicada_de": "3836df8a10c9a610"
+    "duplicada_de": "3836df8a10c9a610",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/consejero-luis-becerra-llama-a-buscar-alternativas-para-evitar-el-cierre-de-la-aldea-infantil-sos-de-puerto-varas/",
+        "titulo": "Consejero Luis Becerra llama a buscar alternativas para evitar el cierre de la Aldea Infantil SOS de Puerto Varas"
+      }
+    ]
   },
   {
     "id": "4bb36e3f72df250e",
