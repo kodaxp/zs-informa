@@ -895,6 +895,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PVGRMYTBmRW5WT0FYcW9VeTZUS19zOEUzdzFIekNhVFdfQmZiVm9NT3dGUUNBU2NmTXd6NmlhSmxwaXJiVHZnNWkzLWtWR2RDc05jZDBsMk1KbmxGdWJDaVA3cm5JejhiOHl6S0padXVCM0xzWklkQjRLZFE?oc=5",
         "titulo": "Terminal de Buses de Osorno renueva concesión por 3 años"
+      },
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3lEdktEQ2ZiNk43T3V1MlNzYUJJeGZiajJYNlN0V2RkbmstOU9DQ0dJV3Fmc2N0UEVFVWFFQUJhaDZWQ21QR0h5S0FYV1phbHh2MVBIRzRTMFozTHVFVlg1dHNpYm9pMFczSG13MVV0X1lnQ2ZrWjJCajRHX1dnQ1hWQnJlcEwtOFY2X2Z1VzVHc21W?oc=5",
+        "titulo": "Concejo Municipal aprobó concesión del Terminal de Buses de Osorno"
       }
     ]
   },

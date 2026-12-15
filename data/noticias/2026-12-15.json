@@ -37,6 +37,13 @@
         "tipo": "medio",
         "url": "https://www.radiosago.cl/consejero-luis-becerra-llama-a-buscar-alternativas-para-evitar-el-cierre-de-la-aldea-infantil-sos-de-puerto-varas/",
         "titulo": "Consejero Luis Becerra llama a buscar alternativas para evitar el cierre de la Aldea Infantil SOS de Puerto Varas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNHkwdDRlZGRHU21nbk5rWHA0NFlyeXJjV0tMY2RUdjVLQzJlcmRtQXdZS09hcVlVWWdXMGFjQmc3cUF3MTJCdndsQ2dac00xQUV5NDZETkJMdEg0OS1GbmhDTl9wODdieXBXUE9EM1ZfSlR5NHdCVUhiV2pacjYzdW5iNG8yLTJ4YXctVjBtbXROekVrblEtMU9TTy1FZ0JWclFnZHVRMXdJYWRoUlNhT1NZd2J3R2RXQTdDYWhDT3dUdjdXMXVwdF9kOGRRcU11MzBv0gHYAUFVX3lxTFBEMklqS3pHU2lFMnRYRGxkaFZqbXdCbFhNMkpoMWtJbk5EeHdfZVFScmU4LWNBUGlRa0dwS0NNVnI3WXRldVpUWVA3bENrWlpNNWhtX3V2WWVxSnZ5WmZKX0Rpd3A5eW1yUUFnWXkzNGxZVUdmVC1KSm9oazloV0xJcDVGNW0zUFY4WnVCd0R4TFpqbHoyMjRWbFhUN3VuNy1aaWhmMEozcjVvY0kxalVYZ3RpTUxZSkswX2E5QjBlMWY1QjBhaDIxX3lVdTJobzlOWVJzUS1tTw?oc=5",
+        "titulo": "Fin de una era en Puerto Varas: Aldeas Infantiles SOS confirma cierre tras más de medio siglo de historia"
       }
     ]
   },
@@ -69,7 +76,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiMmk4UEhleVlobVpINm1SQ08yRWFpUDcwR2NGOXJwTzdZZnRORHNudFBhV2NzTldTUkVXVVlfUGVUMFROdlllS1RJRnhtbVNpelE?oc=5",
+        "titulo": "Con la presencia de autoridades, representantes de la comunidad y ejecutivos de la institución, Interclínica inauguró oficialmente su recinto en Puerto Varas. El hito marca el inicio de un plan de inversión de $10.000 millones para los próximos cinco años, ori"
+      }
+    ]
   },
   {
     "id": "8f1e930446d6f2c8",
@@ -196,5 +212,109 @@
       "alcance": 2
     },
     "duplicada_de": "3836df8a10c9a610"
+  },
+  {
+    "id": "082e7bf0aa94a5e9",
+    "titulo": "Ejército retira puente mecano instalado tras emergencia por socavón en San Juan de la Costa",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1FQTV9Ec1FpMUQtVVFYbTBNWmJJY2JDOGpWbHdOaExEZDROdjRpMkdFOUJLNy03VVNTeXBlekJuM1hfX0JTZG40QVRwUWZreVp1YWpmQVBiNlQ1QjlGWFY0MWNQcmUtaEdra3I0bWdZaFNYUjhWUU9HVEJ6UmtOcmVzM2NMMmk2ckd3ZkdVVHhzZ2pEVll6Z2dUMGwtWmxXUkpVUmpBc1NGd0pmelNxamRn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T13:15:03.000Z",
+    "detectado_en": "2026-12-15T13:23:23.140Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-3bfb5233af9aee42",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "aac8a55ca5b0dfc4",
+    "titulo": "El camarón esqueleto que invade Chiloé fue declarado plaga en Calbuco",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "calbuco",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Museo Nacional de Historia Natural",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM25XNjQ5bjFDVHlOU0pVRmR6NW9DZWZpUTRlWkZDaGwwVEh2VWVSZGdpNjNkWkdlcHlHUHpGeFpIUUpqa0xISmVNSnpJcllPOEZpMXdQQUFWeVc2eVpnc0NTRmR4eDN6TFRqVTBERXFTdGpHdjNvZkQ1RkxFRUhYLXdZY3NXUjdSbjd4RTQtdjA1T1R4dEwyOGUwSlM0U1JTNEdKUg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T13:51:44.000Z",
+    "detectado_en": "2026-12-15T13:53:15.316Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "e61ef0f810ee1e0f",
+    "titulo": "Concejo Municipal aprobó concesión del Terminal de Buses de Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3lEdktEQ2ZiNk43T3V1MlNzYUJJeGZiajJYNlN0V2RkbmstOU9DQ0dJV3Fmc2N0UEVFVWFFQUJhaDZWQ21QR0h5S0FYV1phbHh2MVBIRzRTMFozTHVFVlg1dHNpYm9pMFczSG13MVV0X1lnQ2ZrWjJCajRHX1dnQ1hWQnJlcEwtOFY2X2Z1VzVHc21W?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T13:39:27.000Z",
+    "detectado_en": "2026-12-15T13:43:14.663Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    },
+    "duplicada_de": "4e76d251bfdc5775"
   }
 ]
