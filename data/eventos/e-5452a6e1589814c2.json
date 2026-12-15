@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "emergencias",
   "titulo": "Choque de camioneta con caballos en Carretera Austral, Hualaihu",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-14T18:53:51.000Z",
   "actualizado_en": "2026-12-14T18:53:51.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-15T18:54:03.284Z"
 }
