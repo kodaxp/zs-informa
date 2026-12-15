@@ -30,5 +30,36 @@
       "alcance": 2
     },
     "duplicada_de": "3836df8a10c9a610"
+  },
+  {
+    "id": "4bb36e3f72df250e",
+    "titulo": "Interclínica inaugura recinto en Puerto Varas tras inversión de $10 mil millones",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNYUZsQlMyY3htS3JBWlluQ2pXNjlLQm9HM3NNQVhtMHZSMDdoYTJsSHNYVDlMQlBxaUhPdmhBWEE0SS1saGM2cGExTlVVTXFSaWxGWWxDZlJEWDhublZvX2Jkb0RzLXlKd2lxaWlpMGdCUEk5WWpWNXF3VndXSzFSZl9nc05WdHI5R2lfWVNsZERrQkNGdTRmdkhmeUNUaE1Qek9xYWFILVBPanJ5aE40b08wRzZ6NlFWdjRZREZ3RVZXV0ZZZWtfMzdSQWpCTDJQMWNTTGlYVWlmNWRwNGhNR1BobG8zUDV5Y1QzM2tIVmhLVWJ4WXQxVDhpdkNsTDhfRjdESVoySFByM0dCRGU4cnVaTmZDLXPSAZwCQVVfeXFMTWlLOVNrTWtLOW1ObmRtaVJnN3FVWjhOeUN5VkFTVVNDZ1owSW5vaXAzeGxIemxpVXZKamlYX09Ja0N1MFAtYVh1cGFqNjBreFhybTFxTFBUUVFXZ00wbFE2NVcwU2xIYmZsZ1N4YnVFRldPeHFRR2ZpUTQ3dnJvWTdQUmlFRkdlTU5BbUNzSDZVOW1ZckdfWjFFaE1SRmJYQXA1RjJ5N242WEt6NTRGSmNleVlEUm5KWDRlU3AybmUtbGE5YU5CdV9kUXJaTi1vU0tQZ2dIUGtqUkFNa2Q3UGJIQzlmbDJaZmhobkNYOTA5T1NwbHltY29QdUFWbjRNNXpDbS1kTEtwZ2I5cFhsOXh0T3lHdGtYSVJsYzg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T09:20:00.000Z",
+    "detectado_en": "2026-12-15T11:22:53.983Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
