@@ -448,7 +448,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY1doVkdPV2dadGRQUnR1V2FydFBNZVlSUXU3N1lSVkE3ZTlFMmg2Y1VQRmYwMUJ4MHpUZ2h6ZXZISUlvN05QbWdFU2tWOXRUWDZEamhhRnF1X1hDNmltMEhhS3ZaNlJTVl92NFFkcFV1WDhxcmUzamxzWXZjOEpmR281eTJoMnBsWFhB?oc=5",
+        "titulo": "Alcalde destaca compromiso de financiamiento para tres proyectos de Puqueldón"
+      }
+    ]
   },
   {
     "id": "b3f9a0fe0bfdd1f6",
@@ -525,6 +534,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3B4cW5naTFCX0FNbXZvd0NRYWc2YzUzRHhfV2xPMDdUOElERjVoZllxR3czUmtaRmJvc1FQbDlmX2FCZENwSVpvWVRUeXZReFIyRHR4UE14VWZnR3VqanozenllWDNCQi1PXzZtTzlGVlUxdXhhZ01qeFdTdldBTlJleWh6dnYxMVNMcHB5M1IyMEhBNFVwMnlyek9mTG5fZmJNandXTDc?oc=5",
         "titulo": "Cinco escuelas municipales de Osorno alcanzan la Categoría de Desempeño Alto"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSHVaZVBicHVTU3RobVlBMGQxUWpXRTV1a0h4cEpMa2NKazVDbkt6dktiVDk3NzM0QWZqcUxHemhKR1NOczVOTlVoM3plUC15cmhOekQxSFotdENQOXp0WUREN0RwbkNuWHR1RDZRTGh1ZVpodUMwZzM5R1hwa2ZnV2FseTEydkVRZDJFRG0wb2tkSU9Ud1RIUTAzX3ZFaG5TRjJJM2ZyZ1M0eEp5cGlQNWt4QjdqcTQzS3ByajBPbGJKSUpjeEV2THA1SHRDT21vU1BoZUZvMHFBaHBZYmI0SHVoX05GNUE?oc=5",
+        "titulo": "Cinco escuelas municipales de Osorno alcanzan categoría de desempeño Alto en evaluación nacional"
       }
     ]
   },
@@ -1190,6 +1206,76 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 5
+    },
+    "duplicada_de": "f28a8affdb8af76f"
+  },
+  {
+    "id": "f28a8affdb8af76f",
+    "titulo": "Contraloría toma razón del Centro Tecnológico de Economía Circular en Los Lagos",
+    "resumen": "La Contraloría General de la República tomó razón del proyecto para el Centro Tecnológico de Economía Circular en la Región de Los Lagos. La iniciativa contempla una inversión superior a los $17.600 millones con un horizonte de ejecución de diez años. El centro será liderado inicialmente por la Universidad San Sebastián junto a un consorcio de universidades para fortalecer la innovación y transferencia tecnológica regional.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/contraloria-toma-razon-del-centro-tecnologico-de-economia-circular-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T20:54:04.000Z",
+    "detectado_en": "2026-12-15T20:54:07.586Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16SkhOS2RjT0hTa3NFbW85WkY0NXRzNHViVXZESTVpd0VTdnAwMmhwQ2w2dzVlTmE5SVVSLXlTb2REYTNWUmx1VkxveHNtYUZBaHlMZm83dmxVWXZNNlRadVYzUmY0N294Y0pZOTVQTzZkdzRMQnZ2aUhhd2piUQ?oc=5",
+        "titulo": "Región de Los Lagos inicia el primer Programa Territorial de Economía Circular"
+      }
+    ]
+  },
+  {
+    "id": "ee2619e478d070f5",
+    "titulo": "Diputada ingresará nuevos antecedentes a Contraloría por gestión en Hospital de Osorno",
+    "resumen": "La parlamentaria anunció que presentará nuevos antecedentes a la Contraloría y se reunirá con la ministra de Salud por la situación administrativa del Hospital Base San José de Osorno. La controversia involucra observaciones por compras fragmentadas y diferencias contables. Desde el recinto asistencial afirmaron que funcionan con normalidad y que el ejercicio financiero es ordenado.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/diputada-llevara-nuevos-antecedentes-del-hospital-de-osorno-a-contraloria/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T20:53:11.000Z",
+    "detectado_en": "2026-12-15T20:54:07.586Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
     }
   }
 ]
