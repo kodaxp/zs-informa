@@ -517,6 +517,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdXhCYS1sYmNJWjg0MURWRTVXNk56TFNFUmhqZXdtQzdfbFlYZjA4R3M5TFB2Sm1fOHBhOUJCaVR2QlIySllQc2I3d1lpTjFkUFBBd2w4aWREODZMOVNmRkUyRlNQVGxGSFg1akMwNGFmdnZhU2tIZnd3aGpzOHZPOWVpczB2RzB1NjFzbFBLVDVoaWhIVnB6bVhORnQwdlVyZEZsOXJyZ2I4dXFLVktkMU9xck1sRjdDQTN1cFk0bVNZa1VHWHktMUF4MDlqUQ?oc=5",
         "titulo": "Región de Los Lagos avanza en la creación de una herramienta para orientar la prevención y control del cáncer"
+      },
+      {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/salud-coordina-intercambio-de-datos-para-registro-regional-de-cancer/",
+        "titulo": "Salud coordina intercambio de datos para registro regional de cáncer"
       }
     ]
   },

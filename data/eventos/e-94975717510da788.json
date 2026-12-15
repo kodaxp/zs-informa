@@ -20,7 +20,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Miles de clientes permanecen sin electricidad en la provincia de Osorno debido a la caída de árboles y daños en el tendido eléctrico por el temporal. Las brigadas de emergencia realizan trabajos de reparación en las zonas afectadas y se programan nuevas interrupciones para el 15 y 16 de diciembre. El municipio habilitó el número 411 para reportar emergencias. Lo informó la distribuidora eléctrica y medios locales.",
+  "resumen_actual": "Saesa mantiene activos sus protocolos para pacientes electrodependientes y despliega 140 brigadas en terreno para recuperar el servicio eléctrico en la provincia de Osorno. Las labores se concentran en sectores como Las Quemas Bajas, Polloico, Pilauco y Tres Esteros tras los daños causados por el sistema frontal. La empresa no informó un horario estimado para la reposición completa debido a las condiciones de seguridad.",
   "cita_oficial": "Evitar zonas de riesgo, no acercarse a cables eléctricos caídos y reportar nuevas emergencias",
   "actualizaciones": [
     {
@@ -78,10 +78,18 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSGVIb0RRX0FQYjZ5VnQ1Z3hvNGl3amVPRXlBbXQ5a1JFdWNRR3VXWU1ta1JOVzZjOU1MMTE1YWhIa0k4enctclVhVmFCNjYtZTM1MVFhV0V4dmIzRk5WZDBpTElKVGg0R2tfcVlFODkwSW9QS2RRWXFWYmlud2NRbGdRYmVFNGViazJ2QllkRWJFRWRXX0ZXWHJRZXhuZ0wxQUN4cHNVdk9CNE9kNWYyYWZ3UmtxYTVyQ09STmdfWkpMWWk4?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-15T18:53:25.000Z",
+      "texto": "Saesa mantiene activos sus protocolos para pacientes electrodependientes y despliega 140 brigadas en terreno para recuperar el servicio eléctrico en la provincia de Osorno. Las labores se concentran en sectores como Las Quemas Bajas, Polloico, Pilauco y Tres Esteros tras los daños causados por el sistema frontal. La empresa no informó un horario estimado para la reposición completa debido a las condiciones de seguridad.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/saesa-mantiene-protocolos-para-atender-a-electrodependientes-durante-reparaciones-en-osorno/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-13T15:49:00.000Z",
-  "actualizado_en": "2026-12-15T12:22:36.000Z",
+  "actualizado_en": "2026-12-15T18:53:25.000Z",
   "fijado": true,
   "hasta": "2026-12-17T02:59:00.000Z"
 }

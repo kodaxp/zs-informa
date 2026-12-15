@@ -734,7 +734,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHFaeElPc2RVNnlwME1KeC04S1prUVp4Znp4cUdZczBZNkdzbTg5UktkanZIVlJDQ3ZWenE2eUhDOURHMzczby1UckJlX2lmSDZPVm9hM1J2U3JreTJuSE8xMU5QTnhpb3hJaml3THFhako2RlZyT3hzSkNtVGtFc1NNN1pWcVhNNEhhYlptcHY0QmdOX2ZtZHlvdFhfdU9tSE96SWhLcGlzb1VhSjF2NzRfbko?oc=5",
+        "titulo": "SISS evalúa sanciones contra Suralis por descarga de aguas servidas al río Rahue de Osorno"
+      }
+    ]
   },
   {
     "id": "0ce87a90db8bda9c",
@@ -865,6 +874,27 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ1I4dERoaTRZbzh3VlhFRWJnaUllSHA4RHoyT0hacXBRMEJtVHBEemdPM3B3eGVaTVMxVkpURUVPTUsxNWlYdUhRNW55RVNvd0pLSGR0NWRQRVFGSURrQkhJNEhFS0tuLVRXdU81MzdKYzZYN2wzaGFVeGVwVWpKR1h4bDRwMFg5NlJoS1hVWEhYOThueFQ3VmZNMFpfS0ZKMGs5a2xPNGJJRHV4MFkzSjVITk9KTmgtSGFpN2ZNb3UzS2NvNEZ2MkIxRGhoUQ?oc=5",
         "titulo": "Dos conductores fallecen tras choque en la Ruta 5 Sur, en Ancud; un camión con salmones se incendió"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0wtR2VkT2pPVmMteUJLc3BTcWlVUWhRTUZvQWdwRGxXVHJMWDBtZlJGUzlhajJ4NE1mSjIzTC0ydV96bk42eHpaalRoQXFYbDNBQms4aTVSX3JrOTJmMmR2Z1Vtdk5NanAxNndXdnZWZEFTSVFrUHZfQ0pESXRsR1hXLTZYeTdpUDEwdnlxcEw5T0EwNkc4d2x2cXNrbFJJ?oc=5",
+        "titulo": "Choque frontal de camiones y posterior incendio en Ancud dejó a los dos conductores muertos"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1URkFucWcxQmpzNTNMTElaak01QkI5OWNFZU1uRzhEcUJrVTJLbS1OR0EyYzB3ZmRITWZZZm1MdU9DV1BoZjRyZGFoRHdYU2d6S1U1N0hWUUhIWFFHRjVQS3VJQTl0dXhoWWM3RWxtSVg4S09KQWIycUJZVDFzUQ?oc=5",
+        "titulo": "Dos fallecidos deja colisión de tres vehículos en Ancud"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Central Noticia",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjhCYVZtdF95Y0wxaXFGTnNPd1VqWHBJbjNjTHg5YXJpNG9ScXBWMXUtbmxKM3dPYVE4ZGl3Qld6ZlZSenU4WURxOTBLaUJJM2J3TmN0OWswWDlLX1RSazdhZFRPUkgtajI0c09IV2tzdjhjME5aVzNHRjB6MktWZV9ncUY0YVBkdTl5MUF3?oc=5",
+        "titulo": "Accidente en Ancud: dos conductores mueren en choque de camiones y uno con salmones se incendia"
       }
     ]
   },
@@ -899,5 +929,160 @@
       "alcance": 3
     },
     "duplicada_de": "033e8c972ddd2b7b"
+  },
+  {
+    "id": "79ecfc21779fc511",
+    "titulo": "Saesa mantiene protocolos para electrodependientes durante reparaciones en Osorno",
+    "resumen": "Saesa mantiene activos sus protocolos para pacientes electrodependientes y despliega 140 brigadas en terreno para recuperar el servicio eléctrico en la provincia de Osorno. Las labores se concentran en sectores como Las Quemas Bajas, Polloico, Pilauco y Tres Esteros tras los daños causados por el sistema frontal. La empresa no informó un horario estimado para la reposición completa debido a las condiciones de seguridad.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno",
+      "rio-negro",
+      "san-pablo"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/saesa-mantiene-protocolos-para-atender-a-electrodependientes-durante-reparaciones-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T18:53:25.000Z",
+    "detectado_en": "2026-12-15T18:53:48.838Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-94975717510da788",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "fff92a567d2a9b77",
+    "titulo": "Decretan alerta roja por incendio forestal en Queilen",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "queilen"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjFWZDJXSlRBalFlQl9WbEZfdnRld0Q2ZHV5bmM2LUpjUU5XeHZGOElEWHNlTDR5akZHbXk2NGRYOVMyMTM3MXd6SnQ0QjVaanVGN0tDN2lZR3J4MzVrdFVVTlhCYXNUVGpRYTF3d0JhN09pQmJ2TkQ2TFZLellob09XNjdMTVFrMzMyaXo4MA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T12:02:19.000Z",
+    "detectado_en": "2026-12-15T19:34:02.134Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fff92a567d2a9b77",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "0e94600e4c45253b",
+    "titulo": "Coordinan patrullajes y prevención en puntos prioritarios de Puerto Montt",
+    "resumen": "La Municipalidad de Puerto Montt, Carabineros, la PDI y la Seremi de Seguridad Pública establecieron el terminal de buses y el Paseo del Viento como zonas prioritarias de intervención. Las autoridades realizan patrullajes diarios con drones en calle Antonio Varas y entregan recomendaciones de seguridad para las compras navideñas. Se aconseja no dejar objetos de valor en los vehículos y verificar puertas y ventanas.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/municipio-y-policias-coordinan-patrullajes-y-prevencion-en-puntos-de-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T18:52:59.000Z",
+    "detectado_en": "2026-12-15T18:53:48.838Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "3ce2bf467c7a0572",
+    "titulo": "Jornada sobre patrimonio textil Mapuche Williche en Rahue Alto, Osorno",
+    "resumen": "El evento financiado por el Fondart Regional se realizará este sábado 19 de diciembre, desde las 10:00 horas, en la Biblioteca Municipal de Rahue Alto. La actividad gratuita incluye exhibición de documentales, un conversatorio y un espacio de intercambio sobre el arte textil de Künkomapu.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/fondart-regional-financia-jornada-sobre-patrimonio-textil-mapuche-williche-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T18:53:11.000Z",
+    "detectado_en": "2026-12-15T18:53:48.838Z",
+    "vigente_desde": "2026-12-19T13:00:00.000Z",
+    "vigente_hasta": "2026-12-19T21:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "22d2f4a9019c66dc",
+    "titulo": "SENDA acuerda ampliar prevención de drogas y alcohol a 30 comunas de Los Lagos para 2027",
+    "resumen": "El Comité Interministerial Regional definió una agenda de trabajo para el próximo año que busca extender las intervenciones preventivas a toda la región. La planificación contempla nuevos estudios, abordaje de drogas emergentes y mayor cobertura en barrios focalizados.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/senda-y-gabinete-regional-acuerdan-ampliar-prevencion-en-los-lagos-durante-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T18:52:47.000Z",
+    "detectado_en": "2026-12-15T18:53:48.838Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]

@@ -1,0 +1,35 @@
+{
+  "id": "e-fff92a567d2a9b77",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Decretan alerta roja por incendio forestal en Queilen",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-15T12:02:19.000Z"
+    }
+  ],
+  "comunas": [
+    "queilen"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Decretan alerta roja por incendio forestal en Queilen",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-15T12:02:19.000Z",
+      "texto": "Decretan alerta roja por incendio forestal en Queilen",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjFWZDJXSlRBalFlQl9WbEZfdnRld0Q2ZHV5bmM2LUpjUU5XeHZGOElEWHNlTDR5akZHbXk2NGRYOVMyMTM3MXd6SnQ0QjVaanVGN0tDN2lZR3J4MzVrdFVVTlhCYXNUVGpRYTF3d0JhN09pQmJ2TkQ2TFZLellob09XNjdMTVFrMzMyaXo4MA?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-15T12:02:19.000Z",
+  "actualizado_en": "2026-12-15T12:02:19.000Z",
+  "fijado": true
+}
