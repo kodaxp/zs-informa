@@ -1332,8 +1332,8 @@
   },
   {
     "id": "ae1612314c30ce52",
-    "titulo": "Cochamó inaugura su primer Centro de Comercialización Rural en Llanada Grande",
-    "resumen": "",
+    "titulo": "Inauguran primer Centro de Comercialización Rural en Llanada Grande, Cochamó",
+    "resumen": "La obra beneficia a las familias cordilleranas con una inversión de $168 millones del Gobierno Regional de Los Lagos mediante el Fondo Regional de Iniciativa Local. El espacio busca fortalecer el emprendimiento local y potenciar la economía en los sectores más apartados de la comuna. La inauguración fue encabezada por el gobernador regional Alejandro Santana junto al municipio.",
     "categoria": "comunidad",
     "nivel": "medio",
     "comunas": [
@@ -1359,7 +1359,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/gobernador-alejandro-santana-inaugura-primer-centro-de-comercializacion-rural-de-cochamo/",
+        "titulo": "Gobernador Alejandro Santana inaugura primer Centro de Comercialización Rural de Cochamó"
+      }
+    ]
   },
   {
     "id": "f4d71762be87f9e3",
@@ -1450,6 +1459,38 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
+    }
+  },
+  {
+    "id": "6a36e929c26f5050",
+    "titulo": "Gabinete Regional se reúne con alcaldes de la provincia de Osorno en San Pablo",
+    "resumen": "Alcaldes de seis comunas de la provincia de Osorno y un representante de Osorno se reunieron con secretarios regionales ministeriales en San Pablo para abordar demandas locales. La instancia, encabezada por el Delegado Presidencial Regional (S), trató temas como proyectos de agua potable rural, mantención de caminos, conectividad y seguridad.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "san-pablo"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/gobierno-concreta-dialogo-con-alcaldes-de-la-provincia-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T23:26:52.000Z",
+    "detectado_en": "2026-12-15T23:34:34.707Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
     }
   }
 ]
