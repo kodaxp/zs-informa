@@ -834,5 +834,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "83125d90b9a66778",
+    "titulo": "Motociclistas realizarán recorrido navideño en Osorno en apoyo a la Fundación Ciudad del Niño",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd2tnTEZGeS1PZmFyckQ0SjhUcElyZXJ3aThJMS1LZkZKZW5xMGhKMjJqYnV1R1FyNkRaUnRnVG1lMVg2bGJFWk5RLXVrODZzVE9rU1hwNEFld1dkck9GY2VsWkt6bkttSncwRWc5OHZ0VXYxeTJDalZuYUdZNloteUhzb2N2WG9EMm5aemZLY1BqTWppMkpKa290anpTS21fTHNTQVhsZEduREhrU1h5M25tWGhGdGZm?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T19:47:18.000Z",
+    "detectado_en": "2026-12-16T19:57:06.653Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
