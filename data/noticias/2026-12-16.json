@@ -320,5 +320,36 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "30fdff71b898af6c",
+    "titulo": "Caravana navideña y entrega de bicicletas en Osorno el sábado 19 de diciembre",
+    "resumen": "La agrupación de motociclistas Big Red Machine realizará una caravana navideña y entregará 40 bicicletas a niños y niñas de la Fundación Ciudad del Niño en Osorno. La actividad solidaria se efectuará el sábado 19 de diciembre tras partir desde el sector Mirasur.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/agrupacion-de-motociclistas-de-los-angeles-llegara-por-primera-vez-a-osorno-con-la-entrega-de-40-bicicletas-a-ninos-y-ninas-para-esta-navidad/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T13:44:54.000Z",
+    "detectado_en": "2026-12-16T13:56:18.516Z",
+    "vigente_desde": "2026-12-19T03:00:00.000Z",
+    "vigente_hasta": "2026-12-20T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
