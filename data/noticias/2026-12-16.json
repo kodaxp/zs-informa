@@ -576,7 +576,7 @@
     "detectado_en": "2026-12-16T14:46:23.167Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-7dc6c18e59454460",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
@@ -893,6 +893,68 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 5
+    }
+  },
+  {
+    "id": "7dc6c18e59454460",
+    "titulo": "Corte de luz en sector oriente de Puerto Montt este jueves 17 hasta las 16:00",
+    "resumen": "Saesa programó un corte de suministro eléctrico este jueves 17 de diciembre, desde las 10:00 y hasta las 16:00 horas, en calles del sector oriente como Cerro Tronador, Volcán Hornopirén y Laguna del Laja, debido a trabajos de mantenimiento en las redes.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/saesa-realizara-este-jueves-trabajos-de-mantenimiento-de-sus-redes-de-distribucion/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T21:25:19.000Z",
+    "detectado_en": "2026-12-16T21:27:09.294Z",
+    "vigente_desde": "2026-12-17T13:00:00.000Z",
+    "vigente_hasta": "2026-12-17T19:00:00.000Z",
+    "evento_id": "e-7dc6c18e59454460",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "60dff932bd0e5542",
+    "titulo": "Invaden playa Mar Brava de Carelmapu, Maullín, con mil ejemplares de fragata portuguesa",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzZnM2dFNXRjOFgzWFZjdlZ6TWQzNmJXc0FRcEI2UDE3VElnWjd3MHMwWmtpUk9TeEg5MFZsWU1DTTRic1g2bFpUeFpJWG5GSXV6OTNtclFmeEY5RE9VR3pwbm5Kd3pja25xaUc2VTFQUnE2MXJUV0tIV2VpeEtGX092SmNoUnhad2kzV1gxNE1Jc1pYaGxRaVVobTRhdUhSQjkzcE1JQzJBLU1WZlZ5V0F3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T21:11:58.000Z",
+    "detectado_en": "2026-12-16T21:17:11.839Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-60dff932bd0e5542",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
     }
   }
 ]

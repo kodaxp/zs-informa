@@ -1,0 +1,44 @@
+{
+  "id": "e-7dc6c18e59454460",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Corte de luz en sector oriente de Puerto Montt este jueves 17 hasta las 16:00",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-16T21:25:19.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Saesa programó un corte de suministro eléctrico este jueves 17 de diciembre, desde las 10:00 y hasta las 16:00 horas, en calles del sector oriente como Cerro Tronador, Volcán Hornopirén y Laguna del Laja, debido a trabajos de mantenimiento en las redes.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-16T14:45:03.000Z",
+      "texto": "Corte de luz en Puerto Montt el domingo 20 de diciembre por 6 horas",
+      "fuente": "www.elrepuertero.cl",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1NJaUZvWnAyRmpIbXNPb0hfX3BZUjZyeEZCa1BzNVJqbFotZEYyYlpFS3R1dHo4Y283c0ctVHpmWU1zRXJtU3loSEJ4NmNtemxJTFE1eXdnMXE4dkRoa0JZQ3hjOTdQanlxUUpZZWZtZ25zaDRGNnlkd3FOUW9MX2o4QjYxc3JWWWNweEJZWTRpY1NtTEtJWEJ0OUhCWHBlN3llV25xX1NzdWRBZnh0SkVJbmp4MUxEZm8yZFc0UQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-16T21:25:19.000Z",
+      "texto": "Saesa programó un corte de suministro eléctrico este jueves 17 de diciembre, desde las 10:00 y hasta las 16:00 horas, en calles del sector oriente como Cerro Tronador, Volcán Hornopirén y Laguna del Laja, debido a trabajos de mantenimiento en las redes.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/saesa-realizara-este-jueves-trabajos-de-mantenimiento-de-sus-redes-de-distribucion/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-16T14:45:03.000Z",
+  "actualizado_en": "2026-12-16T21:25:19.000Z",
+  "fijado": true,
+  "hasta": "2026-12-17T19:00:00.000Z"
+}
