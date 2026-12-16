@@ -877,7 +877,7 @@
   {
     "id": "4e76d251bfdc5775",
     "titulo": "Prórroga por tres años de la concesión del terminal rodoviario de Osorno",
-    "resumen": "La Unión Temporal de Proveedores operará el recinto desde el 1 de enero de 2027 por un pago mensual de 624 UTM tras la aprobación del Concejo Municipal. El recinto recibe a quince mil usuarios diarios y proyecta una inversión superior a cuatro mil millones de pesos. La información fue difundida por Radio Sago y CLG Medios.",
+    "resumen": "El recinto funcionará desde el 1 de enero de 2027 bajo la administración de una unión temporal de proveedores por un pago mensual de 624 UTM. Se realizarán fiscalizaciones trimestrales para supervisar al operador debido a cuestionamientos previos de aseo y seguridad, proyectando inversiones superiores a cuatro mil millones de pesos. La información fue difundida por Radio Sago, CLG Medios y BioBioChile.",
     "categoria": "servicios",
     "nivel": "medio",
     "comunas": [
@@ -925,6 +925,13 @@
         "tipo": "medio",
         "url": "https://clgmedios.cl/regional/osorno-adjudica-por-36-meses-la-operacion-de-su-terminal-de-buses/",
         "titulo": "Terminal de Buses de Osorno operará bajo nueva concesión por 36 meses"
+      },
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/16/aprueban-concesion-de-terminal-de-buses-de-osorno-pese-a-cuestionamientos-y-errores-en-la-licitacion.shtml",
+        "titulo": "Aprueban concesión del Terminal de Buses de Osorno por 36 meses desde enero de 2027"
       }
     ]
   },

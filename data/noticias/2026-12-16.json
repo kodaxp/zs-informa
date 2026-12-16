@@ -351,5 +351,98 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "6b01236fb95708c4",
+    "titulo": "Aprueban concesión del Terminal de Buses de Osorno por 36 meses desde enero de 2027",
+    "resumen": "El Concejo Municipal de Osorno aprobó adjudicar la concesión del terminal a una unión temporal de proveedores por un pago mensual de 624 UTM. La medida operará desde enero de 2027 pese a los cuestionamientos por deficiencias de aseo y seguridad, estableciendo fiscalizaciones trimestrales para supervisar al operador.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/16/aprueban-concesion-de-terminal-de-buses-de-osorno-pese-a-cuestionamientos-y-errores-en-la-licitacion.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T14:07:57.000Z",
+    "detectado_en": "2026-12-16T14:16:16.039Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "4e76d251bfdc5775"
+  },
+  {
+    "id": "2f4881ab938bfbe4",
+    "titulo": "Curaco de Vélez comenzó el traslado de su basura a Puerto Varas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "curaco-de-velez",
+      "puerto-varas"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZVkzeWtmOWRhVHR5bFpvbVRQdmJnNWFwdzBkdHFpNnlnNXdYbDdEc0NsOWw5LUR5dldjem52Ul9JTmNtNFUtaThySWFfNlhHOWJvNWE2WTNTM3FRYmRwUTgzRjdtRVhTdzZuTmZXXzZsYll5cDExV0podDhTaHN6Y3VVYjhaVFdwbmVvTkFtSDZOVkRlY2taZk1YSlc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T14:00:56.000Z",
+    "detectado_en": "2026-12-16T14:06:18.230Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "64c4c08ed9a4f01c",
+    "titulo": "Llaman a postular y renovar Becas JUNAEB 2027 en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0ZZOHc1M0ZSYXBqMHJDaHJYTXVua2t0X3JuY2pteWl2TGxNYXNSSDJtZkF5U3Ezb2paczNXaDNYeXhhazNNdUhCY1RKT1F4NG9iNDJoNy1zM2o0Z3RUOFllVm9jSldjWXhkWHFMTEhWWEtSTllnNVpOTTRUcEhVLQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T14:00:00.000Z",
+    "detectado_en": "2026-12-16T14:06:18.230Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
