@@ -1028,5 +1028,34 @@
         "titulo": "Caravana navideña y entrega de bicicletas en Osorno el sábado 19 de diciembre"
       }
     ]
+  },
+  {
+    "id": "bae6f86bb08a19ac",
+    "titulo": "Región de Los Lagos lanza Empleo 360° para conectar empresas y trabajadores",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "https://www.mintrab.gob.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUUVjVTRtaWR4dFVjcDhrMW9JYjgtN0FwSExvLVVvN24zV0IxQlB1R0xJUm4xUWJYa0lQZThoOHRKZlhPSEhoak40cmhVTzJLc3NDbGZNU0ttQVl6ak9DdUtkRjlCUFR1cVV4QzgxM3h5RWJYWW85UmhDQ1BubXdDSUhyd01OMy1sanR5bTFxUXB3WEQ1aU8tcXR5UXg1ekdXRzJQLVQxMHdpOVlZU2ZTbWJ4WDlTbExYYzJHZTY0LUwtNnFnTjY1SVNYUEwzLW1ORjdSZWhfTG5QYmxKTktXVlFoMW5wNmVxMVlaRkZoSFhTemV1UDd3WWFRSGozMW52V0hHN0c2WkFpckhLZWt2dW1ROA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T16:20:40.000Z",
+    "detectado_en": "2026-12-16T23:07:54.671Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
