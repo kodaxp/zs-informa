@@ -1,0 +1,33 @@
+[
+  {
+    "id": "fd0d6630258349ca",
+    "titulo": "Suben los peajes en la Ruta 5 tramo Río Bueno–Puerto Montt desde enero de 2027",
+    "resumen": "A partir del 1 de enero de 2027 comenzarán a regir las nuevas tarifas para los peajes de la Ruta 5 en el tramo Río Bueno–Puerto Montt, con un reajuste promedio de 200 pesos. El peaje Troncal 4 Vientos subirá a 3.800 pesos para vehículos livianos. La informaci&n fue dada a conocer según la tabla oficial de la concesión.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/suben-los-peajes-en-la-ruta-5-tramo-rio-bueno-puerto-montt-desde-2027-diputado-ulloa-cuestiona-nueva-alza/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T03:10:34.000Z",
+    "detectado_en": "2026-12-16T03:24:53.037Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  }
+]
