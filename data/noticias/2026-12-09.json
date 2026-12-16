@@ -237,7 +237,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWEtWE1QTng0cnVKNmRENHZxQnJZelJLZGhHcHctRnN0RDhlSjVXcmNFN05VSVRWSFFoNjBfbURzdmctakR1Ri15QlgzOEdXUDg1VXh2a2FONklDaV9BWkkyVl9qd3hfOUdMNEN2UU1wSXBuNl9lcGlDRUdReExXZVBjV2QycFF4cFBYV0NudFJvcTF3UEt5MHRhWXZzOVd0VThpdQ?oc=5",
+        "titulo": "Familias de acogida compartieron sus experiencias en primer encuentro provincial de Chiloé"
+      }
+    ]
   },
   {
     "id": "0e6dd0491e24daab",

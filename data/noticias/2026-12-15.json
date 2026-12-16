@@ -1484,7 +1484,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd3Y4QzdIckFSaVZiOUxzblJmdDB6M28wTDNXUFd3YVhyaGhQLTRwdThvQkp5X244NzBmOS1oZ3hFTzVfcVF3LXNaR0EyV3ozZ3RVTXc1dm12V1dtR0QtendNZVh4b3lubTcyXzVlUjRwLWpXZXYwc1laOVRJOE81NlVpZjQtaVJZcVFfZ1JERV81anBHa0hBTFJiZWJ5NG9MUWtCMA?oc=5",
+        "titulo": "Barcaza Fortuna IX asumió el cruce Maullín–La Pasada manteniendo horarios y tarifas"
+      }
+    ]
   },
   {
     "id": "6a36e929c26f5050",

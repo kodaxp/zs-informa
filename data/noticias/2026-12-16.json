@@ -444,5 +444,160 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "239722c72784084b",
+    "titulo": "Ruta 5 cortada en Pupelde, Ancud, tras colisión y incendio de camiones",
+    "resumen": "Carabineros confirmó dos fallecidos tras la colisión y incendio de dos camiones de carga en el kilómetro 6 de la Ruta 5 Sur en Pupelde, comuna de Ancud. Equipos de emergencia trabajaron en el lugar. Las causas del accidente aún no han sido establecidas.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/carabineros-confirma-dos-fallecidos-tras-colision-de-camiones-en-ancud/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T14:52:57.000Z",
+    "detectado_en": "2026-12-16T14:56:18.420Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fc4ba49c8d81a90b",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "9c8a7d357bbc9f88",
+    "titulo": "Incendio afecta minibús en población Bonilla, Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNUtrdlUtbzVDbWp1b3oyWWN4TGZjVklRaXVSSVFkbTItMVZLMnZ3Nm5QcTZraXYtYkxwUktXQk1acHVZN29icFk0dmtrTUtjaVdmbnJoR2tWamEwUXJfdGVkY1hMNFZuNU10U1BwclhTSDFERldGd0E0cjNxdHZSQmQ3ZUNvTWM0S2ZHR1FJYlR2RGM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T12:59:08.000Z",
+    "detectado_en": "2026-12-16T15:06:34.377Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-a4b95db26ec0f2f3",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4aff2c63fd1a16be",
+    "titulo": "Implementan nueva ruta para camiones forestales en San Juan de la Costa",
+    "resumen": "Entró en vigencia un nuevo trazado para el tránsito de camiones forestales en los sectores de Panguimapu, Piutril, Pupanquemo, Huamputue y Cancha Larga en San Juan de la Costa. La medida incluye riego de agua en la calzada para mitigar el polvo y proteger los caminos comunales.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/16/san-juan-de-la-costa-implementa-nueva-ruta-para-el-transito-de-camiones-forestales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T16:07:50.000Z",
+    "detectado_en": "2026-12-16T16:16:46.991Z",
+    "vigente_desde": "2026-12-15T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "5307ea11370e2825",
+    "titulo": "Corte de luz en Puerto Montt el domingo 20 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ1NJaUZvWnAyRmpIbXNPb0hfX3BZUjZyeEZCa1BzNVJqbFotZEYyYlpFS3R1dHo4Y283c0ctVHpmWU1zRXJtU3loSEJ4NmNtemxJTFE1eXdnMXE4dkRoa0JZQ3hjOTdQanlxUUpZZWZtZ25zaDRGNnlkd3FOUW9MX2o4QjYxc3JWWWNweEJZWTRpY1NtTEtJWEJ0OUhCWHBlN3llV25xX1NzdWRBZnh0SkVJbmp4MUxEZm8yZFc0UQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T14:45:03.000Z",
+    "detectado_en": "2026-12-16T14:46:23.167Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "68b3bd424cb432be",
+    "titulo": "Corte de luz en Osorno el jueves 17 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2RvZW45YVJ1Q01GZkNGVUk4RnZJbVBDSVdxLW9oaUpoajdzSms5blpxVElvcmVhOE13ajEzcWE5MGdNLTB0bGZDbEh4cDhsMVZXWENJYndMcTBtOFg0OEFfZDI2WVVpbmhrc1BBMUZuT2YyT0FrajdPam12dW50dGpJMjRYaEl2cS1YS3U5V01XUlFiTWRJODJTRl9Uc19ld1ZXRlZ4czFSdlIzb3ZZVjNJVQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T14:44:43.000Z",
+    "detectado_en": "2026-12-16T14:46:23.167Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-94975717510da788",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

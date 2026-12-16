@@ -20,7 +20,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Saesa mantiene activos sus protocolos para pacientes electrodependientes y despliega 140 brigadas en terreno para recuperar el servicio eléctrico en la provincia de Osorno. Las labores se concentran en sectores como Las Quemas Bajas, Polloico, Pilauco y Tres Esteros tras los daños causados por el sistema frontal. La empresa no informó un horario estimado para la reposición completa debido a las condiciones de seguridad.",
+  "resumen_actual": "Corte de luz en Osorno el jueves 17 de diciembre por 6 horas",
   "cita_oficial": "Evitar zonas de riesgo, no acercarse a cables eléctricos caídos y reportar nuevas emergencias",
   "actualizaciones": [
     {
@@ -86,10 +86,18 @@
       "url": "https://clgmedios.cl/regional/saesa-mantiene-protocolos-para-atender-a-electrodependientes-durante-reparaciones-en-osorno/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-16T14:44:43.000Z",
+      "texto": "Corte de luz en Osorno el jueves 17 de diciembre por 6 horas",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2RvZW45YVJ1Q01GZkNGVUk4RnZJbVBDSVdxLW9oaUpoajdzSms5blpxVElvcmVhOE13ajEzcWE5MGdNLTB0bGZDbEh4cDhsMVZXWENJYndMcTBtOFg0OEFfZDI2WVVpbmhrc1BBMUZuT2YyT0FrajdPam12dW50dGpJMjRYaEl2cS1YS3U5V01XUlFiTWRJODJTRl9Uc19ld1ZXRlZ4czFSdlIzb3ZZVjNJVQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-13T15:49:00.000Z",
-  "actualizado_en": "2026-12-15T18:53:25.000Z",
+  "actualizado_en": "2026-12-16T14:44:43.000Z",
   "fijado": true,
   "hasta": "2026-12-17T02:59:00.000Z"
 }
