@@ -1523,5 +1523,67 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "3b24bb522ef71b2b",
+    "titulo": "Informan horarios y detalles de la Temporada de Piscinas en Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Vacanudo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWgwTU8zc2RIbEl2cTR4RkRpYkgxR2dsQjExV3IyV1FsblB3NDd2VU5aeHNXaUh4Qnc4YXQ5cHNxeEJqa0F6MDNPd09OdHViOEJfeFYwZVFPdnBQSWxoa2RfRHFfcTlfSTdkd1FwVjBWWGtucDdtY0lZWndtS3JiN2M1Si1YZDhBV1JnWndOTGFDanB2Z3JQakxocE9oUUhvd0xReGs1YVpuaERxY1Jkb256Zkx1aW1sc1d4S29IM09vZEhs?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T23:58:12.000Z",
+    "detectado_en": "2026-12-16T00:04:33.450Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "88f70f8d3b878747",
+    "titulo": "Startup Lab Patagonia abre convocatoria para acelerar startups biotech en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Sustentable",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSnBNYVJwZlVhN1RGUFdFamdlcnU2T3VDc2ZNWkZzVGUwNnJiVlBBQUJOTDN4RU1qN2VyYTlaZWtWYkN5WWVYZ0liYU5CWmpFczBpXzY1OUFya3FpTWZ6aldFNFFJSkR1bWdydkhJY0Zhelc2VWxmNjZyVk1wYzFmUE0tTzNMLXgyWDByYzNpTUwwbnRHZ3kwUkQxT1dKTFJYZXM1d2RIVk9DUklFVDBhRVp0MjFqOVhkR1J3VTJkbk9jM1JodXNZag?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-14T20:07:53.000Z",
+    "detectado_en": "2026-12-16T00:04:33.450Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
