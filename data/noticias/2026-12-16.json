@@ -287,6 +287,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQy1qVlJGdHlaVGZrODJ5Wlg5ZUx4TFRjOGNzZ09SaFkySmc2Umc5QzBodHM1ZnBaenRfVzhhc1MtbnFPT1R3ZF9pTHdMaXFtYnN2UHFHSUFmTzc5X2pOUTdHWFpYWGhkRGpsV0t2N1BJbVE?oc=5",
         "titulo": "Nuevo equipo permite retomar mamografías en Hospital de Purranque"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNenBBSFFwSHJRNEdBRGJGeGk2WTZTNHMzUlFYNDhXSXU5YVNYSS15RVJLOG9MNFk3U1NkV3dxdFN1M1lYcXpyY1ByNERidlVLZ2dsZ3RmRXJzU3VyTWNfZ3F0aU9UbzhJVjlxek1oTjFpR0hWdnpwUm5xWU92SXBoaEZ2MmZvT1RiS3N5TE1YbHEzX1o5ZmVDbVdLcXZvYU01MU51MlRZa0xBcUo2SE5CdmpKdm9INENnNTRxdlkwN1R5UW5LTGQ1X2FtWkVyZDM1VDJkSWR3VQ?oc=5",
+        "titulo": "Hospital de Purranque retoma realización de mamografías con nuevo equipo de $267 millones"
       }
     ]
   },
@@ -662,5 +669,41 @@
       "alcance": 4
     },
     "duplicada_de": "4e76d251bfdc5775"
+  },
+  {
+    "id": "8a8768b200aaf187",
+    "titulo": "SMA abre nueve procesos a empresas por superar límites de biomasa",
+    "resumen": "La Superintendencia del Medio Ambiente inició procedimientos contra dos empresas tras detectar incumplimientos en centros de cultivo de choritos. Las compañías disponen de 15 días hábiles para presentar un Programa de Cumplimiento o 22 días para sus descargos.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "curaco-de-velez",
+      "ancud",
+      "quinchao",
+      "quemchi",
+      "puerto-montt",
+      "calbuco"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/sma-abre-nueve-procesos-y-da-plazo-a-empresas-para-responder/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T16:53:01.000Z",
+    "detectado_en": "2026-12-16T16:56:39.632Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
