@@ -364,7 +364,8 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "duplicada_de": "ac710cc496ce316d"
   },
   {
     "id": "6b01236fb95708c4",
@@ -987,5 +988,45 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "ac710cc496ce316d",
+    "titulo": "Caravana navideña de motos en Osorno el sábado 19 de diciembre",
+    "resumen": "La agrupación Big Red Machine realizará una actividad solidaria para entregar 40 bicicletas y aportes a niños de la Fundación Ciudad del Niño. Los participantes se reunirán a las 13:00 horas en Valle Nevado 2121 y el recorrido comenzará a las 14:00 horas pasando por la Plaza de Armas y Francke. La información fue difundida por CLG Medios y Radio Sago.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/big-red-machine-llevara-aportes-navidenos-a-ninos-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T22:53:10.000Z",
+    "detectado_en": "2026-12-16T22:57:26.840Z",
+    "vigente_desde": "2026-12-19T16:00:00.000Z",
+    "vigente_hasta": "2026-12-19T21:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/agrupacion-de-motociclistas-de-los-angeles-llegara-por-primera-vez-a-osorno-con-la-entrega-de-40-bicicletas-a-ninos-y-ninas-para-esta-navidad/",
+        "titulo": "Caravana navideña y entrega de bicicletas en Osorno el sábado 19 de diciembre"
+      }
+    ]
   }
 ]
