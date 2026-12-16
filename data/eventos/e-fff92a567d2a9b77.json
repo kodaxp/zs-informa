@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Decretan alerta roja por incendio forestal en Queilen",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-15T12:02:19.000Z",
   "actualizado_en": "2026-12-15T12:02:19.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-16T12:06:22.663Z"
 }
