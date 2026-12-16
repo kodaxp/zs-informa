@@ -1625,5 +1625,68 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "ab24b94907aa86c6",
+    "titulo": "Pronostican lluvias por cuatro días en Puerto Montt desde este miércoles",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Megatiempo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRk9mM3hsU0JWN0lqejFKLWJoS0pVcWZvWWI5bnpnTVRFRnRMcmUtYXYyLXpCS3p6cnJNQ1VwN1RSRGNySVFYTlZXQ0FZcmlxbmJtWUVTWG1PU1Y4ekVlTFlKRk55Y2YzS0QzSVFNNU9UVW5hOFRheVN0SThyZWU5elZVemhXazdycnQwWmt5WWRjZW5LYWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-15T21:27:00.000Z",
+    "detectado_en": "2026-12-16T02:04:48.112Z",
+    "vigente_desde": "2026-12-16T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "2759ec5af3b39c6f",
+    "titulo": "Quinchao y Curaco de Vélez sin playas habilitadas para el baño este verano",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "quinchao",
+      "curaco-de-velez"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0dxaVBrUVZwQVBlMmV3S2lHYmY5M0UtYWRNNmtTSWc2c3RsWml4V2JGdEk1MF82R0haZDc0bVVXTTUxbWpDOGRQbkp5WURlWEdSbVBTcDVValNfbnlVN2oydEtZM2J4YnNncDRfajlpblBiQWJ0eUFwSWZlT1NqUG9lRVROdl9wdkNhMjVGZTIzRjNC?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T01:39:22.000Z",
+    "detectado_en": "2026-12-16T01:44:44.969Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
