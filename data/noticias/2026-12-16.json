@@ -91,5 +91,37 @@
       "urgencia": 2,
       "alcance": 2
     }
+  },
+  {
+    "id": "3615e08796b43aff",
+    "titulo": "Anuncian habilitación de 14 balnearios en la Cuenca del Lago Llanquihue",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas",
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85MVdzZTgwbEtMVWt5RVg4SkJyall3d2F6czNDNE80TjFuVk01dlJlbDVURkxVRzV1ZjcxcUtmZGNQTk1taG5TM1RaQWhvNS1aSGc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T10:01:38.000Z",
+    "detectado_en": "2026-12-16T10:15:50.620Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
