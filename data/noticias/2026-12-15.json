@@ -1721,7 +1721,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "VLN Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWHkwcWY3eUV5ZklNUk4xbTZaWXBWREQ2UUxnTGFEUDBFczBndVVvMDBkYjBCWnJDa3J6S082WUZIcFZOalR0ZWljME5GUjRLa0tMcjJuQXkwVld1WVdVcGluQkI4WGZOSUstd1VZei01b0JUU3lFLWhYS1dxRUwtNHlFWHpzbmdxeXRldlhrbk1zN2RDbHFZTEd2c3UwN21ibmx0UlNFRzhaQ012MmFySE9tZkpUTl9pOUdKWVBJbllRWnhGSkF5dnBEYw?oc=5",
+        "titulo": "Puerto Montt hoy: pronóstico del miércoles 16 de diciembre"
+      }
+    ]
   },
   {
     "id": "2759ec5af3b39c6f",
