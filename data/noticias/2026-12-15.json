@@ -1649,7 +1649,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXzc1WWw3bDJHSjBqYk5paHdENHlnUHMtMW0xdWE4NHRCVFVBWDZ4V0pheXhqTjdwd2h3dkwwMGp1dTZINjYzOGRRa3U4enRHamYwLTRrakduSW50dU14dlBCVG9SZDlUb2o0NzBZb25WNU1PaFBFUFZkampFbHFNLXM0aEk3UW9OaEpsMjNrN0V6RFFKVXh2bUlCM0FQY1FpUU5WQWdBUQ?oc=5",
+        "titulo": "SMA detecta sobreproducción en nueve centros de cultivo de Chiloé y Puerto Montt"
+      }
+    ]
   },
   {
     "id": "ab24b94907aa86c6",

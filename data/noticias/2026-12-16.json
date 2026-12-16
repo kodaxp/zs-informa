@@ -279,7 +279,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuQy1qVlJGdHlaVGZrODJ5Wlg5ZUx4TFRjOGNzZ09SaFkySmc2Umc5QzBodHM1ZnBaenRfVzhhc1MtbnFPT1R3ZF9pTHdMaXFtYnN2UHFHSUFmTzc5X2pOUTdHWFpYWGhkRGpsV0t2N1BJbVE?oc=5",
+        "titulo": "Nuevo equipo permite retomar mamografías en Hospital de Purranque"
+      }
+    ]
   },
   {
     "id": "8db0fb6a569c98b5",
