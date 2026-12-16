@@ -1183,7 +1183,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Publimicro",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZmRLRGQyUDlqaDYyNVJlQXhOck5xemFuZ0J3MGx3ZXhEQmxndVN2d3gzbm44ZFUxRFE3R19YSnJ2NjlqYjVncDBOcllCY21BQW5vNk80ZjQ1ODdMS2hoSjZrMDFaOHdTNTFsbVNONlhpVXBmaHpYU2ozajZodWpVX05VT3BYeXRDc1JrS2J1T2ZqdGJCWTh4QUtjeWltVmdVWmdEOGJTUkc1QndUU09rbm93R0xqVkRBT1hyRDRKVWlrRV9oLUpaTW9kU1diZXFTQmFCb2xDUDBva1ZBcElLbmgxbTZoeXM?oc=5",
+        "titulo": "Superintendencia de Medio Ambiente inicia procesos sancionatorios contra centros de cultivo de mitílidos en Puerto Montt y Chiloé"
+      }
+    ]
   },
   {
     "id": "8745f2a221cf9844",

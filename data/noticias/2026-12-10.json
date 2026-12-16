@@ -187,7 +187,16 @@
       "urgencia": 3,
       "alcance": 4
     },
-    "duplicada_de": "0b6fcb17a1c0cc63"
+    "duplicada_de": "0b6fcb17a1c0cc63",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHpMUl94RmhuMTgwQVQzLWpFeV9nMGdITG9aTVJKNUIzSG16NGdNcUpPZjFud2NPUnlrUGJmZVJKVkJnZ2hNQVUxSUo2b0ZveDMzR21ZdVdHTDBKMDVuTi1aWTRNcUxCZG9wMVUxUVRicHA0Y01ESHJBUGJsdzRweUJKdWdlYjdaY1NTYUxCT2E?oc=5",
+        "titulo": "Nuevo Hospital de Ancud inicia atenciones de especialidades y habilita farmacia"
+      }
+    ]
   },
   {
     "id": "b4ae4cff646be0c8",

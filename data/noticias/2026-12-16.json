@@ -123,5 +123,37 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "531a18bf88968af3",
+    "titulo": "Cuenca del Lago Llanquihue tendrá récord histórico de playas habilitadas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "llanquihue",
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOTlXU2NNTnZDMnU3cmFiUi1POExhQWNPemo5QlhOMlJpVEZjSnMzd0hNT0xlMVhfX2I2Q0J2NjhWSmhNMHBaMUNHaC1uTk9kMmd1enhjQ0NING1xX2JoZXQwdk1rdy1ucERobkVzYzlFbGpKWWVWdlczMFpQSTlhTnllbFRrRG9yNV9USklZc3ZUSTR4S05fa2VBTkkyYlJ0UmtuU3pKQjJGOTBkWEt4WVU1bW5DTW9tbDhfa01FUDItYkhsY1owX1BWRlRFT2dw0gHWAUFVX3lxTFBTamZFSUxMRDNiUl9DVG96d0pMc2g4TDBwMGVHb2d3bzBnc3BxYi1DZ0hFOVdtUEJQZ2NDdFRTVU5saHljdUtBek9jeEVkUDZ4Tng0bmJIUW9xTVgyY0l2Rm9vemNwNTFSb1h5QUNzLWMxeS1Pa1QzY2xGYnZsR2dZVjBTcXZmREtadV9jNnlhT1BiS1dhcTBGMnN6b1BGdklac2M2MWMyUjg4OVR4ekNhd3hIbzEyUHF1OXp4WEJadjl2dDM5M043VGs0SzJGWWgwUHpISmc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T09:30:00.000Z",
+    "detectado_en": "2026-12-16T10:56:20.711Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
