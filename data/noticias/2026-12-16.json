@@ -865,5 +865,34 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "dd5da3c516f16b1b",
+    "titulo": "Lanzan Plan de Protección contra Incendios Forestales en Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Conaf",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdmRvbVg5SzJIOEFhUm1xQUNGTThNOWJTWk04b2VGUllXb1JMX21pRGJEY1djT2xBcVc0ajlpTDY4Nl9tY0pId0xPWFcyVDFKMUZIMjZBRVlyR29qdTZNbVNuV1BzRmF1WkV3c0dyOHVjRDNpOW5XVFF2alVhdnJZOXZSaDdJMnZKYS16MWNzRXRyTUpnYkhKTjVnUmxWUUItM2RiN3laQ0hmSnoxNkd6XzNwYlFUUFVSc1VTVy1BYVRKRDRKZjdhUkJMOGNSWnBUVUFj?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T20:03:30.000Z",
+    "detectado_en": "2026-12-16T20:07:13.665Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
