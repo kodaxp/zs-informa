@@ -705,5 +705,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "4fce71f81426e8d4",
+    "titulo": "Contenedor cayó desde un camión en la cuesta Puntra de Ancud",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2ZRTEV2dEZKaWtRbU82T0d5N0tFcVg1ZmszTERoc09aT01nMEdISjlXdG4tbWZTTVB4eUFyQUJqb3dzc3VpOGR3UVphSFZPZTBiZF9XbXZlZUwzUjR0SVZYVkJDRzdEb2FZZDJETEo2TTN6SnlobHZ4RDZtNXZGUEhtWXgwTjVRdkVDNlhkYklYYV9INlVCTUc2VQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T18:07:39.000Z",
+    "detectado_en": "2026-12-16T18:16:45.832Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fc4ba49c8d81a90b",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

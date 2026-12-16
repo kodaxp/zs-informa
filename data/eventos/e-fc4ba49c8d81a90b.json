@@ -2,8 +2,8 @@
   "id": "e-fc4ba49c8d81a90b",
   "tipo": "ruta",
   "categoria": "emergencias",
-  "titulo": "Dos muertos en colisión y incendio en Ruta 5 Sur, Ancud, con pista habilitada",
-  "estado": "seguimiento",
+  "titulo": "Tránsito regulado en Ruta 5 Sur en Pupelde, Ancud, tras colisión",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Ruta 5 Sur en Pupelde se mantiene con una sola pista habilitada y tránsito regulado tras el choque y incendio de dos camiones y una camioneta. Equipos de emergencia y personal de las empresas realizan trabajos de despeje y retiro de los móviles. Las causas del accidente son investigadas. La información fue entregada por el delegado presidencial de Chiloé.",
+  "resumen_actual": "El tránsito se mantiene con una sola pista habilitada tras el choque e incendio de camiones que dejó dos conductores fallecidos. Equipos de emergencia trabajan en el despeje y retiro de los móviles en el sector. La información fue entregada por el delegado presidencial de Chiloé.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -43,9 +43,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/16/tenian-27-y-44-anos-camioneros-que-murieron-en-colision-en-ancud-eran-de-osorno-y-teodoro-schmidt.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-16T18:07:39.000Z",
+      "texto": "Contenedor cayó desde un camión en la cuesta Puntra de Ancud",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa2ZRTEV2dEZKaWtRbU82T0d5N0tFcVg1ZmszTERoc09aT01nMEdISjlXdG4tbWZTTVB4eUFyQUJqb3dzc3VpOGR3UVphSFZPZTBiZF9XbXZlZUwzUjR0SVZYVkJDRzdEb2FZZDJETEo2TTN6SnlobHZ4RDZtNXZGUEhtWXgwTjVRdkVDNlhkYklYYV9INlVCTUc2VQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-15T17:34:24.000Z",
-  "actualizado_en": "2026-12-16T16:21:59.000Z",
+  "actualizado_en": "2026-12-16T18:07:39.000Z",
   "fijado": true
 }
