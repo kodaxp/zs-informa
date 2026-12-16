@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Reportan presencia de fuego en casa en el sector poniente de Osorno",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-15T21:56:00.000Z",
   "actualizado_en": "2026-12-15T21:56:00.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-16T21:57:28.355Z"
 }
