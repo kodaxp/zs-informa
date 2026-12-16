@@ -501,8 +501,8 @@
   },
   {
     "id": "033e8c972ddd2b7b",
-    "titulo": "Cinco escuelas municipales de Osorno logran Categoría de Desempeño Alto",
-    "resumen": "",
+    "titulo": "Cinco escuelas municipales alcanzan Desempeño Alto en Osorno",
+    "resumen": "La medida afecta a las comunidades educativas de las escuelas Suiza, García Hurtado de Mendoza, México, Claudio Arrau y Escuela Rural Agroecológica Pichil. La medición considera los Estándares de Aprendizaje, SIMCE y bienestar de los estudiantes. Así lo informó la Agencia de Calidad de la Educación.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -550,6 +550,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSHVaZVBicHVTU3RobVlBMGQxUWpXRTV1a0h4cEpMa2NKazVDbkt6dktiVDk3NzM0QWZqcUxHemhKR1NOczVOTlVoM3plUC15cmhOekQxSFotdENQOXp0WUREN0RwbkNuWHR1RDZRTGh1ZVpodUMwZzM5R1hwa2ZnV2FseTEydkVRZDJFRG0wb2tkSU9Ud1RIUTAzX3ZFaG5TRjJJM2ZyZ1M0eEp5cGlQNWt4QjdqcTQzS3ByajBPbGJKSUpjeEV2THA1SHRDT21vU1BoZUZvMHFBaHBZYmI0SHVoX05GNUE?oc=5",
         "titulo": "Cinco escuelas municipales de Osorno alcanzan categoría de desempeño Alto en evaluación nacional"
+      },
+      {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/agencia-de-calidad-reconoce-desempeno-alto-de-cinco-escuelas-de-osorno/",
+        "titulo": "Agencia de Calidad reconoce desempeño alto de cinco escuelas de Osorno"
       }
     ]
   },
