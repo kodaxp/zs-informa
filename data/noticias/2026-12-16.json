@@ -630,5 +630,37 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "3363eaec4b86e65a",
+    "titulo": "Adjudican concesión del Terminal de Buses de Osorno por 36 meses desde enero de 2027",
+    "resumen": "El Concejo Municipal aprobó la concesión del Terminal de Buses de Osorno a partir del 1 de enero de 2027 por un período de 36 meses, estableciendo un pago mensual de 624 UTM. Durante la sesión, los concejales plantearon cuestionamientos por las actuales condiciones del recinto en aseo, seguridad e iluminación, y advirtieron errores administrativos en las bases de licitación.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/16/aprueban-concesion-del-terminal-de-buses-de-osorno-en-medio-de-cuestionamientos-por-su-funcionamiento/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T16:36:36.000Z",
+    "detectado_en": "2026-12-16T16:46:51.079Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "4e76d251bfdc5775"
   }
 ]
