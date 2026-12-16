@@ -29,5 +29,67 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "80edd1415b17d926",
+    "titulo": "Corfo activa programa PTI Los Lagos Circular para impulsar la economía circular regional",
+    "resumen": "Corfo Los Lagos y el Gobierno Regional iniciaron el programa PTI Los Lagos Circular en Puerto Montt, con una estrategia de tres años y 120 millones de pesos para su primer año. La iniciativa busca conectar a grandes industrias con pymes mediante ecodiseño y valorización de residuos, y se suma a la toma de razón de la Contraloría para el Centro Tecnológico de Economía Circular en Arena Puerto Montt.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/economia/corfo-activa-programa-para-conectar-industrias-y-soluciones-circulares-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T08:53:30.000Z",
+    "detectado_en": "2026-12-16T08:55:33.842Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "9ac19219588394e2",
+    "titulo": "Obras de mejoramiento en calle Chillán de Rahue, Osorno, alcanzan 97% de avance",
+    "resumen": "Consejeros regionales inspeccionaron los trabajos en cuatro cuadras de calle Chillán en Rahue, Osorno, que incorporan nuevas veredas, iluminación LED, cámaras de seguridad y mobiliario urbano con una inversión de 1.456 millones de pesos. Las obras finalizarían durante enero, con plazo contractual hasta el 27 de dicho mes.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/consejeros-regionales-inspeccionan-obras-de-calle-chillan-que-registra-97-de-avance/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T08:53:16.000Z",
+    "detectado_en": "2026-12-16T08:55:33.842Z",
+    "vigente_desde": "2026-12-16T03:00:00.000Z",
+    "vigente_hasta": "2027-01-28T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
   }
 ]
