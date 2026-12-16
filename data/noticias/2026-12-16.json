@@ -736,5 +736,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "e6d03bd0c0aa718a",
+    "titulo": "Pronóstico de tormentas para este jueves 17 de diciembre en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2UzZG5QQ0EyVjlaUEZTd3NMbGpCRzF0cmpveFlJRmZVTFMxT3BEVHQxN3dYRHotbzdTT1NjSWg4U3pTcGF4TWlld0llSFUyNi1yM2tOQmJCVlFhb0dhQ0hmTkFQYU5ic19fRVFVckxjSTd5OEtCTldvTGdVVWZTaWhnQmNPZ0VQbm9JMmx5MW42QmFuNEZ1U2d4LXJrdlM3TlB2TDFybUc1SEk0MnhHcldYRmhaM0FmZ2hGbzFJNGZXUDI2X1Nz?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T18:44:43.000Z",
+    "detectado_en": "2026-12-16T18:46:51.974Z",
+    "vigente_desde": "2026-12-17T03:00:00.000Z",
+    "vigente_hasta": "2026-12-18T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
