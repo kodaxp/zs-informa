@@ -242,7 +242,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/ejercito-retira-puente-mecano-en-san-juan-de-la-costa/",
+        "titulo": "Ejército retira puente mecano en San Juan de la Costa"
+      }
+    ]
   },
   {
     "id": "aac8a55ca5b0dfc4",
@@ -1688,5 +1697,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "ebf3b246c7d23295",
+    "titulo": "Terminal de Buses de Osorno operará bajo nueva concesión por 36 meses",
+    "resumen": "La Unión Temporal de Proveedores encabezada por Servicios Generales Carlos Patricio Ulloa EIRL se adjudicó la operación del terminal por un pago mensual de 624 UTM. El contrato inicia el 1 de enero de 2027 tras la aprobación del Concejo Municipal. El municipio proyecta una futura inversión superior a cuatro mil millones de pesos para mejorar el recinto.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/osorno-adjudica-por-36-meses-la-operacion-de-su-terminal-de-buses/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T02:53:39.000Z",
+    "detectado_en": "2026-12-16T02:54:52.675Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "4e76d251bfdc5775"
   }
 ]
