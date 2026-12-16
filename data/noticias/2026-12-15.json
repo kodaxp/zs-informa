@@ -497,7 +497,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yc040azM5S3Z1Z29QaHpnblR2dVZsZWI1UmNVcUlUWnZLOWktdjMyS0NRVTRzaGZMZVRhbDNjWmZ3R0hsblNnV2tocGNOd0hJOG54ZXVMNXNmam5Bck5iSTl6cWJsbzBqZkxQNFk0d2stNGg3dng2MzNBcmVFZw?oc=5",
+        "titulo": "Evacúan de noche a un paciente con infarto desde Ayacara a Puerto Montt"
+      }
+    ]
   },
   {
     "id": "033e8c972ddd2b7b",
@@ -957,6 +966,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2h5SGZ4V1o4SXhVY3hoY1lFOU1DZXBoOXFxaHhYRGx0NTNtZmUteUhvWjljQ0NNM25oVWZheW5IMFMzdTVySzA0LS1zOFowYlU3M085UmZjMGY5SllVYUIxMVlndW5fSHc3S0hPMGM5LVd3YUVPSnR0Q25kQ0Vsc1VjYnJRSXRpTHlpT3ZhSmw1WkFKNGJNOFdvd0Nmbmd4Z20taXlBS1JjWnFPZ0RkWG1DSW0yOVFKNmtKdjRMT1B5V3VGdkxj?oc=5",
         "titulo": "Videos | Trágico accidente en la Ruta 5 Sur: Conductores mueren y camión se incendia en Chiloé"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Insular FM",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObU9rUWRwM0VwTHBkcGMxWXAzVEVMaFU4bzlPbXo3bXRwc0dwWkJuWTgxODRfUkkzNFZlZHRkZ1pIT3ZSWFBZbmdKRnFER0g2X0ZFWlYxbzZxQnRNMUUwdXQ2VURldm5WcFlBMTlOODlCMDJFbUllNWFsa09HNkYyQ1V0R0M2bWgtcUhXMS1GRERQT1R5Rkt0T2JELTFEYVAwMzdaSC14MEhucDhpOS1LQ3VRSXdZUQ?oc=5",
+        "titulo": "Dos conductores mueren tras colisión entre camiones y camioneta en la Ruta 5 Sur en Ancud"
       }
     ]
   },

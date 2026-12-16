@@ -774,5 +774,65 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "ed63efeee03f1cc6",
+    "titulo": "Campaña preventiva llama a evitar niños lesionados por fuegos artificiales en Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd1NHc21WOXliaWoxWkZhWnVTMmdfNV9VZ2lWYjBiMHcxRlZSSWVLTFFjSUVlcFNUNDZ2T2I0Y1lrR3hYc2RtdnpYd2Q4ZTFZNFMydFU3YUhSSlJFczl1TmkzOGtRV1p6U1gybUNLdjg1YnY0c2c4VWV3ZWxCak9BcnlpLWRkZ2VrUDFfNHd6TmlITTVwa1hOdl9wR3V4UHNWT1Z0TXRwMjNwajZYVmZoZlZoMA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T19:16:36.000Z",
+    "detectado_en": "2026-12-16T19:27:02.899Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "4e2aaf4d30665814",
+    "titulo": "Pronostican posibles tormentas para este jueves en Osorno",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSEJpM28zUkRhRGxWNGZMLWhlZVBoN1pxWndXaHRESmpOTndyVEoxdXZPMnJ1Nll5V014dVNVN1M1M2o2QlZOdmVEbDNad1YwYVM1bWs4NVNxRk0weVNKRUc4dVVOeU5mNkhGSXR4bDN1WjVsek9qdkpEY0ZUcmNRTFR6RGpfVG1WZ1V6ZHhhWUkwbVQtR0hqekpUcFQ1WGVXdTczb0V4UU9wZGxyekJTemMxYV85Q0NOLWdtZA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T18:36:34.000Z",
+    "detectado_en": "2026-12-16T19:17:05.092Z",
+    "vigente_desde": "2026-12-17T03:00:00.000Z",
+    "vigente_hasta": "2026-12-18T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
