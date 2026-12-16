@@ -1585,5 +1585,45 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "59bd02bc8c4ea3f2",
+    "titulo": "SMA formula cargos por sobreproducción en ocho centros de choritos en Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGt6R1FxcU51d3lGdXNwR05OdUdhSTcxUUt2MUxDajl5QUxXWWtZN1JXUl9wYzM0ZUlfZ0NhNk1EZFctRVo3djk5T3hCcnJIR0E1aUxuWmJkYW9aYXJMSE1KX05WTmdBa3E0aVAyOU9JMTI4UjA0cTdnbm5zNUZMYw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T01:25:21.000Z",
+    "detectado_en": "2026-12-16T01:34:40.493Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
