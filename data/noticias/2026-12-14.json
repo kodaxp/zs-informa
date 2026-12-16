@@ -738,7 +738,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzRkcHppeVdmN18zazR6U1ZfcThTQnd6MzBRT0N3SldXRm5VTGdvRm1Nbmp1anY2NzdBQ3ZhNmVoeTg2SmFKbENLckEyVXQwbW44akFOUGNzWmJpQ0hLTnl3S19LeG0xQWVoNzZma1c1bTJJc3E3dFNnOHh2NXVocXhVcjlCNVctNk5yc3hzdzROeDlXaHc?oc=5",
+        "titulo": "Buscan a joven de 22 años extraviado hace seis días en Osorno"
+      }
+    ]
   },
   {
     "id": "5452a6e1589814c2",

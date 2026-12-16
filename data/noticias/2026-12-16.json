@@ -155,5 +155,161 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "01f990d04f03a1fe",
+    "titulo": "Derrame de combustible en Maullín genera accidentes vehiculares",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPazYxMHZmYk90SUJJYmtsRHVBbmhtcEJoc2R3TVVWUE1ROC1keHVNMDFpNlRqZzRNX08wOEVTcm5HcElVbmtFQm1IWVRwYWhKMWRFMGN1Z2lZSjZvNW5zWmZabGpkS2pUUVBNeDhscW5GN25VcXYtbVBhcmpvMDB6QnFWcVlrY3k5UlZEOXZLMTFLRWZEMF9nUlNtU0Z2QkhRNXhFSC1jX0doV2RPMmhya21mU283QlJXRm9J?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T12:37:04.000Z",
+    "detectado_en": "2026-12-16T12:46:03.244Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "ebb8d732a9d7a4ff",
+    "titulo": "Proyecto para reemplazar vertedero de Curaco en Osorno prevé diseño en 2027",
+    "resumen": "El diseño definitivo del proyecto para reemplazar el vertedero de Curaco en Osorno se proyecta para 2027, con una eventual licitaciñn a fines de ese año, según informó el municipio y el Gobierno Regional. La Contraloría notificó un plazo de seis meses para concretar el cierre del recinto actual.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/proyecto-para-reemplazar-curaco-preve-diseno-definitivo-durante-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T12:53:13.000Z",
+    "detectado_en": "2026-12-16T12:56:02.662Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "8f4fadfec2eee386",
+    "titulo": "Buscan a joven de 22 años extraviado hace seis días en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRzRkcHppeVdmN18zazR6U1ZfcThTQnd6MzBRT0N3SldXRm5VTGdvRm1Nbmp1anY2NzdBQ3ZhNmVoeTg2SmFKbENLckEyVXQwbW44akFOUGNzWmJpQ0hLTnl3S19LeG0xQWVoNzZma1c1bTJJc3E3dFNnOHh2NXVocXhVcjlCNVctNk5yc3hzdzROeDlXaHc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T12:51:36.000Z",
+    "detectado_en": "2026-12-16T12:56:02.662Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "duplicada_de": "c87cc711b97a2c24"
+  },
+  {
+    "id": "df8be1f4ef19946c",
+    "titulo": "Hospital de Purranque recupera servicio de mamografías con nuevo equipo",
+    "resumen": "El Hospital de Purranque volvió a realizar mamografías gracias a la incorporación de un nuevo equipo valorado en 267 millones de pesos. El Servicio de Salud Osorno destacó que la inversión beneficia a usuarias de toda la provincia para la detección temprana de cáncer de mama.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "purranque"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/hospital-de-purranque-vuelve-a-realizar-mamografias-con-nuevo-equipo-de-267-millones/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T12:25:47.000Z",
+    "detectado_en": "2026-12-16T12:36:02.965Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "8db0fb6a569c98b5",
+    "titulo": "Concejo Municipal de Castro aprueba licitación para mejorar el Terminal",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSFJjcVVnLUlWX1o3WWNZMTQ5OVhpNjJ6S2s3VW5BQWJHQmFqTk4temFvMzNFRUZBMkZMdE5POVJIYzBueVJ2aU5zNFJPY2twY2d0aHU1b0lqNzNHQjVNTHYxeHFYbjVQd1ZaTmo5RlI3bFIwY1RDdW5vVVFOVHhiZUZBbWtaUE1zOUlhZXJ3dHF2M0FWSk5mdkZNczJMT2F5NUVIYW9pWQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T09:53:16.000Z",
+    "detectado_en": "2026-12-16T12:56:02.662Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
