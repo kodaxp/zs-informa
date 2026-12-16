@@ -599,5 +599,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "f106706df7d6dbcc",
+    "titulo": "Ruta 5 Sur con una pista habilitada en Pupelde, Ancud, tras colisión",
+    "resumen": "La Ruta 5 Sur en el sector Pupelde de Ancud se mantiene con una sola pista habilitada y tránsito regulado tras una colisión que involucró a dos camiones y una camioneta, con un vehículo incendiado. Los trabajos de despeje y retiro de los móviles continúan en el lugar a cargo de Costanera SpA y Cermaq. La información fue entregada por el delegado presidencial de Chiloé.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/16/tenian-27-y-44-anos-camioneros-que-murieron-en-colision-en-ancud-eran-de-osorno-y-teodoro-schmidt.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-16T16:21:59.000Z",
+    "detectado_en": "2026-12-16T16:26:32.927Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fc4ba49c8d81a90b",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

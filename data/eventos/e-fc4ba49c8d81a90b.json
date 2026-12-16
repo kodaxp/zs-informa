@@ -2,7 +2,7 @@
   "id": "e-fc4ba49c8d81a90b",
   "tipo": "ruta",
   "categoria": "emergencias",
-  "titulo": "Dos conductores mueren en colisión de camiones y camioneta en Ruta 5, Ancud",
+  "titulo": "Dos muertos en colisión y incendio en Ruta 5 Sur, Ancud, con pista habilitada",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Carabineros confirmó dos fallecidos tras la colisión y incendio de dos camiones de carga en el kilómetro 6 de la Ruta 5 Sur en Pupelde, comuna de Ancud. Equipos de emergencia trabajaron en el lugar. Las causas del accidente aún no han sido establecidas.",
+  "resumen_actual": "La Ruta 5 Sur en Pupelde se mantiene con una sola pista habilitada y tránsito regulado tras el choque y incendio de dos camiones y una camioneta. Equipos de emergencia y personal de las empresas realizan trabajos de despeje y retiro de los móviles. Las causas del accidente son investigadas. La información fue entregada por el delegado presidencial de Chiloé.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://clgmedios.cl/regional/carabineros-confirma-dos-fallecidos-tras-colision-de-camiones-en-ancud/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-16T16:21:59.000Z",
+      "texto": "La Ruta 5 Sur en el sector Pupelde de Ancud se mantiene con una sola pista habilitada y tránsito regulado tras una colisión que involucró a dos camiones y una camioneta, con un vehículo incendiado. Los trabajos de despeje y retiro de los móviles continúan en el lugar a cargo de Costanera SpA y Cermaq. La información fue entregada por el delegado presidencial de Chiloé.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/16/tenian-27-y-44-anos-camioneros-que-murieron-en-colision-en-ancud-eran-de-osorno-y-teodoro-schmidt.shtml",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-15T17:34:24.000Z",
-  "actualizado_en": "2026-12-16T14:52:57.000Z",
+  "actualizado_en": "2026-12-16T16:21:59.000Z",
   "fijado": true
 }
