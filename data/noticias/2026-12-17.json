@@ -2722,7 +2722,7 @@
     "titulo": "Senapred declara Alerta Roja para Puerto Montt por tornado",
     "resumen": "",
     "categoria": "emergencias",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "puerto-montt"
     ],
@@ -2742,8 +2742,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-e25caa49384e6caf",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "critico",
+    "validacion": "pendiente",
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
@@ -2776,6 +2775,99 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 5
+    }
+  },
+  {
+    "id": "8099be88de035e43",
+    "titulo": "Senapred decreta Alerta Roja para Puerto Montt tras tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "CNN Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbmdtaTlfeXpyZGR2QktIaWxRMkRGRDVhOWZ0aGJ0eWxkb0RpZDZlUktWV1pGbVZmaEdTLWFUTzVOYlRMSVBiV3VVSkhQUTFyTy1yMzVRN0J4OERHMk1CSjZIVXNqamlQWTZCTHMzUXJpX2g2VzZscjlQVW1NcGhpWjhDNzQ4NW1vZE82LW1sbjZaWng5TnU4MHp6bElxZTVmbUxKSXJaMERmYUN2S3BUakFtMThrWGpnUUVLSGl2UC1PTlJLMEdJTGhRZWc3ZHFYdVBxVGJVQlBPeVFJRkRwMQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T23:05:44.000Z",
+    "detectado_en": "2026-12-17T23:11:30.936Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "0d09840e2757b1c4",
+    "titulo": "Municipio de Puerto Montt anuncia asistencia y ayudas habitacionales tras tornado",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Agricultura",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMzJpUGJPRDRRWUxYcUg4OWxlYXoxVTRocEhFWVVPbEZ3djBLTU1MaVJ0YXg5bEFVcW5HUE5nZ1d0MVd1dlRNazBWMkIyRDh6T1lrc2g1N2RlRWJHRDFfVVdXN0pKUmxEd0NJUnJNeFFDNzgyQnRTOTJyc3pwcV93UHFIRmg1cldEVFpYWV9NWEtRMkNoV0xzbzJGMDRKUVNoTm04Y0FqSFVWdC1ocWR5anBXNUxmMVFQXzhOVGtOVVRoWnhFcXZlbTNPZlo5RFhFUHh5RFh4b2NtZFVhZ1VlYkdQb0E3UWFmcmk1NERSMDViVUt4UE1CQWNyRmh3MG9p?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T23:01:12.000Z",
+    "detectado_en": "2026-12-17T23:11:30.936Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "ad0d825294c51011",
+    "titulo": "Senapred actualiza balance tras tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Pauta 100.5",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOenZkbHhNNUFzVGRtS2hyaXFMTDdfbkJUOURESTY2bDg3Zm11V2tsSTd2UGJFWElLbU15azhwUVU4X1o3bXM0c2RVTk5zWHBHTW04VG5mRzhZbm4yZEdrZnBNZUc2MDUzOS1MY0NTalAxTFVBdE5lbndVc0Vueks2NFR6b0t2eTZzYTJxV293b0tlTmlqT0k2em1YNnAxZXI2SktSOTNsYzZlNy0yRXl6bmFMd2d3NnQyY205MkQ4RjJSbnhQUzIzOUhBam9RWnNOX3dXTmpSUTExOGpC?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T23:00:38.000Z",
+    "detectado_en": "2026-12-17T23:11:30.936Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
     }
   }
 ]

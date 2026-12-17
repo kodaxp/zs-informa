@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Tornado en Mirasol y Puerta Sur, Puerto Montt, deja 76 viviendas afectadas",
+  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred declara Alerta Roja para Puerto Montt por tornado",
+  "resumen_actual": "Afecta a 76 viviendas en los sectores de Mirasol y Puerta Sur. Habilitaron el Liceo Politécnico de Mirasol como centro de acopio de 24 horas para recibir planchas de zinc, clavos, tornillos, madera, nylon y elementos de seguridad. Lo informó Senapred, la Municipalidad de Puerto Montt y Carabineros.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -89,11 +89,35 @@
       "texto": "Senapred declara Alerta Roja para Puerto Montt por tornado",
       "fuente": "24horas",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWE1QNEVyX3ItSU5rQmw2NjNOUHBhVVRpNjRidGRGZW45OFhaR0ptc3ljdExJZWF0djI0NkJQMkRGcU1hMmdHX04yaHN2M2lXalktN2xVQmFmb1poUXFiUlptRC1UX0p0YWIwWnlJaUdialgyZ1JYLUJZbW8wMXQ5Z2RZWF9VVHQxTWpIQjB6NXBVNllJR1E00gGcAUFVX3lxTE82V2J2NWx2YWR2ckc2MjFOZHBGeUF0TWM3bTNpRWpTYlp1dXBFTlNYTFNqODlxbHozWHJLb1RjQW9NWHBrcjZMQWhPNlo4ZmNsak5MdGZKaEVCYVN0YXhXTXl6bkc2SUw3Si1DSUdTRkp0ZnRwWXhXQWYxOUNhUkxaZ0lrSWVzVmJsTWJYVWl5czlaU0lzNHpJSmx4RA?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T23:00:38.000Z",
+      "texto": "Senapred actualiza balance tras tornado en Puerto Montt",
+      "fuente": "Radio Pauta 100.5",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOenZkbHhNNUFzVGRtS2hyaXFMTDdfbkJUOURESTY2bDg3Zm11V2tsSTd2UGJFWElLbU15azhwUVU4X1o3bXM0c2RVTk5zWHBHTW04VG5mRzhZbm4yZEdrZnBNZUc2MDUzOS1MY0NTalAxTFVBdE5lbndVc0Vueks2NFR6b0t2eTZzYTJxV293b0tlTmlqT0k2em1YNnAxZXI2SktSOTNsYzZlNy0yRXl6bmFMd2d3NnQyY205MkQ4RjJSbnhQUzIzOUhBam9RWnNOX3dXTmpSUTExOGpC?oc=5",
       "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T23:01:12.000Z",
+      "texto": "Municipio de Puerto Montt anuncia asistencia y ayudas habitacionales tras tornado",
+      "fuente": "Radio Agricultura",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMzJpUGJPRDRRWUxYcUg4OWxlYXoxVTRocEhFWVVPbEZ3djBLTU1MaVJ0YXg5bEFVcW5HUE5nZ1d0MVd1dlRNazBWMkIyRDh6T1lrc2g1N2RlRWJHRDFfVVdXN0pKUmxEd0NJUnJNeFFDNzgyQnRTOTJyc3pwcV93UHFIRmg1cldEVFpYWV9NWEtRMkNoV0xzbzJGMDRKUVNoTm04Y0FqSFVWdC1ocWR5anBXNUxmMVFQXzhOVGtOVVRoWnhFcXZlbTNPZlo5RFhFUHh5RFh4b2NtZFVhZ1VlYkdQb0E3UWFmcmk1NERSMDViVUt4UE1CQWNyRmh3MG9p?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T23:05:44.000Z",
+      "texto": "Senapred decreta Alerta Roja para Puerto Montt tras tornado",
+      "fuente": "CNN Chile",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbmdtaTlfeXpyZGR2QktIaWxRMkRGRDVhOWZ0aGJ0eWxkb0RpZDZlUktWV1pGbVZmaEdTLWFUTzVOYlRMSVBiV3VVSkhQUTFyTy1yMzVRN0J4OERHMk1CSjZIVXNqamlQWTZCTHMzUXJpX2g2VzZscjlQVW1NcGhpWjhDNzQ4NW1vZE82LW1sbjZaWng5TnU4MHp6bElxZTVmbUxKSXJaMERmYUN2S3BUakFtMThrWGpnUUVLSGl2UC1PTlJLMEdJTGhRZWc3ZHFYdVBxVGJVQlBPeVFJRkRwMQ?oc=5",
+      "nivel": "alto",
       "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-17T22:43:00.000Z",
+  "actualizado_en": "2026-12-17T23:05:44.000Z",
   "fijado": true
 }
