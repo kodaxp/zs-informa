@@ -1174,5 +1174,149 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "e20214950fad8bea",
+    "titulo": "Evalúan daños tras fenómeno meteorológico en Altos de Mirasol, Puerto Montt",
+    "resumen": "Bomberos y Senapred evalúan los daños en Altos de Mirasol tras un fenómeno que destruyó una vivienda y dejó una persona lesionada. Las ráfagas arrancaron techumbres y provocaron caída de cables y postes. La Dirección Meteorológica analizará los registros para confirmar el fenómeno.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/bomberos-evalua-danos-en-mirasol-y-meteorologia-analizara-el-fenomeno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:54:32.000Z",
+    "detectado_en": "2026-12-17T19:01:06.355Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "17d2083b1e9299fb",
+    "titulo": "Tornado de categoría EF0 deja 37 viviendas con daños y 5.700 clientes sin luz en Puerto Montt",
+    "resumen": "El paso de un tornado dejó 37 viviendas con daños, 26 en Puerta Sur y 11 en Mirasol, además de una persona lesionada. La Dirección Meteorológica confirmó que el fenómeno alcanzó vientos entre 105 y 137 km/h y 5.700 clientes permanecen sin energía eléctrica.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/al-menos-40-viviendas-con-danos-y-una-persona-lesionada-dejo-paso-de-tornado-en-puerto-montt-viento-llego-a-los-137-kmh/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:59:29.000Z",
+    "detectado_en": "2026-12-17T19:11:12.785Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Chiloé",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbUlldE5nbVJxb2hId3Y5UTJmMTVxWUhYc0I0aHhiR3cxVk5xbmE3X2JZNFBQNUV2UkkxVnB1YWJQdWpvSTQ0MVFMN25NdlFUMGpfb1NTLWEtNTl4RXdrS00zcUVBeGFaMVdsdFZSSmxYZzZOUk43Yy1wQ2xTcVZEbWlxWmdvWFA3RmZ4MHo4bkl6SndkbWNBdHNGenpoNlh3clpGQ1FDMXFPcjNZOGd5WHNaR2RPZENtMi1WVXpB?oc=5",
+        "titulo": "Tornado deja al menos tres heridos, 29 casas sin techumbre y miles sin luz en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "24horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZXMtcFJzSHRHcEtwZjdmSmlYamk3bWRjQXNpbFNCaUlYMHdCaTNQck9vOHhYSnNKN3g4V1g5MVJVUURTR3Fwck95QVN6d2JtOVZpelFNazZoeTBBOEJpQVZfckhHblJhZG9DTDdlZUhkX1pSNFE2VkZ5elg1RVJ4S21aWmt3amRUWTBRaVJURl9VZ2RaYVdVSUFsTjdFWXBf0gGmAUFVX3lxTE1Ya0lfVk5vV3pXeWlYcloxZEdSVTllYUxEYmpmRThyYTJIN3NseHQwVVFiTzM1c3BUYlRsdWEwM0VJTFc4QkNUZzA4MzlqNFM1NzZCUGE1dWZMaWpJUFlBTkM0ai0xaEQyc2tXOUd4N2VWdkNpbGtzSmstYlNzaHROdjU3Z1BJMGluWGdyTktKdVRRdU5wcWNad3NtWDBCZlBueFJzOUE?oc=5",
+        "titulo": "Tornado en Puerto Montt: confirman fenómeno y revelan la velocidad que alcanzaron los vientos"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObTR6M254elVld01Dc29IblRmMl9TRzZGTU1qOXlKYjNxX1paRHFlcXltRUZnaFQwc0hzaF9qZ2VEbUtzQi1LMzN5cnFWVzVxc19lLVNRbDNJNVE1TTRsdkpBTFh0MnNQdk1tNlJsS09lZEJlcFNxTUhhNFNXTWVxbnlkbmh4Q29PQWR3alp0d2twWEltWW1Mb2JUcWpOZw?oc=5",
+        "titulo": "Tornado arrasó con 37 viviendas y causó estragos en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Chilevisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRnBtOWRTWU1mZjN0cVBHZmY0Q0RVbERCLWI1Z3hOTlpGbHFOU3JrTGx5LUJpX0wzNmhOa0pZYUpCN0lBaEhNZUZsRjhjeFUtX1BuZC1aU3VyMEJLcjR3bVo0VW9YNkRfcTlTazJSTVRYNDJJcUZ5TDJuUVV0elJ4NGdFT0tHWnNuRmhpczB1dFQ0STFzMDNNaUE1c0MzcjQxV2pjMGw1Zlh4QTBuMUcyZEpwdExpNTE4RC1oVjMzeS1Za2N6d3RvaFZGWGtkWEROcllqN0ZnSE16VElPVHF6YTRzekZKYjV1UVNHLW93QQ?oc=5",
+        "titulo": "Dejó graves daños estructurales: Bomberos confirman 3 lesionados tras paso de tornado por Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Desconcierto",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZWwwRjlNS05MWlAyOUp0aXhLdm5Del9mWkhPQy1heHlNQVFEQ1JHV3JaU0QzNmJPZG1POVhPWDVzQ3ZLOHRTSHp0YmJ1cGFHQ1FEd1ZUaVl1aEtWeDItVS1NS1lzemZBbE5KSl9lNFZMMFdVZVY0YnJfSVMyWVdCNHgwTWxmNUw5UWVJNTdjMk14MF8xSjNLdGVhYkw4SE9PcFlGaU1pbE5rRW9aUE53ZkhKR3M1Qk1LSUxucWFrajA5UzBxQ3JBZWhGY2dudw?oc=5",
+        "titulo": "Tornado EF0 en Puerto Montt deja personas heridas y viviendas destruidas: revisa los videos"
+      },
+      {
+        "id": "google-news",
+        "nombre": "ADN Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWHhnRzdPUXJlS1ZTajV2cWxrYThuUC1Ndml3NE5NcE0zYTdBUHdRTzlXd0JXMjh4a0hXZVVYcG05Sm0yODhtTnloNFpRd182QnB5SUxPZ1RqR21uZzR5bUNNMEkwQUplamVtLWk3cFlNVkpkNmhsV1JQbzNick84V0tKZmdrRGRiUFU4amV5NTZsTGpINkM0THpLa1BUY0JDNjFQemxOUEFRWGJBUW82cDVmaTUzSk9yUER5UkpqSUpqdXBLdV9IWGRPX0xrNkxoOFR0UtIB6AFBVV95cUxOdXhfSk1Cb25DUmd0bTYxN0VuNkIyZVRtbEdERXRvYk9mQjRpbzZvSXg0TkpEYmxZT0s4NlZmYkNVbmhSejFuNDBlUXpLS05PSHNmZGV4VmVtV0NJOGxHSVpQS3kydjNaYXlzem56R2pnenlwNGM0VlpSZEUtTlBUS1MtUHo4aG5qa2tOVEZpRnlLZVFCaEV1THprOEhMU3NZNmNjaDNBczd6UUZBaVhsUEMtU3V1Rl9UdTVKbDN0T0o1V3hHS3poWElFNlhNbkx1WWdrTmp3bzdpQjl0c0dXb3J6S0pvdExG?oc=5",
+        "titulo": "Reportan posible tornado en Puerto Montt: registros muestran el paso del fenómeno por el sector Mirasol"
+      },
+      {
+        "id": "google-news",
+        "nombre": "TVN",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGNIRjFPMWJRaVlReFROSElBekE2dHdUelltS2tRWFRTMWZ4aUpwYmJpdUtIYk9sRmwxUndyREJjSnJROE1FYlBFMEFxTEZvZm15dHpZZHY3RWJHX0NyakZibzk3QUMyaDRNYkZaUFkxX3lFbFpJSHVrNTExNDl5Z0pqUVNwYlVSQTdzbXNqWHJkdU04YVNMWNIBngFBVV95cUxOWE4zSlhOVy02dEdrY3l4REZlLXZDNW1SNlZJQnVDLXJWX2dwMzN4bGUzdDhaV2VHNl8ySHJZUlFWQWFUek9DMEJ5T04wOWdBcXNDVlZUTVZsSk1seXVnWktGVDlndldiLUlyT2tiYnp5T3FybzRMTnlRVnBublVZLXFJV3drX2J3SmVxYTJJTzF2UnNsZDgxLUsxSnhaUQ?oc=5",
+        "titulo": "VIDEOS: Los registros de tornado en Puerto Montt que dejó al menos 35 viviendas afectadas"
+      }
+    ]
+  },
+  {
+    "id": "b4d15b0e2fbcefb2",
+    "titulo": "Voladura de techumbres, lesionado y corte de luz en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1AtUFh2V0x6cWFNdHFIZGFmT3EwdEM0TG1ZY0x6OXQxVDgzcXJlYWdxZ3dfeUlqRWhSZmRCTDZvSEgxOXlXVXV3S0JPMWNTMTlIYW8wY1pyRm5ObVJ5SDJRQTloaERqM0R5dHR1dHRwNUZRZ1NwQlNVMmFfVFVneg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:01:00.000Z",
+    "detectado_en": "2026-12-17T19:11:12.785Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

@@ -1079,7 +1079,16 @@
       "urgencia": 1,
       "alcance": 3
     },
-    "duplicada_de": "6c71674127b8f374"
+    "duplicada_de": "6c71674127b8f374",
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/los-lagos-busca-consolidarse-como-destino-estrella-del-turismo-nautico/",
+        "titulo": "Los Lagos busca consolidarse como destino estrella del turismo náutico"
+      }
+    ]
   },
   {
     "id": "5845fd98fafc7c40",

@@ -4,11 +4,15 @@
   "categoria": "clima",
   "titulo": "Vientos intensos con características tornádicas en Puerto Montt",
   "estado": "en_curso",
-  "nivel": "medio",
+  "nivel": "alto",
   "historial_nivel": [
     {
       "nivel": "medio",
       "desde": "2026-12-17T15:54:00.000Z"
+    },
+    {
+      "nivel": "alto",
+      "desde": "2026-12-17T18:54:32.000Z"
     }
   ],
   "comunas": [
@@ -17,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Tres viviendas registran daños en sus techumbres tras un aparente tornado en el sector Altos de Mirasol. Planchas de zinc y latas quedan esparcidas en las calles aledañas. Senapred califica el fenómeno como vientos intensos con características tornádicas, según la información de BioBioChile y Teletrece.",
+  "resumen_actual": "Voladura de techumbres, lesionado y corte de luz en Puerto Montt",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -83,9 +87,33 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWdBSDRPQUJuMVlIRXJuV0pobFU5Mi1iUTQyeHZaVmlabENIck82aVExRWZKUHZsUm0xNHZfTlRCelQzMm9GRzFqTk0tOHBEdXFKc0RDUXc0RnNQenZmWEVxTXlkTHlBa1NrRmtBb2RLUTIxUDNCUlN0Qk5IdXhFX1pYUm5JbVpUT1VhNlFWS1VnQXN3dWpGaTVQT1BLUQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T18:54:32.000Z",
+      "texto": "Bomberos y Senapred evalúan los daños en Altos de Mirasol tras un fenómeno que destruyó una vivienda y dejó una persona lesionada. Las ráfagas arrancaron techumbres y provocaron caída de cables y postes. La Dirección Meteorológica analizará los registros para confirmar el fenómeno.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/bomberos-evalua-danos-en-mirasol-y-meteorologia-analizara-el-fenomeno/",
+      "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T18:59:29.000Z",
+      "texto": "El paso de un tornado dejó 37 viviendas con daños, 26 en Puerta Sur y 11 en Mirasol, además de una persona lesionada. La Dirección Meteorológica confirmó que el fenómeno alcanzó vientos entre 105 y 137 km/h y 5.700 clientes permanecen sin energía eléctrica.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/al-menos-40-viviendas-con-danos-y-una-persona-lesionada-dejo-paso-de-tornado-en-puerto-montt-viento-llego-a-los-137-kmh/",
+      "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:01:00.000Z",
+      "texto": "Voladura de techumbres, lesionado y corte de luz en Puerto Montt",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1AtUFh2V0x6cWFNdHFIZGFmT3EwdEM0TG1ZY0x6OXQxVDgzcXJlYWdxZ3dfeUlqRWhSZmRCTDZvSEgxOXlXVXV3S0JPMWNTMTlIYW8wY1pyRm5ObVJ5SDJRQTloaERqM0R5dHR1dHRwNUZRZ1NwQlNVMmFfVFVneg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T18:29:34.000Z",
-  "fijado": false
+  "actualizado_en": "2026-12-17T19:01:00.000Z",
+  "fijado": true
 }
