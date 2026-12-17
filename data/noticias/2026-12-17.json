@@ -29,5 +29,99 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "4dd2c6c58ce3c1fe",
+    "titulo": "Ubican al hombre que estuvo con joven desaparecido en la línea férrea de Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQktVNkFmYmVnUXZsa1UzYXU0dW0zaERjQm1EMG1LdlNpN0h6dG5VLUNjaEpOYkt1OXNtcWVzdWs1dXJycU5CeVY5SjJSWlBkN0VoSFA1LTlxbC1PdXhFbzRaLXBQTEpZdE9NUXo4dm05eHJHRU1QRFVpYm1FVzIwdU43cjd0b0hZZnhxODRfbU9fMWFFN1JaY0pkczFmTHpNSGFTRg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T12:56:57.000Z",
+    "detectado_en": "2026-12-17T13:00:16.877Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "347557b24177e4f3",
+    "titulo": "IND coordinará nueva elección del Club Deportivo Bancario de Osorno",
+    "resumen": "El Tribunal Electoral ordenó repetir la elección de directorio del Club Deportivo Bancario de Osorno tras acoger una reclamación. El proceso será presencial, coordinado por el IND e incluirá la asamblea para nominar una nueva Comisión Electoral. La resolución fue dictada el 14 de diciembre.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/deportes/ind-coordinara-nueva-eleccion-del-club-deportivo-bancario-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T12:53:11.000Z",
+    "detectado_en": "2026-12-17T13:00:16.877Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "9416eec74dce9d3c",
+    "titulo": "Puerto Varas aprueba traslado del Juzgado de Policía Local a calle Los Tilos",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1NodmRvYTVGbnhrMktVYzZzTVROby1haGhMWmFLdnd5SGtESW4tRVNFSDM3bWlGTXo3Vl80UTgtSGdKSkZteUpacl9iMlBQcGlRVFozb1BjZVR5YXNGVmM3WEZTV3pfUzN2bERwS3hGMHVzRkZfeWpuOV9yS3ZiWVc4WEhranYwLUxyb0ZyOW8wRlVHbmstcW9TWWxmenVUVUdyWThXQmJVcXRGdWJLRkQwUnRuc2JWa01lNGUxVzl0ZUpnRW440gHMAUFVX3lxTE5nRE01NTRYS1pRMmFibXV4ZjEzUUViS1pSaGtZamFZUXVRMFBUZHFmcGQxSnZteWRMa1BzaFhnRkVfM2tvX2l5UkUzMmdwRGtjbUpSSkpzdGp6TzdseXl2SWpfZU5sT29kUEFnTUdVaWhEQzhPSUE2YU9XVU5Lb0M3a3doeUZPdGNqSWV3RS1qUGxVb1FLelZhNGZDLXVPS3RFZExNOU9TZFhiQUJRdDFxMExoZ1A2aGR0T0RocWFVT3k1V0tJeVdTRDZqRQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T11:19:16.000Z",
+    "detectado_en": "2026-12-17T13:00:16.877Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "2f4881ab938bfbe4"
   }
 ]

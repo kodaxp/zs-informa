@@ -429,7 +429,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1NodmRvYTVGbnhrMktVYzZzTVROby1haGhMWmFLdnd5SGtESW4tRVNFSDM3bWlGTXo3Vl80UTgtSGdKSkZteUpacl9iMlBQcGlRVFozb1BjZVR5YXNGVmM3WEZTV3pfUzN2bERwS3hGMHVzRkZfeWpuOV9yS3ZiWVc4WEhranYwLUxyb0ZyOW8wRlVHbmstcW9TWWxmenVUVUdyWThXQmJVcXRGdWJLRkQwUnRuc2JWa01lNGUxVzl0ZUpnRW440gHMAUFVX3lxTE5nRE01NTRYS1pRMmFibXV4ZjEzUUViS1pSaGtZamFZUXVRMFBUZHFmcGQxSnZteWRMa1BzaFhnRkVfM2tvX2l5UkUzMmdwRGtjbUpSSkpzdGp6TzdseXl2SWpfZU5sT29kUEFnTUdVaWhEQzhPSUE2YU9XVU5Lb0M3a3doeUZPdGNqSWV3RS1qUGxVb1FLelZhNGZDLXVPS3RFZExNOU9TZFhiQUJRdDFxMExoZ1A2aGR0T0RocWFVT3k1V0tJeVdTRDZqRQ?oc=5",
+        "titulo": "Puerto Varas aprueba traslado del Juzgado de Policía Local a calle Los Tilos"
+      }
+    ]
   },
   {
     "id": "64c4c08ed9a4f01c",

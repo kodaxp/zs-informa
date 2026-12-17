@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Camión en llamas en Pupelde, Ancud",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -43,5 +43,6 @@
   ],
   "creado_en": "2026-12-15T17:04:22.000Z",
   "actualizado_en": "2026-12-16T12:59:08.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-17T13:00:33.115Z"
 }
