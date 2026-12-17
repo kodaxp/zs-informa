@@ -1026,7 +1026,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Municipalidad de Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbkNwNWNELU1ITHZ1emlpSjNhOTZXVkZkdDdZa0d6czBhRnNLMUotdjgtQWdwMzBmRDdSLTR6QzRmdXlmdjN5T2JLMy1lLVZydEUyZF9maTVELVRQNGJla2hnZi1zakpKZVlNMFNPVmliSUtyaVFLUllyQ1JWSU5SUmRnMkpTLWRVS0ZfTHZWMDE5VTdvdFhYaEV3aVdSd3BybTYxWFI0cjc3TzZxbVE?oc=5",
+        "titulo": "Puerto Montt reforzará la seguridad vial con demarcación de 600 cruces peatonales"
+      }
+    ]
   },
   {
     "id": "ac710cc496ce316d",

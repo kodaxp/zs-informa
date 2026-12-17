@@ -542,7 +542,51 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWEpKRkZqcC1xREFzYkNlQ3BpRXVvOVM3d1o2NXZHTjYxeE9kaENBQm90bE83VXY3dVB4T1VTMFNTUW1QLW1zejk3Skc5U0dnTjJmOEZjb0gwSXFwd1BIbndxalNyU0FYN1F6SGFuZjhIUWNlazVXUWZOeWwwcmFxU2pmc2JBX3lUcURBQ3dhRlc0WVBtTTlJWDFKUVFFTTVsNzJfcG01em8tVUZUemNRag?oc=5",
+        "titulo": "Presunto tornado en Puerto Montt destruye una casa y deja una persona herida en Mirasol"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Página 7",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdXRkbTFxZmRlVV9XSzlJRWM2RDNzZk05c2FRSWV6VXNDNHZEckhud2cyd24wOUk3dmY5UFZVdW96bGpwbkE2RXJacjZYWjYwRnpsbVhBenBhT2pJdlVvem5ZS1RjZWZDWk1mcEM2ZU52b2hPSFdtYmNjZU1EcTlydFVjSWtFWkZtS1Q2aEttajNSUkpndGFhTVFiMW16ZU5MYjlVZXpfcmNfeXBBMU5wVGY2OTJZcWxobGxTbWFxOWJHdWtIdjVna3VLTGTSAdIBQVVfeXFMUDNPLUdOYXlybkhwNnhkYkNsUVBGNDU4eUVaUm85RG1tYko1SGEtNC1QZzZXcjNvYXFoOVpnTDBsaXhYQ25meFk0ejUwTEVhVGJlaHhwTUtycWtHVlBzT28yUHhqRjJQSE1PX1BWR18zSzZhNlhTbFFqc0FKT0xUa3U3ZnExWElEZ21Id1lxVDJ0M2tvYzl5a1ZkLS1UMW10YkZ5cDNabWJwdWkxVkFfUUJSZGtKa0tjYkVhbmFVWnpqN09Xb1p6NWJOVFpieDdjYlBn?oc=5",
+        "titulo": "Presunto tornado causó graves daños en Puerto Montt: confirman persona herida y una casa destruida"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Meganoticias",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZElKclJGZVdPU2lSUlZLTklJalBfMmpDZmE0enBySElabzdzcVBEaTQ2STY2NThoWUVrSzhwTTRfak9rYUxrVkotN2ZpUVY3UEpoU2p0OWRwNmk1ZVQyWlFCcXF6TmlEMklmVUpEVDJMdjNtQ3o3RmIxZHlobjVXWEpHQUJBVVJ6V3NjNElJT2lubjJIU0d1UkNIQ0JQem1NcTZ3cmRMYXNhUjZpLWZsSUhSLVV5MEVYc3lN0gHAAUFVX3lxTFB2c0tsTEtSSGthZEc0aHJIeFJlaUpCX2twOHdoTHpkQmFRdUxaN184dGt3aU9FT09ZTWhVcUtSNTNHZHlqU3JJMGZjZHVHbTF0VmZMZWg2akREemMxcWFrbFJNdTl5RzZBdW1qak9keV9TOThKZjdISUZkSGZxb3BmX0NUR2FHa1U5c3RBNTc4TzRwZ0FSRW5BRzh0c2pwbzVLcVFmb21MS1dsUWdqSFpBUkMtQVFzenNEM0p6bTZBcw?oc=5",
+        "titulo": "Reportan tornado en Puerto Montt que arrasó con techumbre de casas: Videos muestran magnitud del fenómeno"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd1ZWeWtfVGdnX3Z0VHloWXJiSnJUdmY2MkxKUDBONEJBcTBTUzcwS0tsRmNDbVpHZEgwV2hJRUkxbGxtTzlZVWxrcGF1TmFPeE1jUmMzdU9RYUpTVkkybmpJaWNTV2pPa2gtYUdLZkwwZ2JDWFMyUndjWU5mZkg1a2w4R19UZUc2Y1pRRS1MWVlOZmpWLUlXRUc1enB5Zm9GT1BqSw?oc=5",
+        "titulo": "[FOTOS + VIDEOS] Tornado en Puerto Montt arrasó con casas en sectores Puerta Sur y Mirasol"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Chilevisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnRoeUF1T0hwMnNFcU94clFscjBKVDJ1cDJyN0lvQ2UzcUdOZ19nbFQ2TEs3bnFEcnV2OGtpZ0ZreHYyWDM1WHZXZGNQUmtFVmVsbGhNbUZoa1hfWkRSUHJzYUp0QmRfZm8tdGNfSHlfcV92Y05zbzZNdTA4eXBLaEgwdDBIVC1hWW1SS3ZadTBlYzcwNjRLeVdpbDFwRWlwQnAtVEViRGtHLTRSZ25jcFhoLXlOY3YzQWNuTkVnajc?oc=5",
+        "titulo": "Registran potente tornado en Puerto Montt: Videos muestran voladuras de techos"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Desconcierto",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMFhXX0djZWZlY1ZtLXlGZi04UFoxeG9QNWxWVGh2cHN6aFVhZzhoeG5TVWZTWlpuQ1hjYU5mdlJpZzZLVDJTSkRiRWJkaFZkSEo1bFhxTnkxMmdQTnpKZHdUTkFuQnhINi04ZktpN0FiclAwWTR2Z0d6MHRsUV9QRExuM1BZRjF3TzA3QlNqNDdFNlMySV84dVFMTGdXY0JqdzhreGQ1T2xRRnNxWExKeWJ6UXE1cktXaF9mRmJ4enUtdEY1WVZtTDRReHcycEhhWmNLc0dzTTRJUVRjRHc?oc=5",
+        "titulo": "Posible tornado se registra en Puerto Montt: los videos del fenómeno que causó daños y personas heridas"
+      }
+    ]
   },
   {
     "id": "62d964f2d6fc8f63",
@@ -768,5 +812,76 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "3050dcffb93b075d",
+    "titulo": "Diez familias de Chonchi recibirán viviendas de emergencia este verano",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "chonchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc3E3bS1QYmVza0p0NVZqYmR5VFpDaHc0UUV3VXJyMVh2SC1vdTI0STFNMjV3NFYtaUNWX3dfYjdfWXllRUd3MkpZUTVFVzF6UzNERWFJQ21WTjlLMEVDNkxZaVBzVF9iMDFPdVhnNFlNU2lrWUtDblpEc1drbG1sanFpcFJURHdrTHB2TFh2QTBockJBTW9TTXNWRndvVC1WRzdfVS1B?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:04:02.000Z",
+    "detectado_en": "2026-12-17T18:11:00.132Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "d5651154e38af47a",
+    "titulo": "Reportan posible tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "24horas",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc0dDWEpHQ3BFaVFHZUJFY0FNOU9ZYmFyTXZadmxNdElVZnowdXQ3TDc3c3JNYlNTZG5nMGl6VmhxZkRQak1ndTZweVZ1dlQ5cTh3SU1YRkRabGs4TzgxenZpbTMwREdsc3ZPUER3ZElyVGI5YV9tODdDQk5XdjdsdEFiU1BfWXVXYmxSZ2dKdk1WN21RQzcxaG9iMDM3NDdW0gGmAUFVX3lxTE5mZVVqUHdxNF91UGRJcS1HZkJSenNveHh3OFU0X05kWlhrTHc2YW1fUWI0bWJuUENyaUZUZ3pUU3pVS0dXZGhhNWFhQ2lhUG1oY0dUNTBWMzIzR0lPVloweTJHd3ZHbGs5NHJmYWFOa1BjQlBNemdNTFowUDlrYmpxdzhIS3pPRVZnWW80Ty14WU51aWllRFdVbWp5VTF0Q20xYUEtYUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T17:58:00.000Z",
+    "detectado_en": "2026-12-17T18:20:58.452Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Teletrece",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRVMyeVFTd1BNcVdWZVNjSThFY2tIS3pWMVNaQUhSbG9rcXlvaXg2LXNHQ3B2X2NMUjVuem15U0tfWXlXTW83VEE0Tnl0SkJJZXNnakF3RE1DcC1MUGhacFIwWENxbm5qdEZ3SEliTGdPdGpOQkRfSWo4RkIwa0g0ZlUxZGVta1EzTmppa2g3RTRXdFN3YVN0UFNvVDlza3B0bWFoMHFwU3dVVjVtMDB6aG94bzVvTUIyWXVxOENoZw?oc=5",
+        "titulo": "Reportan tornado en Puerto Montt: Bomberos atienden desprendimientos de techumbres"
+      }
+    ]
   }
 ]
