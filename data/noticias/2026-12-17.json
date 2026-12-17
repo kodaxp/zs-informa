@@ -1718,5 +1718,191 @@
       "urgencia": 4,
       "alcance": 3
     }
+  },
+  {
+    "id": "e6b653ae53eeac32",
+    "titulo": "Municipio de Puerto Montt despliega equipos de emergencia por tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "elgong.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMlZWLTFEOHJCa0tmekR4Rk1GblQ5cXI5ZHk3eW5vOGYwM1Uxc1NVYndjT2loSlIwMENiWnBwR0JaTXZHaFlSaDFTR0J5V1dFUXFTV3FvOW40b2I4OTJxQkJoNEFYWjIxM1M5MDkzSG5fYXN3ZVMzd2ZPZmZLODQwVFJhbUF3U1VDcFBKTlRJRFg2cy1ZOUpZcU55SlZoUGlxQTduVTFWT2VidGU4RGtxWnhFX2lNNmxZYjhpbEd3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:41:41.000Z",
+    "detectado_en": "2026-12-17T19:51:06.630Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "2b3225b95e61d69e",
+    "titulo": "Tornado en Puerto Montt deja 55 casas dañadas y 7.500 sin luz",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4TGZHTllVV0EwWFVSdk0xeU1EQ3VzVjJaREhPQjBjQkw0UThheW5uV3Z1emlGUzJobXFiS0xoX3QyQ2o4MWNDaTVHaU85TjNSTF9VMUMxOWtyb3RNcFc1MUQ5bWZxNDVFV0xZYWtGMjlzZnJ5d283a3NJa2M?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:43:00.000Z",
+    "detectado_en": "2026-12-17T19:51:06.630Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "bcf8444edcce01ce",
+    "titulo": "Habilitan albergue en Liceo Comercial tras tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdVRGaE9KSkl4UmRWVjVjRlhCT1E3UVlSZTFGeGhwTm95U082Q3ROOWRzdlI0dW1XYlF3RlpEbXVuQ1F1RkZPaVM3eU5md2V0YUVrZHE5M1RnZWUyRTJORnpLcXRTVTA1NEktQTRLZ3ZIUG9STFQtd3JTNHpTMU40dG9QQmN6Vm1jSFk3eUVLLXBCVTdsVWFlS2IyWi1wblNoSzIyb2laWVNzOXZDLU1wZ25LWFJtMmwxNXhwR0hNNG1kTGZSZzNsU2hHby1uOU9Pbjcw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:45:01.000Z",
+    "detectado_en": "2026-12-17T19:51:06.630Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "00503c8ddbe3855a",
+    "titulo": "Tornado categoría EF-0 azota Puerto Montt con daños a viviendas",
+    "resumen": "Un tornado categoría EF-0 afectó los sectores de Puerto Sur y Mirasol en Puerto Montt, dejando 37 viviendas dañadas, una persona lesionada y miles de hogares sin electricidad.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/videos-fotos-asi-fue-el-tornado-que-azoto-a-puerto-montt-y-destruyo-cerca-de-37-viviendas.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:41:52.000Z",
+    "detectado_en": "2026-12-17T19:51:06.630Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "adc464e48ee929fb",
+    "titulo": "MeteoChile explica condiciones que generaron tornado en Puerto Montt",
+    "resumen": "La Dirección Meteorológica de Chile detalló que la inestabilidad atmosférica generó un tornado EF-0 en Puerto Montt con vientos de hasta 137 km/h, dejando 37 viviendas afectadas y corte eléctrico preventivo.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/meteochile-explica-condiciones-de-inestabilidad-atmosferica-que-generaron-tornado-ef-0-en-puerto-montt/"
+    },
+    "cita_oficial": "Resguardarse en sectores cerrados, mantenerse alejados de las ventanas y evitar el uso de vehículos si se presenta un nuevo evento",
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:41:33.000Z",
+    "detectado_en": "2026-12-17T19:51:06.630Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "6d8677ff5e1dc71d",
+    "titulo": "Registran tornado EF0 en Puerto Montt con viviendas dañadas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Periodista",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFg0WlRKMWVYb0ZHT09NUlBlTEhpMHdIX1EwaDBYLUNRc0hOQXloMEFTZ1pETlVNZHlmOGdrODVTa2wwSnJkbTFDSXktOTB1dTNsMGlNc2g5WEM2OGVaZTJyOUQzZ1NDUUhqQlZ0andIVkxMWXA2RGtMWDZtY29kbzIzMDNQYS1aWElOSTlSQlNTODFaUjliUTRWMlJGbzZNY2ZjeDd5TUU0X0dSNDZvVUFhV3UtLXo3UnR2MWlaVFhzbUFCdVdn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:38:18.000Z",
+    "detectado_en": "2026-12-17T19:51:06.630Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

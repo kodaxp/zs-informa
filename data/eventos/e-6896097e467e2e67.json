@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El paso de un tornado categoría EF0 deja al menos 37 viviendas con daños, una destruida y una persona lesionada. Siete mil quinientas viviendas permanecen sin energía eléctrica debido a un corte preventivo mientras equipos de emergencia y Bomberos evalúan los daños. El municipio coordina albergues para los afectados según informó Radio Sago, BioBioChile y Senapred.",
+  "resumen_actual": "El paso de un tornado categoría EF-0 deja viviendas dañadas, una persona lesionada y un corte eléctrico preventivo que afecta a miles de hogares. El municipio coordina albergues para los damnificados y habilita el Liceo Comercial. Así lo informaron Bomberos, Senapred, la Dirección Meteorológica y medios locales.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -191,9 +191,57 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMW45b2RiQ2p6UDhKZ2hUVHEwY2tsdnhnSU1CbG1hUm9YZVdwWHJuNjdDQ0hSaGV4RUpJaGZBRk9sanJHOGFkRHJzX0U0Wm1kWTc2cHNGeWplRW0xY1RtNndnMXVZTUZwMGVVOXRFcE8zTzRraDdyYnMwZkZIYjdfeHJQdDhQSzhsSnVVekZfYmZJVmMzZndwU3ozaTdJZXl2?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:38:18.000Z",
+      "texto": "Registran tornado EF0 en Puerto Montt con viviendas dañadas",
+      "fuente": "El Periodista",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFg0WlRKMWVYb0ZHT09NUlBlTEhpMHdIX1EwaDBYLUNRc0hOQXloMEFTZ1pETlVNZHlmOGdrODVTa2wwSnJkbTFDSXktOTB1dTNsMGlNc2g5WEM2OGVaZTJyOUQzZ1NDUUhqQlZ0andIVkxMWXA2RGtMWDZtY29kbzIzMDNQYS1aWElOSTlSQlNTODFaUjliUTRWMlJGbzZNY2ZjeDd5TUU0X0dSNDZvVUFhV3UtLXo3UnR2MWlaVFhzbUFCdVdn?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:41:33.000Z",
+      "texto": "La Dirección Meteorológica de Chile detalló que la inestabilidad atmosférica generó un tornado EF-0 en Puerto Montt con vientos de hasta 137 km/h, dejando 37 viviendas afectadas y corte eléctrico preventivo.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/meteochile-explica-condiciones-de-inestabilidad-atmosferica-que-generaron-tornado-ef-0-en-puerto-montt/",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:41:41.000Z",
+      "texto": "Municipio de Puerto Montt despliega equipos de emergencia por tornado",
+      "fuente": "elgong.cl",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMlZWLTFEOHJCa0tmekR4Rk1GblQ5cXI5ZHk3eW5vOGYwM1Uxc1NVYndjT2loSlIwMENiWnBwR0JaTXZHaFlSaDFTR0J5V1dFUXFTV3FvOW40b2I4OTJxQkJoNEFYWjIxM1M5MDkzSG5fYXN3ZVMzd2ZPZmZLODQwVFJhbUF3U1VDcFBKTlRJRFg2cy1ZOUpZcU55SlZoUGlxQTduVTFWT2VidGU4RGtxWnhFX2lNNmxZYjhpbEd3?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:41:52.000Z",
+      "texto": "Un tornado categoría EF-0 afectó los sectores de Puerto Sur y Mirasol en Puerto Montt, dejando 37 viviendas dañadas, una persona lesionada y miles de hogares sin electricidad.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/videos-fotos-asi-fue-el-tornado-que-azoto-a-puerto-montt-y-destruyo-cerca-de-37-viviendas.shtml",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:43:00.000Z",
+      "texto": "Tornado en Puerto Montt deja 55 casas dañadas y 7.500 sin luz",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4TGZHTllVV0EwWFVSdk0xeU1EQ3VzVjJaREhPQjBjQkw0UThheW5uV3Z1emlGUzJobXFiS0xoX3QyQ2o4MWNDaTVHaU85TjNSTF9VMUMxOWtyb3RNcFc1MUQ5bWZxNDVFV0xZYWtGMjlzZnJ5d283a3NJa2M?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:45:01.000Z",
+      "texto": "Habilitan albergue en Liceo Comercial tras tornado en Puerto Montt",
+      "fuente": "Diario De Puerto Montt",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdVRGaE9KSkl4UmRWVjVjRlhCT1E3UVlSZTFGeGhwTm95U082Q3ROOWRzdlI0dW1XYlF3RlpEbXVuQ1F1RkZPaVM3eU5md2V0YUVrZHE5M1RnZWUyRTJORnpLcXRTVTA1NEktQTRLZ3ZIUG9STFQtd3JTNHpTMU40dG9QQmN6Vm1jSFk3eUVLLXBCVTdsVWFlS2IyWi1wblNoSzIyb2laWVNzOXZDLU1wZ25LWFJtMmwxNXhwR0hNNG1kTGZSZzNsU2hHby1uOU9Pbjcw?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T19:31:41.000Z",
+  "actualizado_en": "2026-12-17T19:45:01.000Z",
   "fijado": true
 }
