@@ -2,8 +2,8 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en Puerto Sur y Mirasol, Puerto Montt, deja 37 viviendas dañadas y 7.500 clientes sin luz",
-  "estado": "seguimiento",
+  "titulo": "Tornado en sectores Puerta Sur y Mirasol, Puerto Montt, con 76 casas dañadas",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El fenómeno categoría EF-0 dejó una persona lesionada y destrozos en techumbres y cables. El municipio habilitó un albergue en el Liceo Comercial y equipos de emergencia trabajan en terreno. Lo informó Senapred, Bomberos y la Dirección Meteorológica de Chile.",
+  "resumen_actual": "El paso de un tornado categoría EF-0 deja 76 viviendas afectadas, una destruida y una persona lesionada en los sectores Puerta Sur y Mirasol. Un corte preventivo de electricidad afecta a miles de clientes mientras equipos de emergencia y el municipio coordinan albergues en el Liceo Comercial. Así lo informaron la Dirección Meteorológica, Senapred, Bomberos, medios locales y autoridades regionales.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -85,6 +85,14 @@
       "texto": "Registran tornado en Puerto Montt y viviendas afectadas",
       "fuente": "sabes.cl",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWdBSDRPQUJuMVlIRXJuV0pobFU5Mi1iUTQyeHZaVmlabENIck82aVExRWZKUHZsUm0xNHZfTlRCelQzMm9GRzFqTk0tOHBEdXFKc0RDUXc0RnNQenZmWEVxTXlkTHlBa1NrRmtBb2RLUTIxUDNCUlN0Qk5IdXhFX1pYUm5JbVpUT1VhNlFWS1VnQXN3dWpGaTVQT1BLUQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T18:31:56.000Z",
+      "texto": "Tornado en Puerto Montt destruye una vivienda y deja una persona lesionada",
+      "fuente": "La Tribuna",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVTRSUm12eUQtQmpnV01ab3dFWFJnWEZSZjFlcy1yZ01ib2haSWgyZmhhNDdSVjdtaU1qUlNFWnJvcHNvb2o3Unh3Y3o5RDNmc0JkTnlURk9iX0VRSUptVzFHcVZ5Mm9yWWwwUlpvYUY0RGV1Vnpydm5FRzJQMzVYZU5uclhMQnVDbC03VVdlZ1BxR2JCbS12cElfalUyWmhuMnlSTVBhV2dtTDhfelpMYlUxYUpZUnZMU0FqLWJndW1ycElPMXNFMDlR0gHSAUFVX3lxTE9LUjRXeHFkTUd5aFhxQ1Q3TGp2YWtveTVQYjRaejg4dmpJaEdNTmx6RlBYNk54WEEtQWNNTkE3bHZ1TWE4QU9vb2stbmRfMTZpRF9waWdxTXV2RTBpYlhpQVQ4dWRrT2NFYTQxcFRMaGhBV3lYWTJhSEZpZERwbHBzZXFzMXZBalkwbi1YUE8xTG5GMTg0OEtFWkRCRHNoRm5kXzNISGctaGJfX3JiMkk0VHdOWnB2UzFCMGlnN0xZSTZwSkdZUFRoeWlkVzhUVzhCdw?oc=5",
       "nivel": "medio",
       "oficial": false
     },
@@ -255,9 +263,17 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORjMwV3hhUXYwVWVsVzNON3NBZkxoWlBxN09HdUtISWk5WVcwRGpiS0t6NHJKc3Frc3pjbERrMXZMUzk5WjZrU1F3S19ZdzJiY2tDenFyVTRGMWZtS1loVlF6X3hCcERsR3FEU3BJdDZZaDh5d1NPUmh2MV9lSmtLRXhZSlpYM1Yxa2V2bWJzZGpmSlFVemlSSWdWM2hucV9fbnZTVDhwTjRSeHNmQ0FTaDV5cE5jMmFzYXNrcXhjdXlDNUpYQWplSExYczluTjVhWlJN?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T20:14:25.000Z",
+      "texto": "Aumentan a 76 las viviendas dañadas por tornado en Puerto Montt",
+      "fuente": "Radio Sago",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWZfQTNGUjBEWDZsVXpjOWltWjliVmJqa09SbktaSGlNOFc1eTVZV2VGcWItZ2J5NmZkeDdQSHNRUkV4WWtnNWpTUEZLX3p3Y0J6YVM1ajFWLWE0anJsQ09mT2VjVEk3TmxsUGZodGJXNl9tc2FkNlZpQnRDMkdCSHh5c2IteE9lWGdvSlJyQWhMV2Y3YVc5VmU0WExCZFE1MlBnQVdtVzlxcFZtMlk5TDB2M2VQTm9QMlNGc1NLQ3hsUQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T19:57:02.000Z",
+  "actualizado_en": "2026-12-17T20:14:25.000Z",
   "fijado": true
 }

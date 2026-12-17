@@ -1652,7 +1652,51 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Contraste",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSnUxWnNsM0x6NkNvWWtiOUgxSWZ0RVdUTm4yQnVNQUc0TC1rSmdPM2l3VVVJcWhqakJOMUVGV2tFQ3FKdlRranRhSFoxVU94WklTaXdfRW90aHdDTjZaVWtaZzVkbkNCUW5WRHctV1FCRkhKYTdQRE1ENHZBeUx6c1d2em16VXhhejJIYmRGU0Fmem9pOXZQT05jNmdpU0JIZkt1UTEyWEl5VmR5eVJYNTJLbmU5NDlRZ0Z4cXhVNElsVVgwSVNBX1hRM3BYT3NFQXZCZlhQOA?oc=5",
+        "titulo": "Confirman tornado en Puerto Montt con vientos de hasta 137 km/h y decenas de viviendas afectadas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Chicureo Hoy",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc2s1T01FZ21yc3pPN21hbVlYa1RRdFY1SGpmOWE2aGV1M2RDb05zdnU1QlZ1d05FMjUyTGFOeDhTZmJhRUoyOFUtLTdFTEVxd0FQMDFYRzJCeXZwRVVORmI4cGhVRk5BSW5FWVBXLUlmcS15VWZnbkE2bEhzZWdnb1dfeWVNNENVZ3pjTHR4NGpSMlpWUEZrUmhOaHZZVjZMaHJFekVjNDQwOGNQck9JSUdITHc5OVRY?oc=5",
+        "titulo": "[VIDEO] Tornado provoca daños en viviendas y genera preocupación en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Canal ViaX",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNThFZ3RheW1CNndnZEdBaDJaVExPTk4yXy1IVGNEdFdRWjVjV0VXclh5Y0xId3ZYN2cwYUNCUC1NV2xKeUNRNUdjSDIxQUx2RzBZbXA3Y2dMY1h5blRMeXlqeTg1SHAzaHNjdUhZaXIxZFlERmRrUm5QRHhYaDg3QUR1VTlPcUFIMzBYNWVXUUhjZkVZOVZHMEZGY1hTdVVqWDhrOHpFdjV5QXprWWowVklnNzhidGdDdDk2aVBJalpMVkdWdnZzYUN3LXNreXdMbWczSGxnRl9ZZw?oc=5",
+        "titulo": "Tornado en Puerto Montt: Senapred reporta una casa destruida, al menos 37 viviendas dañadas y una persona herida"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Meganoticias",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTJTZDlBcThRTDcza3lqTmhjUjZPcUppWkVydExTMDhJenF6NkhzX0xJMm5fSkFXY1hsVFdwV25VbHdKRk9UaWpoUEduT2ZKVWpxV3VTRTJ2b2FlXzhEejdTRFZZSG1mYkpEUjY0NDhoNW1nc1Zqc1ZnV3hDOU1NR29GbDRsNTM5VzZSNDVqS1NPQTA0Ny1HTG85UjdpMjNxaXNzUUNRNmxFanhUcUV0cXdFZXLSAboBQVVfeXFMTW1XbmI4TGtjYlNaS1QwZ0VDa3ZDeS1idWI2eUwtaVdIWC1hai1BMDByQUNUSHJCY0RZNV9feWNwTXctN2hCNlhMbW9uT0UxbVhFY0txY2JpQ210MkM0SE95WXJFN08zVWVOMm5GNXJka0NtYVExdHdaeU04QzA4dDJmOHp6dnNGSzlmMGlzTDhFamgyb0xScThJVHV5U0NSeWJELXVvN21xZVpmU1pXNU00bC01emh2OUtR?oc=5",
+        "titulo": "Videos muestran daños en viviendas tras el paso de un tornado en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "DUPLOS.CL",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb3Z0UDFJMjJ2NnlXc1lPbmNYY29OTWVMenQ3TlhmUlpTNWo3cTRibEszb2UtMWVzbEhZanJNbkIwR2ZVcUM2S1NMUDd5U3dsd2UxNjhsOTRMSHZLVkdfNnlKbXZTdWNQWDhCYm9ycXlnbE1pSm13VUVMLXJMVWFlMXNXZzFxbkg2elc5Zkk3TzJqVF94emExd1lhWEs2MHJOMmxMWXRVRVg0V01DOUNkTXRhMkgtTE1TUGtPYWNB?oc=5",
+        "titulo": "Tornado en Puerto Montt: videos, sectores afectados y daños"
+      },
+      {
+        "id": "google-news",
+        "nombre": "24horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdExlVEpXc3RsVW9GeFVXbkRGU3d1NFp2S2RUUW8yRmpqS3JhdXNUWFVqOHlaUnR0MEY2UDBCYlRqcThiOWVaempRN2l2NGstekYwNHVFeVZ4WXAtN0ZQbjc3ZlpRTHk5Q1ByU19WVGdVS0IwOW8xeG9scG5nc1B5ZlZoc2M0dTRoQ2FsbkFPNl9uMXZZRTA4bzYydGZSQUlSN1ZHWA?oc=5",
+        "titulo": "Tornado en Puerto Montt: 67 viviendas y 3 lesionados"
+      }
+    ]
   },
   {
     "id": "44b8e0749f15ae3c",
@@ -2023,6 +2067,68 @@
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "f92fa312f98e6e2e",
+    "titulo": "Aumentan a 76 las viviendas dañadas por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWZfQTNGUjBEWDZsVXpjOWltWjliVmJqa09SbktaSGlNOFc1eTVZV2VGcWItZ2J5NmZkeDdQSHNRUkV4WWtnNWpTUEZLX3p3Y0J6YVM1ajFWLWE0anJsQ09mT2VjVEk3TmxsUGZodGJXNl9tc2FkNlZpQnRDMkdCSHh5c2IteE9lWGdvSlJyQWhMV2Y3YVc5VmU0WExCZFE1MlBnQVdtVzlxcFZtMlk5TDB2M2VQTm9QMlNGc1NLQ3hsUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T20:14:25.000Z",
+    "detectado_en": "2026-12-17T20:21:14.825Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "10b675affa13f19a",
+    "titulo": "Tornado en Puerto Montt destruye una vivienda y deja una persona lesionada",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tribuna",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVTRSUm12eUQtQmpnV01ab3dFWFJnWEZSZjFlcy1yZ01ib2haSWgyZmhhNDdSVjdtaU1qUlNFWnJvcHNvb2o3Unh3Y3o5RDNmc0JkTnlURk9iX0VRSUptVzFHcVZ5Mm9yWWwwUlpvYUY0RGV1Vnpydm5FRzJQMzVYZU5uclhMQnVDbC03VVdlZ1BxR2JCbS12cElfalUyWmhuMnlSTVBhV2dtTDhfelpMYlUxYUpZUnZMU0FqLWJndW1ycElPMXNFMDlR0gHSAUFVX3lxTE9LUjRXeHFkTUd5aFhxQ1Q3TGp2YWtveTVQYjRaejg4dmpJaEdNTmx6RlBYNk54WEEtQWNNTkE3bHZ1TWE4QU9vb2stbmRfMTZpRF9waWdxTXV2RTBpYlhpQVQ4dWRrT2NFYTQxcFRMaGhBV3lYWTJhSEZpZERwbHBzZXFzMXZBalkwbi1YUE8xTG5GMTg0OEtFWkRCRHNoRm5kXzNISGctaGJfX3JiMkk0VHdOWnB2UzFCMGlnN0xZSTZwSkdZUFRoeWlkVzhUVzhCdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:31:56.000Z",
+    "detectado_en": "2026-12-17T20:21:14.825Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
       "alcance": 2
     }
   }
