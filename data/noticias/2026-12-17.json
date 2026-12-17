@@ -676,5 +676,37 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "f79f23db21189f1c",
+    "titulo": "Aplicarán nuevas tarifas en peajes de Ruta 5 entre Río Bueno y Puerto Montt desde enero",
+    "resumen": "Los peajes de la Ruta 5 Sur entre Río Bueno y Puerto Montt aplicarán nuevas tarifas desde el 1 de enero de 2027. La medida afecta a vehículos livianos, buses y camiones, mientras que las motocicletas mantienen su cobro actual. El ajuste corresponde al primer año de la concesión adjudicada al Ministerio de Obras Públicas.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/concesion-aplicara-nuevas-tarifas-en-peajes-entre-rio-bueno-y-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T16:53:33.000Z",
+    "detectado_en": "2026-12-17T17:00:45.914Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    },
+    "duplicada_de": "fd0d6630258349ca"
   }
 ]
