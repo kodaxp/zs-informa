@@ -153,7 +153,23 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeWdBamNkbEpyLUI3VW0tMi1faVBWZ1VVR3U0S181OTlpRTlXdkJkRFoyZnRqVGI1LXZ2Zk80V0lYTlNfS0MxcHNKQi1HWm9zQjNMc1RHQkhqX0ZiUHhfYUpQclpuRnA4cUpJOWxCRW1wOGlDVTZIbHdnUlBJWW9zbkR5eWVfWjJjWHBKdTc1ck53R3JHd1hvQzJjS3JubUdiR2xNd0lSb2ZSXzJObmNtN1dpNzV6LU9WVkpLX3hXdjJzNU9mTERv?oc=5",
+        "titulo": "Tragedia en la Ruta 5 Sur: tres pasajeros mueren tras colisión de bus que viajaba desde Osorno a Santiago"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRzU1M2NYYjFwaXFpRHMxX09HVzhVMFFjVlp4WFdQdUVXNF9jTTBmb3h3a25Mc2VIVDBRemtXMTE0Q3dZWDhfWmd0bGpleGViZ2gyT21QeFByODY4NHNxMFB3bUpwUVVmN0dRRWRNbDZvNWFkTEpKRjFlWUFiUmk1Q25MVWdIRmJIaExPNjUzMGNkVnB3ZFQ3TDBqcXlWWFp2SFRhSWFWV3AzY0E3N183VUZJa0lXa082TjJycUVkX3JTVVFON0xicXN1ZV8?oc=5",
+        "titulo": "Fatal accidente de bus que salió desde Osorno deja al menos tres fallecidos"
+      }
+    ]
   },
   {
     "id": "74ffc73720756289",
@@ -372,6 +388,37 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
+    }
+  },
+  {
+    "id": "cefaef691ecc2b7d",
+    "titulo": "Llaman a denunciar el uso ilegal de fuegos artificiales en Puerto Montt",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNakVLY2pOYlI2NkQ2eEtNOURNRmJ0QUUxdk90RXdFbWcySkcyOU5ZNWJiM3hDY2hrc29HUnEtdG8zdXhxNzkyMGJMeHowNG5tcy04bWRreU5MTF9OdjByU0M1X0QwREV0Y0R2eGNoQ0pDeHhnMVBvazVpQUJqdkktd09R?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T14:38:00.000Z",
+    "detectado_en": "2026-12-17T14:50:28.863Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
     }
   }
 ]
