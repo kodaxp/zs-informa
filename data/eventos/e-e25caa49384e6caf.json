@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
+  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado en Mirasol y Puerta Sur",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja setenta y cinco viviendas afectadas, dos destruidas, y tres personas lesionadas en los sectores Mirasol y Puerta Sur. Carabineros realiza remoción de escombros y la municipalidad habilitó un albergue y un centro de acopio. Así lo informaron Senapred, la Municipalidad de Puerto Montt, Carabineros y diversos medios.",
+  "resumen_actual": "La emergencia deja 75 viviendas afectadas, dos destruidas y tres personas lesionadas. El municipio coordina ayuda para electrodependientes, habilita un albergue y un centro de acopio de 24 horas en el Liceo Politécnico de Mirasol, mientras Carabineros realiza labores de remoción de escombros. Lo informó BioBioChile, Radio Sago y Senapred.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -123,9 +123,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/luego-de-5-horas-del-tornado-y-criticas-de-alcalde-senapred-declara-alerta-roja-para-puerto-montt.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T23:47:42.000Z",
+      "texto": "El alcalde de Puerto Montt cuestionó la tardanza en decretar Alerta Roja tras el tornado que afectó a los sectores de Mirasol y Puerta Sur. La autoridad municipal solicitó la presencia del Ejército para ayudar en la instalación de techumbres provisorias ante las próximas lluvias.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/demora-en-declaracion-de-alerta-roja-para-puerto-montt-tras-el-tornado-enfrenta-a-alcalde-wainraihgt-y-gobierno/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-17T23:09:43.000Z",
+  "actualizado_en": "2026-12-17T23:47:42.000Z",
   "fijado": true
 }

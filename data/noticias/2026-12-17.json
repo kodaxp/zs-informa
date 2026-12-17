@@ -1918,7 +1918,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "La Nación",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnQ0VE1DZFpnUUZGTlJzU2U5c2JTME82ZThrWHFTVWNkaU9sQUk5eWhLeDMzNjhNZ1ZPcXk5RUZRNGhiSlpLZlVlOTJ3SkpadU15YUhnRWFDdF9PUDdQS3d6enYwVWdmQURldTlZVWxuRGZ6SVF3aHdZVXc4cGQxZ2liRDdKbS1JRnV0VUljeUFhaTF1UV9wUndyRlhfd2hObFIxVWt2OXFwdDBqY1hz?oc=5",
+        "titulo": "Alcalde Wainraihgt actualiza a 55 las viviendas afectadas por tornado en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "bcf8444edcce01ce",
@@ -2677,6 +2686,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPanZmREMyQWZ2OGFTdUpoQ2dENXBGMDRUNkhES2tLX2dEQW92dDB3VmZYTTFLWlJVOG5PVk42ZXF3RVU4ZmlXaWU2Vnoxb2dKS240dHdmX1FvXzFNM1Y2STZ1TjVIRmdiMHZQa1U1MjZYSlo1bzNQUE4wRUx0UUFsMnB2U3hwS0treGVwRC1hamhoVTYzaUV5dVhVM0FIM1U2LWl3bmRTYlZEdVNjeUlv?oc=5",
         "titulo": "Alcalde de Puerto Montt actualiza a 55 viviendas con daños en los sectores de Mirasol y Puerta Sur tras tornado"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYUJKbnkzWWZvenNpUFV4ZDFPOGpIaS1VUGN3cDJFRGIwVnBEbmtiVm1td3B6MzB1TkhUT1huWElNa242aEQ1eUZBdEtaLVo3eVBuRFBTdy1GX1BtdHZCNzBvcmY1aFA3cFVNVElrS1FJZEtjQktYT3lueUY2RExmRnB6NDZkcUJUWUlkZENsQzB1UTdrY3lLekpJaVlwenNSSEYzU0hGNlh6Y0VBMGpsc0dfczlnSXZoTlRKQUtWcTlzbnhvMFE?oc=5",
+        "titulo": "Declaran Alerta Roja en Puerto Montt tras tornado que dejó 81 casas dañadas y piden apoyo del Ejército"
       }
     ]
   },
@@ -2779,6 +2795,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRjdxM2hsLTJ4dzVxSW9sZ0VCU2FQMjdaLTFDYjdwcXZyXy1maVpyaGpVVGtkeWhiSV9BNmhXT05SNzBrNXJhOU5RSXNSNXI2VVc1VkwwZW93dzRaOW5feXgxU2VjQWREX205aTlpVUxXTW5yY0pIUEJHV0NYNVhqMHl4YnpEaXk4Wlh2ay1LaXR2YjVsc011Yi01RGdENDZwZ3VzTGgwUEUyY3VwSW5yVnhKSVZiOHNwWEllT1Z4U29MTXNZSWItRUdEcjU5YXowdXg0UTRTTQ?oc=5",
         "titulo": "Senapred declara Alerta Roja en Puerto Montt cinco horas después del tornado y tras críticas del alcalde"
+      },
+      {
+        "id": "google-news",
+        "nombre": "VLN Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcW14c19vQm1YSEF0R2s3cmZpY2Rvc2daN2dWVWgyZDBUQXV0aDVINHJQUU5jdlFJc2dKbHhhd1ZkQ2ZVbGVmb1ZxLTdKZmlZRWRVZXBaVDNSSTc2dHRHMjFXdFBtbk90Wng4ME11aVAxT0ZMV25rQTlNSUdMeHF2bldxV19sOENfQXQxWi0zNHdjbTZ0cGdWQVdObWpiX3REZXRVR1NVVzJtQnFRM1NoS1U5RlBBTzNNOHh6Ymp1SGY1b0hWdURWMTVWTnRqVGp2aG56LVBxdk10WlZKYUE?oc=5",
+        "titulo": "Senapred declara Alerta Roja para la comuna de Puerto Montt por tornado"
       }
     ]
   },
@@ -2943,5 +2966,36 @@
         "titulo": "Senapred declara Alerta Roja en Puerto Montt tras tornado EF-0 que dañó 81 viviendas"
       }
     ]
+  },
+  {
+    "id": "c3addfd103d632e0",
+    "titulo": "Critican demora en Alerta Roja por tornado en Puerto Montt",
+    "resumen": "El alcalde de Puerto Montt cuestionó la tardanza en decretar Alerta Roja tras el tornado que afectó a los sectores de Mirasol y Puerta Sur. La autoridad municipal solicitó la presencia del Ejército para ayudar en la instalación de techumbres provisorias ante las próximas lluvias.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/demora-en-declaracion-de-alerta-roja-para-puerto-montt-tras-el-tornado-enfrenta-a-alcalde-wainraihgt-y-gobierno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T23:47:42.000Z",
+    "detectado_en": "2026-12-17T23:51:43.732Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]
