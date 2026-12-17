@@ -123,5 +123,67 @@
       "alcance": 2
     },
     "duplicada_de": "2f4881ab938bfbe4"
+  },
+  {
+    "id": "ac377e8d9c8233fe",
+    "titulo": "Accidente en Ruta 5 de bus que cubría ruta Osorno-Santiago deja 3 muertos y 25 heridos",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVNvM28xYUcyVm4wQ240ZjFwWllBSUNEOTItRzJpMXpXOG4tLTdBNjV6bGx6S3ZEQkVIRlZKZ2tEQlE3a0lDaVIwRUt0YWRaUjJOTkJWVzRCOHlWQ1hRdjhDcUlfSjRLb0JueFJNVENNR0NEU1JaMnV1ZS1ycXZncXp5NVFrMkt0S2RfM0paSlJwRmZXSHdsUGtTT25WWFNHY0E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T13:07:51.000Z",
+    "detectado_en": "2026-12-17T13:10:32.549Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ac377e8d9c8233fe",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "74ffc73720756289",
+    "titulo": "Aprueban rebaja de arriendo en Mercado y Feria Municipal de Ancud",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWHhtbDE5b0tOUmVHOGdEQVY3dUtaLWp0MVcyZEJNNWRCX3RiZTRBeEVEUGpLRUhqd2RCQ1pZUmc1MDhOYmI5R1FzZVB4My1nNmZRak5TN0pnUWFSWW9DQmd5V05RWVVSZGkwQ055TG1fX2g2RS04X29IdERBQUk3emJoRjVUdHctT08xblhMXzA3TUZlYXhFUGlqbURhYWM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T13:02:33.000Z",
+    "detectado_en": "2026-12-17T13:10:32.549Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

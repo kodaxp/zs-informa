@@ -1,0 +1,35 @@
+{
+  "id": "e-ac377e8d9c8233fe",
+  "tipo": "ruta",
+  "categoria": "emergencias",
+  "titulo": "Accidente en Ruta 5 de bus Osorno-Santiago deja 3 muertos y 25 heridos",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-17T13:07:51.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El hecho involucra a un bus que cubría el trayecto entre Osorno y Santiago. La emergencia deja un saldo preliminar de tres personas fallecidas y veinticinco lesionados. La información fue difundida por SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-17T13:07:51.000Z",
+      "texto": "Accidente en Ruta 5 de bus que cubría ruta Osorno-Santiago deja 3 muertos y 25 heridos",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVNvM28xYUcyVm4wQ240ZjFwWllBSUNEOTItRzJpMXpXOG4tLTdBNjV6bGx6S3ZEQkVIRlZKZ2tEQlE3a0lDaVIwRUt0YWRaUjJOTkJWVzRCOHlWQ1hRdjhDcUlfSjRLb0JueFJNVENNR0NEU1JaMnV1ZS1ycXZncXp5NVFrMkt0S2RfM0paSlJwRmZXSHdsUGtTT25WWFNHY0E?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-17T13:07:51.000Z",
+  "actualizado_en": "2026-12-17T13:07:51.000Z",
+  "fijado": true
+}
