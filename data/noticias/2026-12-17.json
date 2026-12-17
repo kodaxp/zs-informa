@@ -945,6 +945,34 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRWNBVVVvWVdYMEtHQk96WXRHVXNFb2JfSjVXcjlqeHYxWE9XUkdGT3JtaUN3MjBabUxNUGNIQkFQNHR4Nkg0OUp4OFlFVS1fV3haZUZWeHlOZHhrQkMwdXBLNzUwY25vLUI3Yy1jWHlBX2plTGFlUmxfLUpIUFREOThlSjc2SEYtR2Q4OUlYMDFBN21kVkhYZlp3UG1palNPR0psZ1h2b255ZGVCMlB0QXRvS0I3VFlCaXQ0bWp6MzFNSVBsdEJHVHFFUU80QURFZFY4YVltOUtIbWfSAfwBQVVfeXFMT01PajI3Qllla0VIbnNabU9hMEZaQ05JeklKVnp0LW15WlpGMHcyN2NseUdzTDRXSGJMUUZJcHMyTEZyNnF1RWFON2k0eWMwUFZtQ2h3dmxQT0JvLWhOU05HLUwxOEwtQ2V1N080dXhLMno3cFZRZkJuVFVfMUM2NmRjS29JTUpuWV9QekVuNnNuUzZxMW5nT0tqcTRpNFFqaWdJUjdLcUZvaXBqRjQ4amZMOW83OFNjS1Nhc0lfc1pZeUtPalJYeGl3amhwR0hqZmh0MEdva3hlOXcxTTdTcUExYThMejVzUzJ6YmM4VHhLYW9pUHdHZTBROWpS?oc=5",
         "titulo": "Impresionantes imágenes: violento tornado arrasa con casas y dejaría personas lesionadas en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Publimetro",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUGRjSGFkUU5sSkJwYzFiY1NzMHJ2aXBWb1JzUTNWenF2TDJDdXhKR2d0LXhtTk5RWXpPb2hUdkQzNmtucFBZeHBhUzFRUF9Uc0cxZnlyUGVfb2dhZ2hqOVBUV0w3c1hCbm1WLTdfNWROVDV2dEk0UHdCY0VOSGZzbml3MTMyellYTlJCOHVhUi1PM1hvWEhxLXl0a3l3cW5SMGlLLVlJOEl4VGxfckV1SXAyd3lRSS1zekFtUW9tUEc4YzBwdF9UanM5U3Zfdzc5eENURlJSdktmaEFJYktvWVFmTmZocmk4SU1lQmJjeWUtT2pJc0xn?oc=5",
+        "titulo": "Tornado destruye viviendas y deja miles sin luz en Puerto Montt; temporal impactó en los sectores Puerta Sur y Mirasol"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnJlaGNpUVRMUVdfTGw3dGFIZzR2cGsyb0ZxdTVIVlFLbFF4WndoekxmZVN0NUxFNC1uS3NmUTgyeEhOTlRmN252ajg4RVg2N1JsbzdGRHp1cFJ6SWtseHZ5N1ZaSDhmNUNCZ21rTWlMbFNYUmpSaW0tb1BfY2djSldkMFFhN19yOXgxczRURjZSenRYVjdNWWNSbU9xNzE4ZlNwSEJCcXd5UUxfcjVPaFlzOGs4eEdzNTRXLTNoeDZJeEhLYkhjdmNyZDE?oc=5",
+        "titulo": "VIDEOS Y FOTOS | Tornado en Puerto Montt dejó cerca de 37 viviendas destruidas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario Financiero",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWHF3U3NmQ3VkOTRRdGNSN2RYWEo0eGFXNXYwNlJkOVJ0UkhJcEFfdjEtMkFKN2w4YzNUa0x3QWIzTVIwZWxRaU5VanBVakJja1hhQ0toRm9TTDBDdjFzWnk1VHNadktKS1h2eXBnX0J4T3lVcFFLTVMyMUNXWW9GRVVwRlJEc0U0Q1hxYWkxMjdQMVEzOXNBZ0pLMEIwYXNzX3NsVi0zblg5OUVJ?oc=5",
+        "titulo": "Ahora en DF | Tornado en Puerto Montt provoca daños en viviendas y deja una persona lesionada"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Informador Chile",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0w1RHNucUFpcmxrYy1tT3ZOQ2x4RjY5bm0wbGRiQ0d0d3lGb1U0VkJ3aU1Ob25TSm5DTUxoSm82QTI3QXMyQVEzZXlucE1GbXhQa3V3el9GUnRLNnVkcGtaY2FzTS11Uk9EMEVIQXN0LVd5a2dlZkt4UHJmVjJmb3d3LWM1d1ZiRTFRQWU5ZUQyZzRCZEw0?oc=5",
+        "titulo": "Tornado deja una casa destruida en Puerto Montt"
       }
     ]
   },
@@ -1902,6 +1930,37 @@
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "8de18c88f3e3f494",
+    "titulo": "DMC clasifica tornado de Puerto Montt como categoría EF-0",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "CNN Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa2pSVVhJMjdGem1XeU5LcGIweWpqV0h1S29YUFdWeXRoVlJ5ME1pcFdLZ1BlazZCRVZ4Vm1OVEZWazc5ZUVvZS1SNTNlV0xpTE9GbGRNdUgwOERXTFB6am14ZWVUSmxqUGZ4SnVXSTVVemFnQURSLS1wSzJrVk5oMXNZYTZ2d29lM2F0aTVVQnRkalNmM1NmNXIzc2NieGZUX3RySDVRM0RkcG03dHNfamlwV1RZS29peFZUc21QVGp0c3c4SWxwSy1mYTFjUDU2bU5nNTIzelNMTFlXT0N6bmE0anU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:56:33.000Z",
+    "detectado_en": "2026-12-17T20:01:08.194Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
       "alcance": 2
     }
   }
