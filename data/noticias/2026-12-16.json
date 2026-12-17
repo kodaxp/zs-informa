@@ -28,7 +28,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZXY0YlY5OWxmYkJHTmhMZ0F6ZkFZdzJlaVRjV2dCQnRnNlBJbWptUkV1Y1JZbWoxbzA3eDJLczRlMXN2bzVwVzQ1emFXaUFUTVBMNlVFOUpwN3Ywc2RkM2llWGt5RXlrWGhfcWlBX2NYNjRKdzVQQWx0UFhIS1podE9nQ1ExckZFVXhBUGJ6ZC11Xzh1d3k4OU1QU20tOVFFTHZOZ3NNV0JlY2Vib3lMMi0xaTEzODJ0UFRXYzJYMzc5dw?oc=5",
+        "titulo": "Suben los peajes en la Ruta 5 Sur entre Río Bueno y Puerto Montt desde enero"
+      }
+    ]
   },
   {
     "id": "80edd1415b17d926",

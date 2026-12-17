@@ -420,5 +420,98 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "e77eb2fc6be828e7",
+    "titulo": "Fatal accidente de bus con salida en Osorno deja tres muertos en la Ruta 5 Sur",
+    "resumen": "Un bus que salió desde Osorno hacia Santiago protagonizó una colisión con un camión en el kilómetro 324 de la Ruta 5 Sur, sector Huacarneco, dejando tres fallecidos y cerca de 25 lesionados. La empresa Buses Jet Sur dispuso un bus de apoyo para los pasajeros y trabaja en coordinación con organismos de emergencia.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/17/bus-que-viajaba-desde-osorno-a-santiago-protagoniza-fatal-accidente-tres-fallecidos-y-al-menos-25-lesionados/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T14:53:42.000Z",
+    "detectado_en": "2026-12-17T15:00:34.129Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ac377e8d9c8233fe",
+    "validacion": "sin_verificar",
+    "nivel_propuesto": "alto",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "645126d4d301df1b",
+    "titulo": "Cámara votará el lunes continuidad de propuesta de IFE tras rechazo del Senado",
+    "resumen": "El proyecto de reajuste del sector público volverá a la Cámara de Diputados para definir el futuro de las propuestas de Ingreso Familiar de Emergencia para cesantes tras la votación del Senado. El diputado Héctor Barría adelantó su apoyo a la medida y solicitó nuevas alternativas en caso de ser necesario.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/nacional/camara-definira-continuidad-del-ife-para-cesantes-tras-rechazo-del-senado/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T14:53:11.000Z",
+    "detectado_en": "2026-12-17T15:00:34.129Z",
+    "vigente_desde": "2026-12-21T03:00:00.000Z",
+    "vigente_hasta": "2026-12-22T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "62cd802bdc49a374",
+    "titulo": "Suben los peajes en la Ruta 5 Sur entre Río Bueno y Puerto Montt desde enero",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZXY0YlY5OWxmYkJHTmhMZ0F6ZkFZdzJlaVRjV2dCQnRnNlBJbWptUkV1Y1JZbWoxbzA3eDJLczRlMXN2bzVwVzQ1emFXaUFUTVBMNlVFOUpwN3Ywc2RkM2llWGt5RXlrWGhfcWlBX2NYNjRKdzVQQWx0UFhIS1podE9nQ1ExckZFVXhBUGJ6ZC11Xzh1d3k4OU1QU20tOVFFTHZOZ3NNV0JlY2Vib3lMMi0xaTEzODJ0UFRXYzJYMzc5dw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T15:39:37.000Z",
+    "detectado_en": "2026-12-17T15:50:39.145Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "fd0d6630258349ca"
   }
 ]

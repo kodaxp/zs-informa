@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La empresa habilitó los teléfonos +56982310607 y +56999680305 para consultas de familiares. Informó que dispuso un bus de apoyo para los pasajeros que continúan su viaje y acompaña a la tripulación tras el accidente ocurrido en la Ruta 5.",
+  "resumen_actual": "Un bus que salió desde Osorno hacia Santiago protagonizó una colisión con un camión en el kilómetro 324 de la Ruta 5 Sur, sector Huacarneco, dejando tres fallecidos y cerca de 25 lesionados. La empresa Buses Jet Sur dispuso un bus de apoyo para los pasajeros y trabaja en coordinación con organismos de emergencia.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -43,9 +43,17 @@
       "url": "https://www.radiosago.cl/buses-jet-sur-informa-coordinacion-con-familiares-de-personas-que-iban-en-bus-accidentado-tras-salir-de-osorno-a-santiago/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T14:53:42.000Z",
+      "texto": "Un bus que salió desde Osorno hacia Santiago protagonizó una colisión con un camión en el kilómetro 324 de la Ruta 5 Sur, sector Huacarneco, dejando tres fallecidos y cerca de 25 lesionados. La empresa Buses Jet Sur dispuso un bus de apoyo para los pasajeros y trabaja en coordinación con organismos de emergencia.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/17/bus-que-viajaba-desde-osorno-a-santiago-protagoniza-fatal-accidente-tres-fallecidos-y-al-menos-25-lesionados/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T13:07:51.000Z",
-  "actualizado_en": "2026-12-17T13:50:09.000Z",
+  "actualizado_en": "2026-12-17T14:53:42.000Z",
   "fijado": true
 }
