@@ -426,7 +426,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEVIYmpTc2RQZVg3dVhGb2FuYXhhWnlHWFVDeTNhSXpRbzJsXzVZc2JCU1JHRk9OdV9RLUZWS2x1VXJTMDdYdGlyVW5lNk1BaUJjU2U5SG5peFZ5UFkxbGVwNXZRRkxZcENudnZNT0NSNmxSeERsZ3Q4U1dsdkM0czFkTmVlajVsRWhkU1hFdmRQcVdnaWYyT1ozbXFPQ2lzcklYQTBiQ1NBZjA4Umc?oc=5",
+        "titulo": "Puerto Montt llama a denunciar la venta y uso ilegal de fuegos artificiales"
+      }
+    ]
   },
   {
     "id": "e77eb2fc6be828e7",
@@ -2640,6 +2649,37 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-6896097e467e2e67",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "70a3b36d92727a7a",
+    "titulo": "Saesa recupera suministro al 67% de clientes tras tornado en Puerto Montt",
+    "resumen": "La empresa eléctrica mantiene 60 trabajadores en terreno para reponer el servicio a 356 clientes que siguen sin energía en el sector Mirasol. La distribuidora recordó mantenerse alejada de cables cortados y utilizar sus canales oficiales de atención. Informó Saesa.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/saesa-se-encuentra-trabajando-con-todos-sus-equipos/"
+    },
+    "cita_oficial": "Mantenerse alejados de cables cortados o infraestructura eléctrica dañada y a informar estas situaciones a través de sus canales oficiales",
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T22:22:53.000Z",
+    "detectado_en": "2026-12-17T22:31:39.947Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-7dc6c18e59454460",
     "validacion": "aprobada",
     "puntajes": {
       "urgencia": 4,
