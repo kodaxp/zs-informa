@@ -50,6 +50,13 @@
         "tipo": "medio",
         "url": "https://clgmedios.cl/regional/concesion-aplicara-nuevas-tarifas-en-peajes-entre-rio-bueno-y-puerto-montt/",
         "titulo": "Aplicarán nuevas tarifas en peajes de Ruta 5 entre Río Bueno y Puerto Montt desde enero"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario El Ranco",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQazI4SVh6bVhTUFF1U2RkRzg2a1d5WUl3UzRjYlVwTzdGV2FXN3BxcWxjOFRkakl6bXc0TG5GcUpVTC03TmltLUJtblZVcE13TEExZVItc2c3al9NdWNhRUxSTjRxd2VBR1ZoSl95UXlJUmVXU2JkWThsV3R1a1FlWTNDN05wQjl4ZlhmMjBmbGFzNmxiRWVhZEZBS3dVa1lCNGZYdUlsOFZDZTA1SXpGU2czV0lwQQ?oc=5",
+        "titulo": "Peajes de la Ruta 5 entre Río Bueno y Puerto Montt subirán desde enero de 2027"
       }
     ]
   },

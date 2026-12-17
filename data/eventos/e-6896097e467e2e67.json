@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Puerto Montt registra 23,2 mm de lluvia en 24 horas",
+  "titulo": "Daños en techumbres por aparente tornado en sector Altos de Mirasol, Puerto Montt",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Puerto Montt registra 23,2 mm de lluvia en 24 horas",
+  "resumen_actual": "Tres viviendas resultaron con daños en sus techumbres tras un aparente tornado en el sector Altos de Mirasol, cerca de calle Puerto Almeyda, donde planchas de zinc y latas quedaron esparcidas en las calles aledañas. La situación se registra en medio de precipitaciones que acumulan 23,2 mm de lluvia en 24 horas en la comuna. La información fue reportada por BioBioChile y Diario De Puerto Montt.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSTRiaDJlUFRpS3FUTE1qQzRQRGRRTi1fdDV2MUR2RzktV1V5RHlqajhfOHdoVWZubkpxMGpIMU0wVnEwbHpJMENoT1ZvZUU2eHo4eXBxSnhxWmVfb05ZU0taVU8tZDE0NkFGaE5ab0M0RFVTeVZXckJodXBjOGJ6ZVV5aDM5LU1kTVRLVzY0bkx1Z1EtZXcwX2pkbS1iWGxkTVVmbVIybVk5QWlUa19VQmpPWVI4LUpsSVhSSmVZd0lyT1BZZzZQa0Vzek9EbmE1YmUtemRMNllwZWtELTllS3dzNFItRXNzRm1sQXdpY2FsZVJGdmc?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T17:44:42.000Z",
+      "texto": "Al menos tres viviendas resultaron con daños en sus techumbres tras un aparente tornado en el sector Altos de Mirasol, cerca de calle Puerto Almeyda. Planchas de zinc y latas quedaron esparcidas en las calles aledañas según informó BioBioChile.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/reportan-presunto-tornado-en-puerto-montt-al-menos-tres-casas-resultaron-afectadas.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T15:54:00.000Z",
+  "actualizado_en": "2026-12-17T17:44:42.000Z",
   "fijado": false
 }

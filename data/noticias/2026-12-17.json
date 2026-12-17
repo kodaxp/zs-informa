@@ -708,5 +708,65 @@
       "alcance": 5
     },
     "duplicada_de": "fd0d6630258349ca"
+  },
+  {
+    "id": "9a3f51022931104f",
+    "titulo": "Región de Los Lagos invertirá 143 millones para concretar el nuevo Atlas Patagonia Costa",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2lZam91WExNSzFpQS0tV1UxTUJyanNjQ0U1d2I2dDduVGtOeVlzLUk5RURCVmFITXVrcEtTZ1RFYU9neklfb0hrLTRiX0lpWWFYQktsQWdqUWtIb093SkdtX1VMM0YzbzRuYm9SUElNeW5MVTQ2aG05VEVITVVUZ0NNckdkdjl0RGhXZHdYeEQ2V1oteFc3Q2t1alBoUzd2RUFFbV9n?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T17:46:34.000Z",
+    "detectado_en": "2026-12-17T17:51:15.057Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "123a04c5a487c0eb",
+    "titulo": "Reportan presunto tornado en sector Altos de Mirasol, Puerto Montt",
+    "resumen": "Al menos tres viviendas resultaron con daños en sus techumbres tras un aparente tornado en el sector Altos de Mirasol, cerca de calle Puerto Almeyda. Planchas de zinc y latas quedaron esparcidas en las calles aledañas según informó BioBioChile.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/reportan-presunto-tornado-en-puerto-montt-al-menos-tres-casas-resultaron-afectadas.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T17:44:42.000Z",
+    "detectado_en": "2026-12-17T17:51:15.057Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
