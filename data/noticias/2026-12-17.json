@@ -426,7 +426,7 @@
     "titulo": "Fatal accidente de bus con salida en Osorno deja tres muertos en la Ruta 5 Sur",
     "resumen": "Un bus que salió desde Osorno hacia Santiago protagonizó una colisión con un camión en el kilómetro 324 de la Ruta 5 Sur, sector Huacarneco, dejando tres fallecidos y cerca de 25 lesionados. La empresa Buses Jet Sur dispuso un bus de apoyo para los pasajeros y trabaja en coordinación con organismos de emergencia.",
     "categoria": "emergencias",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "osorno"
     ],
@@ -446,8 +446,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-ac377e8d9c8233fe",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
