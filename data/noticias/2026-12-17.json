@@ -2299,5 +2299,36 @@
       "urgencia": 5,
       "alcance": 3
     }
+  },
+  {
+    "id": "6dd769ff8db50b2d",
+    "titulo": "Alcalde de Puerto Montt pide apoyo del Ejército tras el tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Canal 9 Bío Bío Televisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlJiX0lIcUh6dTVrVHRGTmdmVXREZHk2S0FrWlNkMWVycWN1MFVzX2N3SU1wV09xVktVclBaM2RWRVpMWEFfNVlYTUYyRnBtSE11dEY1RkVVM0tXSWgzR0U5SXgwVWZNVWpua0FUNXFJWU5zVUpxNXpYQnJjQjdBNmpVaDFSQ1F2d05Xd3VtQmtub2FOZC1DQUdFamRPM181VmNVWTdjRDl2UWdJSGFXZjQzaFRsejFXeU5hRUgxYmxrSUhLcmhxaHBIazFlQmdQaUx4bw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:17:38.000Z",
+    "detectado_en": "2026-12-17T21:21:20.119Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]
