@@ -1044,5 +1044,121 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "8c389140176419af",
+    "titulo": "Registran tornado en Puerto Montt y viviendas afectadas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "sabes.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWdBSDRPQUJuMVlIRXJuV0pobFU5Mi1iUTQyeHZaVmlabENIck82aVExRWZKUHZsUm0xNHZfTlRCelQzMm9GRzFqTk0tOHBEdXFKc0RDUXc0RnNQenZmWEVxTXlkTHlBa1NrRmtBb2RLUTIxUDNCUlN0Qk5IdXhFX1pYUm5JbVpUT1VhNlFWS1VnQXN3dWpGaTVQT1BLUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:29:34.000Z",
+    "detectado_en": "2026-12-17T18:41:11.464Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "24horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWRvRDViaHVOajdraWNOM2I4YTlGSmUzcFJHQmhseEU2WnVOcS1mNVFDaU0tUnhuT2pmNjFVTHBjV1NfcEs2aER0RzgwYmxPcjUwT3dqb3A4ZWYxd1FfbHJwMUJESFRKZDlPOWVVVnoxMmctUVFxaWlPWmJSOEtOT0JUNGjSAYoBQVVfeXFMT29qa0EzSGZiTWpCM25kay1ibldfYmlab3Q0eEp6bFlCVy0waHVqdmNTMGRjQnZhV1A4U19URFh2VmV1S1VxeDRNMXNhS1Z5VS10UkpieTZpWTI2eFVMWGlKd0hzbUpyRmVQcC1TZ3VfWEdVbEprOV9OeWs1TC1oQWlRZVRfSlR0cTdn?oc=5",
+        "titulo": "Techumbre por los aires: los registros que dejó el paso del posible tornado en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "laconexion.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaXlqS0VPamJnUGdLSjZMbjZCMkluQ21VWXpNOUJhSlBab25EWFU2eUlMVEhVSDVxenVOLURoREsyRGt0VWRqclhFSnBvcEx0dHdOQWNmelRXSlc4a0hYYVIxbVdBeWJvUll6b2t6WjR6dmxZRHIwMjNRS1NTbk1qWThkbl9pdkFCQWxzeFJWaHZNa1gxcmgtNjV3bXFfYUdMYjZBVW54SnVUOVF2TVgzWnBwUmZTY0xaRkJMUFpiWGhkYm1BWG40YWxNQ2N5blR2bWlsVlQ3anQ1dlZSR3FaYWRjOHZmaEd6a2hVMzZR?oc=5",
+        "titulo": "Fuerte fenómeno meteorológico en Puerto Montt: Reportan paso de posible tornado que provoca voladura de techumbres y daños en viviendas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Howl.Link",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UYmppdmhRWmZSM21yYzZrd0VGNGI1MWdrOEpsRkFCNy1PRzhMSVlPeS1pQ3hmZ0tGOXcw?oc=5",
+        "titulo": "Tornado deja una casa destruida en Puerto Montt NOTICIAS CHILE El Informador Chile"
+      }
+    ]
+  },
+  {
+    "id": "3340f9be8509fa8c",
+    "titulo": "Reportan posible tornado en Puerto Montt con daños en viviendas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Agricultura",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOLTBRc2tSbzhEWEctTkJUZXdtWkc4emFtMVFTT1ZMMldscXQ1eVlBMHB0ZVpaYjdJRFBXZURGZ2E2bFJsdVRnSk5XcWo2Y2t1Z1VFal9pbm5zcXZ6azgzZDN0YS1UOHJFTmVEQmpGSUtWMkRpQWIzMjl6RkNXNFp1WTRjZ0xDNHU5clpsVER1Vnd3U2VUeUR0NnRCNzhVcVlyRGI5NHhPNVhYdTJNUEUxSzROdzVZQ19mVFpGcEx6U2pQSnUtR01oZlpUd0lYSk94d0h1RkF5VDBRNmJpVXN0YjlrblZwMDVmdXFMb0NuYm5qVFVkM1FuTUtPOHFJdmdEbVZtSw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:29:15.000Z",
+    "detectado_en": "2026-12-17T18:41:11.464Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "0cbd4bb4feadb7c4",
+    "titulo": "Reportan casas afectadas por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcVcxZEoySUxiR1dBZUVCbWY5ZEExWFl5TnZyb0gxTVBDdVRkMEsxdGJBb1FMMERkLXlPUUt3aWFPTTRWMHJFdkFCRk84akwyT1RuN1NRX1dDLU9uSlk3aVNheHMyMThUcFFBc0FWbnNYQ3lTR09IWlB3ZUxJNUE1STctUy1hem9YUnJ1STVXMGFfWlAyb0pISWVTQU95ZlJhQmFFZEFLTWJOSk50UW5SNEk3VTh6ZW5DMHZrSVg2TmlRR01FbHFpQzByZjhaTl90U0dj?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:21:00.000Z",
+    "detectado_en": "2026-12-17T18:41:11.464Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

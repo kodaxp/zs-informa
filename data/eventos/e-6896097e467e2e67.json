@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Daños en viviendas por posible tornado en sector Altos de Mirasol, Puerto Montt",
+  "titulo": "Vientos intensos con características tornádicas en Puerto Montt",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred califica fenómeno en Puerto Montt como vientos intensos con características tornádicas",
+  "resumen_actual": "Tres viviendas registran daños en sus techumbres tras un aparente tornado en el sector Altos de Mirasol. Planchas de zinc y latas quedan esparcidas en las calles aledañas. Senapred califica el fenómeno como vientos intensos con características tornádicas, según la información de BioBioChile y Teletrece.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -53,15 +53,39 @@
       "oficial": false
     },
     {
+      "hora": "2026-12-17T18:21:00.000Z",
+      "texto": "Reportan casas afectadas por tornado en Puerto Montt",
+      "fuente": "Cooperativa",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcVcxZEoySUxiR1dBZUVCbWY5ZEExWFl5TnZyb0gxTVBDdVRkMEsxdGJBb1FMMERkLXlPUUt3aWFPTTRWMHJFdkFCRk84akwyT1RuN1NRX1dDLU9uSlk3aVNheHMyMThUcFFBc0FWbnNYQ3lTR09IWlB3ZUxJNUE1STctUy1hem9YUnJ1STVXMGFfWlAyb0pISWVTQU95ZlJhQmFFZEFLTWJOSk50UW5SNEk3VTh6ZW5DMHZrSVg2TmlRR01FbHFpQzByZjhaTl90U0dj?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
       "hora": "2026-12-17T18:23:00.000Z",
       "texto": "Senapred califica fenómeno en Puerto Montt como vientos intensos con características tornádicas",
       "fuente": "Teletrece",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3FtQTZQQjJYcExRb3JmRHhUbjY4Wkg4emZYS2I0Ymt2Rm41emQ5WmRnb1JRbHVEWlZQQ3ZKQ29FQ1h3cG5HS3poMF92VlE0LS12ZEN6a0JwOU5YZm9WYnNraExweTViMUEyZ0VwZ3d6bHhpemtCNHFLa004ZjJCbE5KdTlnOXhsckU1UllPZzJQbkZLeXVMOS1PX3diRERyYTF6RVBsdjRiZlhUa0R2enJIN2RvUnAtUzE1amZrSUdlS0Qyd3BNM09tOF8?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T18:29:15.000Z",
+      "texto": "Reportan posible tornado en Puerto Montt con daños en viviendas",
+      "fuente": "Radio Agricultura",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOLTBRc2tSbzhEWEctTkJUZXdtWkc4emFtMVFTT1ZMMldscXQ1eVlBMHB0ZVpaYjdJRFBXZURGZ2E2bFJsdVRnSk5XcWo2Y2t1Z1VFal9pbm5zcXZ6azgzZDN0YS1UOHJFTmVEQmpGSUtWMkRpQWIzMjl6RkNXNFp1WTRjZ0xDNHU5clpsVER1Vnd3U2VUeUR0NnRCNzhVcVlyRGI5NHhPNVhYdTJNUEUxSzROdzVZQ19mVFpGcEx6U2pQSnUtR01oZlpUd0lYSk94d0h1RkF5VDBRNmJpVXN0YjlrblZwMDVmdXFMb0NuYm5qVFVkM1FuTUtPOHFJdmdEbVZtSw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T18:29:34.000Z",
+      "texto": "Registran tornado en Puerto Montt y viviendas afectadas",
+      "fuente": "sabes.cl",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWdBSDRPQUJuMVlIRXJuV0pobFU5Mi1iUTQyeHZaVmlabENIck82aVExRWZKUHZsUm0xNHZfTlRCelQzMm9GRzFqTk0tOHBEdXFKc0RDUXc0RnNQenZmWEVxTXlkTHlBa1NrRmtBb2RLUTIxUDNCUlN0Qk5IdXhFX1pYUm5JbVpUT1VhNlFWS1VnQXN3dWpGaTVQT1BLUQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T18:23:00.000Z",
+  "actualizado_en": "2026-12-17T18:29:34.000Z",
   "fijado": false
 }
