@@ -1963,5 +1963,67 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "9642bcd7f772aeb3",
+    "titulo": "Desde Osorno sale el primer envío de carne bovina a Emiratos Árabes Unidos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWm5RM2lIUTNmSTB5NEhlcVlNcEdwVF9rWEhkbEoxZTZWbWhjNUhScmZyRzBwWVVTS1FMY2IxcWsya194aENoQW41ZDVuMi1QZFZRaWJ1a0VBUXVWRVZkX0wwNThSOVh4TjJfWHhzYW5lWWNBdGstRjRhZXNxcVVCSGcwVlVZRWtCM01VSFNqUldUQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T20:09:34.000Z",
+    "detectado_en": "2026-12-17T20:11:42.310Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "3ebc70e7300471db",
+    "titulo": "Mujer describe daños en 37 viviendas tras tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Canal 9 Bío Bío Televisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORjMwV3hhUXYwVWVsVzNON3NBZkxoWlBxN09HdUtISWk5WVcwRGpiS0t6NHJKc3Frc3pjbERrMXZMUzk5WjZrU1F3S19ZdzJiY2tDenFyVTRGMWZtS1loVlF6X3hCcERsR3FEU3BJdDZZaDh5d1NPUmh2MV9lSmtLRXhZSlpYM1Yxa2V2bWJzZGpmSlFVemlSSWdWM2hucV9fbnZTVDhwTjRSeHNmQ0FTaDV5cE5jMmFzYXNrcXhjdXlDNUpYQWplSExYczluTjVhWlJN?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:57:02.000Z",
+    "detectado_en": "2026-12-17T20:11:42.310Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

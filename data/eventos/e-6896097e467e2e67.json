@@ -2,8 +2,8 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en Puerto Sur y Mirasol, Puerto Montt, deja viviendas dañadas y corte de luz",
-  "estado": "en_curso",
+  "titulo": "Tornado en Puerto Sur y Mirasol, Puerto Montt, deja 37 viviendas dañadas y 7.500 clientes sin luz",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Un tornado categoría EF-0 afectó los sectores Puerta Sur y Mirasol dejando 37 viviendas dañadas, una destruida, una persona lesionada y 7.500 clientes sin energía eléctrica por un corte preventivo. El municipio habilitó un albergue en el Liceo Comercial y coordina equipos de emergencia junto a Bomberos y Senapred. Lo informó Radio Sago, BioBioChile y la Dirección Meteorológica.",
+  "resumen_actual": "El fenómeno categoría EF-0 dejó una persona lesionada y destrozos en techumbres y cables. El municipio habilitó un albergue en el Liceo Comercial y equipos de emergencia trabajan en terreno. Lo informó Senapred, Bomberos y la Dirección Meteorológica de Chile.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -247,9 +247,17 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa2pSVVhJMjdGem1XeU5LcGIweWpqV0h1S29YUFdWeXRoVlJ5ME1pcFdLZ1BlazZCRVZ4Vm1OVEZWazc5ZUVvZS1SNTNlV0xpTE9GbGRNdUgwOERXTFB6am14ZWVUSmxqUGZ4SnVXSTVVemFnQURSLS1wSzJrVk5oMXNZYTZ2d29lM2F0aTVVQnRkalNmM1NmNXIzc2NieGZUX3RySDVRM0RkcG03dHNfamlwV1RZS29peFZUc21QVGp0c3c4SWxwSy1mYTFjUDU2bU5nNTIzelNMTFlXT0N6bmE0anU?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:57:02.000Z",
+      "texto": "Mujer describe daños en 37 viviendas tras tornado en Puerto Montt",
+      "fuente": "Canal 9 Bío Bío Televisión",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORjMwV3hhUXYwVWVsVzNON3NBZkxoWlBxN09HdUtISWk5WVcwRGpiS0t6NHJKc3Frc3pjbERrMXZMUzk5WjZrU1F3S19ZdzJiY2tDenFyVTRGMWZtS1loVlF6X3hCcERsR3FEU3BJdDZZaDh5d1NPUmh2MV9lSmtLRXhZSlpYM1Yxa2V2bWJzZGpmSlFVemlSSWdWM2hucV9fbnZTVDhwTjRSeHNmQ0FTaDV5cE5jMmFzYXNrcXhjdXlDNUpYQWplSExYczluTjVhWlJN?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T19:56:33.000Z",
+  "actualizado_en": "2026-12-17T19:57:02.000Z",
   "fijado": true
 }
