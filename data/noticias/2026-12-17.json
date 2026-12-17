@@ -1594,5 +1594,129 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "1ed20cbd2779cda6",
+    "titulo": "Tornado en Puerto Montt fue categoría EF-0 con vientos de hasta 137 km/h",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMW45b2RiQ2p6UDhKZ2hUVHEwY2tsdnhnSU1CbG1hUm9YZVdwWHJuNjdDQ0hSaGV4RUpJaGZBRk9sanJHOGFkRHJzX0U0Wm1kWTc2cHNGeWplRW0xY1RtNndnMXVZTUZwMGVVOXRFcE8zTzRraDdyYnMwZkZIYjdfeHJQdDhQSzhsSnVVekZfYmZJVmMzZndwU3ozaTdJZXl2?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:31:41.000Z",
+    "detectado_en": "2026-12-17T19:41:05.546Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "44b8e0749f15ae3c",
+    "titulo": "Tornado provoca daños en viviendas y un lesionado en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Financiero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajFWU29jZXhxanRxWnhvVTcxRGFMREt2STFZeU5BSHhYY1JRLTZuY0VhOGRGcmtFVGxMcl9ZcVRRNlZsQ0N5UGloZG85WW5NSkxQMWFKMm0zWVhzd0FpS0RrN0pXdUNyNy12X2thbzRCd2tnQlBQUTdkc0FVSW1zWjUxbDQ4X3NfM1VQeTNya21sVUZmU3NjX0hxaHNaRUx0c1NJTWNnUFpyWG9EXzNicHNn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:25:00.000Z",
+    "detectado_en": "2026-12-17T19:41:05.546Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "449547ab81285b2e",
+    "titulo": "Tornado daña 37 viviendas y deja un lesionado en Puerto Montt",
+    "resumen": "Un tornado afectó los sectores Puerto Sur y Mirasol en Puerto Montt, dejando al menos 37 casas dañadas, una destruida y una persona lesionada. El municipio coordina albergues para los afectados, mientras 7.500 viviendas permanecen sin electricidad por un corte preventivo.",
+    "categoria": "clima",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/arranco-todo-el-techo-mujer-relata-paso-del-tornado-que-dano-al-menos-37-casas-en-puerto-montt.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:30:33.000Z",
+    "detectado_en": "2026-12-17T19:41:05.546Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "c2ef444e74ef591f",
+    "titulo": "Más de 30 casas dañadas por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Página 7",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdy1Vald1dTlHcVAzVlo0eFJNTmJ1dTBZTURla0RZVmt6Q05XZVVVVDJRdTF4dTBBWENONHRpWS1OdkVRQlgwX0xBUDM2MHYwdTNSM3Q4VU1oYWF2eXlwNmRhNWM1Wm9uTDQ0a2dySVNtdFJyTk9tM3Y0eWN4bzZ6QlRHS3oxTktEUmxEOWg4Rk1XZlB0Z1N0UGtXS2NnbG1XVlhmVmc3Z0Vyb2NTWjBfZEd5Z0pqMEo3MnlkR0tNczZKMlhkcmYwdTJkX2NzUdIB0wFBVV95cUxPcTd3YzlfMEh2bVhVVHo3elcxOHF5bjNsODhLeWM2clhxTU5oNUV5Q3N5MEJ5c3FaMjZILUtGdk5GTVZUbFlzSzVnbk50ZFNkTW91UTV2UmItS0RZc0dwMnFKaC01QlkxbXhUeGthTmQ4TkRYVV9yNDFLcWdUQUh1MG9WcHNjVDhiYkZDMVZDUGNKT09kejNtSUlYcTQ4QmZRLWVjbHVNMjVOZnJSUVpxcTZScU14Y0gtZWtfX1RIckVlUnQwRmtVSEFSS0x6d2ljRDRr?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:25:02.000Z",
+    "detectado_en": "2026-12-17T19:41:05.546Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
   }
 ]
