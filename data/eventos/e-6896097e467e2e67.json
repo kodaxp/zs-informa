@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El paso de un tornado categoría EF-0 deja cerca de 80 viviendas con daños, una persona lesionada y miles de hogares sin electricidad por un corte preventivo. El municipio habilita un albergue en el Liceo Comercial y coordina equipos de emergencia para cubrir los techos ante las lluvias. Lo informó el alcalde Rodrigo Wainraihgt.",
+  "resumen_actual": "Un tornado categoría EF-0 con vientos de hasta 137 km/h deja cerca de 80 viviendas con daños, una persona lesionada y 7.500 hogares sin electricidad por un corte preventivo. El municipio habilita un albergue en el Liceo Comercial y coordina equipos de emergencia junto a Senapred, Bomberos y Carabineros. Lo informó el alcalde Rodrigo Wainraihgt y la Dirección Meteorológica de Chile.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -279,9 +279,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/alcalde-de-puerto-montt-exige-despliegue-del-ejercito-tras-tornado-lo-que-necesitamos-son-manos.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T21:50:00.000Z",
+      "texto": "Tornado en Puerto Montt afecta al menos 70 casas con vientos de 137 km/h",
+      "fuente": "Teletrece",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRE9YUWtDU1kxMjhhbElVS3FWZ0dnVHUwYXU2cXVTTmdvX0M2S2E2cEJKdUVNcHZNdWNwTzZDZ0s2SG8xU1piWWhGdURwV2xFUXZFTmxUOVFJTTFybXdPZUhEMUgxLUhzWTA2c0JydmRIbU4zcF9SZ2dWdWJlbjFOZ0R5dkVRa0U1QjBTc3ZPeVBUai1lQWEwU3VITUFibUxGbGc?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T20:49:07.000Z",
+  "actualizado_en": "2026-12-17T21:50:00.000Z",
   "fijado": true
 }

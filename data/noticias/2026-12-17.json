@@ -2501,5 +2501,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "d4db3daac7b1f4e0",
+    "titulo": "Tornado en Puerto Montt afecta al menos 70 casas con vientos de 137 km/h",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Teletrece",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRE9YUWtDU1kxMjhhbElVS3FWZ0dnVHUwYXU2cXVTTmdvX0M2S2E2cEJKdUVNcHZNdWNwTzZDZ0s2SG8xU1piWWhGdURwV2xFUXZFTmxUOVFJTTFybXdPZUhEMUgxLUhzWTA2c0JydmRIbU4zcF9SZ2dWdWJlbjFOZ0R5dkVRa0U1QjBTc3ZPeVBUai1lQWEwU3VITUFibUxGbGc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:50:00.000Z",
+    "detectado_en": "2026-12-17T22:01:57.147Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
   }
 ]
