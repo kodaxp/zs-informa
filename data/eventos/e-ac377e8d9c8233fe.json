@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El hecho involucra a un bus que cubría el trayecto entre Osorno y Santiago. La emergencia deja un saldo preliminar de tres personas fallecidas y veinticinco lesionados. La información fue difundida por SoyChile.cl.",
+  "resumen_actual": "La empresa habilitó los teléfonos +56982310607 y +56999680305 para consultas de familiares. Informó que dispuso un bus de apoyo para los pasajeros que continúan su viaje y acompaña a la tripulación tras el accidente ocurrido en la Ruta 5.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,25 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVNvM28xYUcyVm4wQ240ZjFwWllBSUNEOTItRzJpMXpXOG4tLTdBNjV6bGx6S3ZEQkVIRlZKZ2tEQlE3a0lDaVIwRUt0YWRaUjJOTkJWVzRCOHlWQ1hRdjhDcUlfSjRLb0JueFJNVENNR0NEU1JaMnV1ZS1ycXZncXp5NVFrMkt0S2RfM0paSlJwRmZXSHdsUGtTT25WWFNHY0E?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T13:12:18.000Z",
+      "texto": "Bus que sufrió accidente cubría trayecto Osorno-Santiago",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVMtRWV2ZGNzbkFEdzVsMWVPQm9PZGZiNWNkYzNXaFc1Y0laQlpUSlhuS2JDYkttZndaaDYyR0drLUo0NmsxbGZZaUxkX3M1SzZhLUlwVE12VFhHNWE2RDQtOVlnTVZOUjJIYVdUaWlIZTNvejUxS1ZIRHU1MHVPN1VocEc0QndfTUZNVG1pbEt0Uk5WYU5odDBFbjRIcjlCQ1E?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T13:50:09.000Z",
+      "texto": "La empresa habilitó los teléfonos +56982310607 y +56999680305 para consultas de familiares. Informó que dispuso un bus de apoyo para los pasajeros que continúan su viaje y acompaña a la tripulación tras el accidente ocurrido en la Ruta 5.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/buses-jet-sur-informa-coordinacion-con-familiares-de-personas-que-iban-en-bus-accidentado-tras-salir-de-osorno-a-santiago/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T13:07:51.000Z",
-  "actualizado_en": "2026-12-17T13:07:51.000Z",
+  "actualizado_en": "2026-12-17T13:50:09.000Z",
   "fijado": true
 }

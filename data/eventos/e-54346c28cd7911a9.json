@@ -1,0 +1,44 @@
+{
+  "id": "e-54346c28cd7911a9",
+  "tipo": "ruta",
+  "categoria": "emergencias",
+  "titulo": "Colisión entre vehículo menor y minibús deja dos lesionados en ruta Puerto Montt a Los Muermos",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-17T13:50:00.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt",
+    "los-muermos"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Colisión entre vehículo menor y minibús deja dos lesionados en ruta Puerto Montt a Los Muermos",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-17T13:46:34.000Z",
+      "texto": "Dos lesionados deja colisión en Los Muermos y auto volcado en Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXNFXzQ0YXhMQ2NkMDZrRGhMNjFFQTRvaDhIcHFyVFVIdmhsRWJMN2ZOTXVuWUFXSlRsV3VodjJBZjBjNUlWMHZ4Q09hUktqV3RBTDh0d2lzUEZEVlM2WXlDTGRGMEdreTU3Rzg2YW55Si1MbTRlaFZUcE91NDBwcTZnQnJhZnlmc1dlWnR4QVdmRnhiT2F4M3V3NXlIRGlSWUJwSzZRcw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T13:50:00.000Z",
+      "texto": "Colisión entre vehículo menor y minibús deja dos lesionados en ruta Puerto Montt a Los Muermos",
+      "fuente": "Diario De Puerto Montt",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPY0lDaFJzSFZPaVhUS3pVQmQ5T2k5N0hTX3ZpQWhoYnZrY2VEOHlIejktc0J2dE5jN0hnbkF4Z1RET3ljUjdaYjc3VHJTUkFCdk1neS1FVzVicEVOVzdRUkVvUFZHeE82R29Fa1ZZYTAwXzVad1U2WEw3bkcza1c2dTlwb0Q0Y3Y4SkZfRm1DM19YR3VvVEk3V083YVpORFZtZlIzRUY3WTg5c0VIb3VZN1BQU0s1eFlBM2U2bjRmSGVvV0tqdDlUTGowa0xXVTZHaWNSN0lCNE5Pd21rWk5wYU5HTU9xa0o2U00yWDEwWWhkTFBETnc?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-17T13:50:00.000Z",
+  "actualizado_en": "2026-12-17T13:50:00.000Z",
+  "fijado": false
+}
