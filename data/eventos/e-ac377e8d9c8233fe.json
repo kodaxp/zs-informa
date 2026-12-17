@@ -33,7 +33,7 @@
       "texto": "Bus que sufrió accidente cubría trayecto Osorno-Santiago",
       "fuente": "SoyChile.cl",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVMtRWV2ZGNzbkFEdzVsMWVPQm9PZGZiNWNkYzNXaFc1Y0laQlpUSlhuS2JDYkttZndaaDYyR0drLUo0NmsxbGZZaUxkX3M1SzZhLUlwVE12VFhHNWE2RDQtOVlnTVZOUjJIYVdUaWlIZTNvejUxS1ZIRHU1MHVPN1VocEc0QndfTUZNVG1pbEt0Uk5WYU5odDBFbjRIcjlCQ1E?oc=5",
-      "nivel": "medio",
+      "nivel": "alto",
       "oficial": false
     },
     {
@@ -41,7 +41,7 @@
       "texto": "La empresa habilitó los teléfonos +56982310607 y +56999680305 para consultas de familiares. Informó que dispuso un bus de apoyo para los pasajeros que continúan su viaje y acompaña a la tripulación tras el accidente ocurrido en la Ruta 5.",
       "fuente": "Radio Sago",
       "url": "https://www.radiosago.cl/buses-jet-sur-informa-coordinacion-con-familiares-de-personas-que-iban-en-bus-accidentado-tras-salir-de-osorno-a-santiago/",
-      "nivel": "medio",
+      "nivel": "alto",
       "oficial": false
     }
   ],

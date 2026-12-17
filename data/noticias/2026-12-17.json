@@ -191,7 +191,7 @@
     "titulo": "Bus que sufrió accidente cubría trayecto Osorno-Santiago",
     "resumen": "",
     "categoria": "servicios",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "osorno"
     ],
@@ -211,8 +211,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-ac377e8d9c8233fe",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
@@ -285,7 +284,7 @@
     "titulo": "Buses Jet Sur coordina apoyo a familiares tras accidente en ruta a Santiago",
     "resumen": "La empresa habilitó los teléfonos +56982310607 y +56999680305 para consultas de familiares. Informó que dispuso un bus de apoyo para los pasajeros que continúan su viaje y acompaña a la tripulación tras el accidente ocurrido en la Ruta 5.",
     "categoria": "servicios",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "osorno"
     ],
@@ -305,8 +304,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-ac377e8d9c8233fe",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
@@ -338,8 +336,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-54346c28cd7911a9",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "rebajada",
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
@@ -371,8 +368,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-54346c28cd7911a9",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "rebajada",
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
