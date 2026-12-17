@@ -2,7 +2,7 @@
   "id": "e-7dc6c18e59454460",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Corte de luz en sector oriente de Puerto Montt hasta las 16:00",
+  "titulo": "Corte de luz programado en sector oriente de Puerto Montt hasta las 16:00",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El suministro eléctrico se interrumpe este jueves 17 de diciembre debido a trabajos de mantenimiento en las redes. La medida afecta a calles como Cerro Tronador, Volcán Hornopirén y Laguna del Laja. Además, existen nuevos cortes programados para el domingo 20 y el lunes 21 de diciembre por 6 horas. La información fue entregada por Saesa.",
+  "resumen_actual": "Afecta a calles como Cerro Tronador, Volcán Hornopirén y Laguna del Laja debido a trabajos de mantenimiento en las redes. La SEC actualiza además un balance de clientes sin electricidad por vientos en la zona. Informa Saesa y Radio Pauta.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -43,10 +43,18 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYkhXYVA4SGpoa05SbEdndk1CTlR1V0E4bVdfM3NnMDVHZmxfNzVUVmxVSWxlZW9aelVpY253NXEya3ZlZXlqUTU2aWpMY2o5cjhUSjVIYVlLX0hCWFR1aFR5cG03ZnFJeUktdlZFQkJGXzNnaldNLUhLUHVyZzJ1SWpaZkZ3SGtVNjBXYVYxanJ0QV9RV0psTnNsLS05X0lpaTdxQVdHLUdweFBDc09XdmM5V21kM3QzOEZrTA?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:16:41.000Z",
+      "texto": "SEC actualiza balance de clientes sin electricidad por vientos en Puerto Montt",
+      "fuente": "Radio Pauta 100.5",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON2RReU4zZVdSQ1VEU3NSWWZxLUpUSTlmUHlTSl9RRmt2Ukk0Sk96Y01aUEJJWkRxb2UwVDhPVWN4YVN5VkQtUzdqXzFIaTVGb29xMzZfUC1FOWdZdFBhNFQ4SUNKS0c1c1MzNWF1cFV5MnJZLXBxam5wdXRYX3FJLWt2LWt3Tm05dEIzTjBGOU1TazE3c2Q4Y3oyWDNXM2pzREhPZFpJTGxLM2wyWHlmVUtubl9JLWFQTzNxT0dXeW52NlFvUEgzR1lWSl9JTDQ4QUJGaWVDU29nTXI1SmQ4ek1TaHotZXRs?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-16T14:45:03.000Z",
-  "actualizado_en": "2026-12-17T12:45:17.000Z",
+  "actualizado_en": "2026-12-17T19:16:41.000Z",
   "fijado": true,
   "hasta": "2026-12-22T02:59:00.000Z"
 }

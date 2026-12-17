@@ -2,8 +2,8 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado y corte de luz en Puerto Montt, 37 viviendas dañadas y un lesionado",
-  "estado": "seguimiento",
+  "titulo": "Viviendas dañadas y corte de luz en Puerta Sur y Mirasol, Puerto Montt",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Treinta y siete viviendas resultaron con daños y una persona lesionada tras el paso de un tornado con vientos entre 105 y 137 km/h en los sectores Puerta Sur y Mirasol. Cinco mil setecientos clientes permanecen sin energía eléctrica mientras Bomberos y Senapred evalúan los daños. La Dirección Meteorológica confirmó el fenómeno.",
+  "resumen_actual": "Treinta y siete viviendas resultan con daños y una persona queda lesionada tras el paso de un tornado EF0 con vientos de hasta 137 km/h. Un total de 7.500 clientes permanecen sin energía eléctrica debido a un corte preventivo mientras bomberos y equipos de emergencia evalúan los daños en terreno. La información es detallada por Radio Sago y la Dirección Meteorológica de Chile.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -135,9 +135,33 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUVpZnlmN3hBak9CWEh0U3hIMEJIRWt3eGRWS1RydkdaWGlVcng3ay10SU91UUUtNXgxVnV5ZVhYSkI3VWpwbllhcTh2WGhJVHhndXlhd0h2NmphU05iN2s2UEtmalRlWEh3YmVDXzNSbVlWYmh5QXFlSVE2RGJHcGJkd2hwTWRxWHc3S2ltbmxnVHoy?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:21:00.000Z",
+      "texto": "Revelan velocidad de los vientos durante tornado en Puerto Montt",
+      "fuente": "TVN",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHVRclBCd3RDU0ozMHZPSG9EbzU1WlBuVUZfWlNCQVVnVzZtOEpsZGJPeEpvNkdnT1VaTW95QVNoX0FiQUNwRFpOTlVwbHF2czkydFJVV09ZQVUzZ2J0YjR4YzMyT0FjZkRPSDRSU2RuVVVaQ0ZueHBjSlRPUG45SnpvODdWbkpqakxCSDZVTTA4QdIBlwFBVV95cUxORUpqMFdNTnFSY1RERDZiX3BhV1hKT0FKNW1XRE5aQV9JVy1iYWhjQTBLX3VaWUd5dkxUWEx0UEpCOHNxQ0lkWUtCdXZ0VUgxUks4OWQwamMyRi1EeHcyQWFBVjdha3BqQzFIcjNWZjRPdzVxSDJQaDY5VldvRGVFRVRwenFBcWtmV0RicFctbm1NdG0wc2dN?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:22:53.000Z",
+      "texto": "El delegado presidencial regional (s) y equipos de emergencia acudieron a los sectores de Puerta Sur y Mirasol para constatar los daños tras el paso de un tornado EF0 que dejó viviendas afectadas y una persona lesionada. Se dispuso un corte preventivo de luz que afecta a 7.500 viviendas mientras brigadas trabajan en terreno.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/videos-delegado-regional-s-a-afectados-por-tornado-en-puerto-montt-el-gobierno-no-los-va-a-abandonar/",
+      "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T19:25:52.000Z",
+      "texto": "Autoridades detallan daños por tornado EF0 en Puerta Sur y Mirasol, Puerto Montt",
+      "fuente": "Radio Agricultura",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTDN1MkhBd0JwX1oxQTNfSjk1c0QyRVVzanZmbWNPZHRRNWZqdzdybG5QSFFkcDd4YVBfVldzUWZEUG1QWGJ3c1Y3T096elNUSWd5U3dSaFhoZ0NVTHg4RkpQOVFBTzJmR1FBc2JWZ25PTHpqaXZ1X2djNVpwN2kyNnJGalJodXJ2YlZQcUpLN2NtY2g5U2haMGRDRGtZOXJOVVlwVVQtU0RlU1hOUTFVQWlYMHBxZGs2d2xrTWNndUVFbU9qam92QWhZMTlEcUstbTl1TE8tNEVtTDRaeU0wZE1FT3FaUjJwM1lmaFdrVWVvRW9WUlRQdDJTNEs?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T19:15:51.000Z",
+  "actualizado_en": "2026-12-17T19:25:52.000Z",
   "fijado": true
 }

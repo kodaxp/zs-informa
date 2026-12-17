@@ -1306,6 +1306,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLW1YTnZHVE1GX2lUOWlYQ3BUUjBhQzNLYVFOeVBQc1RHU3BWbExuMmVQM19HN2puODhENDZVckRBUkdBeHFCLXRXS3A3allwa0FjTXlJRDJDX05UbE5MeERFa2R5OHhJb1N6M0xCRVlQUUVqYk9FN2xIMGNOVmZJRFd5STQzOGNpeWtJOTZ4ODg5dXhWUWNTSWxwb2JBMUIwSVVCYzd2Sy0yZTBrd1ZlckNIUUoxRV9NRm96MDhaa0pObUhxdjdTX2lhNFFhZWhVcUdEWTRHc0xTd3h4MHE0ZmJndnhEaXoyN013RlRmWVk?oc=5",
         "titulo": "Posible tornado en Puerto Montt: Senapred entrega primer reporte oficial y evalúa daños en viviendas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUNwNU5kb251QXpfdllaSmtweUNMM2Q2YTdOMjhtUlRiRi1BZjNtWHNsVWpmdEtuR2JROVY3dEQtei1tTGxueEJhd0JmS2VGZnBoazR4MFV5ekR3RHI3Ulh5MXUxajlTem4wWm02ZE9kcFFPb0hta0VPMkdtRGVVLVI5aFlDeF9feGg1RFJXcEZRWVB5UXlyczZCTmNyaF9OU09nT0VSM2VhQ0N4d3NWNDhzem1PWWc3eE5hMUFIbWRkUVk?oc=5",
+        "titulo": "Tornado afecta al menos 37 viviendas y deja una persona herida en Puerto Montt"
       }
     ]
   },
@@ -1430,6 +1437,161 @@
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "c67336ca6cc1ba28",
+    "titulo": "Autoridades detallan daños por tornado EF0 en Puerta Sur y Mirasol, Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Agricultura",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTDN1MkhBd0JwX1oxQTNfSjk1c0QyRVVzanZmbWNPZHRRNWZqdzdybG5QSFFkcDd4YVBfVldzUWZEUG1QWGJ3c1Y3T096elNUSWd5U3dSaFhoZ0NVTHg4RkpQOVFBTzJmR1FBc2JWZ25PTHpqaXZ1X2djNVpwN2kyNnJGalJodXJ2YlZQcUpLN2NtY2g5U2haMGRDRGtZOXJOVVlwVVQtU0RlU1hOUTFVQWlYMHBxZGs2d2xrTWNndUVFbU9qam92QWhZMTlEcUstbTl1TE8tNEVtTDRaeU0wZE1FT3FaUjJwM1lmaFdrVWVvRW9WUlRQdDJTNEs?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:25:52.000Z",
+    "detectado_en": "2026-12-17T19:31:12.253Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "949d6d08fe290ba9",
+    "titulo": "Revelan velocidad de los vientos durante tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "TVN",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUHVRclBCd3RDU0ozMHZPSG9EbzU1WlBuVUZfWlNCQVVnVzZtOEpsZGJPeEpvNkdnT1VaTW95QVNoX0FiQUNwRFpOTlVwbHF2czkydFJVV09ZQVUzZ2J0YjR4YzMyT0FjZkRPSDRSU2RuVVVaQ0ZueHBjSlRPUG45SnpvODdWbkpqakxCSDZVTTA4QdIBlwFBVV95cUxORUpqMFdNTnFSY1RERDZiX3BhV1hKT0FKNW1XRE5aQV9JVy1iYWhjQTBLX3VaWUd5dkxUWEx0UEpCOHNxQ0lkWUtCdXZ0VUgxUks4OWQwamMyRi1EeHcyQWFBVjdha3BqQzFIcjNWZjRPdzVxSDJQaDY5VldvRGVFRVRwenFBcWtmV0RicFctbm1NdG0wc2dN?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:21:00.000Z",
+    "detectado_en": "2026-12-17T19:31:12.253Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "0c68aa4877e73ee8",
+    "titulo": "SEC actualiza balance de clientes sin electricidad por vientos en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Pauta 100.5",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON2RReU4zZVdSQ1VEU3NSWWZxLUpUSTlmUHlTSl9RRmt2Ukk0Sk96Y01aUEJJWkRxb2UwVDhPVWN4YVN5VkQtUzdqXzFIaTVGb29xMzZfUC1FOWdZdFBhNFQ4SUNKS0c1c1MzNWF1cFV5MnJZLXBxam5wdXRYX3FJLWt2LWt3Tm05dEIzTjBGOU1TazE3c2Q4Y3oyWDNXM2pzREhPZFpJTGxLM2wyWHlmVUtubl9JLWFQTzNxT0dXeW52NlFvUEgzR1lWSl9JTDQ4QUJGaWVDU29nTXI1SmQ4ek1TaHotZXRs?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:16:41.000Z",
+    "detectado_en": "2026-12-17T19:31:12.253Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-7dc6c18e59454460",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "3ff602f6b54e3f01",
+    "titulo": "Castro licita mejoras al agua potable rural de Quilquico Norte",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2dXTjVGQlFlVUJVdU44bzhIdjA0aE5McUlYXzR6QlY1RWY4cXhLLXVDMEVyODJVMmZnUHZsaFlDQ2hBeUlUbzlud01GWS1NNG92ZTduNy1YZjJQc0FjSFNLVUdsb1NZeGpPcTAzd2xoMFJYV1VpQ0Z4T2czcU43YkttRzFaeGc1YklvWGFn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:24:00.000Z",
+    "detectado_en": "2026-12-17T19:31:12.253Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "ab8a69b87081e75d",
+    "titulo": "Autoridades visitan sectores afectados por tornado en Puerto Montt",
+    "resumen": "El delegado presidencial regional (s) y equipos de emergencia acudieron a los sectores de Puerta Sur y Mirasol para constatar los daños tras el paso de un tornado EF0 que dejó viviendas afectadas y una persona lesionada. Se dispuso un corte preventivo de luz que afecta a 7.500 viviendas mientras brigadas trabajan en terreno.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/videos-delegado-regional-s-a-afectados-por-tornado-en-puerto-montt-el-gobierno-no-los-va-a-abandonar/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:22:53.000Z",
+    "detectado_en": "2026-12-17T19:31:12.253Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
       "alcance": 2
     }
   }
