@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en sectores Puerta Sur y Mirasol, Puerto Montt, con 76 casas dañadas",
+  "titulo": "Tornado en sectores Puerta Sur y Mirasol, Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El paso de un tornado categoría EF-0 deja 76 viviendas afectadas, una destruida y una persona lesionada en los sectores Puerta Sur y Mirasol. Un corte preventivo de electricidad afecta a miles de clientes mientras equipos de emergencia y el municipio coordinan albergues en el Liceo Comercial. Así lo informaron la Dirección Meteorológica, Senapred, Bomberos, medios locales y autoridades regionales.",
+  "resumen_actual": "El paso de un tornado categoría EF-0 deja cerca de 80 viviendas con daños, una persona lesionada y miles de hogares sin electricidad por un corte preventivo. El municipio habilita un albergue en el Liceo Comercial y coordina equipos de emergencia para cubrir los techos ante las lluvias. Lo informó el alcalde Rodrigo Wainraihgt.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -271,9 +271,17 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWZfQTNGUjBEWDZsVXpjOWltWjliVmJqa09SbktaSGlNOFc1eTVZV2VGcWItZ2J5NmZkeDdQSHNRUkV4WWtnNWpTUEZLX3p3Y0J6YVM1ajFWLWE0anJsQ09mT2VjVEk3TmxsUGZodGJXNl9tc2FkNlZpQnRDMkdCSHh5c2IteE9lWGdvSlJyQWhMV2Y3YVc5VmU0WExCZFE1MlBnQVdtVzlxcFZtMlk5TDB2M2VQTm9QMlNGc1NLQ3hsUQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T20:49:07.000Z",
+      "texto": "El municipio registra cerca de 80 viviendas con daños tras el tornado EF0. El alcalde solicitó a Senapred autorizar la ayuda del Ejército, Bomberos y Carabineros para cubrir los techos ante las lluvias. Lo informó el alcalde de Puerto Montt, Rodrigo Wainraihgt.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/alcalde-de-puerto-montt-exige-despliegue-del-ejercito-tras-tornado-lo-que-necesitamos-son-manos.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T20:14:25.000Z",
+  "actualizado_en": "2026-12-17T20:49:07.000Z",
   "fijado": true
 }

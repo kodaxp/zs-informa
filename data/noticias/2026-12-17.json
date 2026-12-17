@@ -973,6 +973,27 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM0w1RHNucUFpcmxrYy1tT3ZOQ2x4RjY5bm0wbGRiQ0d0d3lGb1U0VkJ3aU1Ob25TSm5DTUxoSm82QTI3QXMyQVEzZXlucE1GbXhQa3V3el9GUnRLNnVkcGtaY2FzTS11Uk9EMEVIQXN0LVd5a2dlZkt4UHJmVjJmb3d3LWM1d1ZiRTFRQWU5ZUQyZzRCZEw0?oc=5",
         "titulo": "Tornado deja una casa destruida en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Chilevisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNellrMFoxb3NnZG5TQmJaVEZjeEJLdEl5TTBsQTlqcFdvS3MyMTA4S2RqalFWSEROZXdEczRPMy15NERXYUVmT3VkRS1XbFdJNU15NThxUmdhZWc0NWl4T0RidjYyOVBkVjNMSzFBZmRxOU5waElibjNma1JOaUJRMTk0eVFBbFZDZFRoaWRlamtkTTQzVFJZNDBYcnJ1TTRTak1qZmVCUW9OTUd2UDJSazVIMXZsLUVjd1U2Ui0wMkN0LUFOUmV3ZWlfa0V5ZDdtcE51MUpyczg4aWRJQWdrMFlR?oc=5",
+        "titulo": "Techos destrozados y planchas en el suelo: registros aéreos muestran impacto de tornado en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Cooperativa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVVdfa3BqcjMwOW0wUHdWQms1SnFSNndCWThKSGRhSVY3R2JNd05PRVA0QzVJcVlhZGRvcFNLTWtYUVZSYTlNMl9qUnJaLUp6ajN1MWRmeDZ3YjlGUDdVenZPU0JOSXRXNVRBcDFFbElpcGpZOWtwU2NTN3NYNVlSWnRkNjNfckZCcVFXWjJGVzN5U25kQlJNcGh0bGR2MGFiNVlFUmwzTEJQZ0V2STN6LXB6S1NKcjl0RFFMYUx1blFqTDVuazJNMHR6NnEtaGPSAYwBQVVfeXFMTkZmSXBZMUhGZ0l5bVFtX1FxaG41MVNnVHduYUNKa0FtWnMwaXhWcFFnRzlTdDRaejJBWU1OZXZFUkJUOE9zallJcGtrMW1JQjR0LVlrN3RUQkpxbjFVdWFTU2loc1QwVHR5bjk4VGhQUHdkLXRzTDNRdDFzenBqdjhqX2JXVXJra0RDczE?oc=5",
+        "titulo": "Los efectos del tornado que sacudió a Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "ANBariloche",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa1B4V2FmdG9pdGNNWWJYMHd0WHBNNU1UTzBfWUhjekhwUnB5RUg1aWNrVWVPaXFHZm42TVFiSXR6Ry10TFgtMFhCS2ZQbXVWMjUxZXpHeGc2b2ZsbkFVcFktTHdTZl93WE52T2VmR3VMWVJmenM5bUV0dTJRMVlmdEkzOC0tRzU0dzlubmVUZ09TRnYwdmdQclVJaExCTnJteTN5anZ2SUFhLW5fYjc0SGtWeVJ6REx4VW5wNlhUaF8xTkZzcTRnSFY1RldIdlI0dVNR0gHYAUFVX3lxTFByWkdTMGl6TnFvRG84cGE3UmtyWEVPM1hrTFBKRHpXS0ZCYXdQMnlpMWFKekpfR0VtQXJTeWZYLXhXSnRTeEJ2TkdWMlExQjhlN2tmaE5jNUc2bWFVM1hNekx3aWJMTTI3UDM3YURFWS00LTBzOW1MR21mQzRxR1UxMGZsaUV4SHFrQV9SckU1enBGTlNvNVFMYjRQcGg1RGFLQ0NDa0JOVjZkaVNYVVJWZEZxcjltV1pEbEhYcFdKVkFGSG83aExIbEdTVjdJTVNlbG1GZm4tcQ?oc=5",
+        "titulo": "Un tornado golpeó Puerto Montt: reportan viviendas dañadas y personas lesionadas"
       }
     ]
   },
@@ -2184,6 +2205,37 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
+    }
+  },
+  {
+    "id": "97f604a755374f42",
+    "titulo": "Alcalde de Puerto Montt exige despliegue del Ejército tras tornado en Mirasol y Puerta Sur",
+    "resumen": "El municipio registra cerca de 80 viviendas con daños tras el tornado EF0. El alcalde solicitó a Senapred autorizar la ayuda del Ejército, Bomberos y Carabineros para cubrir los techos ante las lluvias. Lo informó el alcalde de Puerto Montt, Rodrigo Wainraihgt.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/alcalde-de-puerto-montt-exige-despliegue-del-ejercito-tras-tornado-lo-que-necesitamos-son-manos.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T20:49:07.000Z",
+    "detectado_en": "2026-12-17T20:51:14.862Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
     }
   }
 ]
