@@ -1285,6 +1285,27 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMGNIRjFPMWJRaVlReFROSElBekE2dHdUelltS2tRWFRTMWZ4aUpwYmJpdUtIYk9sRmwxUndyREJjSnJROE1FYlBFMEFxTEZvZm15dHpZZHY3RWJHX0NyakZibzk3QUMyaDRNYkZaUFkxX3lFbFpJSHVrNTExNDl5Z0pqUVNwYlVSQTdzbXNqWHJkdU04YVNMWNIBngFBVV95cUxOWE4zSlhOVy02dEdrY3l4REZlLXZDNW1SNlZJQnVDLXJWX2dwMzN4bGUzdDhaV2VHNl8ySHJZUlFWQWFUek9DMEJ5T04wOWdBcXNDVlZUTVZsSk1seXVnWktGVDlndldiLUlyT2tiYnp5T3FybzRMTnlRVnBublVZLXFJV3drX2J3SmVxYTJJTzF2UnNsZDgxLUsxSnhaUQ?oc=5",
         "titulo": "VIDEOS: Los registros de tornado en Puerto Montt que dejó al menos 35 viviendas afectadas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "auroranoticias.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWklacFZxT3NQNE9VTFdrME5Oa2xOcmNiWXdlLWQ1ZXdFWkh3U01hdmd0Qm5WRUVNZm1CYXlmS3lVaXRRSVd2UjB5Y0RZbzVwT0RnWUkwZWtVNktGRTFJRUlSU21GeWctN1d5UTd3dzdEYUJ1Y25XQUdjZTJpR2RfN3Vwb3VSOVZhYTJwM3d5c1R1T1pQVmFPcUlIcXBNcExFUHhVZlBBUXIyanVPTnB2TG1VTmU?oc=5",
+        "titulo": "Puerto Montt: reportan daños y una persona lesionada tras paso de tornado"
+      },
+      {
+        "id": "google-news",
+        "nombre": "La Tercera",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUkZOT1VkbEtLU0lpS09zX0hPLXlFOGtNYl9RdjNqVi1lUGRzVXppWDRJY09PWUw1S0lXSURQZlc4VWxBR3NxeGpXX3h2S1dqaHBpdTNOWGhJRk5XTXNVZnZlVHFfTHZwSHZXU0VmZTliWnF1cFN0Z1BrRk1fVmZTOU9OQ3d3UjZfOXdpVXdmaTNBYzlPZ2fSAbcBQVVfeXFMT1lJYm51Z2IwTExfUExFeTFQRC1GSHFicmFwX3B5QThTQ3QxNE9JMDZOYnpmU2VNdi04UVJ0MEN2ODE2Ynl2Y21NalpmMGlOaFRNU0JvRERQTU5tcWg3aEdGWXBWbTdZQ21Ja2dHTzVha2FhLU9yVXpEWXlFS1k4TWh6dXFIaUVHNWtRMHV3bHZWZFh0blFnUkNJV2d0Mlk1eGphTEcycFJiS09mbVlVcF8xX1k5ek1n?oc=5",
+        "titulo": "Registran una potente formación tornádica en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Radio Agricultura",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLW1YTnZHVE1GX2lUOWlYQ3BUUjBhQzNLYVFOeVBQc1RHU3BWbExuMmVQM19HN2puODhENDZVckRBUkdBeHFCLXRXS3A3allwa0FjTXlJRDJDX05UbE5MeERFa2R5OHhJb1N6M0xCRVlQUUVqYk9FN2xIMGNOVmZJRFd5STQzOGNpeWtJOTZ4ODg5dXhWUWNTSWxwb2JBMUIwSVVCYzd2Sy0yZTBrd1ZlckNIUUoxRV9NRm96MDhaa0pObUhxdjdTX2lhNFFhZWhVcUdEWTRHc0xTd3h4MHE0ZmJndnhEaXoyN013RlRmWVk?oc=5",
+        "titulo": "Posible tornado en Puerto Montt: Senapred entrega primer reporte oficial y evalúa daños en viviendas"
       }
     ]
   },
@@ -1309,6 +1330,99 @@
     "cita_oficial": null,
     "ubicacion": null,
     "publicado_en": "2026-12-17T19:01:00.000Z",
+    "detectado_en": "2026-12-17T19:11:12.785Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "fd333d32251cdf80",
+    "titulo": "Más de 50 casas afectadas y un herido leve deja tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Electronico ELGONG.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUVpZnlmN3hBak9CWEh0U3hIMEJIRWt3eGRWS1RydkdaWGlVcng3ay10SU91UUUtNXgxVnV5ZVhYSkI3VWpwbllhcTh2WGhJVHhndXlhd0h2NmphU05iN2s2UEtmalRlWEh3YmVDXzNSbVlWYmh5QXFlSVE2RGJHcGJkd2hwTWRxWHc3S2ltbmxnVHoy?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:15:51.000Z",
+    "detectado_en": "2026-12-17T19:21:33.929Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "987b9c9e0bf58e17",
+    "titulo": "Senapred eleva a 37 las viviendas afectadas por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaFVQYjRNNXNPUG9vRFl2X0p0ODJTVWlPTU9KdDdIcHVxMUVUVlFlcHNySHhoUnZiZS1RRzVaTGFwS25oanJOVktOU0c1TGhNbjhwZDJQcU1MLXpVRTFrLXNYOS05amNkNnBaTm5Qb2QzMlNZRzNySTlSNWNrbXItanNjZDQ3VWwxOWtabWtDbENGYkRaQ3hHU1FVcmFYOWQwODRFU2FxQXo5UWZ1?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T19:06:00.000Z",
+    "detectado_en": "2026-12-17T19:21:33.929Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "5c303fce4e7271e3",
+    "titulo": "Adulta mayor recibe impacto de techumbre tras tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Chilevisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRmFqN0RIZVBVVW5WQ2Z3cmxVdXVraTJHdVFvam1tTmpKbVJzUlpIT25LbHVPNXhfMW9rMF9ULVo4b1VicnpycS1BVEVvbG1vQ2N4T3Bra1RkT1ZDWGtkZnd1M3pYY2ZPUWZobjBjVm41M0xpeXljOXB0VVNieHFuVHM2Q05CM2hPNVl4VFpnOENzNlh2WFBpMVY2OWNjQkwzUXozVlo3NzcwWFdpa0F6cFVzNC1ybEczQ3hocHNyUVFOcGZwOHFKWVY4MGxXdkU5V0F6U000M3pTYm1VX3lEWXI3V28wMWI1OEpVM0NUMA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:50:32.000Z",
     "detectado_en": "2026-12-17T19:11:12.785Z",
     "vigente_desde": null,
     "vigente_hasta": null,
