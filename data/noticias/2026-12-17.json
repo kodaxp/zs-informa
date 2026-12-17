@@ -1045,7 +1045,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZdEY3MVB3M1JGTGFhREg1NkgwbTlkVFhtZjAtOW52dTFEUkdzU0N0NjdudDVtU05YSk9IeGxfUmxaQ0dNY3dydFNhY3JfOWVHWjN1WmotbnhDZjF3REhmYUhtd0hvdU1odUQ5Q0xLcDd6UDQxSXVhZXFB?oc=5",
+        "titulo": "Vientos con características tornádicas dejan daños en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "c21a301f387a547b",
@@ -1341,6 +1350,20 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUNwNU5kb251QXpfdllaSmtweUNMM2Q2YTdOMjhtUlRiRi1BZjNtWHNsVWpmdEtuR2JROVY3dEQtei1tTGxueEJhd0JmS2VGZnBoazR4MFV5ekR3RHI3Ulh5MXUxajlTem4wWm02ZE9kcFFPb0hta0VPMkdtRGVVLVI5aFlDeF9feGg1RFJXcEZRWVB5UXlyczZCTmNyaF9OU09nT0VSM2VhQ0N4d3NWNDhzem1PWWc3eE5hMUFIbWRkUVk?oc=5",
         "titulo": "Tornado afecta al menos 37 viviendas y deja una persona herida en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Dínamo",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVzZxbXpILTlLdDZpSjFnOHBnelg4c1B0bWxXRDRJelNUN2FUb0N5Y3VUazdySkZtaXVLdXJBeVJVa2F0UW45VG1EbE5iRzc4S244UTBrX3JtTWdvWU4tNk1IT0k0VVYzdnpINmNfR0duQm11MGJ3X1JtNHlJSXJ4MldtRjVkMnU1WGgzWEZ4YjQ2eS1iZ3l3alIzcGdtdUp3VTZVTm1qT0N2V2Y0SnVzUzZULUM1aU11N0xKX2daWm02Z0c4TlFQdDZMZi1OVnNHZW9ndg?oc=5",
+        "titulo": "VIDEOS +FOTOS – Destrucción en Puerto Montt tras paso de tornado: 37 casas afectadas y casi 2 mil clientes sin luz"
+      },
+      {
+        "id": "biobio",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/sociedad/historia/2026/12/17/me-tire-encima-nino-de-12-anos-relato-como-protegio-a-su-hermana-de-tornado-en-puerto-montt.shtml",
+        "titulo": "\"Me tiré encima\": niño de 12 años relató cómo protegió a su hermana de tornado en Puerto Montt"
       }
     ]
   },
@@ -2129,6 +2152,37 @@
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "09bda11c4dc8a3a8",
+    "titulo": "Detectan más de 140 fragatas portuguesas en dos playas de Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOEticFpRbHB3ODdEOVNwa0ZzNmhmNmdkNVF4T2VwNWNRMk5PNVFwQ0lSa2g0NFR4MHlpOHEyTmw3NUUyYkg1V19pckJHLUNEVjlXVGdMS0tkVWxfTV90NmtlRG9TNTFhREg2WnVtUVJjUFFLSVBiR3RSX0RaamlHTHNvaGtZUDkxdXFBVW1pVVZna0ZWQlJqTnJMRXM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T20:34:06.000Z",
+    "detectado_en": "2026-12-17T20:41:16.941Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
       "alcance": 2
     }
   }
