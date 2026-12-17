@@ -2,7 +2,7 @@
   "id": "e-7dc6c18e59454460",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Corte de luz en sector oriente de Puerto Montt este jueves 17 hasta las 16:00",
+  "titulo": "Corte de luz en sector oriente de Puerto Montt hasta las 16:00",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Saesa programó un corte de suministro eléctrico este jueves 17 de diciembre, desde las 10:00 y hasta las 16:00 horas, en calles del sector oriente como Cerro Tronador, Volcán Hornopirén y Laguna del Laja, debido a trabajos de mantenimiento en las redes.",
+  "resumen_actual": "El suministro eléctrico se interrumpe este jueves 17 de diciembre debido a trabajos de mantenimiento en las redes. La medida afecta a calles como Cerro Tronador, Volcán Hornopirén y Laguna del Laja. Además, existen nuevos cortes programados para el domingo 20 y el lunes 21 de diciembre por 6 horas. La información fue entregada por Saesa.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,10 +35,18 @@
       "url": "https://www.elcalbucano.cl/2026/12/saesa-realizara-este-jueves-trabajos-de-mantenimiento-de-sus-redes-de-distribucion/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T12:45:17.000Z",
+      "texto": "Corte de luz en Puerto Montt el lunes 21 de diciembre por 6 horas",
+      "fuente": "www.elrepuertero.cl",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYkhXYVA4SGpoa05SbEdndk1CTlR1V0E4bVdfM3NnMDVHZmxfNzVUVmxVSWxlZW9aelVpY253NXEya3ZlZXlqUTU2aWpMY2o5cjhUSjVIYVlLX0hCWFR1aFR5cG03ZnFJeUktdlZFQkJGXzNnaldNLUhLUHVyZzJ1SWpaZkZ3SGtVNjBXYVYxanJ0QV9RV0psTnNsLS05X0lpaTdxQVdHLUdweFBDc09XdmM5V21kM3QzOEZrTA?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-16T14:45:03.000Z",
-  "actualizado_en": "2026-12-16T21:25:19.000Z",
+  "actualizado_en": "2026-12-17T12:45:17.000Z",
   "fijado": true,
-  "hasta": "2026-12-17T19:00:00.000Z"
+  "hasta": "2026-12-22T02:59:00.000Z"
 }
