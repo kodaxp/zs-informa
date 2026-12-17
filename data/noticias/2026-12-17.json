@@ -512,5 +512,169 @@
       "alcance": 4
     },
     "duplicada_de": "fd0d6630258349ca"
+  },
+  {
+    "id": "6896097e467e2e67",
+    "titulo": "Puerto Montt registra 23,2 mm de lluvia en 24 horas",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSTRiaDJlUFRpS3FUTE1qQzRQRGRRTi1fdDV2MUR2RzktV1V5RHlqajhfOHdoVWZubkpxMGpIMU0wVnEwbHpJMENoT1ZvZUU2eHo4eXBxSnhxWmVfb05ZU0taVU8tZDE0NkFGaE5ab0M0RFVTeVZXckJodXBjOGJ6ZVV5aDM5LU1kTVRLVzY0bkx1Z1EtZXcwX2pkbS1iWGxkTVVmbVIybVk5QWlUa19VQmpPWVI4LUpsSVhSSmVZd0lyT1BZZzZQa0Vzek9EbmE1YmUtemRMNllwZWtELTllS3dzNFItRXNzRm1sQXdpY2FsZVJGdmc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T15:54:00.000Z",
+    "detectado_en": "2026-12-17T16:10:54.626Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "62d964f2d6fc8f63",
+    "titulo": "Municipalidad de Puerto Montt descartó espectáculo pirotécnico para Año Nuevo",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUY2QkltUnAzUjFBc0VMZVRQMlAzZFcwLTVmU0s0el9FNlV5N0hMNU1ZYXhyVHdzOGFVaDhpTWdfSllGcjhCUjFOWjdqakFFYXJZTGZ2eTJYVjVhYkFfbDZhWWVkcHZGM1FWWkFXYnRxbGFsSHBfQUtialJscjRhdWJxSUh3a3JicXNZMERmVVNOU24xX2t4UVA5UkZvNzZ1V0I4?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T16:03:14.000Z",
+    "detectado_en": "2026-12-17T16:10:54.626Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "d004951c716cb4dd",
+    "titulo": "Central de Teleprotección y vigilancia en 32 puntos de Puerto Varas",
+    "resumen": "La iniciativa considera una inversión municipal superior a doscientos millones de pesos para la prevención del delito en la comuna. El proyecto incluye cámaras, pórticos y postes inteligentes operados desde la Casa de la Seguridad. La información fue difundida por El Calbucano y Paislobo Prensa.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HU05pekMtVklTSjQ2bENZbzBVSldfNkJHWm40OER6VVMtYU1yQ21qQ3hhN0JGeS1lTmFtX2VJQ2VreGtmaC1vMWZTamFWSU41c3NmTi1FMEN3a0dZdXZENFNERklXMVdEQko4bkxhQy11c0xwQXAyaQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T15:01:00.000Z",
+    "detectado_en": "2026-12-17T15:10:39.555Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/municipio-de-puerto-varas-fortalece-la-seguridad-publica-con-nueva-central-de-teleproteccion/",
+        "titulo": "Municipio de Puerto Varas fortalece la seguridad pública con nueva Central de Teleprotección"
+      }
+    ]
+  },
+  {
+    "id": "cd4a090c30ac851b",
+    "titulo": "Apertura total de ruta entre Bahía Mansa y Maicolpué será en enero en San Juan de la Costa",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWhEaXhWX1pIOF91eEpEMGJHSXp6VXlqUTUxRHpsbExJalZtVVNreW93c1Y5OEhXbHRwXzBXMG1sUjRYRnNuY0FPbUthNzYxcDVvVmlzamtxWk1vcnV3Vnh1Q2NGMkhUSjQxTU5mOVh5ZkdUQ3IzeVlNUHcwX3dkUmNHbW9zQjI2RVdKbElDZklEVDFFMXBNWnRsWXZLck0?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T13:17:07.000Z",
+    "detectado_en": "2026-12-17T13:20:22.672Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2027-02-01T02:59:00.000Z",
+    "evento_id": "e-cd4a090c30ac851b",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "d6055d2be0131114",
+    "titulo": "Frutillar será sede en 2027 del VII Encuentro Panamericano de Jóvenes Lecheros",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTUxXWl94RmFMMzZ3di1JLUUwdzFBR0IwZ3h1djJLTmxsemtnbDk5WW5QakUzUTlaOEtBbk1OcEhQWTU1U2xXZndTMkNiMmxLdzd3c3hrbTVwakhwZTByeUN6WXVjdXBtbThWeDFfa2hQcVAtZEY5aXlXUWE1V1QzdktOV3VoQWhpVGJwNzNhTFBFRUw1TlFTZTdLR0hyTnpBZkRMNmVWdWhLOGvSAbABQVVfeXFMT1d1cjBhS25MaFVmWGxpUXhsZnZ2b0hSOXFmckNQeG5Ocm9IWnY2SWpVcTE4bG00bm41cUhvSlo3c1ZLbmNrNVpmSnRiOEl5RHNjbUc3bElXU3pVeWhWOFNHVWxHZ2tSXzlwRmVZaEhiNEl6ZXRpZkVGNzZzSWNOT3FsdUxONFh4YVZRZzhUVlFPU2JIeHhHbnFtWXdLZGllLU84VUpUeGpodUhaUlZSR0E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T11:19:17.000Z",
+    "detectado_en": "2026-12-17T13:20:22.672Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]

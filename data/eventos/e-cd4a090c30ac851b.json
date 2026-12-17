@@ -1,0 +1,35 @@
+{
+  "id": "e-cd4a090c30ac851b",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Apertura total de ruta entre Bahía Mansa y Maicolpué será en enero en San Juan de la Costa",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-17T13:17:07.000Z"
+    }
+  ],
+  "comunas": [
+    "san-juan-de-la-costa"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Apertura total de ruta entre Bahía Mansa y Maicolpué será en enero en San Juan de la Costa",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-17T13:17:07.000Z",
+      "texto": "Apertura total de ruta entre Bahía Mansa y Maicolpué será en enero en San Juan de la Costa",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWhEaXhWX1pIOF91eEpEMGJHSXp6VXlqUTUxRHpsbExJalZtVVNreW93c1Y5OEhXbHRwXzBXMG1sUjRYRnNuY0FPbUthNzYxcDVvVmlzamtxWk1vcnV3Vnh1Q2NGMkhUSjQxTU5mOVh5ZkdUQ3IzeVlNUHcwX3dkUmNHbW9zQjI2RVdKbElDZklEVDFFMXBNWnRsWXZLck0?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-17T13:17:07.000Z",
+  "actualizado_en": "2026-12-17T13:17:07.000Z",
+  "fijado": false
+}
