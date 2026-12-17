@@ -2237,5 +2237,67 @@
       "urgencia": 4,
       "alcance": 3
     }
+  },
+  {
+    "id": "db4cecf32c7922ae",
+    "titulo": "Dron revela devastación que dejó el tornado en Puerto Montt y habilitan albergue",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjFPTmNJZGFEQ09hekxsVUlIWDVwWlFseGlXRWlpaTdqd01ZZDRra1VpVGFwVVpnYktQU1Iwak1wZGdINW5RZlhEUDd1TG1KMkt6R1JUby1YQ243WngxVkZ3eW43QjZ0ZHRINW14ZXd4SmZhV3hQNldVazBmLWtBWHZiNUZURzFUNHk0VlA3Uk04bzNnZUpWNGdnbGR5a3ljcnRpekdDck5wRTA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:06:41.000Z",
+    "detectado_en": "2026-12-17T21:11:32.697Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "1adf5ef8c7575a1c",
+    "titulo": "Municipio de Puerto Montt despliega ayuda y coordina atención para electrodependientes tras tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "CNN Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNm1wLXdxdkVvd2p5SHR1cE91dHVjVzBSUmU3NXdwZXVyNXFUQjVaYXVBdWlMd1FqOVhnWnJPcGF6LS1RdmMzUkZHVFRfXzBoZlU3UXMxdEFqTnJaUlZEMkl4UHlXV29tODlzVG54TjdNX1h5R3hLZ2c4el9IbXJoNEJkMHZjdmN1cHJ4bHA0bmtLOTZuNWZ0TWpzRWJCTUl3UGlkWmc3MHpNVnZ0eXlIWWwtdG9sa3BnRWpJc2VMUUVfem9qZ1FYYTY1Y05VUXVxRi1oZ1dqbWpVeHBTaEQ5TEJUeHgtdVFWS1d3ejMtMjI?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:03:03.000Z",
+    "detectado_en": "2026-12-17T21:11:32.697Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
   }
 ]
