@@ -1,0 +1,59 @@
+{
+  "id": "e-e25caa49384e6caf",
+  "tipo": "alerta",
+  "categoria": "comunidad",
+  "titulo": "Afectados por tornado en Puerto Montt reciben ayuda y albergue municipal",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-17T21:37:36.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El municipio coordina la atención para electrodependientes, solicita apoyo militar y habilita el Liceo Politécnico de Mirasol como centro de acopio de materiales de construcción y seguridad abierto las 24 horas. Un dron revela la devastación y se dispone un albergue. La información fue reportada por CNN Chile, SoyChile.cl, Canal 9 Bío Bío Televisión y Radio Sago.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-17T21:03:03.000Z",
+      "texto": "Municipio de Puerto Montt despliega ayuda y coordina atención para electrodependientes tras tornado",
+      "fuente": "CNN Chile",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNm1wLXdxdkVvd2p5SHR1cE91dHVjVzBSUmU3NXdwZXVyNXFUQjVaYXVBdWlMd1FqOVhnWnJPcGF6LS1RdmMzUkZHVFRfXzBoZlU3UXMxdEFqTnJaUlZEMkl4UHlXV29tODlzVG54TjdNX1h5R3hLZ2c4el9IbXJoNEJkMHZjdmN1cHJ4bHA0bmtLOTZuNWZ0TWpzRWJCTUl3UGlkWmc3MHpNVnZ0eXlIWWwtdG9sa3BnRWpJc2VMUUVfem9qZ1FYYTY1Y05VUXVxRi1oZ1dqbWpVeHBTaEQ5TEJUeHgtdVFWS1d3ejMtMjI?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T21:06:41.000Z",
+      "texto": "Dron revela devastación que dejó el tornado en Puerto Montt y habilitan albergue",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcjFPTmNJZGFEQ09hekxsVUlIWDVwWlFseGlXRWlpaTdqd01ZZDRra1VpVGFwVVpnYktQU1Iwak1wZGdINW5RZlhEUDd1TG1KMkt6R1JUby1YQ243WngxVkZ3eW43QjZ0ZHRINW14ZXd4SmZhV3hQNldVazBmLWtBWHZiNUZURzFUNHk0VlA3Uk04bzNnZUpWNGdnbGR5a3ljcnRpekdDck5wRTA?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T21:17:38.000Z",
+      "texto": "Alcalde de Puerto Montt pide apoyo del Ejército tras el tornado",
+      "fuente": "Canal 9 Bío Bío Televisión",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMlJiX0lIcUh6dTVrVHRGTmdmVXREZHk2S0FrWlNkMWVycWN1MFVzX2N3SU1wV09xVktVclBaM2RWRVpMWEFfNVlYTUYyRnBtSE11dEY1RkVVM0tXSWgzR0U5SXgwVWZNVWpua0FUNXFJWU5zVUpxNXpYQnJjQjdBNmpVaDFSQ1F2d05Xd3VtQmtub2FOZC1DQUdFamRPM181VmNVWTdjRDl2UWdJSGFXZjQzaFRsejFXeU5hRUgxYmxrSUhLcmhxaHBIazFlQmdQaUx4bw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T21:37:36.000Z",
+      "texto": "La Municipalidad de Puerto Montt habilitó el Liceo Politécnico de Mirasol como centro de acopio abierto las 24 horas para recibir planchas de zinc, clavos, tornillos, madera, nylon y elementos de seguridad. La campaña busca enfrentar los daños en viviendas provocados por el reciente tornado y las lluvias anunciadas.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/municipalidad-de-puerto-montt-pide-aporte-con-materiales-para-enfrentar-destruccion-por-tornado/",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-17T21:03:03.000Z",
+  "actualizado_en": "2026-12-17T21:37:36.000Z",
+  "fijado": true
+}

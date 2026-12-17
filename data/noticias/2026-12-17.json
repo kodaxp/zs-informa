@@ -168,6 +168,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRzU1M2NYYjFwaXFpRHMxX09HVzhVMFFjVlp4WFdQdUVXNF9jTTBmb3h3a25Mc2VIVDBRemtXMTE0Q3dZWDhfWmd0bGpleGViZ2gyT21QeFByODY4NHNxMFB3bUpwUVVmN0dRRWRNbDZvNWFkTEpKRjFlWUFiUmk1Q25MVWdIRmJIaExPNjUzMGNkVnB3ZFQ3TDBqcXlWWFp2SFRhSWFWV3AzY0E3N183VUZJa0lXa082TjJycUVkX3JTVVFON0xicXN1ZV8?oc=5",
         "titulo": "Fatal accidente de bus que salió desde Osorno deja al menos tres fallecidos"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario de Panguipulli",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeFhKeG43cUpPQk1Mc3ZleHNQUTV5Nzl1TnJCYzlwZnozMmVQUzFvdmZxc3FqdFVVMEVCUmI4TzI3OW1WendQYmlfWE9VOFRVdEFreTNPZkpxRGMwRndGZ1lGblE4MkhpdW1JZ0ZYQzNCdTVNUUNNTGpRekVPNmdEdHJVU19tNm91YmxlT1FSQ0MySzlIUlViai1FSmwtdDcyU3dZc09oR3Ytbkp3YjV5V3Z3OUpqc0lvMTRVV2toT01CVjYxVmxkTWp0S29YYUZsRTBjdWpGWG1NQQ?oc=5",
+        "titulo": "Bus de Jet Sur que salió de Osorno protagoniza fatal accidente camino a Santiago"
       }
     ]
   },
@@ -2205,7 +2212,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWF9Dd055Y3o4VnRER2hpaFBfSjFaMHBiYWZuU0RycE9HZkdVaEhEbDhnRk41YjRhVXNRNlZFQW5NS09KVDluVUdOc0o5MGhSQXRzRURqdVVfUTdQMUhnQjRZN1FqMktGMDcyMHd0TnBnczNMUWdjUEs3R0d5YXRzNTNrMlgtMmg3Q1Y1UzZVLTlwUVIwSmpCa0MwMlM2RXM?oc=5",
+        "titulo": "Detectan ejemplares de fragata portuguesa en dos playas de Ancud"
+      }
+    ]
   },
   {
     "id": "97f604a755374f42",
@@ -2262,7 +2278,7 @@
     "detectado_en": "2026-12-17T21:11:32.697Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-e25caa49384e6caf",
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
@@ -2293,7 +2309,7 @@
     "detectado_en": "2026-12-17T21:11:32.697Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-e25caa49384e6caf",
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
@@ -2324,11 +2340,73 @@
     "detectado_en": "2026-12-17T21:21:20.119Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-e25caa49384e6caf",
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
+    }
+  },
+  {
+    "id": "ea1ee1f867edf7e7",
+    "titulo": "Alcalde de Puerto Montt exige Alerta Roja y apoyo militar tras tornado",
+    "resumen": "El alcalde Rodrigo Wainraihgt criticó que Senapred no declare Alerta Roja tras el tornado que afectó a cerca de 76 viviendas en Mirasol y Puerta Sur. Solicitó la ayuda del Ejército para instalar nylon y proteger techumbres ante las precipitaciones pronosticadas para los próximos días.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/alcalde-de-puerto-montt-critica-que-senapred-no-decrete-alerta-roja-tras-tornado-que-dano-76-viviendas.shtml"
+    },
+    "cita_oficial": "Necesitamos ponerlo, porque ahora se vienen lluvias, vamos a tener toda una semana de lluvia y necesitamos proteger los electrodomésticos y las camas",
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:39:03.000Z",
+    "detectado_en": "2026-12-17T21:41:34.793Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "e25caa49384e6caf",
+    "titulo": "Municipio de Puerto Montt activa campaña de materiales tras tornado",
+    "resumen": "La Municipalidad de Puerto Montt habilitó el Liceo Politécnico de Mirasol como centro de acopio abierto las 24 horas para recibir planchas de zinc, clavos, tornillos, madera, nylon y elementos de seguridad. La campaña busca enfrentar los daños en viviendas provocados por el reciente tornado y las lluvias anunciadas.",
+    "categoria": "comunidad",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/municipalidad-de-puerto-montt-pide-aporte-con-materiales-para-enfrentar-destruccion-por-tornado/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:37:36.000Z",
+    "detectado_en": "2026-12-17T21:41:34.793Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
     }
   }
 ]

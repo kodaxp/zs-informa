@@ -1769,7 +1769,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclVOMU83M0gzMFdDVU85Q212R1JvbUlrWW85ME40MWxBVFpPaHVmV09KZGg3a0Z5VlNHWWpiOFJ3U05KV1pfbHNkQ2VtS1R1RWRpZ25SN2taTFZTUHNhX1doLVkxeWk2RXZSSHNyVUl4TlplQklxVUUySTZFYnZPd2lxY0R4Sy1XVEJjaFJiOTlYcGtWeXo5UUtkYnVUZUVUVnJaSHpn?oc=5",
+        "titulo": "Siete playas de Quinchao y Curaco de Vélez fueron declaradas no aptas para el baño"
+      }
+    ]
   },
   {
     "id": "ebf3b246c7d23295",

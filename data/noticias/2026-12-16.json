@@ -278,7 +278,16 @@
       "urgencia": 5,
       "alcance": 2
     },
-    "duplicada_de": "c87cc711b97a2c24"
+    "duplicada_de": "c87cc711b97a2c24",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Página 7",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOVZKODVweGFqYzBwY1ZMUDFqbG1ManFaamQyM0tMZU1USzR1d3lycHdkMUtSS29yV0ZmNkllblNiamUxeFBvTVUzWWZQek15QWtDa2lYdVlYZlpIOUhva1BLemZMczFsUzVNM1kxTTFJX3doc0c2TXVvV1lBYlkxbTJOY1VDcXpTZE9MZU1MWnBnaXltRFNNVEVFb0xaaGtzaVlkSDI5eTk1OVRGNU5oVmRhVHJxS2tBa2xvT25sUnVtdnp6V1E5SWcyYkc3Z2ZU0gHWAUFVX3lxTFBtNnlCUUJMRENkYl9wWGZhVzl6ajVpNGFaRVdyME1OSnlxVWx1MUJJYlRpanZnUl9tenFnSERZQUJnQ2MyVjVQNFlHSjAwdlZfU204TXBtUmZDNXJpbXpaX2xLNXlWMW4tTzNFZGktblZVeUFwb3paeURyQmpfMm1WQlVlenN3Z1cwQ01sQ2RESGRoalFTNnJIaGVMTkxlQWt6Y3lTa29EaUJNdWVjaWd6NHV6N1U2UzFtdER4UGxVOWRLNVdNM1pjcDBRakVhc19HMFJidUE?oc=5",
+        "titulo": "Padre de joven desaparecido en Osorno reveló nuevos y claves antecedentes de sus últimos movimientos"
+      }
+    ]
   },
   {
     "id": "df8be1f4ef19946c",
