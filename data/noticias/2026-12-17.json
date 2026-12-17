@@ -1755,6 +1755,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdExlVEpXc3RsVW9GeFVXbkRGU3d1NFp2S2RUUW8yRmpqS3JhdXNUWFVqOHlaUnR0MEY2UDBCYlRqcThiOWVaempRN2l2NGstekYwNHVFeVZ4WXAtN0ZQbjc3ZlpRTHk5Q1ByU19WVGdVS0IwOW8xeG9scG5nc1B5ZlZoc2M0dTRoQ2FsbkFPNl9uMXZZRTA4bzYydGZSQUlSN1ZHWA?oc=5",
         "titulo": "Tornado en Puerto Montt: 67 viviendas y 3 lesionados"
+      },
+      {
+        "id": "google-news",
+        "nombre": "pulsoangelino.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYzRxMldVVERHOUlfUHQ0OFRNYUFjY25ka0tCeW5GYnZrS3c3NE9YV2dzdHF6bjJBek15M1pWbVcyY2UzNy1FVWNXT0N3U2NmMnI4eExtRGhRMUd1QW9wSW9yb0phbGR3QTVUY0pmaFQ4SlhUNjZuaFlkUlhpVEszYVNPRUcxLWd6d3J5S1VuT0lXZnkyU2hzNVJkUmIxWDg?oc=5",
+        "titulo": "Confirman tornado en Puerto Montt con vientos de hasta 137 km/h y…"
       }
     ]
   },
@@ -2662,7 +2669,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Puranoticia.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPanZmREMyQWZ2OGFTdUpoQ2dENXBGMDRUNkhES2tLX2dEQW92dDB3VmZYTTFLWlJVOG5PVk42ZXF3RVU4ZmlXaWU2Vnoxb2dKS240dHdmX1FvXzFNM1Y2STZ1TjVIRmdiMHZQa1U1MjZYSlo1bzNQUE4wRUx0UUFsMnB2U3hwS0treGVwRC1hamhoVTYzaUV5dVhVM0FIM1U2LWl3bmRTYlZEdVNjeUlv?oc=5",
+        "titulo": "Alcalde de Puerto Montt actualiza a 55 viviendas con daños en los sectores de Mirasol y Puerta Sur tras tornado"
+      }
+    ]
   },
   {
     "id": "70a3b36d92727a7a",
@@ -2917,6 +2933,15 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3YxdjBOcWwyV2NNeGpqR2JRYUdtLUs0czVyTzYzaHV2cUZDeE10ZUFadUFkUVBYZFRaR3FLLXZVNks1MURiVXRQZ0lyUmFFamkyVURDMFNoeFhERTVJN2ptWFF4VjZvOXgxeFA3bnhwcUotREJ2Wmk0WWItMDF5TFdxdWRkUnpaUzRuS2VCTERQcTY0ZmhvUi1qbVo3SHZzX2Q4R005ckk0MENH?oc=5",
+        "titulo": "Senapred declara Alerta Roja en Puerto Montt tras tornado EF-0 que dañó 81 viviendas"
+      }
+    ]
   }
 ]
