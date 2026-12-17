@@ -617,7 +617,8 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "duplicada_de": "cdc1eb63bfd5d88e"
   },
   {
     "id": "d004951c716cb4dd",
@@ -719,7 +720,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yZDYxRUNuYS1JYXI4OEZFTGp3dHU0akF2Y3JycUZ4LUdpd2tRTUNPdDk3ZzliY1FITWZ1SGtSY3ozemRYcjNnS1VUZXdSV1pnb1E?oc=5",
+        "titulo": "🥛🐄 ¡Frutillar recibirá a los jóvenes lecheros de toda América en 2027! 🇨🇱✨ Este mes se realizó el lanzamiento oficial del VII Encuentro Panamericano de Jóvenes Lecheros, evento internacional que se desarrollará entre el 6 y el 8 de octubre de 2027 en la c"
+      }
+    ]
   },
   {
     "id": "f79f23db21189f1c",
@@ -883,5 +893,156 @@
         "titulo": "Reportan tornado en Puerto Montt: Bomberos atienden desprendimientos de techumbres"
       }
     ]
+  },
+  {
+    "id": "d7c46c38212b80d2",
+    "titulo": "Tornado causa estragos en Puerto Montt y deja viviendas dañadas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Hora",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUm1tcEVaZlZlNVhUSmwzUVVuWHM1QTk1UmVvQUMzMF9QSDdLSXhTWW41N1U3UnQyYzJ3Ml9ZdDJGU1BRRVB1VjZEa1pyNXZPUzFnZHdIQWgxWkRLTUpRSW1hSVdCWDFGRXM2TklsQ1MxUksyd0c1T2R3NE91VGtsUE5GV3lYQVozOEFyR1JESUtnV0dJMF9Ja2c5ZlNnZmRUX0paZkxNUUlLeHZBZkNzWGxuWkQydmRndmxfMWR2QlBPLWdPZGtid2dB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:18:45.000Z",
+    "detectado_en": "2026-12-17T18:31:05.951Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Radio Pauta 100.5",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTVo5QWZyeFBIRTcwaVI2anZDQkxuYUcyZFZkMlNaSXBKR2R6NzNOaGl3SThfRFY4RV9BWFB0ODFoUldNb0FOOF9MM2d4c1Zhb21BWnBxLXhpSE10U1lTYkJKdmlLdDBOMEtIVm5GMi15dWg3OXFzS0xyWWxudUJtYnpTTl9wVG9Ga1I1cFFSRGEwbUF3eVdOZWlzNFllVHRQQTlhZzE2WjFJdFRoTXc4QVJkN05DakJQY0pqLTNURE1ZN000OGZuX2lhdGU?oc=5",
+        "titulo": "VIDEO | Posible tornado afectó a Puerto Montt: reportan daños en viviendas y techumbres"
+      }
+    ]
+  },
+  {
+    "id": "cdc1eb63bfd5d88e",
+    "titulo": "Puerto Montt descarta espectáculos pirotécnicos para Año Nuevo",
+    "resumen": "El alcalde Rodrigo Wainraihgt confirmó que la comuna no realizará espectáculos de fuegos artificiales para proteger a personas con autismo y mascotas. La medida fue informada por la Municipalidad de Puerto Montt.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "municipios",
+      "nombre": "Municipalidad de Puerto Montt",
+      "tipo": "oficial",
+      "url": "https://www.puertomontt.cl/municipio-y-organizaciones-sociales-llaman-a-evitar-y-denunciar-el-uso-de-fuegos-artificiales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T17:08:53.000Z",
+    "detectado_en": "2026-12-17T18:31:05.951Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUY2QkltUnAzUjFBc0VMZVRQMlAzZFcwLTVmU0s0el9FNlV5N0hMNU1ZYXhyVHdzOGFVaDhpTWdfSllGcjhCUjFOWjdqakFFYXJZTGZ2eTJYVjVhYkFfbDZhWWVkcHZGM1FWWkFXYnRxbGFsSHBfQUtialJscjRhdWJxSUh3a3JicXNZMERmVVNOU24xX2t4UVA5UkZvNzZ1V0I4?oc=5",
+        "titulo": "Municipalidad de Puerto Montt descartó espectáculo pirotécnico para Año Nuevo"
+      }
+    ]
+  },
+  {
+    "id": "483bdedf731de89c",
+    "titulo": "Senapred califica fenómeno en Puerto Montt como vientos intensos con características tornádicas",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Teletrece",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3FtQTZQQjJYcExRb3JmRHhUbjY4Wkg4emZYS2I0Ymt2Rm41emQ5WmRnb1JRbHVEWlZQQ3ZKQ29FQ1h3cG5HS3poMF92VlE0LS12ZEN6a0JwOU5YZm9WYnNraExweTViMUEyZ0VwZ3d6bHhpemtCNHFLa004ZjJCbE5KdTlnOXhsckU1UllPZzJQbkZLeXVMOS1PX3diRERyYTF6RVBsdjRiZlhUa0R2enJIN2RvUnAtUzE1amZrSUdlS0Qyd3BNM09tOF8?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T18:23:00.000Z",
+    "detectado_en": "2026-12-17T18:31:05.951Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "c21a301f387a547b",
+    "titulo": "COANIQUEM llama a Chiloé a celebrar sin fuegos artificiales",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMmVYQlR3WldCcnJ4ak1DVXFsMWxKdEgxc29MVkxIazRvZVB5M0F2S3k2Vk9yRlNkbFZOb29oUEhUOHYtTjEzaEJUNWZ1aTJwemJUVnptdUFsQ3pVaS1FTDhCT3dwbTJIVWhSS1BqOHlwTks0SEFkV2o0TlcwS2ZWR1hLZ0NyN1hIWXZENEVUNUFQS3J3RUxz?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T14:07:24.000Z",
+    "detectado_en": "2026-12-17T18:31:05.951Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]

@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Al menos tres viviendas resultaron con daños en sus techumbres tras un aparente tornado en el sector Altos de Mirasol, cerca de calle Puerto Almeyda, donde planchas de zinc y latas quedaron esparcidas en las calles aledañas. La ciudad además registra 23,2 milímetros de lluvia en 24 horas. Así lo informó BioBioChile.",
+  "resumen_actual": "Senapred califica fenómeno en Puerto Montt como vientos intensos con características tornádicas",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -43,9 +43,25 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc0dDWEpHQ3BFaVFHZUJFY0FNOU9ZYmFyTXZadmxNdElVZnowdXQ3TDc3c3JNYlNTZG5nMGl6VmhxZkRQak1ndTZweVZ1dlQ5cTh3SU1YRkRabGs4TzgxenZpbTMwREdsc3ZPUER3ZElyVGI5YV9tODdDQk5XdjdsdEFiU1BfWXVXYmxSZ2dKdk1WN21RQzcxaG9iMDM3NDdW0gGmAUFVX3lxTE5mZVVqUHdxNF91UGRJcS1HZkJSenNveHh3OFU0X05kWlhrTHc2YW1fUWI0bWJuUENyaUZUZ3pUU3pVS0dXZGhhNWFhQ2lhUG1oY0dUNTBWMzIzR0lPVloweTJHd3ZHbGs5NHJmYWFOa1BjQlBNemdNTFowUDlrYmpxdzhIS3pPRVZnWW80Ty14WU51aWllRFdVbWp5VTF0Q20xYUEtYUE?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T18:18:45.000Z",
+      "texto": "Tornado causa estragos en Puerto Montt y deja viviendas dañadas",
+      "fuente": "La Hora",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUm1tcEVaZlZlNVhUSmwzUVVuWHM1QTk1UmVvQUMzMF9QSDdLSXhTWW41N1U3UnQyYzJ3Ml9ZdDJGU1BRRVB1VjZEa1pyNXZPUzFnZHdIQWgxWkRLTUpRSW1hSVdCWDFGRXM2TklsQ1MxUksyd0c1T2R3NE91VGtsUE5GV3lYQVozOEFyR1JESUtnV0dJMF9Ja2c5ZlNnZmRUX0paZkxNUUlLeHZBZkNzWGxuWkQydmRndmxfMWR2QlBPLWdPZGtid2dB?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T18:23:00.000Z",
+      "texto": "Senapred califica fenómeno en Puerto Montt como vientos intensos con características tornádicas",
+      "fuente": "Teletrece",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3FtQTZQQjJYcExRb3JmRHhUbjY4Wkg4emZYS2I0Ymt2Rm41emQ5WmRnb1JRbHVEWlZQQ3ZKQ29FQ1h3cG5HS3poMF92VlE0LS12ZEN6a0JwOU5YZm9WYnNraExweTViMUEyZ0VwZ3d6bHhpemtCNHFLa004ZjJCbE5KdTlnOXhsckU1UllPZzJQbkZLeXVMOS1PX3diRERyYTF6RVBsdjRiZlhUa0R2enJIN2RvUnAtUzE1amZrSUdlS0Qyd3BNM09tOF8?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T17:58:00.000Z",
+  "actualizado_en": "2026-12-17T18:23:00.000Z",
   "fijado": false
 }
