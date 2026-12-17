@@ -2,8 +2,8 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Tornado afecta a 76 viviendas en Mirasol y Puerta Sur, Puerto Montt",
-  "estado": "en_curso",
+  "titulo": "Tornado en Mirasol y Puerta Sur, Puerto Montt, deja 76 viviendas afectadas",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El municipio coordina atención para electrodependientes, despliega ayuda y habilita el Liceo Politécnico de Mirasol como centro de acopio de 24 horas. Carabineros realiza remoción de escombros y patrullajes preventivos. El alcalde solicita apoyo del Ejército y critica que Senapred no declare alerta roja, según CNN Chile, SoyChile.cl, Canal 9 Bío Bío Televisión, El Calbucano, Radio Sago y BioBioChile.",
+  "resumen_actual": "La Municipalidad de Puerto Montt coordina la atención para personas electrodependientes y habilita un albergue y un centro de acopio de 24 horas en el Liceo Politécnico de Mirasol para recibir materiales de construcción. Cerca de 200 funcionarios de Carabineros realizan labores de remoción de escombros y patrullajes. El alcalde solicita el apoyo del Ejército y cuestiona a Senapred por no declarar Alerta Roja.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -75,9 +75,17 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaWJFNWM2V0NURkNuaFFCT0p6SUlrU2lmdTFKSG9OQTl2LW9jQVNWOEJFWkhOcnFLRE5VMzY1MnhPWE1tNXZONlRqTjBSckFfOHZKc05lejRjUU10QnBVa3NqTlVqMVJDV3E3dHBLak80Rk1lTTFZQWVOSTJCdVdNOEQ4XzhIVEY1N284Y0hmUGtDX0N5YV9SdzBUSGM0Ni1hMUhxdDJ4NV9VOVNyNkRwd2YyOWJHVDJOSFBnTXdjYm0wMzhuNkFBSENST0VCRkw5WGRqYTY4eGpPemtDVWc?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T22:30:58.000Z",
+      "texto": "Carabineros despliega operativo de seguridad en Puerto Montt tras tornado",
+      "fuente": "G5noticias",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNXlyblZHbndrMnNNWVVTcVRRa2lETmcycXFzenM5WnpJTjBseTY2UXlkWHQwdXJBVjN5bm9za1pYRFduVFc4dUpGc0tIT1U1VXRMeUVjdWpkWE9vcUdBUkhtc1ZYNzJOeDVwYkpuR3lXaXEzSVcxYkRfZmtUSzhyT3lxTmRiQ0NyOWUzSkY5Z093akstcXlxcHlZRWlCZHdLTkxxTWVlSGxqZXQwSHlZQVhwdmVlZ3cxeG5JWFU2X0NqZmM3bDVwaDln?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-17T21:42:44.000Z",
+  "actualizado_en": "2026-12-17T22:30:58.000Z",
   "fijado": true
 }

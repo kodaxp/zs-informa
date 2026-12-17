@@ -2685,5 +2685,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "1c67552a22093785",
+    "titulo": "Carabineros despliega operativo de seguridad en Puerto Montt tras tornado",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "G5noticias",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNXlyblZHbndrMnNNWVVTcVRRa2lETmcycXFzenM5WnpJTjBseTY2UXlkWHQwdXJBVjN5bm9za1pYRFduVFc4dUpGc0tIT1U1VXRMeUVjdWpkWE9vcUdBUkhtc1ZYNzJOeDVwYkpuR3lXaXEzSVcxYkRfZmtUSzhyT3lxTmRiQ0NyOWUzSkY5Z093akstcXlxcHlZRWlCZHdLTkxxTWVlSGxqZXQwSHlZQVhwdmVlZ3cxeG5JWFU2X0NqZmM3bDVwaDln?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T22:30:58.000Z",
+    "detectado_en": "2026-12-17T22:41:35.432Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
