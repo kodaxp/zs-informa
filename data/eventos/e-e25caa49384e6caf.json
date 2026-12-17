@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Afectados por tornado en Puerto Montt reciben ayuda y albergue municipal",
+  "titulo": "Tornado afecta a 76 viviendas en Mirasol y Puerta Sur, Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El municipio coordina la atención para electrodependientes, solicita apoyo militar y habilita el Liceo Politécnico de Mirasol como centro de acopio de materiales de construcción y seguridad abierto las 24 horas. Un dron revela la devastación y se dispone un albergue. La información fue reportada por CNN Chile, SoyChile.cl, Canal 9 Bío Bío Televisión y Radio Sago.",
+  "resumen_actual": "El municipio coordina atención para electrodependientes, despliega ayuda y habilita el Liceo Politécnico de Mirasol como centro de acopio de 24 horas. Carabineros realiza remoción de escombros y patrullajes preventivos. El alcalde solicita apoyo del Ejército y critica que Senapred no declare alerta roja, según CNN Chile, SoyChile.cl, Canal 9 Bío Bío Televisión, El Calbucano, Radio Sago y BioBioChile.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -45,15 +45,39 @@
       "oficial": false
     },
     {
+      "hora": "2026-12-17T21:33:29.000Z",
+      "texto": "Cerca de 200 funcionarios de Carabineros realizan labores de remoción de escombros, asistencia a familias damnificadas y patrullajes preventivos en los sectores de Mirasol y Puerta Sur tras el paso del tornado.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/carabineros-despliega-amplio-operativo-de-seguridad-y-apoyo-tras-paso-de-tornado/",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
       "hora": "2026-12-17T21:37:36.000Z",
       "texto": "La Municipalidad de Puerto Montt habilitó el Liceo Politécnico de Mirasol como centro de acopio abierto las 24 horas para recibir planchas de zinc, clavos, tornillos, madera, nylon y elementos de seguridad. La campaña busca enfrentar los daños en viviendas provocados por el reciente tornado y las lluvias anunciadas.",
       "fuente": "Radio Sago",
       "url": "https://www.radiosago.cl/municipalidad-de-puerto-montt-pide-aporte-con-materiales-para-enfrentar-destruccion-por-tornado/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T21:39:03.000Z",
+      "texto": "El alcalde Rodrigo Wainraihgt criticó que Senapred no declare Alerta Roja tras el tornado que afectó a cerca de 76 viviendas en Mirasol y Puerta Sur. Solicitó la ayuda del Ejército para instalar nylon y proteger techumbres ante las precipitaciones pronosticadas para los próximos días.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/alcalde-de-puerto-montt-critica-que-senapred-no-decrete-alerta-roja-tras-tornado-que-dano-76-viviendas.shtml",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-17T21:42:44.000Z",
+      "texto": "Alcalde de Puerto Montt cuestiona a Senapred por no declarar Alerta Roja tras tornado",
+      "fuente": "Canal 9 Bío Bío Televisión",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaWJFNWM2V0NURkNuaFFCT0p6SUlrU2lmdTFKSG9OQTl2LW9jQVNWOEJFWkhOcnFLRE5VMzY1MnhPWE1tNXZONlRqTjBSckFfOHZKc05lejRjUU10QnBVa3NqTlVqMVJDV3E3dHBLak80Rk1lTTFZQWVOSTJCdVdNOEQ4XzhIVEY1N284Y0hmUGtDX0N5YV9SdzBUSGM0Ni1hMUhxdDJ4NV9VOVNyNkRwd2YyOWJHVDJOSFBnTXdjYm0wMzhuNkFBSENST0VCRkw5WGRqYTY4eGpPemtDVWc?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-17T21:37:36.000Z",
+  "actualizado_en": "2026-12-17T21:42:44.000Z",
   "fijado": true
 }

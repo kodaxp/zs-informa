@@ -2371,7 +2371,7 @@
     "detectado_en": "2026-12-17T21:41:34.793Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-e25caa49384e6caf",
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
@@ -2407,6 +2407,99 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 3
+    }
+  },
+  {
+    "id": "2a7c4830231e6a2b",
+    "titulo": "Alcalde de Puerto Montt cuestiona a Senapred por no declarar Alerta Roja tras tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Canal 9 Bío Bío Televisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaWJFNWM2V0NURkNuaFFCT0p6SUlrU2lmdTFKSG9OQTl2LW9jQVNWOEJFWkhOcnFLRE5VMzY1MnhPWE1tNXZONlRqTjBSckFfOHZKc05lejRjUU10QnBVa3NqTlVqMVJDV3E3dHBLak80Rk1lTTFZQWVOSTJCdVdNOEQ4XzhIVEY1N284Y0hmUGtDX0N5YV9SdzBUSGM0Ni1hMUhxdDJ4NV9VOVNyNkRwd2YyOWJHVDJOSFBnTXdjYm0wMzhuNkFBSENST0VCRkw5WGRqYTY4eGpPemtDVWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:42:44.000Z",
+    "detectado_en": "2026-12-17T21:51:30.753Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "6f437466f129a91a",
+    "titulo": "Carabineros despliega operativo de seguridad y apoyo tras paso de tornado en Puerto Montt",
+    "resumen": "Cerca de 200 funcionarios de Carabineros realizan labores de remoción de escombros, asistencia a familias damnificadas y patrullajes preventivos en los sectores de Mirasol y Puerta Sur tras el paso del tornado.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/carabineros-despliega-amplio-operativo-de-seguridad-y-apoyo-tras-paso-de-tornado/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:33:29.000Z",
+    "detectado_en": "2026-12-17T21:51:30.753Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4e185d49bca6b2f1",
+    "titulo": "Pronostican posibles tormentas para este viernes en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ29xMGMzZ3BtdEhHVnVJcTZGS3BLY3BheGlZTWd1ejJjUkhZOWh5S0w4aEdVMW43Um5EdVdwSXpGR1pzeGJ1dnhrS1ZNMXV4ZGZBbmE1QkpIalBvejNLVHI1RkVxNTlLYU5wUm1SZmh4U0dfMFVmdmNySzRwOWkzUmotMTZlcm9XNkt5TFMweTBWZVN6bVVOY0xWYnRzVERmTEdRMXp5Z2xqOXhsVHhCemZHZXRPS1N5WVh2NnFrV3AzdDBMV2xj?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T21:45:50.000Z",
+    "detectado_en": "2026-12-17T21:51:30.753Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
     }
   }
 ]
