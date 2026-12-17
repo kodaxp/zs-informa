@@ -3,7 +3,7 @@
   "tipo": "alerta",
   "categoria": "comunidad",
   "titulo": "Tornado en Mirasol y Puerta Sur, Puerto Montt, deja 76 viviendas afectadas",
-  "estado": "seguimiento",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Municipalidad de Puerto Montt coordina la atención para personas electrodependientes y habilita un albergue y un centro de acopio de 24 horas en el Liceo Politécnico de Mirasol para recibir materiales de construcción. Cerca de 200 funcionarios de Carabineros realizan labores de remoción de escombros y patrullajes. El alcalde solicita el apoyo del Ejército y cuestiona a Senapred por no declarar Alerta Roja.",
+  "resumen_actual": "Senapred declara Alerta Roja para Puerto Montt por tornado",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -83,9 +83,17 @@
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNXlyblZHbndrMnNNWVVTcVRRa2lETmcycXFzenM5WnpJTjBseTY2UXlkWHQwdXJBVjN5bm9za1pYRFduVFc4dUpGc0tIT1U1VXRMeUVjdWpkWE9vcUdBUkhtc1ZYNzJOeDVwYkpuR3lXaXEzSVcxYkRfZmtUSzhyT3lxTmRiQ0NyOWUzSkY5Z093akstcXlxcHlZRWlCZHdLTkxxTWVlSGxqZXQwSHlZQVhwdmVlZ3cxeG5JWFU2X0NqZmM3bDVwaDln?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T22:43:00.000Z",
+      "texto": "Senapred declara Alerta Roja para Puerto Montt por tornado",
+      "fuente": "24horas",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWE1QNEVyX3ItSU5rQmw2NjNOUHBhVVRpNjRidGRGZW45OFhaR0ptc3ljdExJZWF0djI0NkJQMkRGcU1hMmdHX04yaHN2M2lXalktN2xVQmFmb1poUXFiUlptRC1UX0p0YWIwWnlJaUdialgyZ1JYLUJZbW8wMXQ5Z2RZWF9VVHQxTWpIQjB6NXBVNllJR1E00gGcAUFVX3lxTE82V2J2NWx2YWR2ckc2MjFOZHBGeUF0TWM3bTNpRWpTYlp1dXBFTlNYTFNqODlxbHozWHJLb1RjQW9NWHBrcjZMQWhPNlo4ZmNsak5MdGZKaEVCYVN0YXhXTXl6bkc2SUw3Si1DSUdTRkp0ZnRwWXhXQWYxOUNhUkxaZ0lrSWVzVmJsTWJYVWl5czlaU0lzNHpJSmx4RA?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-17T22:30:58.000Z",
+  "actualizado_en": "2026-12-17T22:43:00.000Z",
   "fijado": true
 }
