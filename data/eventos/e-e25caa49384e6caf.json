@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Afecta a 76 viviendas en los sectores de Mirasol y Puerta Sur. Habilitaron el Liceo Politécnico de Mirasol como centro de acopio de 24 horas para recibir planchas de zinc, clavos, tornillos, madera, nylon y elementos de seguridad. Lo informó Senapred, la Municipalidad de Puerto Montt y Carabineros.",
+  "resumen_actual": "La emergencia deja setenta y cinco viviendas afectadas, dos destruidas, y tres personas lesionadas en los sectores Mirasol y Puerta Sur. Carabineros realiza remoción de escombros y la municipalidad habilitó un albergue y un centro de acopio. Así lo informaron Senapred, la Municipalidad de Puerto Montt, Carabineros y diversos medios.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -115,9 +115,17 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbmdtaTlfeXpyZGR2QktIaWxRMkRGRDVhOWZ0aGJ0eWxkb0RpZDZlUktWV1pGbVZmaEdTLWFUTzVOYlRMSVBiV3VVSkhQUTFyTy1yMzVRN0J4OERHMk1CSjZIVXNqamlQWTZCTHMzUXJpX2g2VzZscjlQVW1NcGhpWjhDNzQ4NW1vZE82LW1sbjZaWng5TnU4MHp6bElxZTVmbUxKSXJaMERmYUN2S3BUakFtMThrWGpnUUVLSGl2UC1PTlJLMEdJTGhRZWc3ZHFYdVBxVGJVQlBPeVFJRkRwMQ?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T23:09:43.000Z",
+      "texto": "Senapred declaró Alerta Roja comunal tras el tornado que afectó los sectores Mirasol y Puerta Sur. La emergencia deja 75 viviendas afectadas, dos de ellas destruidas, y tres personas lesionadas, luego de críticas del municipio por el retraso en la medida.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/luego-de-5-horas-del-tornado-y-criticas-de-alcalde-senapred-declara-alerta-roja-para-puerto-montt.shtml",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-17T23:05:44.000Z",
+  "actualizado_en": "2026-12-17T23:09:43.000Z",
   "fijado": true
 }

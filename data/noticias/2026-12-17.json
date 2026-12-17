@@ -2066,7 +2066,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Megatiempo",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmpROFFpZy1lV3Uzcy1fR0lFR0Z3TldBS0NEc3dGcXRFdHRNV2piaWYtZ3pWMnAyU2hEclhRTElFRDZ3QlRkQ2Q0S2RhYUs5QWxoS2p5Mm9rTlpSd0JKTTNadnNFSzBxc3E4cWRVak1taGNtYmVEVTE5eFEtRjQtM0FLUWdDTDh1Mlhmam9mc0ZnMXV6?oc=5",
+        "titulo": "Tornado causó daños a más de 70 viviendas en Puerto Montt: Meteorología clasifica el fenómeno en la categoría EF-0"
+      }
+    ]
   },
   {
     "id": "9642bcd7f772aeb3",
@@ -2746,7 +2755,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRjdxM2hsLTJ4dzVxSW9sZ0VCU2FQMjdaLTFDYjdwcXZyXy1maVpyaGpVVGtkeWhiSV9BNmhXT05SNzBrNXJhOU5RSXNSNXI2VVc1VkwwZW93dzRaOW5feXgxU2VjQWREX205aTlpVUxXTW5yY0pIUEJHV0NYNVhqMHl4YnpEaXk4Wlh2ay1LaXR2YjVsc011Yi01RGdENDZwZ3VzTGgwUEUyY3VwSW5yVnhKSVZiOHNwWEllT1Z4U29MTXNZSWItRUdEcjU5YXowdXg0UTRTTQ?oc=5",
+        "titulo": "Senapred declara Alerta Roja en Puerto Montt cinco horas después del tornado y tras críticas del alcalde"
+      }
+    ]
   },
   {
     "id": "02971af9fbb991c8",
@@ -2868,6 +2886,37 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 3
+    }
+  },
+  {
+    "id": "33045ffdbfb47473",
+    "titulo": "Senapred declara Alerta Roja en Puerto Montt por tornado",
+    "resumen": "Senapred declaró Alerta Roja comunal tras el tornado que afectó los sectores Mirasol y Puerta Sur. La emergencia deja 75 viviendas afectadas, dos de ellas destruidas, y tres personas lesionadas, luego de críticas del municipio por el retraso en la medida.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/luego-de-5-horas-del-tornado-y-criticas-de-alcalde-senapred-declara-alerta-roja-para-puerto-montt.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T23:09:43.000Z",
+    "detectado_en": "2026-12-17T23:21:46.471Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
     }
   }
 ]
