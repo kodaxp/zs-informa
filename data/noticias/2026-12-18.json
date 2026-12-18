@@ -1465,6 +1465,20 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUVRSX3dvV3gwc09pYnRaWGt5cUhUa1JBQ0M3TFN3ZW04UkduazJLeWdydUVtckc3SW5HLWdydTcwNGVNTFgyd3dKMjZRUjdGNXJRZjNtWVpBUGtEWC1PZEdpVkxJUEdYZDV2T2VHUjB4WXdmd0pCU0VBZlRrYTdhR2RUVWZKd3JQRWZMcHFyRGJtU2lnQlFZRHdnMVVLdHdDVC1UNlplNVNKQkd1NFFock9uaDZucEdRamQ5Q0RWRG01T2pZVUxaMGlrdVlFbzhWd2F6YnE1MNIB3AFBVV95cUxPa2o2eTVhckl1YlhLMlgxTDhhWU9PMDlUU1lEb1JLdjZBb2hYTjk5TXNCWUNHclB5aVFPLUVCLWVMRklHbEtLOHJ5cmZoQzNuMlF5djk3SHR4Z3lpSHBsNzB2OWhkNmhVQ1ZLd09sQXZuVlVfcnpyN1NDc3RJTm4wblYzUFJ1em9oLXhMYlhJN1VoNGQ5UThfNVFRSmJBbUtxRWVpMW5GSXA2OW5NU3hxSWsya09wQk12TlFPUzJNZWE1WG52QjBjYkJiTzBvTHVrdjBDOHJITjFKM3dm?oc=5",
         "titulo": "Rectifican categoría de Tornado en Puerto Montt: Dirección Meteorológica de Chile lo clasificó como EF-1 en Escala Fujita Mejorada"
+      },
+      {
+        "id": "google-news",
+        "nombre": "CNN Chile",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFRhQlZaQmo0cWt5MmpGY0NvbjBPZTYwM0Jka25HbHFCckxyOGZTTmJyZ3ZUdVpua0gtek9tMTZQTUlOaTU4VnpqbGg4MzRtZGtJRWJSNVBob3FBMU8xLVFOX29MenVwcVI5YzFUYXNYeThJZ2tFYXU1Q2RsbHFwZ2o5SnR2dWJ4QW03a0tMTF95SFd4VEpUb2tKU2Z4dWN0Y3BWeWM4ZzVRVS11b1NQYTZMZVFVVHgtT0RFZjQ0SDdLeWx3?oc=5",
+        "titulo": "DMC eleva a EF1 la categoría del tornado de Puerto Montt: Vientos habrían alcanzado los 177 km/h"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Puranoticia.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3h1bG5jNXlnX2F6R2lteUhkUW9ZSlNhNmVyX0lyX1IyQjFQU0hkQ1E4U3hPenJQeWd3cHJYaUtubkVoWHhfT2Fac3FTYURFWVhzYkRrZzMySDkwekZoSkJQWGdmTlNuWkNlM0pFX1ZZc3Z6aE96eWtNTTRrWnNqNEttdm9Vb0k2S1lPWnllbEJBenFGR3lYdVFGbm5TbDdhdENr?oc=5",
+        "titulo": "Tornado que azotó Puerto Montt fue reclasificado como EF1: vientos alcanzaron hasta 177 km/h"
       }
     ]
   },
