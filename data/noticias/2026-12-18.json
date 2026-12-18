@@ -189,6 +189,15 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0d1S0FrR1I0TTRvdkJyTlFNM1M1OWJpeHNKNFo3eEZhclpXZ1d1YVpKeXY1MTU4V2hDamJvMi1yV0QyNm91cC1vOHdtNGRDTkl1ZlQxNWNtaVY3dzNkbE5QcmNiZWlTMW80YjFzWHl1WGNkYUtxYm13NWNnM1dUNQ?oc=5",
+        "titulo": "Amplían hasta el 23 de diciembre plazo para empleos energéticos en la Región de Los Lagos"
+      }
+    ]
   }
 ]
