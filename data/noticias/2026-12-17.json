@@ -3276,7 +3276,7 @@
     "titulo": "Anuncian bono y tarjeta de materiales para damnificados por tornado en Puerto Montt",
     "resumen": "El municipio y el Gobierno detallan la entrega de un bono de invierno y una tarjeta de materiales para las viviendas afectadas por el tornado en los sectores de Mirasol y Puerta Sur. Las ayudas se distribuirán según la magnitud de los daños. Así lo informó el alcalde Rodrigo Wainraihgt tras el despliegue de equipos de emergencia y del Ejército.",
     "categoria": "emergencias",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "puerto-montt"
     ],
@@ -3296,8 +3296,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-e25caa49384e6caf",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
