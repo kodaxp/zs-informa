@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Alerta roja por tornado en Mirasol y Puerta Sur, Puerto Montt",
+  "titulo": "Alerta roja en Puerto Montt por tornado con 81 viviendas dañadas",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Balance final de tornado en Puerto Montt deja 81 casas afectadas y 3 lesionados",
+  "resumen_actual": "La emergencia deja 81 viviendas afectadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Equipos municipales, Carabineros y el Regimiento Sangra realizan labores de remoción de escombros y reconstrucción. Las autoridades anunciaron la aplicación de la Ficha FIBE, entrega de bonos y tarjetas de materiales, según informó Senapred y el municipio.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -205,15 +205,39 @@
       "oficial": false
     },
     {
+      "hora": "2026-12-18T12:53:00.000Z",
+      "texto": "Vecinos de Puerto Montt inician reconstrucción tras paso de tornado",
+      "fuente": "TVN",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUFWZ1FzN0stUzFIOU5salVyUkdfTnV0SVlDTHNoSFBJeFNIZEY4ckowcGRWUVZ0YnFZUGpHdTdPVFBORXY5OU41MEJnWVVsb2NCVG43TEVTaGVOYWtabk1iWTNZNV9ONDRPVGh2VjFjeW9Ia0Uxa2RaSHgxYWE4dVk4aEJyZDRxLUJKQjRvbWhmMFdpZldXTl9VX1ZJQXBqOUFqQlJ1cEJVaHNf?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
       "hora": "2026-12-18T13:02:30.000Z",
       "texto": "Balance final de tornado en Puerto Montt deja 81 casas afectadas y 3 lesionados",
       "fuente": "laregionhoy.cl",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTBBcF9yQ2ZHQmh2S1RWZnNyUnVWc0NhZUtpUUFwNDB1cXZHOGVKbF96N0lnZEg1bE9qZVlYLVM1V0tvbWpCOTlpNGlpa3hLTVh4QmVSVzNFRmVQeDVwMHJpV2l0OTYxanFYZmtmV0dZTTJwVlBHQTdWYjE1ZXNyZnYzSC1EcVZHVUs4bHdUR1FOc3lscjRmWThfNkE2Y2hrQmdoTTJrbnFtMTVFQktrdlBYY3ZaZ0tmckxmbm9KbnkxMDVQRWdxU19ITjhicnNvRGJzekNySjV1UQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T13:16:00.000Z",
+      "texto": "Senapred mantiene Alerta Roja en Puerto Montt tras tornado EF-0",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHdXUEU2WnE5Ym8zSUtsc0FTbjBSVjVlR2YxX3BTbHRia1NVZkVJSFRNTnhTVmV1bzJzeHlOOVFsYmpqRXVabDBqWDgtSWFoVGVKaXpMSlQ1WmlnYVJvZ2tGRDRjNnpXYkNOUG9FWWlEOXBFbG91WENONTFYb3lVdlFn?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-18T13:17:19.000Z",
+      "texto": "Regimiento Sangra suma contingente a labores de reconstrucción tras tornado en Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdTY0kwNkluaXE0R1lJR0xUemJ0aGVKVldoVFlFSTdSUll3NDZWUm5aUUxxWDlyU3NYUHFLSXJXdlNycVlSNjU3UjA4ekNOMkp4ZEY2TnlxVG1nT2J2czFHZlphZHk1SERNNXpDdmtHcm1wX2lPRUJxUzc5aHJScklkOHFQQXBqRnhGT25wcDBjNENLR3FMUkM3X2xGOTBQSGtZMTdmTTc3VjBaakUzWHVfcw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T13:02:30.000Z",
+  "actualizado_en": "2026-12-18T13:17:19.000Z",
   "fijado": true
 }

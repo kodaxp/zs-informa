@@ -230,5 +230,129 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "dfc0dd14d86c4c61",
+    "titulo": "Senapred mantiene Alerta Roja en Puerto Montt tras tornado EF-0",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHdXUEU2WnE5Ym8zSUtsc0FTbjBSVjVlR2YxX3BTbHRia1NVZkVJSFRNTnhTVmV1bzJzeHlOOVFsYmpqRXVabDBqWDgtSWFoVGVKaXpMSlQ1WmlnYVJvZ2tGRDRjNnpXYkNOUG9FWWlEOXBFbG91WENONTFYb3lVdlFn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T13:16:00.000Z",
+    "detectado_en": "2026-12-18T13:23:20.843Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "810760c72c12ca9d",
+    "titulo": "Regimiento Sangra suma contingente a labores de reconstrucción tras tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdTY0kwNkluaXE0R1lJR0xUemJ0aGVKVldoVFlFSTdSUll3NDZWUm5aUUxxWDlyU3NYUHFLSXJXdlNycVlSNjU3UjA4ekNOMkp4ZEY2TnlxVG1nT2J2czFHZlphZHk1SERNNXpDdmtHcm1wX2lPRUJxUzc5aHJScklkOHFQQXBqRnhGT25wcDBjNENLR3FMUkM3X2xGOTBQSGtZMTdmTTc3VjBaakUzWHVfcw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T13:17:19.000Z",
+    "detectado_en": "2026-12-18T13:23:20.843Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "1e8e6a455baed6d0",
+    "titulo": "Buscan a Cristóbal Arcos, extraviado hace 7 días en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdGlIVHVDci05S0IzZVBfS2xnc3ZJa0pHbDA5OE4yVXRyRG5YSlFteG1QV2hzeE13OXNBanNlWm1GS1JiOFhqeU1nR0ZERkN1NUt0aTdFUmFwR29nRngwQ05zeExUMEtoYklYVkc4WThaOEhYRUtJYW1oVXNkQnEzNHJURHlZYTNaaXJLQ2RBM3Q3TTJsOVJBRXhYZXdTYmF1OGNfdWRFQXhTN3FUdXZPNUtwUFNUdFVBUDlGb0lDTkJGbjlrbXlRM1lBZ3ZJS1lISkg2REVQb1VpN1NXVk5HelUwem4zZjhfdzB4VVNfNGJjbS0xeVVLNE1Qb3dmWVg2TGMzYjdZcC1UYXFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T13:15:07.000Z",
+    "detectado_en": "2026-12-18T13:23:20.843Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "e88c0ba7e8444e87",
+    "titulo": "Vecinos de Puerto Montt inician reconstrucción tras paso de tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "TVN",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUFWZ1FzN0stUzFIOU5salVyUkdfTnV0SVlDTHNoSFBJeFNIZEY4ckowcGRWUVZ0YnFZUGpHdTdPVFBORXY5OU41MEJnWVVsb2NCVG43TEVTaGVOYWtabk1iWTNZNV9ONDRPVGh2VjFjeW9Ia0Uxa2RaSHgxYWE4dVk4aEJyZDRxLUJKQjRvbWhmMFdpZldXTl9VX1ZJQXBqOUFqQlJ1cEJVaHNf?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T12:53:00.000Z",
+    "detectado_en": "2026-12-18T13:13:33.166Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

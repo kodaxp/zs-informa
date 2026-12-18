@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "servicios",
   "titulo": "Apertura total de ruta entre Bahía Mansa y Maicolpué será en enero en San Juan de la Costa",
-  "estado": "seguimiento",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-17T13:17:07.000Z",
   "actualizado_en": "2026-12-17T13:17:07.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-18T13:23:26.294Z"
 }
