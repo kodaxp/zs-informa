@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas dañadas, dos destruidas y tres lesionados en Mirasol y Puerta Sur, con trabajos para recuperar la luz y aplicar la Ficha FIBE. Habilitaron el Liceo Comercial como albergue y el Liceo Politécnico de Mirasol como centro de acopio de materiales de 24 horas. Lo informó Senapred, el municipio y el gobierno regional.",
+  "resumen_actual": "La emergencia deja 81 viviendas dañadas, dos destruidas y tres lesionados en Mirasol y Puerta Sur. Se aplica la Ficha FIBE, se entrega un bono y materiales de construcción, y el Liceo Comercial en calle Buin 381 funciona como albergue. Carabineros, equipos municipales y el Regimiento Sangra realizan labores de remoción de escombros y apoyo. Lo informaron Senapred y el municipio.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -187,9 +187,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/anuncian-entrega-de-bono-y-tarjeta-de-materiales-a-damnificados-por-arrasador-tornado-en-puerto-montt.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T02:38:04.000Z",
+      "texto": "Integrantes del Regimiento Sangra se sumarán a las labores de despeje y reconstrucción de las 81 viviendas afectadas en los sectores Mirasol y Puerta Sur. Autoridades anunciaron también la entrega de un bono para las familias damnificadas. La información fue confirmada por el municipio.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/ejercito-se-suma-a-las-labores-de-reconstruccion-tras-el-tornado-en-puerto-montt/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T02:10:59.000Z",
+  "actualizado_en": "2026-12-18T02:38:04.000Z",
   "fijado": true
 }

@@ -3301,5 +3301,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "df754a35d2fd58a4",
+    "titulo": "Ejército se suma a labores de reconstrucción tras tornado en Puerto Montt",
+    "resumen": "Integrantes del Regimiento Sangra se sumarán a las labores de despeje y reconstrucción de las 81 viviendas afectadas en los sectores Mirasol y Puerta Sur. Autoridades anunciaron también la entrega de un bono para las familias damnificadas. La información fue confirmada por el municipio.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/ejercito-se-suma-a-las-labores-de-reconstruccion-tras-el-tornado-en-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T02:38:04.000Z",
+    "detectado_en": "2026-12-18T02:41:54.292Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
