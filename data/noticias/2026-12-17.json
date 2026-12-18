@@ -2043,7 +2043,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Meganoticias",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMWlNNjFhZDl1QWtjRjB1NWpLOUFGUkxsN0tRRXBMQWpLQTlZTFNZd2lYaDNoVVRaU2hJWDg0bFJDOUZQbldlb2c4SlJLaDM1cEc5emxOeFNVbFF3WVJscGFYOVZBRVVsSjNEaUgxWFFsSHYyTmJRdWdtb1gzNHU2bkx6SUhXNDRLbTNqTDJaNDZfbzVhM0NLRmtwcGROVTVHaVpxb1R1NW94S1JodlZXRy1DMlFTRzVadF81MlVrUi1IQVBqZGfSAcsBQVVfeXFMTmR4ZE4weUZYU25LQ3lRLU9PTVg2WHRSemtCT0V4T2VGTjF2cmZNV01RODdzSnhhM0dRZV9rOHY5NkJqcGd4akZIT1ZseG1HdU04Rm80Ym45SlVHbUc4azh5QUEwTFAyMm43enNzUjN0UEc2dUhTTF9xcjlUMUEwRkRSRWJNS2cyc0JKM29BSGVrTDViVXFBZEM2eTd6RTljTExfdUtPWlZQbnhVLUtjMkxOcUJRTXhPRVYxenBpckV3Mld2SktMNmFzWGM?oc=5",
+        "titulo": "Tornado en Puerto Montt: Alejandro Sepúlveda explicó cómo se clasifican estos fenómenos"
+      }
+    ]
   },
   {
     "id": "6d8677ff5e1dc71d",
