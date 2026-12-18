@@ -1551,5 +1551,36 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "567134a7edfcb556",
+    "titulo": "Pronóstico de lluvia débil en Osorno para este sábado 19 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOFNMQ2VYZFZ4VmZoN1c1ZFlxcDF2OElZNlN4eU1XUThJSGN4cmVWYy1Cck1jZktacG1HZWU4bkxpSHR5czRxaF9yMU5oQ2ZZQllzME5ZQ0lNWjZqZzkteTZsb2JLeVV1bklISUY0YmZ6el9aS2lCNVV5aVN4dlpodGk5aEFtNmd2d1ZMQUlRYzNkQkFLUXQ1SXo1cWNDUGhQMkpYZHMzV05SWGlQTUI1bGdJNlN3LUVjTnRxakQwZG53anBN?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T21:47:39.000Z",
+    "detectado_en": "2026-12-18T21:54:30.020Z",
+    "vigente_desde": "2026-12-19T03:00:00.000Z",
+    "vigente_hasta": "2026-12-20T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
