@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "emergencias",
   "titulo": "Accidente en Ruta 5 de bus Osorno-Santiago deja 3 muertos y 25 heridos",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -55,5 +55,6 @@
   ],
   "creado_en": "2026-12-17T13:07:51.000Z",
   "actualizado_en": "2026-12-17T14:53:42.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-18T15:03:49.637Z"
 }
