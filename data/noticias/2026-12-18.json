@@ -1276,7 +1276,8 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "duplicada_de": "20dc69b4e40c87a2"
   },
   {
     "id": "ff5f51de31c9e8e1",
@@ -1339,5 +1340,74 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "20dc69b4e40c87a2",
+    "titulo": "Aprueban aumento del subsidio eléctrico para hogares de Los Lagos en 2027",
+    "resumen": "El Congreso aprobó un incremento en el monto del subsidio eléctrico para los hogares de la Región de Los Lagos durante 2027, dirigido a territorios donde las cuentas residenciales registren un aumento promedio igual o superior al 2%. La medida fue informada por el Ministerio de Energía y se financiará mediante una redistribución de recursos sin disminuir el beneficio en otras regiones. Los montos específicos y plazos exactos serán determinados por la cartera previo informe de la Comisión Nacional de Energía.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/18/aprueban-aumento-del-subsidio-electrico-para-hogares-de-la-region-de-los-lagos-durante-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T19:48:45.000Z",
+    "detectado_en": "2026-12-18T19:54:12.947Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqanhKNnRkM3F3WW9sRnhRU25oRS0wM28tSnZtTGlvYzhEOFBvRzExdk9PY3lvTS1ESmlRVXgzeGZ0dDZZZHRuUHlTeW9BRFVubVE?oc=5",
+        "titulo": "Ministerio de Energía invita a postular al Subsidio Eléctrico en Puerto Varas"
+      }
+    ]
   }
 ]
