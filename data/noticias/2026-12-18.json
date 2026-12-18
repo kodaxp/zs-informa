@@ -361,5 +361,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "e78cdf4ab8dbf199",
+    "titulo": "Puerto Montt 15K By ASICS abre cupos para el 20 de diciembre en la costanera",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Valdivia",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYXlEWHpnMEFNODhCaEZwT0Y2RlZMdnc2NmxmOVlDaXNnUHJyTDFUVFI0bi04UVBCcEV2UUx5bnNDSHd6VEZySy04dWtTc0tNaUlMQm9mYVRFY3lVN1V5TXZTZ0FVS3RVM2lpMVRrWHRXY2w3VHgteU9nZlNTbGprOGQ4YzZKWGtyV2JVcVl1dFBtWThkbVVDQUtjNXkwMlJ6TzFNWF9UeWx5d3pucWNVM3hFTEtPWjBHdW5YN3l6SzBJRl95LXhkTVI2b3NkQTI0SzlzVUhLQXpMaTd4M29R?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T13:24:00.000Z",
+    "detectado_en": "2026-12-18T13:43:27.735Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
