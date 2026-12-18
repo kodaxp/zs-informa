@@ -3,7 +3,7 @@
   "tipo": "alerta",
   "categoria": "comunidad",
   "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
-  "estado": "en_curso",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres lesionados en Mirasol y Puerta Sur. El Liceo Comercial en calle Buin funciona como albergue y el Liceo Politécnico de Mirasol como centro de acopio de 24 horas. Lo informaron Senapred y la Municipalidad de Puerto Montt.",
+  "resumen_actual": "El municipio y el Gobierno detallan la entrega de un bono de invierno y una tarjeta de materiales para las viviendas afectadas por el tornado en los sectores de Mirasol y Puerta Sur. Las ayudas se distribuirán según la magnitud de los daños. Así lo informó el alcalde Rodrigo Wainraihgt tras el despliegue de equipos de emergencia y del Ejército.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -179,9 +179,17 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbTBjT040dE9OVU9KQ1l3UzQyYUJMVTg3TWRBM1BpTFpwSDNqamZtMXRHTnZIVktJcWZ1VFZjVXA4UXVfbmt1UExQbVlCbldyR1JBaWZvLTBRN2YyeVRBSGp6UEdVVkxDRWhfMHRmcWpsVE96Vzh6dTlCZFBnYU0xUVU1Q1d5UGFpcVRYVExPRzNMallLMHhCdEdjNXRSZnhHSEJsS3hFR0RuNXlBcmpUdVJDeEIyMHI3QUZnbW5RREd0ZjJhR1JZU3k5aDItdExHV2c?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T02:10:59.000Z",
+      "texto": "El municipio y el Gobierno detallan la entrega de un bono de invierno y una tarjeta de materiales para las viviendas afectadas por el tornado en los sectores de Mirasol y Puerta Sur. Las ayudas se distribuirán según la magnitud de los daños. Así lo informó el alcalde Rodrigo Wainraihgt tras el despliegue de equipos de emergencia y del Ejército.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/17/anuncian-entrega-de-bono-y-tarjeta-de-materiales-a-damnificados-por-arrasador-tornado-en-puerto-montt.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T01:42:08.000Z",
+  "actualizado_en": "2026-12-18T02:10:59.000Z",
   "fijado": true
 }
