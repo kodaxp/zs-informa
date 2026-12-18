@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
+  "titulo": "Tornado en Mirasol y Puerta Sur, Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El Liceo Comercial en calle Buin 381 funciona como albergue tras el tornado que afectó a Mirasol y Puerta Sur. El balance de Senapred registra 81 viviendas dañadas y tres lesionados, mientras se aplica la Ficha FIBE y continúan los trabajos para recuperar el suministro eléctrico.",
+  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres personas lesionadas, además de trabajos para recuperar el suministro eléctrico y aplicación de la Ficha FIBE. El Liceo Comercial en calle Buin 381 funciona como albergue y el Liceo Politécnico de Mirasol como centro de acopio. Así lo informaron Senapred, Carabineros, la Municipalidad de Puerto Montt y el delegado presidencial regional subrogante.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -163,9 +163,17 @@
       "url": "https://clgmedios.cl/regional/municipio-habilita-albergue-y-aplica-catastro-tras-tornado-en-puerto-montt/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T01:08:23.000Z",
+      "texto": "Alcalde de Puerto Montt pide apoyo del Ejército tras tornado",
+      "fuente": "ADN Radio",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWDgyNS1kM2ozZlFJcldvaVJlQkVON3lFM00tSkFuWU5nckZXZ0pjZFhxOEhzTHphcVRqUXNHaVFDVmhyOXlGbWJKRUtxVEt0QVpfeDhUYVBHWjRmM0pSRjNEcml4OUtGLU9JM1lMZXRHNWxobENhOV9FUUF6Z2F5Mk05OF9JODU2Tk4tME1XS1NuREQ4V2dvbGJHTWNSLVA3cW1Ta2JaaE4xNFFqdkozeVdHdkxIZS1sejM0VENlTEt4TEZfamxwTlVid2xMQkNFdFFCRVdkLW43QdIB7gFBVV95cUxQeUlSNUlYMFJ2UDZLR2NaMnhNYjFvTkVRT0dlRVhpQTRjamhpNUZCNUpGTk81aWJ5MS05SVZhc3p2TWk0c2dRYkZPNVVzck84eVFjUjFmaWxfR3JKMG1jYWZnVXJlYmxxRFMwWUFyQTJHZUZMNlUtSHI4ZmtBYXp0d1M1NXdkbFR3MlktSnpKVF8yb3ZBQ1R3X3RTUG9QdmZacTZlYU0xSU96N21XZHFXZl9TSEJLMHJEN1AwX0pfSFg2Z0dndG94NEc1UjFBS2d0NHVtWjN3TS1kRUhmQjNaR29ZTlRVekdNTjNuTnJR?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T00:53:11.000Z",
+  "actualizado_en": "2026-12-18T01:08:23.000Z",
   "fijado": true
 }

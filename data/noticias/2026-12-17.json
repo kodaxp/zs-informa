@@ -1935,6 +1935,20 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQnQ0VE1DZFpnUUZGTlJzU2U5c2JTME82ZThrWHFTVWNkaU9sQUk5eWhLeDMzNjhNZ1ZPcXk5RUZRNGhiSlpLZlVlOTJ3SkpadU15YUhnRWFDdF9PUDdQS3d6enYwVWdmQURldTlZVWxuRGZ6SVF3aHdZVXc4cGQxZ2liRDdKbS1JRnV0VUljeUFhaTF1UV9wUndyRlhfd2hObFIxVWt2OXFwdDBqY1hz?oc=5",
         "titulo": "Alcalde Wainraihgt actualiza a 55 las viviendas afectadas por tornado en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Comercio Perú",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUFpPRjRDUmpQcHdnNDA1MGdVemUtYWt3SXB3bjZrM1RISFVJbktXS2NJREdkMVA2YmV5Q253MldlaGh0bk40QjFpZUEweHJfVUw4eVdLY2xQbFFTeFJJQ2k0TEpSVWhHUkppSHVmNHdTM3lOdk9hLXM4dVJWRWxwMUVXS1k1XzZHRExtT3RtSVhLY3BUQkM5dmpURHlKaDl5N1NqeW9xYWMwSHdyeG5yWlZvUmpWM0lCZ25Wd0JmYm5La0pqbjRiRE9XOUREVlRxQ2hmYWhPWWZobklnVVJ0VEhPbXVMVkdWd2ZaRmNtbmlKRkdlazNWOVl2MjJOM3dyV0lDNGRpWG1PQi1tSVoyQWZEQdIBpwJBVV95cUxOUmxxMWFWUXRZc2k1S2RMZlRMUVpBNjhSTGZ6UUNGZWUwR0VUNGJRbHpZb2huMUlQRjVRdXJlWXpKU1JaTVVjRUJhaU1oc1pEVVJYSTgwUVJRX0RlWjZYbXJFc1htLXdNVmFTS1J3VW54Z2kyQzEtam1OSUk1U3JhNGtoeXlOeVplcFB2U0lYSTk1bk42THVDNHZwamlrZkFEY1l0OXVQZDRTZDNvOW9yNmgxYnhBcXpxSzBnc2tySjVKMWpCeXMxTldZc2FWbkFXdkdoMTdMa0swc3FHQkJPWWZ5Nk5JcmNLVk54NlUyaGxMSWVZTU1uTThmY0JJQUFYR2xJZkxoOEhkamRsLWpublV0WUM1Vm5RYnFPQjVlVGY1ME1QaFBR?oc=5",
+        "titulo": "Chile: tornado en Puerto Montt deja al menos 55 casas afectadas y a 7.500 personas sin luz | VIDEOS"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSlVvTXI4UWl1U2dIUmpyZWJvX2xCdFBQOFVqVDAwTDRDNlBCNy1ja3JYR3VndXNrSWtzNFRRbzhUTXBPWmZaSldZQkpZOHRtS0U1OVMtbUsyVUhTOHEzaHZIZWlVQ1V6ZXBuYllpSVB0OHRKdWpjbzdRM1JSNGZaT0Y0cmc4dWg2cW5SaEdqV0pOZllTaEFlQ0tvNHNlRnktU0VFUHhZeW9vRHNwWGJwNURQZ2o3TWdwR04tdkF5bm9IMHdZSWk4?oc=5",
+        "titulo": "NOTICIA EN DESARROLLO: Tornado deja un herido leve y 55 casas afectadas y miles sin luz en Puerto Montt"
       }
     ]
   },
@@ -2193,7 +2207,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal Sur Patagonia",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNUxCeVBSeGRTY3dYTHNDNnpIUXU1N05IdUZ4UFNhWmNfUUhHdmdiWG9aLTVTZ0duZHItTDc5MV9teDlaRjJVOXdGUFNNclhNZHY1d2UyaE9vRmpzcUNuVlRzdG9DZ2ZMYmJhOTFuYVVFendhYk5fcnYyUnN0UzVhRTQ5S3VxM1pZMU1oVmQzRHZJcTY4dWctVjUxdU9XLUFNTzVwN1FEdi1nY29SMnF2elBR?oc=5",
+        "titulo": "Tornado deja 76 viviendas afectadas y tres personas lesionadas en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "10b675affa13f19a",
@@ -3165,6 +3188,37 @@
     "vigente_hasta": null,
     "evento_id": "e-e25caa49384e6caf",
     "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "18150c1aa2b368b6",
+    "titulo": "Alcalde de Puerto Montt pide apoyo del Ejército tras tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "ADN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWDgyNS1kM2ozZlFJcldvaVJlQkVON3lFM00tSkFuWU5nckZXZ0pjZFhxOEhzTHphcVRqUXNHaVFDVmhyOXlGbWJKRUtxVEt0QVpfeDhUYVBHWjRmM0pSRjNEcml4OUtGLU9JM1lMZXRHNWxobENhOV9FUUF6Z2F5Mk05OF9JODU2Tk4tME1XS1NuREQ4V2dvbGJHTWNSLVA3cW1Ta2JaaE4xNFFqdkozeVdHdkxIZS1sejM0VENlTEt4TEZfamxwTlVid2xMQkNFdFFCRVdkLW43QdIB7gFBVV95cUxQeUlSNUlYMFJ2UDZLR2NaMnhNYjFvTkVRT0dlRVhpQTRjamhpNUZCNUpGTk81aWJ5MS05SVZhc3p2TWk0c2dRYkZPNVVzck84eVFjUjFmaWxfR3JKMG1jYWZnVXJlYmxxRFMwWUFyQTJHZUZMNlUtSHI4ZmtBYXp0d1M1NXdkbFR3MlktSnpKVF8yb3ZBQ1R3X3RTUG9QdmZacTZlYU0xSU96N21XZHFXZl9TSEJLMHJEN1AwX0pfSFg2Z0dndG94NEc1UjFBS2d0NHVtWjN3TS1kRUhmQjNaR29ZTlRVekdNTjNuTnJR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T01:08:23.000Z",
+    "detectado_en": "2026-12-18T01:21:52.345Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
