@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado en Mirasol y Puerta Sur",
+  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred declara alerta roja comunal tras el tornado que afecta a setenta y seis viviendas, deja dos destruidas y tres personas lesionadas en los sectores de Mirasol y Puerta Sur. Carabineros realiza remoción de escombros y la municipalidad habilita el Liceo Politécnico de Mirasol como centro de acopio las veinticuatro horas, solicitando además apoyo militar para instalar techumbres.",
+  "resumen_actual": "La medida deja setenta y cinco viviendas afectadas, dos destruidas y tres personas lesionadas en los sectores Mirasol y Puerta Sur. El municipio coordina ayuda para electrodependientes, despliega Carabineros, habilita el Liceo Politécnico de Mirasol como centro de acopio y solicita apoyo militar para instalar nylon en techumbres ante las precipitaciones. Lo informan medios locales y nacionales.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -139,9 +139,17 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkd3R2RqWWhPRXNXMnpIMWtoZS1haTlPT3A0Wnozc2QyY0k4WUxxa3NzdGJvYXFXR3czdnFZU2t4VHR0X0RKVGhzbl8tN0laSmt4VHJ4STdWTUl4QWl1MFJaSlVkbDBrdTdDdjF2TG5OSkZMSWZ5ZVpOS1dwaW15RDl4WE02M3k4bUR6cXRQb2JHSXN4LVFUUUpB?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-17T23:56:00.000Z",
+      "texto": "Alcalde de Puerto Montt solicita apoyo del Ejército tras tornado",
+      "fuente": "Patagonia Radio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc21wZTc0UmUwcU1pNzBrNmUxYlI4MXFUQjJ2NURmX1RWdzZfT2RQZkV2UGZXMlNRRE16My1HZ2YtTmw3RnF1SU4zU0ZIVXp3UklmYTczU2xFc1YxQXJmQ3dTUFlwZmREclZSVmdtRjA4THJyQTBjcy1rSTdTbDl1SkFJNUdSekFDMm9qTlcxZ1NmdkVySW9MWUstMkxXNnc?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-17T23:55:10.000Z",
+  "actualizado_en": "2026-12-17T23:56:00.000Z",
   "fijado": true
 }

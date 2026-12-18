@@ -3044,5 +3044,36 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "fda0980183b04541",
+    "titulo": "Alcalde de Puerto Montt solicita apoyo del Ejército tras tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc21wZTc0UmUwcU1pNzBrNmUxYlI4MXFUQjJ2NURmX1RWdzZfT2RQZkV2UGZXMlNRRE16My1HZ2YtTmw3RnF1SU4zU0ZIVXp3UklmYTczU2xFc1YxQXJmQ3dTUFlwZmREclZSVmdtRjA4THJyQTBjcy1rSTdTbDl1SkFJNUdSekFDMm9qTlcxZ1NmdkVySW9MWUstMkxXNnc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T23:56:00.000Z",
+    "detectado_en": "2026-12-18T00:11:44.667Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]
