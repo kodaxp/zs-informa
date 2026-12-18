@@ -305,7 +305,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Repuertero",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWFRzTW1RTml5TTQ1MXkxVjhsOWs0aWhCU2VEQXBJUVVrVVpNaXYwUDFka1A0d3BJS05Ma2hETE9ibmtmNnlMWHUyaVRGeVlsc0hqVGZkOXE0QkNpVldGMVVfVnJWVGJSMVFzWWJ5X0gwbm5WUXNUc0VCTTVVdkxNbWh5YjhJT3gxMC05b1VUek1qeVlIUFpFOWFrTGlhYWdVSmtmTFdHUmRlOXBwcmhQelAyTldjVVhHNkttZ1ZNVVZCQjVtTmVF?oc=5",
+        "titulo": "Impactantes registros del tornado en Puerto Montt: Actualizan cifra de lesionados y viviendas afectadas | Videos + Fotos"
+      }
+    ]
   },
   {
     "id": "1e8e6a455baed6d0",
@@ -873,5 +882,67 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "172ac3ef10dc9926",
+    "titulo": "Lanzan Plan de Protección contra Incendios Forestales con 22 brigadas en Los Lagos",
+    "resumen": "Autoridades regionales presentaron el Plan de Protección contra Incendios Forestales para la temporada estival, el cual contempla 22 brigadas, aeronaves y maquinaria en la Región de Los Lagos. Las autoridades recordaron que las quemas controladas se encuentran prohibidas en la zona hasta marzo de 2027.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "osorno"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/18/los-lagos-refuerza-combate-contra-incendios-forestales-con-22-brigadas-y-cuatro-aeronaves-para-este-verano/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T16:02:32.000Z",
+    "detectado_en": "2026-12-18T16:03:38.921Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "51a82488533bce7a",
+    "titulo": "Llaman a mantener una región de Los Lagos sin niños lesionados por fuegos artificiales",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXppblBoV2lmWHcxYUZMa1VVX25aWUF3YnY4NVZ3dU0xZFlqN3Z0RkNycUZwWXB1MXdwRlhJMktIbFQwWDViQmp0b19pejBrMDlYZ29QLVZTdzdDY1poOHd3elFHWlk0OEJyaGZIQU9iVTJVMzFlcl9fb0RMQ2ZKbWJIdXVTa3M0dWVCRlJBdEJMQVc1X3RxSm0xVzJKcVZua1Y0dldfekJVM0I1MU5KNFVlNmU0ODA0Z2pGb0JpVE1yNGctdWpNRGZzbFVoQdIB0wFBVV95cUxQY1g5WnJhMW10TEU0ckIwZFFIOGVsQlpndnhPc2MwUFlzXzRnLVliQjNaa0hxTHVpVVVUR1QxVVFDTkpuYUlsVHFwcUJPZFJOeGMtT1NOR2hZNEFXSEh6T21iRnNCdGw5Z2RCZWZONV9lbGhRSXJEVDE3R2k4SUU3WE5NZS0yY3drcWxYUlp5UXFLem1XdHpvX3pKdlk0Wk81dHVHV045WnZjeG96ZTZteGRCZXYwSWJpU2ItY1d0OHotRTRHSGRYSmJVZFVZUk5DQ1F3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T09:15:00.000Z",
+    "detectado_en": "2026-12-18T16:03:38.921Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    },
+    "duplicada_de": "ed63efeee03f1cc6"
   }
 ]

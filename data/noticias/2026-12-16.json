@@ -852,7 +852,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXppblBoV2lmWHcxYUZMa1VVX25aWUF3YnY4NVZ3dU0xZFlqN3Z0RkNycUZwWXB1MXdwRlhJMktIbFQwWDViQmp0b19pejBrMDlYZ29QLVZTdzdDY1poOHd3elFHWlk0OEJyaGZIQU9iVTJVMzFlcl9fb0RMQ2ZKbWJIdXVTa3M0dWVCRlJBdEJMQVc1X3RxSm0xVzJKcVZua1Y0dldfekJVM0I1MU5KNFVlNmU0ODA0Z2pGb0JpVE1yNGctdWpNRGZzbFVoQdIB0wFBVV95cUxQY1g5WnJhMW10TEU0ckIwZFFIOGVsQlpndnhPc2MwUFlzXzRnLVliQjNaa0hxTHVpVVVUR1QxVVFDTkpuYUlsVHFwcUJPZFJOeGMtT1NOR2hZNEFXSEh6T21iRnNCdGw5Z2RCZWZONV9lbGhRSXJEVDE3R2k4SUU3WE5NZS0yY3drcWxYUlp5UXFLem1XdHpvX3pKdlk0Wk81dHVHV045WnZjeG96ZTZteGRCZXYwSWJpU2ItY1d0OHotRTRHSGRYSmJVZFVZUk5DQ1F3?oc=5",
+        "titulo": "Llaman a mantener una región de Los Lagos sin niños lesionados por fuegos artificiales"
+      }
+    ]
   },
   {
     "id": "4e2aaf4d30665814",
