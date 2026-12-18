@@ -2818,6 +2818,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcW14c19vQm1YSEF0R2s3cmZpY2Rvc2daN2dWVWgyZDBUQXV0aDVINHJQUU5jdlFJc2dKbHhhd1ZkQ2ZVbGVmb1ZxLTdKZmlZRWRVZXBaVDNSSTc2dHRHMjFXdFBtbk90Wng4ME11aVAxT0ZMV25rQTlNSUdMeHF2bldxV19sOENfQXQxWi0zNHdjbTZ0cGdWQVdObWpiX3REZXRVR1NVVzJtQnFRM1NoS1U5RlBBTzNNOHh6Ymp1SGY1b0hWdURWMTVWTnRqVGp2aG56LVBxdk10WlZKYUE?oc=5",
         "titulo": "Senapred declara Alerta Roja para la comuna de Puerto Montt por tornado"
+      },
+      {
+        "id": "google-news",
+        "nombre": "La Tercera",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVG91N2NNcVdWNkhWQXBFNWoxUFlRQUVMLThSMHN3Q052c0s2MWk1RndyR2JySmZNM1BCc2xENXFmWldiWGYxTzdzUjJVN2JxeWhnVW1zRl9lYnJVSlppY2F1OGFIZlotNG43a1Jhak1rUzZMNGZCV29qWERReVh3eEVuSzlOLXpkWGRDeERtUXFzMHNyZThrNnhaM0ZZXzZUVTh4aVVXRmtJYmdkaEZKOTc5UFgzeTY2Rnc3Uld2UTVqZnFlMEpPYWdnWVVjbU1LelVlY2lKQURlQ1R4ck9v?oc=5",
+        "titulo": "Tras cinco horas de registrarse la emergencia: Senapred declara alerta roja por tornado en Puerto Montt"
       }
     ]
   },
@@ -3074,6 +3081,15 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "La Tercera",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVHB4Um84WUlPVWtTRjhhMzRsZy05LXFkTXRpQnk2Vmw3VHdCVTY1bE55alVtRjg0U25Db20wU1Q3a1R1TTJheTlJMlV1S2ota25BYzBGYWpnNTllM1JzZVd2NTF4d1FNcW8tSzJ3anAtZE9oZGVDaUFWMzBGa1EzSDltT2E5X216R0U4YnVfQnBlSEtsd01CZjIwQnZvOTVyQVVHb3c4UVp4ZGk5cDVlNHJ5UlBPaEpzQU8xZVhtbFBtTWNQbWtPUi1zX3AzVzVJNUdiWndyQQ?oc=5",
+        "titulo": "Alcalde de Puerto Montt solicita apoyo del Ejército para reparar viviendas afectadas por tornado"
+      }
+    ]
   }
 ]
