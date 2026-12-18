@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas afectadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Equipos municipales, Carabineros y el Regimiento Sangra realizan labores de remoción de escombros y reconstrucción. Las autoridades anunciaron la aplicación de la Ficha FIBE, entrega de bonos y tarjetas de materiales, según informó Senapred y el municipio.",
+  "resumen_actual": "Autoridades informaron la entrega de un bono de invierno de entre $350 mil y $1,5 millones para las familias con viviendas dañadas por el tornado en Mirasol y Puerta Sur. La medida busca apoyar la recuperación de los inmuebles mediante la aplicación de la ficha FIBE. La ayuda fue gestionada por el municipio junto al Gobierno y el Ministerio del Interior.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -235,9 +235,17 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdTY0kwNkluaXE0R1lJR0xUemJ0aGVKVldoVFlFSTdSUll3NDZWUm5aUUxxWDlyU3NYUHFLSXJXdlNycVlSNjU3UjA4ekNOMkp4ZEY2TnlxVG1nT2J2czFHZlphZHk1SERNNXpDdmtHcm1wX2lPRUJxUzc5aHJScklkOHFQQXBqRnhGT25wcDBjNENLR3FMUkM3X2xGOTBQSGtZMTdmTTc3VjBaakUzWHVfcw?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T14:05:45.000Z",
+      "texto": "Autoridades informaron la entrega de un bono de invierno de entre $350 mil y $1,5 millones para las familias con viviendas dañadas por el tornado en Mirasol y Puerta Sur. La medida busca apoyar la recuperación de los inmuebles mediante la aplicación de la ficha FIBE. La ayuda fue gestionada por el municipio junto al Gobierno y el Ministerio del Interior.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/anuncian-bono-de-hasta-15-millones-para-reconstruir-casas-afectadas-por-tornado-en-puerto-montt/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T13:17:19.000Z",
+  "actualizado_en": "2026-12-18T14:05:45.000Z",
   "fijado": true
 }

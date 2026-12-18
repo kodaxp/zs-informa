@@ -423,5 +423,98 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "81f28141859089f4",
+    "titulo": "Corte de luz en Puerto Montt el 28 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNjFjUW54XzZNaDlSTVJfekNpeWlUS2dPZDRKTjZ6QU12cHZHX0gyZjNuVmhOSVhObVdILVU3eDVvOWhjdGRkWi10VzRldGFWRXBXZUgzZmh1RFFaQW9HRXdVN1dhTlVNMF9HQkxuTmpmaUpwT2NrNjJZcFNwTlZwNWFvS0pzY09BYUdVcnFGeWctb3lvWTBYVk4xcVBwWHFRVWI4OXItUDVSM3hxRUxwV0docjU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T14:04:58.000Z",
+    "detectado_en": "2026-12-18T14:13:22.332Z",
+    "vigente_desde": "2026-12-28T03:00:00.000Z",
+    "vigente_hasta": "2026-12-29T02:59:00.000Z",
+    "evento_id": "e-7dc6c18e59454460",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "fd57c36c41bafe97",
+    "titulo": "Corte de luz en Osorno el domingo 20 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYklRclV3azN0VGphTVJnaVZ2S3RBcnMzRmhJSlFrQXF6YTUzVXpkZElXSUpGN0NnSUliUzhpdklBWGg1dWFJRGNQVkQwc0RhTDBhQlFKTkVpLTBCUnZvR3hJektRNEUyZUpmaFl3QkJWa0RfODZnbXpWVlp4Q0VZQ1hTc0I4Q0NUZHBUQTIyd25wRVRjQl9hMzlGSktlX2lvVWozb3hIOWUyVktLaG5vOXgyOVY?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T14:00:59.000Z",
+    "detectado_en": "2026-12-18T14:03:20.290Z",
+    "vigente_desde": "2026-12-20T03:00:00.000Z",
+    "vigente_hasta": "2026-12-21T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "be81cde899a9d71f",
+    "titulo": "Anuncian bono de hasta $1,5 millones para reconstruir casas afectadas por tornado en Puerto Montt",
+    "resumen": "Autoridades informaron la entrega de un bono de invierno de entre $350 mil y $1,5 millones para las familias con viviendas dañadas por el tornado en Mirasol y Puerta Sur. La medida busca apoyar la recuperación de los inmuebles mediante la aplicación de la ficha FIBE. La ayuda fue gestionada por el municipio junto al Gobierno y el Ministerio del Interior.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/anuncian-bono-de-hasta-15-millones-para-reconstruir-casas-afectadas-por-tornado-en-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T14:05:45.000Z",
+    "detectado_en": "2026-12-18T14:13:22.332Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]

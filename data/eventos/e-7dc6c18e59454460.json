@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "356 clientes siguen sin energía eléctrica debido a vientos en la zona. La empresa mantiene trabajadores en terreno para la reposición del servicio. Se recomienda mantenerse alejada de cables cortados y utilizar canales oficiales. Informó Saesa.",
+  "resumen_actual": "Corte de luz en Puerto Montt el 28 de diciembre por 6 horas",
   "cita_oficial": "Mantenerse alejados de cables cortados o infraestructura eléctrica dañada y a informar estas situaciones a través de sus canales oficiales",
   "actualizaciones": [
     {
@@ -59,10 +59,18 @@
       "url": "https://www.elcalbucano.cl/2026/12/saesa-se-encuentra-trabajando-con-todos-sus-equipos/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T14:04:58.000Z",
+      "texto": "Corte de luz en Puerto Montt el 28 de diciembre por 6 horas",
+      "fuente": "El Repuertero",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNjFjUW54XzZNaDlSTVJfekNpeWlUS2dPZDRKTjZ6QU12cHZHX0gyZjNuVmhOSVhObVdILVU3eDVvOWhjdGRkWi10VzRldGFWRXBXZUgzZmh1RFFaQW9HRXdVN1dhTlVNMF9HQkxuTmpmaUpwT2NrNjJZcFNwTlZwNWFvS0pzY09BYUdVcnFGeWctb3lvWTBYVk4xcVBwWHFRVWI4OXItUDVSM3hxRUxwV0docjU?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-16T14:45:03.000Z",
-  "actualizado_en": "2026-12-17T22:22:53.000Z",
+  "actualizado_en": "2026-12-18T14:04:58.000Z",
   "fijado": true,
   "hasta": "2026-12-22T02:59:00.000Z"
 }
