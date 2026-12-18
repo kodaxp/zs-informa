@@ -64,6 +64,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUmUtU0R4eWYtdnJBYlF5eXNuY0Y5bGhSWGxEZFpYX1EteVF2QXJ0bGNMUHZDMjlGbS1LZTZHMGlYYTRuZ0hpeUdoUDE5cGsyenVra3BmdVFIX0tZOXUwRGJJdHhNLWIwZmR4dFZOcWRyZG5SZjE5ZERQV015Tm8teUpzT1UzS190eGVUbEtYRjIzQU5mTFBjVFdzd0xWQzlidzAzQW5ySGd0WGNQY0FsU1BXRDN3QTQ4V0p3?oc=5",
         "titulo": "Tornado en el sur de Chile: más de 80 viviendas dañadas y miles de usuarios sin luz en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Fundación Terram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnNvWC1aZ3NmLXhaYWh3Vmo4RGtTZmhJeUR1NEoybVFKb0JRd0xpYkhMUGp4c2tDVVJUaDFQTEZmRzBaWEdjZ2ZvS0Y0cS1TSU96Wm1JVURRWjkxQmJHTVllcGM4TDRhaUpLOVVSZzg5ZGsta2V3SVlBdDRuWlVWYVRwamdSTTY4SVpCU1BNcng3U3pNb3AxNkhZS3EtSHdjWk5GdW5oQkFaWTRrdVUxMW51X0FiaWgxek42eTlGUXNKT2RU?oc=5",
+        "titulo": "[El Desconcierto] Tornado en Puerto Montt categoría EF0: 81 viviendas afectadas y tres personas lesionadas"
       }
     ]
   },
@@ -515,6 +522,99 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
+    }
+  },
+  {
+    "id": "b4d0c316e2e1274a",
+    "titulo": "Vecinos afectados por el tornado en Puerto Montt recibirán bono de emergencia",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjBNQ3FfNGVGSnU1SnJxM0pnNHZVVE12MDNveHh0WTA2MmJEY1hIVTNwZF8yUjhxU21xQzBudmlUSUhBeG9RX1BRZ2NkMktrRy1TSUd1a0l6UHFhZmVCbF93QTE3RUR4c0lJVXRpZ1FfOGJHLUdDZXJoNGlBdmFld3ZpUHEtbVB2QmhzX2hRMndhWnM2ejF0MmVEYlplZFVu?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T14:26:40.000Z",
+    "detectado_en": "2026-12-18T14:33:27.426Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "27602d62aa6b7cd1",
+    "titulo": "Buscan a paciente con enfermedad neurológica desaparecido en Quellón",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Página 7",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVmYyRGNROWh3ZUNBcTVERUxKa2NhWUVMZEdjREVlakJVT3p2X1ZnZmFVQlYyN3dVWFZNN1JiRTlERHRnYnA3d3U4czFpVVdTMTJLdFJrV2JXUHpuZnVuWTkyMklIekFFUmRfRmphbEN1d3ZkdFVMa2RzZXN6TzBiSkRIbFVsb0VTYXpTR1NoX3VpNF9zaURoXzZaTlk0SEFMOVlxdVhYd3BYYWp5SEswRXpVRXZ6SHZ4SEVsalctd0RqdkZnUjN2NUFLbm5Yb2vSAdQBQVVfeXFMUFFxVGFKa0dTa0JfMklHYjJJMzFHdHE5TF9YRGNUdHpxanNqN25UMlNTa2NWNUwwTnNjZXdIalpMX0dvc3RIbUFPTkdWUVJjVVgwUmNSQnRuSUI5WHdWMGNCdVVnbE8tVWE5VGlpYl9mNGsteFFHWTFDNDhISjg2TmlwLUN3a0RIRF9KNnM4VU1PU0RLdmphcXVXZlVUQnB0eEEzTUlzMTQ0YnFPUXRNb3ktUTFaRkh1M3JDTHhveHVFMUFoUWFJNkxhUkVHdlpzdWNlTDU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T13:56:56.000Z",
+    "detectado_en": "2026-12-18T14:03:20.290Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4fae7598322ee196",
+    "titulo": "Municipalidad de Puerto Varas entrega libro como regalo de Navidad a niños",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKMGd4SzJFcGVaYXV3UVBiRWtkY0JLQ0ZFd3lIbUl2M01KSkVPZWV2aTd3VFBHamRaem1MTVFxSzBpalNXM2kwWmwxSTFmUHVHdkE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T13:51:13.000Z",
+    "detectado_en": "2026-12-18T14:03:20.290Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
     }
   }
 ]
