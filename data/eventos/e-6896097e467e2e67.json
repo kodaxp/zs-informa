@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en Puerta Sur y Mirasol, Puerto Montt, deja 81 casas dañadas",
+  "titulo": "Tornado en Mirasol y Puerta Sur, Puerto Montt, deja 81 viviendas dañadas",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Ochocientos un hogares registran daños y cortes preventivos de energía eléctrica tras el paso de un tornado categoría EF0 con vientos de hasta 137 km/h. Habilitaron un albergue en el Liceo Comercial y coordinan la ayuda de emergencia con Bomberos, Carabineros y el Ejército. Las familias afectadas recibirán un bono de reconstrucción y asistencia técnica, según informaron las autoridades locales.",
+  "resumen_actual": "El fenómeno meteorológico categoría EF1 afectó a los sectores de Puerta Sur y Mirasol, dejando al menos 81 viviendas con daños y una persona lesionada. Se dispuso un corte eléctrico preventivo que afectó a miles de hogares y se habilitó un albergue en el Liceo Comercial. Así lo informaron las autoridades regionales, municipales y la Dirección Meteorológica de Chile.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -311,9 +311,17 @@
       "url": "https://www.elcalbucano.cl/2026/12/alcalde-wainraihgt-y-diputado-mauro-gonzalez-gestionan-bono-de-reconstruccion/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T20:38:02.000Z",
+      "texto": "La Dirección Meteorológica de Chile actualizó a categoría EF1 el tornado que afectó a los sectores de Puerta Sur y Mirasol en Puerto Montt, con vientos estimados entre 138 y 177 km/h tras una inspección en terreno.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/tornado-de-puerto-montt-es-categorizado-como-ef1-con-vientos-entre-138-y-177-km-h.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-18T13:40:18.000Z",
+  "actualizado_en": "2026-12-18T20:38:02.000Z",
   "fijado": true
 }

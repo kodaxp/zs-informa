@@ -1152,7 +1152,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHNRWEZWZXJSd00tUDRuWHNWRHR4V1o5UXdpQ29mbXBobGY5QnRhQ1FJbE43TGg4Z0ZLZHhIQVRYNTE2TG92NHBkZXpuVDRRRXNjb1NZcDhWcC1TOXB0X3FGbDNVNHQ1Vklab2YxUjAzWHRBRVloM1gxQVFFWnJudQ?oc=5",
+        "titulo": "Prohíben baño en playas de San Juan de la Costa por fragata portuguesa"
+      }
+    ]
   },
   {
     "id": "ec3b42ef2be604d6",
@@ -1409,5 +1418,36 @@
         "titulo": "Ministerio de Energía invita a postular al Subsidio Eléctrico en Puerto Varas"
       }
     ]
+  },
+  {
+    "id": "b6fd2f3ed2c5d03d",
+    "titulo": "Dirección Meteorológica de Chile actualiza tornado de Puerto Montt a categoría EF1",
+    "resumen": "La Dirección Meteorológica de Chile actualizó a categoría EF1 el tornado que afectó a los sectores de Puerta Sur y Mirasol en Puerto Montt, con vientos estimados entre 138 y 177 km/h tras una inspección en terreno.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/tornado-de-puerto-montt-es-categorizado-como-ef1-con-vientos-entre-138-y-177-km-h.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T20:38:02.000Z",
+    "detectado_en": "2026-12-18T20:44:13.969Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
