@@ -1026,7 +1026,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb05maks4V3FnXzM4TGJUVl9sR21DUXg1SWVvNEd2UUFfLWpfSXA3MVFKaFNKbmFYMkZZSnc5TDc0cjNSNEVYbk94ekp6ejE1Q1IzQ2k4a09uWENuVVFDNi02YmZoYUpMMXpkdXZPRFJ5RkpBclZjaXhRYVRDdV9RYmM4eGRJbTVHYjFELVhaX09HTUR0Ui0zMHkxQjBwSElQell1R3Q5bmp6akJNYnhKc1EtMFByQ1R4d3hPT0VNcktIazVHRnpDVG5vejJZQQ?oc=5",
+        "titulo": "Inician entrega de implementos deportivos y recreativos en reemplazo de juguetes navideños en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "848b079c2530e843",
@@ -1448,7 +1457,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Meganoticias",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUVRSX3dvV3gwc09pYnRaWGt5cUhUa1JBQ0M3TFN3ZW04UkduazJLeWdydUVtckc3SW5HLWdydTcwNGVNTFgyd3dKMjZRUjdGNXJRZjNtWVpBUGtEWC1PZEdpVkxJUEdYZDV2T2VHUjB4WXdmd0pCU0VBZlRrYTdhR2RUVWZKd3JQRWZMcHFyRGJtU2lnQlFZRHdnMVVLdHdDVC1UNlplNVNKQkd1NFFock9uaDZucEdRamQ5Q0RWRG01T2pZVUxaMGlrdVlFbzhWd2F6YnE1MNIB3AFBVV95cUxPa2o2eTVhckl1YlhLMlgxTDhhWU9PMDlUU1lEb1JLdjZBb2hYTjk5TXNCWUNHclB5aVFPLUVCLWVMRklHbEtLOHJ5cmZoQzNuMlF5djk3SHR4Z3lpSHBsNzB2OWhkNmhVQ1ZLd09sQXZuVlVfcnpyN1NDc3RJTm4wblYzUFJ1em9oLXhMYlhJN1VoNGQ5UThfNVFRSmJBbUtxRWVpMW5GSXA2OW5NU3hxSWsya09wQk12TlFPUzJNZWE1WG52QjBjYkJiTzBvTHVrdjBDOHJITjFKM3dm?oc=5",
+        "titulo": "Rectifican categoría de Tornado en Puerto Montt: Dirección Meteorológica de Chile lo clasificó como EF-1 en Escala Fujita Mejorada"
+      }
+    ]
   },
   {
     "id": "fdfa784050fa4a87",
@@ -1644,5 +1662,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "adf935ab9b8c18c5",
+    "titulo": "Inician entrega de implementos deportivos y recreativos en reemplazo de juguetes navideños en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPb05maks4V3FnXzM4TGJUVl9sR21DUXg1SWVvNEd2UUFfLWpfSXA3MVFKaFNKbmFYMkZZSnc5TDc0cjNSNEVYbk94ekp6ejE1Q1IzQ2k4a09uWENuVVFDNi02YmZoYUpMMXpkdXZPRFJ5RkpBclZjaXhRYVRDdV9RYmM4eGRJbTVHYjFELVhaX09HTUR0Ui0zMHkxQjBwSElQell1R3Q5bmp6akJNYnhKc1EtMFByQ1R4d3hPT0VNcktIazVHRnpDVG5vejJZQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T22:45:01.000Z",
+    "detectado_en": "2026-12-18T22:54:29.051Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    },
+    "duplicada_de": "cc27f1318b6b5275"
   }
 ]
