@@ -3,7 +3,7 @@
   "tipo": "alerta",
   "categoria": "comunidad",
   "titulo": "Alerta roja por tornado en Mirasol y Puerta Sur, Puerto Montt",
-  "estado": "en_curso",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred mantiene la Alerta Roja tras el paso de un tornado categoría EF-0 que dejó 81 viviendas dañadas y tres lesionados en Puerto Montt. El municipio habilitó el Liceo Politécnico de Mirasol como centro de acopio y el Liceo Comercial como albergue, además de iniciar la aplicación de la Ficha FIBE para la entrega de bonos y tarjetas de materiales. Así lo informaron Senapred, el municipio y el Gobierno.",
+  "resumen_actual": "Balance final de tornado en Puerto Montt deja 81 casas afectadas y 3 lesionados",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -203,9 +203,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/vientos-de-137-km-h-lesionados-y-viviendas-destruidas-lo-que-se-sabe-del-tornado-en-puerto-montt.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T13:02:30.000Z",
+      "texto": "Balance final de tornado en Puerto Montt deja 81 casas afectadas y 3 lesionados",
+      "fuente": "laregionhoy.cl",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTBBcF9yQ2ZHQmh2S1RWZnNyUnVWc0NhZUtpUUFwNDB1cXZHOGVKbF96N0lnZEg1bE9qZVlYLVM1V0tvbWpCOTlpNGlpa3hLTVh4QmVSVzNFRmVQeDVwMHJpV2l0OTYxanFYZmtmV0dZTTJwVlBHQTdWYjE1ZXNyZnYzSC1EcVZHVUs4bHdUR1FOc3lscjRmWThfNkE2Y2hrQmdoTTJrbnFtMTVFQktrdlBYY3ZaZ0tmckxmbm9KbnkxMDVQRWdxU19ITjhicnNvRGJzekNySjV1UQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T10:03:17.000Z",
+  "actualizado_en": "2026-12-18T13:02:30.000Z",
   "fijado": true
 }
