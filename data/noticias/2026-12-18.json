@@ -842,5 +842,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "8e0e926a78bdf0d7",
+    "titulo": "Maullín recibe la caravana navideña este martes 22 de diciembre",
+    "resumen": "La actividad navideña comienza a las 20:30 horas en la Plaza de Armas de Maullín con la presentación de una banda instrumental, seguida a las 21:15 horas por el recorrido de la caravana desde la calle Domingo Robe. El evento es organizado por GASCO Maullín y la municipalidad local.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/maullin-se-prepara-para-recibir-la-caravana-navidena-2026/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T15:50:10.000Z",
+    "detectado_en": "2026-12-18T15:53:48.502Z",
+    "vigente_desde": "2026-12-22T23:30:00.000Z",
+    "vigente_hasta": "2026-12-23T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
