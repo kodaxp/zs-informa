@@ -92,5 +92,36 @@
         "titulo": "Corporación Aldeas SOS Puerto Varas descarta proyectos inmobiliarios tras cierre de la residencia: “El patrimonio es nuestro y seguirá al servicio de la niñez”"
       }
     ]
+  },
+  {
+    "id": "142393505459dc84",
+    "titulo": "Lanzan plataforma Futuro Mujer con 91 cursos gratuitos de tecnología en Los Lagos",
+    "resumen": "La Seremi de Ciencia lanzó la plataforma digital gratuita Futuro Mujer con 91 cursos de tecnología para mayores de 18 años en la Región de Los Lagos. Las capacitaciones son en línea y buscan fortalecer la empleabilidad y autonomía económica. Las interesadas pueden inscribirse en www.futuromujer.cl.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/18/futuro-mujer-lanzan-plataforma-con-91-cursos-gratuitos-de-tecnologia-para-mujeres-de-la-region-de-los-lago/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T12:03:39.000Z",
+    "detectado_en": "2026-12-18T12:13:02.409Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
