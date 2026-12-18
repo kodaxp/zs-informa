@@ -28,7 +28,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Publimicro",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMFdYSWxSYkFpNlBGandEbmZZenpUbjJPMVJBRDZTeFZ0UjNKZHlUaGZlN0N0STE3VlgwRWYtNklMbzZtZ3FsaG91Mk1Ick9PRmF5WElTYUsyQzBncWpMUTRCMWNiVTdyNEFSNjVORE1sTG5zWXRCUV82S3U0OGZlb0tRNXc1REdwaU9Ma0RRU2tsdVdRSEM4cEVLd2U2N2NiRXdzbTZfUUZXcnRyMmdLTHU4TW1CX2hudXFOQkxHLVBvUQ?oc=5",
+        "titulo": "Puerto Montt bajo alerta roja tras tornado que dejó 81 viviendas afectadas y tres personas lesionadas"
+      }
+    ]
   },
   {
     "id": "04b806c01bc86ac1",
