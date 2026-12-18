@@ -1237,5 +1237,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "ad5fbe8b550f35ef",
+    "titulo": "Ministerio de Energía invita a postular al Subsidio Eléctrico en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqanhKNnRkM3F3WW9sRnhRU25oRS0wM28tSnZtTGlvYzhEOFBvRzExdk9PY3lvTS1ESmlRVXgzeGZ0dDZZZHRuUHlTeW9BRFVubVE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T18:53:49.000Z",
+    "detectado_en": "2026-12-18T19:03:58.657Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
