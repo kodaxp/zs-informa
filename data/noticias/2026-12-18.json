@@ -1537,7 +1537,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Enfoque Digital TV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnRZM3REaHVSMjJTTzZHeXNiUDRJS0ZyY2ZNb3lja0tYQU5RM2dJY0VNbkdXS0lLRHNmV1l4ZkNtdW52NXZ1VzJxdi1JZENIdVFjYmpNbmpFNWtKWXRtb2l0RmZhRE9BUzY4RzVVTEdYTkY4TTBiQW9BUGpFY2JhV0dQWGlxRW5aNk5fUTBRbHBZU2ZqOG5KYlNqQW1LUDZjUXlLQzBJLWlqYmMtSU80U09vSlJES3Q0QXpGbE1xdnY?oc=5",
+        "titulo": "MeteoChile eleva a EF1 el tornado de Puerto Montt: vientos de hasta 177 km/h dañaron 80 viviendas"
+      }
+    ]
   },
   {
     "id": "0e974e76b60d81d6",
