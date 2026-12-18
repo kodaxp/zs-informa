@@ -3239,5 +3239,36 @@
       "urgencia": 5,
       "alcance": 4
     }
+  },
+  {
+    "id": "1086342043f26e63",
+    "titulo": "Senapred declara Alerta Roja para Puerto Montt tras paso de tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Electronico ELGONG.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbTBjT040dE9OVU9KQ1l3UzQyYUJMVTg3TWRBM1BpTFpwSDNqamZtMXRHTnZIVktJcWZ1VFZjVXA4UXVfbmt1UExQbVlCbldyR1JBaWZvLTBRN2YyeVRBSGp6UEdVVkxDRWhfMHRmcWpsVE96Vzh6dTlCZFBnYU0xUVU1Q1d5UGFpcVRYVExPRzNMallLMHhCdEdjNXRSZnhHSEJsS3hFR0RuNXlBcmpUdVJDeEIyMHI3QUZnbW5RREd0ZjJhR1JZU3k5aDItdExHV2c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T01:42:08.000Z",
+    "detectado_en": "2026-12-18T01:51:51.487Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]
