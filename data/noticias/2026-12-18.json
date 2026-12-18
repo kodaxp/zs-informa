@@ -71,6 +71,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnNvWC1aZ3NmLXhaYWh3Vmo4RGtTZmhJeUR1NEoybVFKb0JRd0xpYkhMUGp4c2tDVVJUaDFQTEZmRzBaWEdjZ2ZvS0Y0cS1TSU96Wm1JVURRWjkxQmJHTVllcGM4TDRhaUpLOVVSZzg5ZGsta2V3SVlBdDRuWlVWYVRwamdSTTY4SVpCU1BNcng3U3pNb3AxNkhZS3EtSHdjWk5GdW5oQkFaWTRrdVUxMW51X0FiaWgxek42eTlGUXNKT2RU?oc=5",
         "titulo": "[El Desconcierto] Tornado en Puerto Montt categoría EF0: 81 viviendas afectadas y tres personas lesionadas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Facebook",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZDhwcXI2WlFDWVJaTXdlQmdXcGZQWlhlMWtlYWdyMDJsNkZxeERjeXh0aG0ya1JDMjhTWHozM0JhMk9rdnRUUF9DWTBzb0hkTUxZQUpTTGtpQUd6NUEyTmZRbGx4cVFaUHV0TTljTHYtMG8wRUJDZWRVS2RsMGl0X080dXc0NU12aFdMRTF0RjNvN2oycW4wVEd6Z2UxRm5mZnZKcFc3ZXBLWnlsYkM3ek1UZ1pRSXB0cGw0bUdHa25SS193SmhXTUg3QjJlT2k3Xzl2V3Zaa2w4THU5ZkJ5UkVyODV6LThXeDhDUEprbkRoYzg?oc=5",
+        "titulo": "🔴🔵 ¡El Niño también azota Chile! Tornado al sur de Puerto Montt afecta a más de 80 viviendas y provocó voladuras de techos, corte de luz, entre otras afectaciones. 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe"
       }
     ]
   },
@@ -694,6 +701,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQktVNkFmYmVnUXZsa1UzYXU0dW0zaERjQm1EMG1LdlNpN0h6dG5VLUNjaEpOYkt1OXNtcWVzdWs1dXJycU5CeVY5SjJSWlBkN0VoSFA1LTlxbC1PdXhFbzRaLXBQTEpZdE9NUXo4dm05eHJHRU1QRFVpYm1FVzIwdU43cjd0b0hZZnhxODRfbU9fMWFFN1JaY0pkczFmTHpNSGFTRg?oc=5",
         "titulo": "Ubican al hombre que estuvo con joven desaparecido en la línea férrea de Osorno"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Chilevisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFZyMmRQdWN4a21iMHVuZFBydFZ1dGVCZFc2aW9ERlVzbHdDUXI3ZjFyZ0JCQ0hKTjBHcGlzTE80b1R2Y2tYQnhHQVBRZW4xTERaR3dwM2labFdUNnl6eGRYTjZnNHBMWlc5aGRHRXRHYnp6RXQ1ZEljNllxMnAxUWtKYW05aC1FLXdNQXc0VzlfOTd6ZkJhM25iZ3FXOXBydnlQQi01cEdrOXdFYkZTODM3Tl9iTmRRS3dsc0g4RHc4RGVLbUcySlJGZUl4RXZpci1PN1N4MDgxVE9XOWt0V1BlTQ?oc=5",
+        "titulo": "Intensa búsqueda de joven de 22 años desaparecido en Osorno"
       }
     ]
   },
@@ -944,5 +958,222 @@
       "alcance": 5
     },
     "duplicada_de": "ed63efeee03f1cc6"
+  },
+  {
+    "id": "064ce37a149bcf3c",
+    "titulo": "SLEP Chiloé suma salas multisensoriales en colegios de la isla",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY2NxaXFXa01sVllnYVV6TFE5bUhObUw3UmRLbWVmbW81S0VlYkJYRlM3QnFoLUlOV3VCQ3pYR01CVHV6dFVEUGNvYUMzY1BYTDVEcnRHMGtHZjBDcVI0YVJWbFJxdkFYX2E3S3YwdkZ2dXZ6MGFiWDhKOHB2WUlYM3ppZVYzMTJXWDhET0xacGdLTl9aYlNGUllpMDQ0TmJKeFR4aF9HZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T18:12:26.000Z",
+    "detectado_en": "2026-12-18T18:14:11.810Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "cc27f1318b6b5275",
+    "titulo": "Puerto Montt inicia entrega de regalos deportivos en Trapén",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFFabWU4ZzdUWUdZZDhYNDV4b09uNG1BQ2hEWlhwV2t2U0dpQWEzT2ZVd3pLOVBaZEsxQzNtNWZtMGx2bk01dmNiZXBUVmlickp5U2xIOFBQdW94b3Q5Z3llZ2s0ZGVnUFo2bi1OdHRZUExaTUxUVFFRMmlkMDlsZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T18:10:00.000Z",
+    "detectado_en": "2026-12-18T18:24:01.482Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "848b079c2530e843",
+    "titulo": "Padre de joven extraviado en Osorno pide mayor apoyo",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXBhM055WXVhSXdOTmVWOXFTYXJXTDU2ME9yOXVuTUZVakszdzdKNXd0OTZjaWVXQ1FWalB3cHBEajgxQkFfZ2dtbEJnNmtsNkVxNnh0ZGJPWWFfZnpIOXBKcGdqbzZCZFJzU0cta0h6dmdNZHd5elZEbnlNSlJDWmtvQWVwdkNicXFtTk5aUWpjazBBd3c5TFVOYm5WMU02WlhIalNhMThTRjQ2NldYWVI5TmtLSjRya0ZfRDJhT3dvbWRwRHBjV2NJVVhlQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T18:00:01.000Z",
+    "detectado_en": "2026-12-18T18:14:11.810Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "d48822fbbe43f613",
+    "titulo": "Intensa búsqueda de joven de 22 años desaparecido en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Chilevisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWFZyMmRQdWN4a21iMHVuZFBydFZ1dGVCZFc2aW9ERlVzbHdDUXI3ZjFyZ0JCQ0hKTjBHcGlzTE80b1R2Y2tYQnhHQVBRZW4xTERaR3dwM2labFdUNnl6eGRYTjZnNHBMWlc5aGRHRXRHYnp6RXQ1ZEljNllxMnAxUWtKYW05aC1FLXdNQXc0VzlfOTd6ZkJhM25iZ3FXOXBydnlQQi01cEdrOXdFYkZTODM3Tl9iTmRRS3dsc0g4RHc4RGVLbUcySlJGZUl4RXZpci1PN1N4MDgxVE9XOWt0V1BlTQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T17:55:37.000Z",
+    "detectado_en": "2026-12-18T18:03:50.134Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "4fba8c786376af9d"
+  },
+  {
+    "id": "6c7d3d18ea0a3485",
+    "titulo": "Prohíben el baño en dos playas de Caulín, Ancud, por fragata portuguesa",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlRBQnl3cnl1aG9hVDdvakROc19ud1NPdHBkN0pQRWJkc2M5LVpMeV9OM25CRXM5aTJtNW5OUVg3V3RZbHJKaGc1dTJzOGxvSWNvY2pXQ0RFQmkwSWxzRVhLdnpKYWdPY3lLdFpaYjdiWS1pZGtyRlFNNVJfUVp1TmJPTkZ5OUtVdG5lTUVVcE8wT2dZcDVHTVp6MzY1Z3lOaHVRTFhGaVJhSElhdHc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T17:27:41.000Z",
+    "detectado_en": "2026-12-18T17:33:53.881Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "duplicada_de": "09bda11c4dc8a3a8"
+  },
+  {
+    "id": "6e7b1a99e07f914d",
+    "titulo": "Detectan 160 ejemplares de fragata portuguesa en playas de San Juan de la Costa",
+    "resumen": "La Policía Marítima detectó unos 160 ejemplares de fragata portuguesa en Playa Maicolpue Central, Sur y Pucatrihue, en San Juan de la Costa. Personal ejecutó protocolos de recolección mientras la Seremi de Salud evalúa medidas sanitarias adicionales. Se instruye a la comunidad no bañarse ni tocar los ejemplares, estén vivos o muertos.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/avistamiento-y-hallazgo-de-fragata-portuguesa-en-playas-de-maicolpue/"
+    },
+    "cita_oficial": "No te bañes ni juegues en el agua si se detecta la presencia de esta especie",
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T16:36:25.000Z",
+    "detectado_en": "2026-12-18T16:43:45.054Z",
+    "vigente_desde": "2026-12-18T13:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-60dff932bd0e5542",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "ec3b42ef2be604d6",
+    "titulo": "Ruta entre Bahía Mansa y Maicolpué habilitada totalmente en enero en San Juan de la Costa",
+    "resumen": "La conectividad terrestre entre Bahía Mansa, Maicolpué y Tril Tril recuperaría sus condiciones normales durante la primera semana de enero tras finalizar el retiro del puente mecano y ejecutar obras de relleno y pavimento. Mientras continúan los trabajos, el tránsito se mantiene habilitado por una pista.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/ruta-entre-bahia-mansa-y-maicolpue-estaria-completamente-habilitada-durante-la-primera-semana-de-enero/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T16:30:00.000Z",
+    "detectado_en": "2026-12-18T16:43:45.054Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2027-01-08T02:59:00.000Z",
+    "evento_id": "e-cd4a090c30ac851b",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

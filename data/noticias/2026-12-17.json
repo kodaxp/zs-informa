@@ -2202,7 +2202,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWDZIVUVTaFd2UmNvUnRfT1VYYndGWW94SmZYa1ZnVlZZdjJiZ1lpcVdmWmE4RnBiMHVXOTMzQUpIR1B0QmZIVHRaNlRZSjR5Vmx5cTJqYkFZS19Ca3BjZXhtd0FiblBwdWt3S1pUOVRLYks5aGRJd3dIWjNvbzRuZHJjUUE1Q21KQ3ExZDBIMHFveWF2UWpsQW8tekdoNE12YWR3engtU18tT01RdFU4ZGV0V2lSUGlqaExaNXZEYk41XzQ3TlJ6c0M4b2lLM3NsMmcyeV90NVhVMnBKOWZBN0VkbmpQUXNzNjhoYlZTM1VuS1hlVmlVbXNjaW8yRTF5ZTUxcQ?oc=5",
+        "titulo": "“Mi sobrino salvó a su hermanita”: el crudo relato de un vecino de Mirasol tras el paso del tornado en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "f92fa312f98e6e2e",
@@ -2312,6 +2321,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWF9Dd055Y3o4VnRER2hpaFBfSjFaMHBiYWZuU0RycE9HZkdVaEhEbDhnRk41YjRhVXNRNlZFQW5NS09KVDluVUdOc0o5MGhSQXRzRURqdVVfUTdQMUhnQjRZN1FqMktGMDcyMHd0TnBnczNMUWdjUEs3R0d5YXRzNTNrMlgtMmg3Q1Y1UzZVLTlwUVIwSmpCa0MwMlM2RXM?oc=5",
         "titulo": "Detectan ejemplares de fragata portuguesa en dos playas de Ancud"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVlRBQnl3cnl1aG9hVDdvakROc19ud1NPdHBkN0pQRWJkc2M5LVpMeV9OM25CRXM5aTJtNW5OUVg3V3RZbHJKaGc1dTJzOGxvSWNvY2pXQ0RFQmkwSWxzRVhLdnpKYWdPY3lLdFpaYjdiWS1pZGtyRlFNNVJfUVp1TmJPTkZ5OUtVdG5lTUVVcE8wT2dZcDVHTVp6MzY1Z3lOaHVRTFhGaVJhSElhdHc?oc=5",
+        "titulo": "Prohíben el baño en dos playas de Caulín, Ancud, por fragata portuguesa"
       }
     ]
   },

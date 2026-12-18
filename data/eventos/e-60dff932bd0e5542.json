@@ -12,13 +12,14 @@
     }
   ],
   "comunas": [
-    "maullin"
+    "maullin",
+    "san-juan-de-la-costa"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Invaden playa Mar Brava de Carelmapu, Maullín, con mil ejemplares de fragata portuguesa",
-  "cita_oficial": null,
+  "resumen_actual": "La Policía Marítima detectó unos 160 ejemplares de fragata portuguesa en Playa Maicolpue Central, Sur y Pucatrihue, en San Juan de la Costa. Personal ejecutó protocolos de recolección mientras la Seremi de Salud evalúa medidas sanitarias adicionales. Se instruye a la comunidad no bañarse ni tocar los ejemplares, estén vivos o muertos.",
+  "cita_oficial": "No te bañes ni juegues en el agua si se detecta la presencia de esta especie",
   "actualizaciones": [
     {
       "hora": "2026-12-16T21:11:58.000Z",
@@ -27,10 +28,18 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzZnM2dFNXRjOFgzWFZjdlZ6TWQzNmJXc0FRcEI2UDE3VElnWjd3MHMwWmtpUk9TeEg5MFZsWU1DTTRic1g2bFpUeFpJWG5GSXV6OTNtclFmeEY5RE9VR3pwbm5Kd3pja25xaUc2VTFQUnE2MXJUV0tIV2VpeEtGX092SmNoUnhad2kzV1gxNE1Jc1pYaGxRaVVobTRhdUhSQjkzcE1JQzJBLU1WZlZ5V0F3?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T16:36:25.000Z",
+      "texto": "La Policía Marítima detectó unos 160 ejemplares de fragata portuguesa en Playa Maicolpue Central, Sur y Pucatrihue, en San Juan de la Costa. Personal ejecutó protocolos de recolección mientras la Seremi de Salud evalúa medidas sanitarias adicionales. Se instruye a la comunidad no bañarse ni tocar los ejemplares, estén vivos o muertos.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/avistamiento-y-hallazgo-de-fragata-portuguesa-en-playas-de-maicolpue/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-16T21:11:58.000Z",
-  "actualizado_en": "2026-12-16T21:11:58.000Z",
+  "actualizado_en": "2026-12-18T16:36:25.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-17T21:21:25.232Z"
 }

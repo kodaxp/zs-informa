@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Apertura total de ruta entre Bahía Mansa y Maicolpué será en enero en San Juan de la Costa",
+  "resumen_actual": "La conectividad terrestre entre Bahía Mansa, Maicolpué y Tril Tril recuperaría sus condiciones normales durante la primera semana de enero tras finalizar el retiro del puente mecano y ejecutar obras de relleno y pavimento. Mientras continúan los trabajos, el tránsito se mantiene habilitado por una pista.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,10 +27,18 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWhEaXhWX1pIOF91eEpEMGJHSXp6VXlqUTUxRHpsbExJalZtVVNreW93c1Y5OEhXbHRwXzBXMG1sUjRYRnNuY0FPbUthNzYxcDVvVmlzamtxWk1vcnV3Vnh1Q2NGMkhUSjQxTU5mOVh5ZkdUQ3IzeVlNUHcwX3dkUmNHbW9zQjI2RVdKbElDZklEVDFFMXBNWnRsWXZLck0?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T16:30:00.000Z",
+      "texto": "La conectividad terrestre entre Bahía Mansa, Maicolpué y Tril Tril recuperaría sus condiciones normales durante la primera semana de enero tras finalizar el retiro del puente mecano y ejecutar obras de relleno y pavimento. Mientras continúan los trabajos, el tránsito se mantiene habilitado por una pista.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/ruta-entre-bahia-mansa-y-maicolpue-estaria-completamente-habilitada-durante-la-primera-semana-de-enero/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T13:17:07.000Z",
-  "actualizado_en": "2026-12-17T13:17:07.000Z",
+  "actualizado_en": "2026-12-18T16:30:00.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-18T13:23:26.294Z"
 }
