@@ -2019,7 +2019,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "pulsoangelino.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSS1LV0VadzZFeWh4Ylc5a0EwT3FuRG9zS0NIaHQwRXNmSkdNVG9CS2VXNXFvVDd0UVZDV000dThFcm5yOHVSTm9KSlpLcU9oMXlHTFJoZm9xUGgtZmlEMGo2dTQ4MUJaSXJXVE9zc0JKT1Q4ejktS3EtNjJvLWVReUc5QQ?oc=5",
+        "titulo": "Tornado categoría EF-0 golpea a Puerto Montt"
+      }
+    ]
   },
   {
     "id": "adc464e48ee929fb",
