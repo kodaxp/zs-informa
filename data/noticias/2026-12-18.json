@@ -392,5 +392,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "6dcb044f486aa39a",
+    "titulo": "Gestionan bono de reconstrucci$n para damnificados por tornado en Puerto Montt",
+    "resumen": "Familias afectadas por el tornado en los sectores Mirasol y Puerta Sur recibir%an un bono de reconstrucci$n de hasta un mill$n y medio de pesos. La medida fue gestionada por autoridades locales y se complementa con tarjetas de materiales y asistencia t%cnica. Lo informaron el alcalde Rodrigo Wainraihgt y el diputado Mauro González.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/alcalde-wainraihgt-y-diputado-mauro-gonzalez-gestionan-bono-de-reconstruccion/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T13:40:18.000Z",
+    "detectado_en": "2026-12-18T13:53:17.993Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

@@ -2,8 +2,8 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en Puerta Sur y Mirasol, Puerto Montt, deja 81 viviendas dañadas",
-  "estado": "en_curso",
+  "titulo": "Tornado en Puerta Sur y Mirasol, Puerto Montt, deja 81 casas dañadas",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Alrededor de 81 viviendas resultaron con daños, una de ellas destruida, tras el paso de un tornado categoría EF-0 con vientos de hasta 137 km/h que dejó una persona lesionada y a miles de clientes sin suministro eléctrico. El municipio coordinó albergues, como el habilitado en el Liceo Comercial, y solicitó autorización para el despliegue de equipos de emergencia para cubrir techos ante las lluvias. Lo informaron el municipio, Senapred, Bomberos y la Dirección Meteorológica de Chile.",
+  "resumen_actual": "Ochocientos un hogares registran daños y cortes preventivos de energía eléctrica tras el paso de un tornado categoría EF0 con vientos de hasta 137 km/h. Habilitaron un albergue en el Liceo Comercial y coordinan la ayuda de emergencia con Bomberos, Carabineros y el Ejército. Las familias afectadas recibirán un bono de reconstrucción y asistencia técnica, según informaron las autoridades locales.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -303,9 +303,17 @@
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOclhOeFBJSm5VanotUi04a1BsMEdTZXkxU2hNVWlkTkpPYmNOamppSXpkQzhlSV9Gbjg0eUZGemhUSWc4aFdkS29KT18wSnhPT25nX2tGNUx6cUpMUFNSZ080SXBRUnhuOFI4bFNrUFg4Sm5Jb3BTX3NHcGZRc2YxSW9jdGhmd0RZdEpZaDl6TGUzVHM1MWVXSEhudmo4RjdSa1RocjVPU0ZSMzJwR1ZBVk1FZGFOUEU3YnRTR3BtVmpCbG1kaXEzWVI3MmkzVnVmTkF5cE9YUW5XbjRqT0ZaUk4xdU10RlVWTnhTV2s3dzlFMGRuZzJN?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T13:40:18.000Z",
+      "texto": "Familias afectadas por el tornado en los sectores Mirasol y Puerta Sur recibir%an un bono de reconstrucci$n de hasta un mill$n y medio de pesos. La medida fue gestionada por autoridades locales y se complementa con tarjetas de materiales y asistencia t%cnica. Lo informaron el alcalde Rodrigo Wainraihgt y el diputado Mauro González.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/alcalde-wainraihgt-y-diputado-mauro-gonzalez-gestionan-bono-de-reconstruccion/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-17T22:02:33.000Z",
+  "actualizado_en": "2026-12-18T13:40:18.000Z",
   "fijado": true
 }
