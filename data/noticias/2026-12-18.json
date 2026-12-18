@@ -82,6 +82,15 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQa0lyVDQ1RGdTSEpnd1VucGdKWjg1RHBObVNSUWRWMmVYY2pFVUUySmM0WGtJSnRXMmRIWW9pV08wQjBXc1pGQ21sUHVrSkplTUJMcXlWYWtXOFdrYlNsY1kxRmE3N3VERDZINHpBVlpOTWpvME9tSTJ0dWJzZXZVMTBaYjRSdF9IemZiQ21wWF9Tb3V0cXV1V2xMbjJVbnJYNzRZTDdUckg4cWZxczMxMGczTll5SUtoSjNJOXgtTS1hU1gwZ1dUNVg2Rm0tVzhMWmRFanpUNGFBUTZKMTJGbWo4R1l5YzRMRlRaR1lhaVVoVlZmbGpkZ0lRX2d2RjlVc1ZJUmxqQXN5TWFYSHdhWWczMFZqaFI00gGeAkFVX3lxTE16b1BEY25QVkN1SUJWM19SelREM2FsbE4xMGNXdmpVWThnREM1OGNKQUh5WUxUTXRLZy1UbnhvM0J2NTE0Z0t4M2NZdkg5T2VhcjJXMTFLS2ZkMUhaLWFVNDRQWmV1OXZOdzVwMU5BQWRPSGtDTE5FSDhiRlVkWGhiOHYtWnBxVDJ6RFFBcXFmemR0cnpWQlNzNFM0bDBxNDE1Q3dhZHNEY09vNm5ET2d2NS1tZS1zSnczbDZ6aGNTbzExVk51ZkRUUkZhY2hwTUQtbEtSajNyTEVkZy1lUXFsYktKbU1TY3YwdzVQdWQ0bUFGWjVrYUh5Mnh4NG55Y3phLW9XZzJoWGhDd1lzWUxtUFRaanFOWHQyNkMxakE?oc=5",
+        "titulo": "Corporación Aldeas SOS Puerto Varas descarta proyectos inmobiliarios tras cierre de la residencia: “El patrimonio es nuestro y seguirá al servicio de la niñez”"
+      }
+    ]
   }
 ]
