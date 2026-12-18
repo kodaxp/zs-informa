@@ -616,5 +616,231 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "cafc5de4cbde6b00",
+    "titulo": "Tornado en Puerto Montt: Senapred mantiene Alerta Roja y confirma 81 viviendas afectadas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "G5noticias",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGdqVUdPRmZTNXhVUDExUWlabEJ4eXIxT0hEeVFGdE9mMHNua3Y5eWNqMnZrdVhVdUpybXJQQXp0SFBxV3pzLS1VZzlaei1PR080NF9GQnNoNkZJQjJOUWNiVGw3aVBuYXdHYkxsTVNURjBLc1d3Rkhab2xBN0EwYVBIUHg5SHZNTm5hVEEtZENZdjh1UHl4Ym1tU25mYzV6WTVxYWZaWWNWSDdnU0RmRENqbFFrcEs5ZnFTNlN3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T15:31:10.000Z",
+    "detectado_en": "2026-12-18T15:33:40.920Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "4fba8c786376af9d",
+    "titulo": "PDI solicita georreferenciar celular en búsqueda de joven desaparecido en Osorno",
+    "resumen": "La PDI solicita la georreferenciación del celular de Cristóbal Alexis Arcos Pacheco, de 22 años, desaparecido tras salir de una discoteca en Osorno. Las labores de búsqueda incluyen a la Brigada de Homicidios, URAT, Unidad K9 y familiares, quienes rastrean sectores cercanos al río y zonas urbanas.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/pdi-solicita-georreferenciar-celular-mientras-equipos-buscan-a-joven-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T14:52:59.000Z",
+    "detectado_en": "2026-12-18T14:53:31.352Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQktVNkFmYmVnUXZsa1UzYXU0dW0zaERjQm1EMG1LdlNpN0h6dG5VLUNjaEpOYkt1OXNtcWVzdWs1dXJycU5CeVY5SjJSWlBkN0VoSFA1LTlxbC1PdXhFbzRaLXBQTEpZdE9NUXo4dm05eHJHRU1QRFVpYm1FVzIwdU43cjd0b0hZZnhxODRfbU9fMWFFN1JaY0pkczFmTHpNSGFTRg?oc=5",
+        "titulo": "Ubican al hombre que estuvo con joven desaparecido en la línea férrea de Osorno"
+      }
+    ]
+  },
+  {
+    "id": "1ded6340074cf003",
+    "titulo": "Plazo hasta el 22 de diciembre para matricularse en colegios municipales de Osorno",
+    "resumen": "El DAEM de Osorno recordó que este martes 22 de diciembre vence el plazo para realizar la matrícula presencial de estudiantes nuevos del Sistema de Admisión Escolar 2027. Los apoderados deben acudir al establecimiento asignado con su cédula y certificado de nacimiento para no perder el cupo.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/18/con-excelencia-academica-y-amplia-oferta-educativa-daem-osorno-llama-a-matricularse-en-la-educacion-municipal/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T15:39:20.000Z",
+    "detectado_en": "2026-12-18T15:43:34.964Z",
+    "vigente_desde": "2026-12-18T03:00:00.000Z",
+    "vigente_hasta": "2026-12-23T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "6fb69fcab5666822",
+    "titulo": "Ejército colabora con damnificados del tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdDdZWnNTVkcweldYS3ZfZlJZN0NnQTd2Rkk4cDlhb2pIb2p5RXY3T2w2a1RZdjFYcVZTZ0N4dHhROUxySUwzQjRqcTRCS3hvT3Z6Vy1aVFRySVdXelEzNDI1cHlNYjZWZlZWeEFsR1Q0WHZ2Rzk5d2k4bGtqMS1KLU1XcDdfN0tmMWVlbVRGSlk5dGZkakhWQ3FSbzBDb2RtYmFoRkhuQjAweUxHckFKRUpVUWQwUGE1UzB2azFWQ0FlNjdjcTVlVThyVTZUdGNDX0ZWQ2RkNFVwLWRC0gGMAUFVX3lxTE1lVmdCeE5uazZJZGZoMG1TdU9ZZTJ6UFFhYlRKNFk0cmpZd2hmZmMzWUNnV0xTenYtYkVqendPQWdta3hqdjIzdEdwbUFnWFJTMDgyTkNUQnBDT2pVNWV2ZDB4NmdnV3BDdS0tM0d2eGhLdGJkV05yZ0Y2SkpGX0tkeUgxUy1GZjNseVMx?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T15:07:00.000Z",
+    "detectado_en": "2026-12-18T15:43:34.964Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "7643b466fdfce5ca",
+    "titulo": "Proyectan primera sala inmersiva sobre el sitio arqueológico Monte Verde en Puerto Montt",
+    "resumen": "La iniciativa impulsada por el Instituto Profesional Santo Tomás y el municipio busca crear una sala inmersiva e interactiva en el Museo Histórico de Puerto Montt con un plazo de ejecución de 24 meses.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/monte-verde-el-origen-innovacion-desde-el-patrimonio/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T14:59:45.000Z",
+    "detectado_en": "2026-12-18T15:03:33.029Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "28aa5ca2a9175a7b",
+    "titulo": "Aplican por primera vez versión digital de la ficha FIBE tras tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR2VlZ2ViTzZ2OU5Namx4ZWRyWnkxbnNNMFJvd1RINWNfWUx0ZkZvb0ZlYWkzQWxiQ1N5MzdBNXhwa18zel9CeDcyYXM2cW96TWlrUFpORmItdk9FTy1Vam5TVllJRS1lcnBMaVQ5MDB0Z2dpdl96dzVqazNEZGk4aWV6U2JPWW1vRlZqRExTWWhESUhoSm1UcXpfTGo?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T14:47:02.000Z",
+    "detectado_en": "2026-12-18T14:53:31.352Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "2e1fb548884a5f56",
+    "titulo": "Ejército y municipio reparan techos en Puerto Montt y confirman bono",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDR2Qm9lTDVDQWZFRW5tT1dWNURLYVEyWTlCeHFJN25HVlM4QmRSNnZYR1pOdUhDSmg1cDhhZUJLSzZtN3RRa0tKaHpMQTdCWTh0b0JCbGp2ZnVRd0xuUnRMbFhGMnVic1JGMmRzWVZNVElxS0sySFF0UGJmaEJlSWd2SkVLY3BKTllUbjU0dDB0VHo2WXZhcFpySU5HMXhsVjRRanphY2ZvNzlOazRwX0IzMjVFMnVQZUpOMVVESQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T14:47:00.000Z",
+    "detectado_en": "2026-12-18T14:53:31.352Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
