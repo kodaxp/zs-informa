@@ -1175,5 +1175,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "7c0281ac7083f1d0",
+    "titulo": "Ministro de Vivienda visitará Puerto Montt tras tornado en Puerta Sur y Mirasol",
+    "resumen": "El ministro de Vivienda visitará Puerto Montt tras el tornado EF-0 que afectó a 81 viviendas en Puerta Sur y Mirasol, con vientos de hasta 137 km/h y tres lesionados. La autoridad local solicitó el apoyo del Ejército ante la magnitud de los daños. Lo informó BioBioChile.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/ministro-de-vivienda-visitara-puerto-montt-tras-tornado-que-dejo-mas-de-80-casas-destruidas.shtml"
+    },
+    "cita_oficial": "Lo que necesitamos son manos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T16:16:58.000Z",
+    "detectado_en": "2026-12-18T16:23:43.374Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "ac8ff57dd0c17663",
+    "titulo": "Usuarios denuncian cobros excesivos por traslados al nuevo Hospital de Ancud",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONTYtRWtybElSc241NU91dVJBWmxoMGdqcWxodFVsbzBXeS1WZS1PT2hFVkN2b3ZEU1NxcHZLTkVySmxxenhhWnU4a0c5cUotSWhfWDNseDFVVVgxTnpEZlZyWW83cS1GbmFBN25NUm41VTV2MlJ3OVdIWkx1UDBfT19FQzJMVDBidUlnWmNvNUJXQnpuSEhVREx2bTNLYndnV3RIREt2UENuVlRSTHc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T16:04:31.000Z",
+    "detectado_en": "2026-12-18T16:53:47.611Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
