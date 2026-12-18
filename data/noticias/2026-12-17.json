@@ -2512,7 +2512,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "De Mar a Cordillera TV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUnpaYUZSZHRxczV1bngxQ1BXckdacXVVYWpQLTY3bk03ck81MWwxOTFuckZMVk1GYlpiLUVlZ2Y4MThzLTlCTEJPalZuUWpIXzRoZlNUWnBacVdwdzRJeXdkd3RoVlRZYjdEVzN0TDhQSk5QZGMtbVhaTWs1VUo0ekxYSHVwMVlzdWU2NGVfenhQOUVaZ25UZ3ljUW83WFB6UXBxLVNQQVI2cDVlTVdVMmhGR2Z4TWVHUHBIWDJWb1FXdGtP?oc=5",
+        "titulo": "Carabineros despliega cerca de 200 funcionarios tras paso de tornado en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "4e185d49bca6b2f1",
@@ -2825,6 +2834,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVG91N2NNcVdWNkhWQXBFNWoxUFlRQUVMLThSMHN3Q052c0s2MWk1RndyR2JySmZNM1BCc2xENXFmWldiWGYxTzdzUjJVN2JxeWhnVW1zRl9lYnJVSlppY2F1OGFIZlotNG43a1Jhak1rUzZMNGZCV29qWERReVh3eEVuSzlOLXpkWGRDeERtUXFzMHNyZThrNnhaM0ZZXzZUVTh4aVVXRmtJYmdkaEZKOTc5UFgzeTY2Rnc3Uld2UTVqZnFlMEpPYWdnWVVjbU1LelVlY2lKQURlQ1R4ck9v?oc=5",
         "titulo": "Tras cinco horas de registrarse la emergencia: Senapred declara alerta roja por tornado en Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTd0b0g4WkZHdXJWbV9nUXA2MzdjUEVnN2VqUEx5V0VSVTdCVDd0STA3cEJ2R1JqdnJXLXR6NFpkbWcyTi1vNDQ1M0VXODBYdUlMYUw1V19MdkdjdFpqajRmOFJpcUZfcWtHZUNFOG5aQ1VxazZoV0ZSb0xyWmYzNlNFeDlmN0k1R0k0UENBVGo5TXFzMWwzZGh0dHRmUzhPWnJn?oc=5",
+        "titulo": "Puerto Montt bajo Alerta Roja por tornado y alcalde Wainraihgt exige un sistema preventivo nacional"
       }
     ]
   },
@@ -3091,5 +3107,36 @@
         "titulo": "Alcalde de Puerto Montt solicita apoyo del Ejército para reparar viviendas afectadas por tornado"
       }
     ]
+  },
+  {
+    "id": "3e3faaa351bf49f4",
+    "titulo": "Gobierno detalla medidas y aplicación de ficha FIBE para afectados por tornado en Puerto Montt",
+    "resumen": "El Gobierno detalló medidas de emergencia tras el tornado que afectó a 76 viviendas en Puerto Montt. Equipos municipales y de desarrollo social aplican la Ficha Básica de Emergencia digital para agilizar la ayuda estatal. Lo informó el delegado presidencial regional subrogante.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/gobierno-detalla-medidas-adoptadas-para-ayudar-a-afectados-por-tornado-en-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T00:10:50.000Z",
+    "detectado_en": "2026-12-18T00:22:01.296Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]

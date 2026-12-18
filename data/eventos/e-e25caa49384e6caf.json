@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La medida deja setenta y cinco viviendas afectadas, dos destruidas y tres personas lesionadas en los sectores Mirasol y Puerta Sur. El municipio coordina ayuda para electrodependientes, despliega Carabineros, habilita el Liceo Politécnico de Mirasol como centro de acopio y solicita apoyo militar para instalar nylon en techumbres ante las precipitaciones. Lo informan medios locales y nacionales.",
+  "resumen_actual": "La emergencia deja setenta y cinco viviendas afectadas, dos destruidas, y tres personas lesionadas en los sectores de Mirasol y Puerta Sur. El municipio habilitó el Liceo Politécnico de Mirasol como centro de acopio las veinticuatro horas y aplica la ficha de emergencia. Lo informó Senapred, el municipio y el delegado presidencial regional subrogante.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -147,9 +147,17 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc21wZTc0UmUwcU1pNzBrNmUxYlI4MXFUQjJ2NURmX1RWdzZfT2RQZkV2UGZXMlNRRE16My1HZ2YtTmw3RnF1SU4zU0ZIVXp3UklmYTczU2xFc1YxQXJmQ3dTUFlwZmREclZSVmdtRjA4THJyQTBjcy1rSTdTbDl1SkFJNUdSekFDMm9qTlcxZ1NmdkVySW9MWUstMkxXNnc?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T00:10:50.000Z",
+      "texto": "El Gobierno detalló medidas de emergencia tras el tornado que afectó a 76 viviendas en Puerto Montt. Equipos municipales y de desarrollo social aplican la Ficha Básica de Emergencia digital para agilizar la ayuda estatal. Lo informó el delegado presidencial regional subrogante.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/gobierno-detalla-medidas-adoptadas-para-ayudar-a-afectados-por-tornado-en-puerto-montt/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-17T23:56:00.000Z",
+  "actualizado_en": "2026-12-18T00:10:50.000Z",
   "fijado": true
 }
