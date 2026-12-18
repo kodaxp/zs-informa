@@ -1703,5 +1703,45 @@
       "alcance": 4
     },
     "duplicada_de": "cc27f1318b6b5275"
+  },
+  {
+    "id": "e20469bc0cbffa06",
+    "titulo": "Avistan un pudú albino en Chiloé y explican su vulnerabilidad",
+    "resumen": "El Centro Turístico Paraíso Wilkeco compartió el registro de un pudú albino avistado en Chiloé. Especialistas explican que la falta de melanina afecta su visión y camuflaje, lo que aumenta su vulnerabilidad ante depredadores.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/medio-ambiente-cyt/2026/12/18/avistan-un-pudu-albino-en-chiloe-por-que-son-mas-vulnerables.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T23:13:05.000Z",
+    "detectado_en": "2026-12-18T23:24:49.390Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
