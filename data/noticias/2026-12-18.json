@@ -538,7 +538,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "24horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNG9CRjdyNTVVRXJyTlVZdUV4Tm16V0xDTUtjYjE1cGNtWlNuV1cxVnVhc0JTSTl6WGlzcmoxSGxpUDB3Mjl3cFoxZ3ZlSGUxV184b1FwbEhBTy1WRzBaTThjWnAwUlh4b0NsZlNTRjJuc0luclhYV3hyYWpxNDVENG9B0gGHAUFVX3lxTE1oZU83TmhraklmWFJ5N0FiaWc3SG80SzMwMk5QTjhTbHRMX1gzMVVLNGJJSjhnMS1xZGEtS1pQUGpTQWVuS2ZTdXpQQXpwWF9wOE9PUV81R1JGb3FvdmdCWHJfQTZraWFMazRNVTMybGh0dGxWc1dTMGpDNGxDTndBU3A5SnZhRQ?oc=5",
+        "titulo": "Bono de hasta $1,5 millones y tarjeta de materiales para damnificados por tornado en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "b4d0c316e2e1274a",
@@ -1263,6 +1272,68 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "ff5f51de31c9e8e1",
+    "titulo": "Alcalde de Puerto Montt critica lenta respuesta de Senapred tras tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Chilevisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbGlUYktRUzZzOUlJbTZndVRTdjE4bmdwcUM5czBPNTBYa2dRelBacWZuTU8ycjcwOC1xZ2pkWS12Nmx6akNmNjVwemJkYUJkM0ZOVnBpNTlEalFFVE04b3M5NzNhdlQyM2hyd3gtLV9fQ2FneU5LNFBYRHFWcW5wbkZWN3lVajhlcnNNTXdZMXRIWkVWMGFwSmtQVHB1Sk9uN1Q4WXMzbElIU1JsZDRrOGdSSGFaT2E0QnlnVnlQV0tFdkN6M21RM0dsRGM2OHZwQ2NHdnNJMGFiaURxMWlDS2syUmM2OUlvWnJj?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T19:12:55.000Z",
+    "detectado_en": "2026-12-18T19:24:09.370Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "671778e8c62ed1b4",
+    "titulo": "Logran desvarar a ballena Sei en Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Sernapesca",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uWlJNRnpxVkNIb3F3YVBKeW0zNkZteW5hWUNqRkF0LXdaeV9VWmVwV0lhWG5DMXFBbTM3U2JzZTNtUWlsbWRQbEtqbXRhNm1BVFlEdEUwYTJNUHAyVGM4Y1hRNjdWZUl0SXU2VHhzZFBnUmZsR01MbWRoQ3dsQ2s?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T19:08:23.000Z",
+    "detectado_en": "2026-12-18T19:14:08.179Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-671778e8c62ed1b4",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,

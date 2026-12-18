@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred mantiene Alerta Roja en Puerto Montt por tornado",
+  "titulo": "Senapred mantiene alerta roja en Puerto Montt por tornado",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres lesionados en los sectores de Mirasol y Puerta Sur tras vientos de hasta 137 km/h. Se habilitó un albergue en el Liceo Comercial y un centro de acopio en el Liceo Politécnico de Mirasol, además de desplegarse Carabineros, el Regimiento Sangra del Ejército y la aplicación de la ficha FIBE para la entrega de un bono de emergencia y tarjetas de materiales. Así lo informaron Senapred, el municipio y el Gobierno.",
+  "resumen_actual": "La emergencia deja 81 viviendas afectadas en Mirasol y Puerta Sur, tres lesionados y despliegue del Ejército y la Ficha FIBE. Las autoridades informaron la entrega de un bono de invierno y tarjetas de materiales. Lo detallaron Senapred, el municipio y el Gobierno.",
   "cita_oficial": "Lo que necesitamos son manos",
   "actualizaciones": [
     {
@@ -291,9 +291,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/ministro-de-vivienda-visitara-puerto-montt-tras-tornado-que-dejo-mas-de-80-casas-destruidas.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T19:12:55.000Z",
+      "texto": "Alcalde de Puerto Montt critica lenta respuesta de Senapred tras tornado",
+      "fuente": "Chilevisión",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbGlUYktRUzZzOUlJbTZndVRTdjE4bmdwcUM5czBPNTBYa2dRelBacWZuTU8ycjcwOC1xZ2pkWS12Nmx6akNmNjVwemJkYUJkM0ZOVnBpNTlEalFFVE04b3M5NzNhdlQyM2hyd3gtLV9fQ2FneU5LNFBYRHFWcW5wbkZWN3lVajhlcnNNTXdZMXRIWkVWMGFwSmtQVHB1Sk9uN1Q4WXMzbElIU1JsZDRrOGdSSGFaT2E0QnlnVnlQV0tFdkN6M21RM0dsRGM2OHZwQ2NHdnNJMGFiaURxMWlDS2syUmM2OUlvWnJj?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T16:16:58.000Z",
+  "actualizado_en": "2026-12-18T19:12:55.000Z",
   "fijado": true
 }
