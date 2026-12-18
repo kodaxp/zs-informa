@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred mantiene Alerta Roja en Puerto Montt tras tornado EF1",
+  "titulo": "Senapred mantiene Alerta Roja en Puerto Montt por tornado en Mirasol y Puerta Sur",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "CChC y Club de Leones donan materiales para afectados por tornado en Puerto Montt",
+  "resumen_actual": "Senapred mantiene la Alerta Roja comunal tras el paso del tornado en los sectores Mirasol y Puerta Sur, que deja 81 viviendas afectadas y tres lesionados. Vecinos y autoridades coordinan la aplicación de la ficha FIBE, la entrega de un bono de emergencia y el apoyo del Regimiento Sangra en labores de reconstrucción. Lo informaron Senapred y la municipalidad.",
   "cita_oficial": "Lo que necesitamos son manos",
   "actualizaciones": [
     {
@@ -331,9 +331,17 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnRteG8xUjBKd01GcXdKNXFPVDg5REFZTDVPaTExa2pkNnZWaTlRTU5lb2d5cmVybzROMUxWNHhueEpSdms2OGV4TFdnOXNlVERiM2xJMW9CRHFUcWJac0dHcnU2S3QybmNUZjBHUU1tSjFrN0loVm52RGpFZ1lrcg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T23:30:01.000Z",
+      "texto": "CChC y Club de Leones donan materiales para reparar viviendas afectadas por tornado en Puerto Montt",
+      "fuente": "Diario De Puerto Montt",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNUhpUWFmTC1rTkhQOGt2azd2MFVWdGVQRm01aDNKR3F2eFo3R1NHOWRCWTlJQ0RfWVNoUUVENUFHQUpUNUFpaktjeWN1MU14Wkx2TVg0d2Qya3VYZjM0TWFPQjljWTE1Q1ktaTJSTlctREZ4WlhMZkM4dFBDUmFnV2FGN25NQ3JsaDJfTXd5OXllMDhCX1NxbXRFbzBoSzdydnhxMl9YRmh3UEg3bGlGYlFMYkFsQmFLT1FiM0VSN3BoOW1sT3VqeDBZNWRPa1BESHg4eWZhVnNvaGtMR3hKeVJCZFkxbFUwTExBQXNfZ1NfRDg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T22:27:00.000Z",
+  "actualizado_en": "2026-12-18T23:30:01.000Z",
   "fijado": true
 }

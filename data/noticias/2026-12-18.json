@@ -1757,5 +1757,36 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "f40240f7605c8e40",
+    "titulo": "CChC y Club de Leones donan materiales para reparar viviendas afectadas por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNUhpUWFmTC1rTkhQOGt2azd2MFVWdGVQRm01aDNKR3F2eFo3R1NHOWRCWTlJQ0RfWVNoUUVENUFHQUpUNUFpaktjeWN1MU14Wkx2TVg0d2Qya3VYZjM0TWFPQjljWTE1Q1ktaTJSTlctREZ4WlhMZkM4dFBDUmFnV2FGN25NQ3JsaDJfTXd5OXllMDhCX1NxbXRFbzBoSzdydnhxMl9YRmh3UEg3bGlGYlFMYkFsQmFLT1FiM0VSN3BoOW1sT3VqeDBZNWRPa1BESHg4eWZhVnNvaGtMR3hKeVJCZFkxbFUwTExBQXNfZ1NfRDg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T23:30:01.000Z",
+    "detectado_en": "2026-12-18T23:54:35.273Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
