@@ -1449,5 +1449,45 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "fdfa784050fa4a87",
+    "titulo": "Recategorizan a EF1 el tornado que afectó a Puerto Montt",
+    "resumen": "La Dirección Meteorológica de Chile actualizó la clasificación del tornado registrado en los sectores de Puerta Sur y Mirasol, alcanzando la categoría EF1 con vientos entre 138 y 177 km/h. La modificación se realizó tras una inspección en terreno y el análisis de los antecedentes técnicos.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Atacama Noticias",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOV9Ld0NaalZ5VUdVbE5WYTZyOUVIVmt5VkVJN3pROF9SVWVUdDAxYVAzY1ZsTUtyaHNoXy1RLWZpTjROSkp4RWlXUEx1bUhibm8wdDRtZXoyNUk5OUVrWEtjUjRnLTlZNVpZWHRBeUJzSkNyVF9PdW13NHk5dC1pNkx5Uzd3SUVQdkVpZmZ6YTVZYUlDYXFTMG4wbDg5dHR5MEgzdTZBLWVaQ0tBSi00cUl5ZjR5dWVjYm1MZXpicThseXVO?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T20:38:02.000Z",
+    "detectado_en": "2026-12-18T21:04:17.602Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/tornado-de-puerto-montt-es-categorizado-como-ef1-con-vientos-entre-138-y-177-km-h.shtml",
+        "titulo": "Tornado de Puerto Montt es categorizado como EF1 con vientos entre 138 y 177 km/h"
+      }
+    ]
   }
 ]
