@@ -3325,7 +3325,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "La Tercera",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVS15b1J3LWRDV1VaZE95X1hBZndlai1acE9Ockx6TXhHUWNmZ0NwblF3ekNTZkZVcEp5TmdGdVhWckFFekg5aWU4Q0JkYmZ2dnNMTnVUVUN1anJkM2xIX3pTaXJhVHVHSU9KVEx2Z3VqaVpFal8xN3hvdUJ6bHVmRUdyMWlXcjdiVy1oQmJFUzlxeTAxRThzT1dqNHZFS2ZzWlAwTFhDZ1VCMVBuWG15aS1HM2hGTV9VNEc2T3pPWU9iY0tCZkVFWkpPNDh6dFd4Y3NpR1dLODk3bkRPeThCMjYza25IV09tVzB0d05sYzQ5NEp1T1NYdm9nRXFtQUXSAaACQVVfeXFMTU96NFc3dV9xcFlMeHQ4TVJXLS16UDl6bHkwcU5MNFA0TDkzcVZWcURMLWFFQjFKY2NkTzRnTmxyYzRDSHNUUUhpRDBNSVV2SURSQ2JCRmE5elowZnozLW5vZ3RlSVRIZGF4RUNvWmFIRGlEZGhYZzJ0S3JQUXNLMFRhV0xYVG5QNnUyV1B0THlKS3FIbDBHZGdMdXhmUFEzMVAzMnBjaDNSelRwcEpWeDNxOTJhRjI2YkpzMlV3RDR4emdCSGtaRkZvSXhLVkpSdVZ3VmMxWWkteTlaaGRGOElIeUtTOEhLR3U5OS0tcHNoZWZ1WWJuS3FKUmtCOGJhUURDRVRwNU55d2UxaVhaUTBXY21aV1NfZ1N5TnQwUmlR?oc=5",
+        "titulo": "Alcalde de Puerto Montt anuncia compromiso del Gobierno de bono de ayuda y tarjeta de materiales para damnificados por tornado"
+      }
+    ]
   },
   {
     "id": "df754a35d2fd58a4",
