@@ -2,8 +2,8 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
-  "estado": "seguimiento",
+  "titulo": "Alerta roja por tornado en Mirasol y Puerta Sur, Puerto Montt",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas dañadas, dos destruidas y tres lesionados en Mirasol y Puerta Sur. Se aplica la Ficha FIBE, se entrega un bono y materiales de construcción, y el Liceo Comercial en calle Buin 381 funciona como albergue. Carabineros, equipos municipales y el Regimiento Sangra realizan labores de remoción de escombros y apoyo. Lo informaron Senapred y el municipio.",
+  "resumen_actual": "Senapred mantiene la Alerta Roja tras el paso de un tornado categoría EF-0 que dejó 81 viviendas dañadas y tres lesionados en Puerto Montt. El municipio habilitó el Liceo Politécnico de Mirasol como centro de acopio y el Liceo Comercial como albergue, además de iniciar la aplicación de la Ficha FIBE para la entrega de bonos y tarjetas de materiales. Así lo informaron Senapred, el municipio y el Gobierno.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -195,9 +195,17 @@
       "url": "https://www.elcalbucano.cl/2026/12/ejercito-se-suma-a-las-labores-de-reconstruccion-tras-el-tornado-en-puerto-montt/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T10:03:17.000Z",
+      "texto": "El tornado de categoría EF-0 afectó Puerto Montt con vientos de hasta 137 km/h, dañando 81 viviendas y dejando tres heridos. Senapred mantiene la Alerta Roja mientras se anunció la entrega de bonos, tarjetas de materiales y asistencia a los damnificados.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/vientos-de-137-km-h-lesionados-y-viviendas-destruidas-lo-que-se-sabe-del-tornado-en-puerto-montt.shtml",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T02:38:04.000Z",
+  "actualizado_en": "2026-12-18T10:03:17.000Z",
   "fijado": true
 }

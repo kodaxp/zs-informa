@@ -1,0 +1,64 @@
+[
+  {
+    "id": "b8431636772df9a6",
+    "titulo": "Tornado en Puerto Montt deja 81 viviendas dañadas, tres lesionados y Alerta Roja",
+    "resumen": "El tornado de categoría EF-0 afectó Puerto Montt con vientos de hasta 137 km/h, dañando 81 viviendas y dejando tres heridos. Senapred mantiene la Alerta Roja mientras se anunció la entrega de bonos, tarjetas de materiales y asistencia a los damnificados.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/18/vientos-de-137-km-h-lesionados-y-viviendas-destruidas-lo-que-se-sabe-del-tornado-en-puerto-montt.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T10:03:17.000Z",
+    "detectado_en": "2026-12-18T10:12:52.104Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "pendiente",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "04b806c01bc86ac1",
+    "titulo": "Corporación Aldeas SOS Puerto Varas emite declaración pública por anuncio de cierre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmZzZaX3F3NjlDbWdRaTd3S2xPbk12NUR1SS05bVZ0bS10SFdtRWw2Q25lUzZxZko0YWRvVEhtaktrenVjc2dmNTVYQW5Sd0ZneUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T10:01:21.000Z",
+    "detectado_en": "2026-12-18T10:12:52.104Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  }
+]
