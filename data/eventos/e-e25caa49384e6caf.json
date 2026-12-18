@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja setenta y cinco viviendas afectadas, dos destruidas, y tres personas lesionadas en los sectores de Mirasol y Puerta Sur. El municipio habilitó el Liceo Politécnico de Mirasol como centro de acopio las veinticuatro horas y aplica la ficha de emergencia. Lo informó Senapred, el municipio y el delegado presidencial regional subrogante.",
+  "resumen_actual": "El Liceo Comercial en calle Buin 381 funciona como albergue tras el tornado que afectó a Mirasol y Puerta Sur. El balance de Senapred registra 81 viviendas dañadas y tres lesionados, mientras se aplica la Ficha FIBE y continúan los trabajos para recuperar el suministro eléctrico.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -155,9 +155,17 @@
       "url": "https://www.radiosago.cl/gobierno-detalla-medidas-adoptadas-para-ayudar-a-afectados-por-tornado-en-puerto-montt/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T00:53:11.000Z",
+      "texto": "El Liceo Comercial en calle Buin 381 funciona como albergue tras el tornado que afectó a Mirasol y Puerta Sur. El balance de Senapred registra 81 viviendas dañadas y tres lesionados, mientras se aplica la Ficha FIBE y continúan los trabajos para recuperar el suministro eléctrico.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/municipio-habilita-albergue-y-aplica-catastro-tras-tornado-en-puerto-montt/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T00:10:50.000Z",
+  "actualizado_en": "2026-12-18T00:53:11.000Z",
   "fijado": true
 }

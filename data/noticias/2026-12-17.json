@@ -3138,5 +3138,36 @@
       "urgencia": 5,
       "alcance": 4
     }
+  },
+  {
+    "id": "8f3d2774b300675c",
+    "titulo": "Habilitan albergue en Liceo Comercial de Puerto Montt tras tornado",
+    "resumen": "El Liceo Comercial en calle Buin 381 funciona como albergue tras el tornado que afectó a Mirasol y Puerta Sur. El balance de Senapred registra 81 viviendas dañadas y tres lesionados, mientras se aplica la Ficha FIBE y continúan los trabajos para recuperar el suministro eléctrico.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/municipio-habilita-albergue-y-aplica-catastro-tras-tornado-en-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T00:53:11.000Z",
+    "detectado_en": "2026-12-18T01:01:55.102Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]
