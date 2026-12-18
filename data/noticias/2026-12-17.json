@@ -2411,7 +2411,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtaWlyUDFXeHVILTQyUllGZVoxWlZKUWJKRUhrTDZZRnpXdmVBMV96NnhCWFZUSUExa0JlRkhjbmhHTHk2MmZLNTdka2NkbWpuLVB3YU9Oc2t1Vl9PSDVSd0htcVlQdzE3emkwT1ZOTEhMWXQzUTJPU2ItZw?oc=5",
+        "titulo": "Alcalde de Puerto Montt pide apoyo militar tras tornado"
+      }
+    ]
   },
   {
     "id": "ea1ee1f867edf7e7",
@@ -2864,6 +2873,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTd0b0g4WkZHdXJWbV9nUXA2MzdjUEVnN2VqUEx5V0VSVTdCVDd0STA3cEJ2R1JqdnJXLXR6NFpkbWcyTi1vNDQ1M0VXODBYdUlMYUw1V19MdkdjdFpqajRmOFJpcUZfcWtHZUNFOG5aQ1VxazZoV0ZSb0xyWmYzNlNFeDlmN0k1R0k0UENBVGo5TXFzMWwzZGh0dHRmUzhPWnJn?oc=5",
         "titulo": "Puerto Montt bajo Alerta Roja por tornado y alcalde Wainraihgt exige un sistema preventivo nacional"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Puranoticia.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWFlkbXp3RzBNQ3RvaEhUa04zTmNFOE45RHRjSjdLWEg1YW9NWGEtV1k0WWRaT1Q4ZFpFekVuY0tiTHhLbzEzbDJoYmY2SHdUQlZGa3I1eHJBclR4c25qdjQydzFTQ3pGQUxuc29CdHZnU0VaY3A0eXlMS3JrUzRLMXpwRS14Zm1laEthVlI1TzY1ZXdueXFRdDdzQXZQb0JKV0pycDVjZnFaNjA?oc=5",
+        "titulo": "Declaran Alerta Roja para Puerto Montt tras tornado: Más de 80 viviendas afectadas y tres lesionados"
       }
     ]
   },
