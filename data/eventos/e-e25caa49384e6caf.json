@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas afectadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Se aplica la ficha FIBE para la entrega de bonos de emergencia, tarjetas de materiales y asistencia habitacional con apoyo del Ejército. Lo informó Senapred.",
+  "resumen_actual": "CChC y Club de Leones donan materiales para afectados por tornado en Puerto Montt",
   "cita_oficial": "Lo que necesitamos son manos",
   "actualizaciones": [
     {
@@ -323,9 +323,17 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcl9LVHRINDNsUmZ4NUVYd1E1dko4ZWVRMkc3MGxJa0pZSlhRdU5oZFc0YjI1S3RIcXNnMTl0R2VILXVuVEtLMGRVV3lFcnRvLWQ3cm1XOU8wUHhXLWlwWF9SQkFRYVUtelhnaThaTThVVF84UUxYOFZYTG1DRkZFSTM1UDBqeDU2dXUzMzd5NFpRbWVfWWNxdy0zR0djZ3QtMExRQ0c4NXpYZlBqWEJ4TnhEdw?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T22:27:00.000Z",
+      "texto": "CChC y Club de Leones donan materiales para afectados por tornado en Puerto Montt",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnRteG8xUjBKd01GcXdKNXFPVDg5REFZTDVPaTExa2pkNnZWaTlRTU5lb2d5cmVybzROMUxWNHhueEpSdms2OGV4TFdnOXNlVERiM2xJMW9CRHFUcWJac0dHcnU2S3QybmNUZjBHUU1tSjFrN0loVm52RGpFZ1lrcg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T22:20:18.000Z",
+  "actualizado_en": "2026-12-18T22:27:00.000Z",
   "fijado": true
 }
