@@ -1464,7 +1464,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Bariloche2000",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeWRKMGJtQS00THBTS2hMeExWY0g0c18ybzlaV1NUM0tSSE81WlU0VWVuNVZoV0VqcHF3M0JQWnh3RC1yd1BCSjdZbWgtcEZEU2tBLUlTMV9xMVk4X2E5YXIxRURvMlJqcWMzeC00VVdMUG1jQlhsdmgxVm9YNThicndsMzJkeWFETkJ6R2FDazRwVUFkLVhSNmtJbWJ0MWhmak0ydzMwV2JKQjA3NVl2VllkWmdlRDBWUXZlTEhWSkZkLVNaR0NUeTFNa0VBZnYzNkHSAdcBQVVfeXFMTklKQmp2aW1BX1p1anR4V25INlpDWXM4bjlwaFFzelBlb29ZSWx3MVhCQzhndC1hYXpnNG80S3ZCNjY1OTJzT0dHS0ppMnBCS0NMMkVmaC1ldFhnWC16NjJlS1VaVE1JZmJwUi1lYm5nUmtCZk9jSkJYQ24tSDZraFg1a2w4UDRsSUVIcm1WT0tTQWQzLXFFd2pzRGZpOC13cHdpTXlaWW52bjJPTjVrMHpxTVdoV2NETTlOWGFVV01GUlg3NGRaamwzZ2Y2VGs1OURWSTlJZG8?oc=5",
+        "titulo": "Tornado en Puerto Montt: techos volados, viviendas destruidas y usuarios sin luz"
+      }
+    ]
   },
   {
     "id": "987b9c9e0bf58e17",
@@ -2693,6 +2702,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYUJKbnkzWWZvenNpUFV4ZDFPOGpIaS1VUGN3cDJFRGIwVnBEbmtiVm1td3B6MzB1TkhUT1huWElNa242aEQ1eUZBdEtaLVo3eVBuRFBTdy1GX1BtdHZCNzBvcmY1aFA3cFVNVElrS1FJZEtjQktYT3lueUY2RExmRnB6NDZkcUJUWUlkZENsQzB1UTdrY3lLekpJaVlwenNSSEYzU0hGNlh6Y0VBMGpsc0dfczlnSXZoTlRKQUtWcTlzbnhvMFE?oc=5",
         "titulo": "Declaran Alerta Roja en Puerto Montt tras tornado que dejó 81 casas dañadas y piden apoyo del Ejército"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Patagonia Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjExYlBZR0w4N014dXRvRDVjeEs4MVl5MXNZY0dTZVNYOEtkVEU2OTNXaHZhbk0zWlFNclJ5bkRHN2ZhejZ5MkhmcE54ak84RW5WZEh6REhZcExzZXJfY0lxZmcxY0VVWnQ4YS1YWF9DMnlfYmVDZlFGdmQ0QndhZWRNRVhFYTFpWGhJR0U4SHdpRUF0bEZfOXRKeVhDTmVkWk1mdlB6SmxlNDlR?oc=5",
+        "titulo": "SENAPRED declara Alerta Roja en Puerto Montt por tornado: 81 viviendas afectadas y tres lesionados"
       }
     ]
   },
@@ -2995,6 +3011,37 @@
     "validacion": "pendiente",
     "puntajes": {
       "urgencia": 5,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "acfc89093f4eabb7",
+    "titulo": "Alcalde de Puerto Montt pide apoyo militar tras paso de tornado",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "elgong.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkd3R2RqWWhPRXNXMnpIMWtoZS1haTlPT3A0Wnozc2QyY0k4WUxxa3NzdGJvYXFXR3czdnFZU2t4VHR0X0RKVGhzbl8tN0laSmt4VHJ4STdWTUl4QWl1MFJaSlVkbDBrdTdDdjF2TG5OSkZMSWZ5ZVpOS1dwaW15RDl4WE02M3k4bUR6cXRQb2JHSXN4LVFUUUpB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-17T23:55:10.000Z",
+    "detectado_en": "2026-12-18T00:01:44.119Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
       "alcance": 4
     }
   }
