@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas afectadas en Mirasol y Puerta Sur, tres lesionados y despliegue del Ejército y la Ficha FIBE. Las autoridades informaron la entrega de un bono de invierno y tarjetas de materiales. Lo detallaron Senapred, el municipio y el Gobierno.",
+  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres lesionados en Mirasol y Puerta Sur. Aplicarán la ficha FIBE y entregarán bonos y tarjetas de materiales, mientras el Ejército y Carabineros colaboran en la reconstrucción y remoción de escombros. Lo informaron autoridades de Gobierno y municipales.",
   "cita_oficial": "Lo que necesitamos son manos",
   "actualizaciones": [
     {
@@ -299,9 +299,17 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbGlUYktRUzZzOUlJbTZndVRTdjE4bmdwcUM5czBPNTBYa2dRelBacWZuTU8ycjcwOC1xZ2pkWS12Nmx6akNmNjVwemJkYUJkM0ZOVnBpNTlEalFFVE04b3M5NzNhdlQyM2hyd3gtLV9fQ2FneU5LNFBYRHFWcW5wbkZWN3lVajhlcnNNTXdZMXRIWkVWMGFwSmtQVHB1Sk9uN1Q4WXMzbElIU1JsZDRrOGdSSGFaT2E0QnlnVnlQV0tFdkN6M21RM0dsRGM2OHZwQ2NHdnNJMGFiaURxMWlDS2syUmM2OUlvWnJj?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T21:13:03.000Z",
+      "texto": "Tornado en Puerto Montt clasificado como EF1 con vientos de hasta 177 km/h",
+      "fuente": "Canal 9 Bío Bío Televisión",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVBhR0VJX0x4cE1LWjhoQ0tWTFkzWDdZanpNZThySU5FblZla0hGekxJeUtTOGFfQ1drdDhyZXhoYWJPUWlSNTluRU51MnI2RkRteEJjRnlLUE9TbzVGYTJmaGlUT0FOZTlrSm1rYTc0dXR0RVlLMHhSTnE5UE9NcUZZcnpkX0xmYjQ1Q09xWnMweGhtaHd6bU5QTHVRaVBiU0VKal9UcE5mNmhFVFkzYjVVVkRuaGE2NzNibnQzMU5mQQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T19:12:55.000Z",
+  "actualizado_en": "2026-12-18T21:13:03.000Z",
   "fijado": true
 }

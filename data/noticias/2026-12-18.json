@@ -1489,5 +1489,36 @@
         "titulo": "Tornado de Puerto Montt es categorizado como EF1 con vientos entre 138 y 177 km/h"
       }
     ]
+  },
+  {
+    "id": "b0f4c911c61e6f42",
+    "titulo": "Tornado en Puerto Montt clasificado como EF1 con vientos de hasta 177 km/h",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Canal 9 Bío Bío Televisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVBhR0VJX0x4cE1LWjhoQ0tWTFkzWDdZanpNZThySU5FblZla0hGekxJeUtTOGFfQ1drdDhyZXhoYWJPUWlSNTluRU51MnI2RkRteEJjRnlLUE9TbzVGYTJmaGlUT0FOZTlrSm1rYTc0dXR0RVlLMHhSTnE5UE9NcUZZcnpkX0xmYjQ1Q09xWnMweGhtaHd6bU5QTHVRaVBiU0VKal9UcE5mNmhFVFkzYjVVVkRuaGE2NzNibnQzMU5mQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T21:13:03.000Z",
+    "detectado_en": "2026-12-18T21:24:36.545Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]
