@@ -1582,5 +1582,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "743d4102769c104c",
+    "titulo": "Municipio y Ejército reparan viviendas dañadas por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcl9LVHRINDNsUmZ4NUVYd1E1dko4ZWVRMkc3MGxJa0pZSlhRdU5oZFc0YjI1S3RIcXNnMTl0R2VILXVuVEtLMGRVV3lFcnRvLWQ3cm1XOU8wUHhXLWlwWF9SQkFRYVUtelhnaThaTThVVF84UUxYOFZYTG1DRkZFSTM1UDBqeDU2dXUzMzd5NFpRbWVfWWNxdy0zR0djZ3QtMExRQ0c4NXpYZlBqWEJ4TnhEdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T22:20:18.000Z",
+    "detectado_en": "2026-12-18T22:24:30.110Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

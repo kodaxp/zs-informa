@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred mantiene alerta roja en Puerto Montt por tornado",
+  "titulo": "Senapred mantiene Alerta Roja en Puerto Montt tras tornado EF1",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred mantiene la Alerta Roja tras el tornado que afectó 81 viviendas y dejó tres lesionados en los sectores de Mirasol y Puerta Sur. Se aplica la ficha FIBE para la entrega de un bono de emergencia y tarjetas de materiales, mientras el Ejército se suma a las labores de remoción de escombros y reparación de techos. La información fue confirmada por el municipio y autoridades de Gobierno.",
+  "resumen_actual": "La emergencia deja 81 viviendas afectadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Se aplica la ficha FIBE para la entrega de bonos de emergencia, tarjetas de materiales y asistencia habitacional con apoyo del Ejército. Lo informó Senapred.",
   "cita_oficial": "Lo que necesitamos son manos",
   "actualizaciones": [
     {
@@ -315,9 +315,17 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVXdhTkxCR0pQYjhkQ2JOTHVkLVk2WHplNE5kSE56LVVMQzhkVTZuU1hleENQcmJyY0s5dVNMTC1OU0ZMbkxRcG1hOGthcXJVOHhIR21DN3hwWnZTc0JJUC16bjZBNnl3QkdrNkRxbnNPbDJMc1F5QjVPeUxHZTRackJabnZsYzZZSWY2WEFMcUxSczhueXJqZjE1Sjc0NzlobnNrajRkbU5BMXVFTGNLYUhzSzNYNjdBOHpnY0Q3NGRObkdERllGSmtNQmRMT0dpb0k4dGthcmd6Z2JIUTl6ci1JQTlzQzAtU1lqOdIBjgJBVV95cUxNTmMtNU5uN0pPWno4em1lcnBpSUVfdGttMktvYjhiMGlOdUZpdlh2WlVfdzJGMVp5ZFNTUDQ4U0lpVXYtWC1qcFJXa2thT1lnSk9ma3BCUzdWU1BLbDREcU05ZVkxMnlTb0s5LTkxZFBLa2JrV0xhb1VRckw2eENHVEVIbFFkVnRMRFlQSHRIRjRWTXBlNnpIWl91ODZMSURwN0NSSjZWaFJsSlRlMmxLNWQwQzJmV0ZDaXY2MVh5TnRxQlJsM0wtV1ZTZUIzZUxtY0J0RVk5b2hGc0VzSmM3d0tYX2l4T3pRRlhYODg0YlFRUVlpY3VjNmYtdFBPNlpST1BmS2l3OGVIT0VXTmc?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T22:20:18.000Z",
+      "texto": "Municipio y Ejército reparan viviendas dañadas por tornado en Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcl9LVHRINDNsUmZ4NUVYd1E1dko4ZWVRMkc3MGxJa0pZSlhRdU5oZFc0YjI1S3RIcXNnMTl0R2VILXVuVEtLMGRVV3lFcnRvLWQ3cm1XOU8wUHhXLWlwWF9SQkFRYVUtelhnaThaTThVVF84UUxYOFZYTG1DRkZFSTM1UDBqeDU2dXUzMzd5NFpRbWVfWWNxdy0zR0djZ3QtMExRQ0c4NXpYZlBqWEJ4TnhEdw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T21:33:01.000Z",
+  "actualizado_en": "2026-12-18T22:20:18.000Z",
   "fijado": true
 }
