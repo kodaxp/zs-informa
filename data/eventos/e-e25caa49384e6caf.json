@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres lesionados en Mirasol y Puerta Sur. Aplicarán la ficha FIBE y entregarán bonos y tarjetas de materiales, mientras el Ejército y Carabineros colaboran en la reconstrucción y remoción de escombros. Lo informaron autoridades de Gobierno y municipales.",
+  "resumen_actual": "Senapred mantiene la Alerta Roja tras el tornado que afectó 81 viviendas y dejó tres lesionados en los sectores de Mirasol y Puerta Sur. Se aplica la ficha FIBE para la entrega de un bono de emergencia y tarjetas de materiales, mientras el Ejército se suma a las labores de remoción de escombros y reparación de techos. La información fue confirmada por el municipio y autoridades de Gobierno.",
   "cita_oficial": "Lo que necesitamos son manos",
   "actualizaciones": [
     {
@@ -307,9 +307,17 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVBhR0VJX0x4cE1LWjhoQ0tWTFkzWDdZanpNZThySU5FblZla0hGekxJeUtTOGFfQ1drdDhyZXhoYWJPUWlSNTluRU51MnI2RkRteEJjRnlLUE9TbzVGYTJmaGlUT0FOZTlrSm1rYTc0dXR0RVlLMHhSTnE5UE9NcUZZcnpkX0xmYjQ1Q09xWnMweGhtaHd6bU5QTHVRaVBiU0VKal9UcE5mNmhFVFkzYjVVVkRuaGE2NzNibnQzMU5mQQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-18T21:33:01.000Z",
+      "texto": "DMC sube la categoría del tornado en Puerto Montt a EF1",
+      "fuente": "La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVXdhTkxCR0pQYjhkQ2JOTHVkLVk2WHplNE5kSE56LVVMQzhkVTZuU1hleENQcmJyY0s5dVNMTC1OU0ZMbkxRcG1hOGthcXJVOHhIR21DN3hwWnZTc0JJUC16bjZBNnl3QkdrNkRxbnNPbDJMc1F5QjVPeUxHZTRackJabnZsYzZZSWY2WEFMcUxSczhueXJqZjE1Sjc0NzlobnNrajRkbU5BMXVFTGNLYUhzSzNYNjdBOHpnY0Q3NGRObkdERllGSmtNQmRMT0dpb0k4dGthcmd6Z2JIUTl6ci1JQTlzQzAtU1lqOdIBjgJBVV95cUxNTmMtNU5uN0pPWno4em1lcnBpSUVfdGttMktvYjhiMGlOdUZpdlh2WlVfdzJGMVp5ZFNTUDQ4U0lpVXYtWC1qcFJXa2thT1lnSk9ma3BCUzdWU1BLbDREcU05ZVkxMnlTb0s5LTkxZFBLa2JrV0xhb1VRckw2eENHVEVIbFFkVnRMRFlQSHRIRjRWTXBlNnpIWl91ODZMSURwN0NSSjZWaFJsSlRlMmxLNWQwQzJmV0ZDaXY2MVh5TnRxQlJsM0wtV1ZTZUIzZUxtY0J0RVk5b2hGc0VzSmM3d0tYX2l4T3pRRlhYODg0YlFRUVlpY3VjNmYtdFBPNlpST1BmS2l3OGVIT0VXTmc?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T21:13:03.000Z",
+  "actualizado_en": "2026-12-18T21:33:01.000Z",
   "fijado": true
 }

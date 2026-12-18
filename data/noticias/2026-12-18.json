@@ -1520,5 +1520,36 @@
       "urgencia": 5,
       "alcance": 4
     }
+  },
+  {
+    "id": "0e974e76b60d81d6",
+    "titulo": "DMC sube la categoría del tornado en Puerto Montt a EF1",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tercera",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVXdhTkxCR0pQYjhkQ2JOTHVkLVk2WHplNE5kSE56LVVMQzhkVTZuU1hleENQcmJyY0s5dVNMTC1OU0ZMbkxRcG1hOGthcXJVOHhIR21DN3hwWnZTc0JJUC16bjZBNnl3QkdrNkRxbnNPbDJMc1F5QjVPeUxHZTRackJabnZsYzZZSWY2WEFMcUxSczhueXJqZjE1Sjc0NzlobnNrajRkbU5BMXVFTGNLYUhzSzNYNjdBOHpnY0Q3NGRObkdERllGSmtNQmRMT0dpb0k4dGthcmd6Z2JIUTl6ci1JQTlzQzAtU1lqOdIBjgJBVV95cUxNTmMtNU5uN0pPWno4em1lcnBpSUVfdGttMktvYjhiMGlOdUZpdlh2WlVfdzJGMVp5ZFNTUDQ4U0lpVXYtWC1qcFJXa2thT1lnSk9ma3BCUzdWU1BLbDREcU05ZVkxMnlTb0s5LTkxZFBLa2JrV0xhb1VRckw2eENHVEVIbFFkVnRMRFlQSHRIRjRWTXBlNnpIWl91ODZMSURwN0NSSjZWaFJsSlRlMmxLNWQwQzJmV0ZDaXY2MVh5TnRxQlJsM0wtV1ZTZUIzZUxtY0J0RVk5b2hGc0VzSmM3d0tYX2l4T3pRRlhYODg0YlFRUVlpY3VjNmYtdFBPNlpST1BmS2l3OGVIT0VXTmc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T21:33:01.000Z",
+    "detectado_en": "2026-12-18T21:44:35.651Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
