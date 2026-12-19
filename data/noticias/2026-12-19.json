@@ -620,5 +620,37 @@
       "alcance": 4
     },
     "duplicada_de": "5c7e91639c454823"
+  },
+  {
+    "id": "b8242ea3db7077dc",
+    "titulo": "Convocan a movilización por cierre de Aldea Infantil SOS en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHZwZUJQNWZjWWVIbVJqdjk2akxuLWJqcmwzU2k1TXM5S212ekp0dVpSZ2JtNU90UEFHR0ZMbzRlaExmZHkwQmlfVzIwVGV6S0ZORUpOb0lQbVlUX3lyRE5TcGRMQVdYN2J1Qmxsc3VWVkVEQXc0akZmZUtibnhTdExRUDlkaG5TWExud2xwSUI0OENuZEhIU2owYVMtWU9tVGNiQjBndkE5SkRFbUFfYngyNjk5MHo0aVVFNTBFbVBSMHlFRnNsbA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T17:10:01.000Z",
+    "detectado_en": "2026-12-19T17:26:48.866Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "04b806c01bc86ac1"
   }
 ]
