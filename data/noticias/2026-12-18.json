@@ -1828,5 +1828,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "8bc2a3a0b27560e3",
+    "titulo": "Ministro de Vivienda compromete tarjetas de materiales antes de Navidad para afectados por tornado en Puerto Montt",
+    "resumen": "El Gobierno adelantará la entrega de tarjetas del Banco de Materiales antes de Navidad para que las familias de Puerto Montt reparen las techumbres dañadas por el tornado. Los antecedentes catastrados serán revisados técnicamente este lunes, según informó el Ministerio de Vivienda.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/tornado-en-puerto-montt-minvu-compromete-tarjetas-para-comprar-materiales-antes-de-navidad.shtml"
+    },
+    "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T00:48:37.000Z",
+    "detectado_en": "2026-12-19T00:54:46.796Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

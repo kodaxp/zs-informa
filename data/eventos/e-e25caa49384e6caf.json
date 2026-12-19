@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred mantiene Alerta Roja en Puerto Montt por tornado en Mirasol y Puerta Sur",
+  "titulo": "Senapred mantiene alerta roja en Puerto Montt por tornado",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,8 +17,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred mantiene la Alerta Roja comunal tras el paso del tornado en los sectores Mirasol y Puerta Sur, que deja 81 viviendas afectadas y tres lesionados. Vecinos y autoridades coordinan la aplicación de la ficha FIBE, la entrega de un bono de emergencia y el apoyo del Regimiento Sangra en labores de reconstrucción. Lo informaron Senapred y la municipalidad.",
-  "cita_oficial": "Lo que necesitamos son manos",
+  "resumen_actual": "La emergencia deja ochenta y una viviendas afectadas en los sectores de Mirasol y Puerta Sur y tres personas lesionadas. Se aplica la Ficha Básica de Emergencia y se despliegan equipos municipales junto al Ejército para labores de reconstrucción. Lo informó Senapred y el municipio.",
+  "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
       "hora": "2026-12-17T21:03:03.000Z",
@@ -339,9 +339,17 @@
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNUhpUWFmTC1rTkhQOGt2azd2MFVWdGVQRm01aDNKR3F2eFo3R1NHOWRCWTlJQ0RfWVNoUUVENUFHQUpUNUFpaktjeWN1MU14Wkx2TVg0d2Qya3VYZjM0TWFPQjljWTE1Q1ktaTJSTlctREZ4WlhMZkM4dFBDUmFnV2FGN25NQ3JsaDJfTXd5OXllMDhCX1NxbXRFbzBoSzdydnhxMl9YRmh3UEg3bGlGYlFMYkFsQmFLT1FiM0VSN3BoOW1sT3VqeDBZNWRPa1BESHg4eWZhVnNvaGtMR3hKeVJCZFkxbFUwTExBQXNfZ1NfRDg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T00:48:37.000Z",
+      "texto": "El Gobierno adelantará la entrega de tarjetas del Banco de Materiales antes de Navidad para que las familias de Puerto Montt reparen las techumbres dañadas por el tornado. Los antecedentes catastrados serán revisados técnicamente este lunes, según informó el Ministerio de Vivienda.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/tornado-en-puerto-montt-minvu-compromete-tarjetas-para-comprar-materiales-antes-de-navidad.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-18T23:30:01.000Z",
+  "actualizado_en": "2026-12-19T00:48:37.000Z",
   "fijado": true
 }
