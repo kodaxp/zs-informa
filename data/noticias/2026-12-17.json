@@ -3144,7 +3144,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Chilevisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUzJ5MFRQRTJLT1BTOEFid21nODZwYkt6VnkxRVd0TDlQbHRHUEJyeWVWMHdSaldzSHBIdGthc19oc1QyV1MxNzFLVC04U3NDYmp6STZOaTlYa3g0WEctY1hPYmZnV3VMbEdVdlQyTFVzQ2hrVG5id3prMTJBSVZWZ2R2UlJiMjJEVG5XbVlTTV82b2N4S0JDLVdaNE91LU5yTjBSSFVKWTdXSXFxWUJrU3FoR3lVYlJ3OXNZNjRSQVAxYkR0UldKYmRXWQ?oc=5",
+        "titulo": "Alcalde de Puerto Montt acusa lenta respuesta de Senapred tras tornado en la comuna"
+      }
+    ]
   },
   {
     "id": "acfc89093f4eabb7",
