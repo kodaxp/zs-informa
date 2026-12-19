@@ -484,5 +484,100 @@
       "alcance": 4
     },
     "duplicada_de": "5c7e91639c454823"
+  },
+  {
+    "id": "a4779e376cee9faa",
+    "titulo": "Prohíben el baño en tres playas de San Juan de la Costa por fragata portuguesa",
+    "resumen": "La Seremi de Salud prohibió el baño y las actividades recreativas en Maicolpue Central, Maicolpue Río Sur y Pucatrihue tras detectarse 160 ejemplares de fragata portuguesa. La medida se mantendrá mientras persista el fenómeno y contempla vigilancia y retiro de los organismos por la Autoridad Marítima, Sernapesca y el municipio.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/seremi-de-salud-restringe-actividades-en-tres-playas-de-san-juan-de-la-costa/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T16:52:58.000Z",
+    "detectado_en": "2026-12-19T16:56:26.434Z",
+    "vigente_desde": "2026-12-18T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-60dff932bd0e5542",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "d33b4464c21072b6",
+    "titulo": "Alcalde de Puerto Varas participa en viaje de prueba de nuevos trenes para servicio Llanquihue-Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas",
+      "llanquihue",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00bWR0c0htbmkyUVRnR090THN1R2o2QnFFbS0yQnE3dEgxQy1BYU81VVVUUWJESU9kX3FfRWMzTDFmQ0dvSFNLNWRTS3pUaUJ1ZkE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T16:45:22.000Z",
+    "detectado_en": "2026-12-19T16:56:26.434Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "35a87ab862cc7cfa",
+    "titulo": "Aprueban licitación de 1.800 millones de pesos para renovar el Arena Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGNCZUctcGtIeUx4V1VLb0ZoWXg1S2dVMTFMeXNWRlFaanF3M1ljczQ5WHZvUkEyVWlaVWdMbG96alA3Y1FWVXpDV3Rla3REd3JmVDNxc3lJRHAyWkNwRUNVSTI4TlNxSmw3TVFIV2Z6TFp5Y1hVd3dveWhxSDJKdA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T16:45:00.000Z",
+    "detectado_en": "2026-12-19T16:56:26.434Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
