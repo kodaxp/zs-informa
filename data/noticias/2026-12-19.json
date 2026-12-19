@@ -1191,5 +1191,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "1e4b36439dd5d551",
+    "titulo": "Municipio de Purranque implementa plan piloto en estacionamientos de calle Las Heras",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "purranque"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "quintadimension.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVm1QdUozTEZhVFg1WUZKQjZrQTQwdjhDSTdtR1AtN1c0STdUSV96bEczSUpNM0pHTWxJYVo3eFZlNkdFTmU4bG9sMjlJWEhXTWNpZ1MtdU9oV0h2V1BrdDVSY2xBTXdnNzZWbS1KamdYc2ZKd21NUjcwSjF3WHhoRjEzVW1MN0Z1WVFRVjRjMnhJTHhQeUk0OUs3M1hjX2dmYUhHQnVCVHBvY1ZEWmQ1bzJqS1U0QzRMNVNmWURTdTJVWDh4QXc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T23:26:15.000Z",
+    "detectado_en": "2026-12-19T23:37:08.177Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
