@@ -1,0 +1,33 @@
+[
+  {
+    "id": "e30d7ac901a72e26",
+    "titulo": "Aire tropical y vientos de hasta 177 km/h: la DMC revela cómo se formó el tornado EF1 de Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Meteored Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFNYTVA4YkNCMXFJYVEtY0hWcGpaYUpuTXNicnVYTUNDWWlxSk5fel9JVTBRM0ZIdlV3UkREVVpDamRnWmpRQ2NXb0hLOFpSV3FSUGw3UXh6T0ZHdjB3cHJLYS1wVldLYXlyZ2JPenJocFliUWJDNVh3WGRIeVZFQ0tuTFdEaVJBYVA3TXZ2aGNOYjZWR2g2aXp2WXdsR25QRkJ4LXBtNG5IMjlqM2pNNXhzM3hkSHhWaWdVcWo0RlFpVVBQUjY3ejRYUWk5bVRSQ2FlU0N1clh2RWVUUVAzOVRJWQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T09:25:23.000Z",
+    "detectado_en": "2026-12-19T09:45:44.532Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  }
+]

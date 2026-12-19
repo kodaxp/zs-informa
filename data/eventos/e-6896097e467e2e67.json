@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Dirección Meteorológica de Chile actualizó la clasificación del tornado registrado en los sectores de Puerta Sur y Mirasol, alcanzando la categoría EF1 con vientos entre 138 y 177 km/h. La modificación se realizó tras una inspección en terreno y el análisis de los antecedentes técnicos.",
+  "resumen_actual": "El paso de un tornado categoría EF1 dejó cerca de 80 viviendas con daños, una persona lesionada y cortes de suministro eléctrico en Puerto Montt. Las familias afectadas recibirán un bono de reconstrucción y asistencia técnica, según informaron las autoridades locales. Equipos de emergencia y el municipio coordinaron albergues y trabajos en terreno.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -335,9 +335,17 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOV9Ld0NaalZ5VUdVbE5WYTZyOUVIVmt5VkVJN3pROF9SVWVUdDAxYVAzY1ZsTUtyaHNoXy1RLWZpTjROSkp4RWlXUEx1bUhibm8wdDRtZXoyNUk5OUVrWEtjUjRnLTlZNVpZWHRBeUJzSkNyVF9PdW13NHk5dC1pNkx5Uzd3SUVQdkVpZmZ6YTVZYUlDYXFTMG4wbDg5dHR5MEgzdTZBLWVaQ0tBSi00cUl5ZjR5dWVjYm1MZXpicThseXVO?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T09:25:23.000Z",
+      "texto": "Aire tropical y vientos de hasta 177 km/h: la DMC revela cómo se formó el tornado EF1 de Puerto Montt",
+      "fuente": "Meteored Chile",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFNYTVA4YkNCMXFJYVEtY0hWcGpaYUpuTXNicnVYTUNDWWlxSk5fel9JVTBRM0ZIdlV3UkREVVpDamRnWmpRQ2NXb0hLOFpSV3FSUGw3UXh6T0ZHdjB3cHJLYS1wVldLYXlyZ2JPenJocFliUWJDNVh3WGRIeVZFQ0tuTFdEaVJBYVA3TXZ2aGNOYjZWR2g2aXp2WXdsR25QRkJ4LXBtNG5IMjlqM2pNNXhzM3hkSHhWaWdVcWo0RlFpVVBQUjY3ejRYUWk5bVRSQ2FlU0N1clh2RWVUUVAzOVRJWQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-18T20:38:02.000Z",
+  "actualizado_en": "2026-12-19T09:25:23.000Z",
   "fijado": true
 }
