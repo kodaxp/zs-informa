@@ -350,5 +350,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "183ee4d5a9a6a966",
+    "titulo": "Viejito Pascuero recorrer¡ Carelmapu, Maullín, este domingo",
+    "resumen": "El Viejito Pascuero recorrer¡ las calles de Carelmapu junto a Carabineros este domingo 20 de diciembre desde las 17:30 horas para entregar sorpresas a los niños. La actividad busca compartir el espíritu navideño y fortalecer los lazos con la comunidad local.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/viejito-pascuero-recorrera-carelmapu/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T15:33:06.000Z",
+    "detectado_en": "2026-12-19T15:36:19.113Z",
+    "vigente_desde": "2026-12-20T20:30:00.000Z",
+    "vigente_hasta": "2026-12-21T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "dabb77f229ee9614",
+    "titulo": "Maullín participa en la segunda versión del Fondo de Fomento Productivo Municipal",
+    "resumen": "El alcalde de Maullín participó en el lanzamiento del Fondo de Fomento Productivo Municipal 2026 junto al gobernador regional. La iniciativa beneficiar¡ a 17 municipios de la región para impulsar el emprendimiento, la innovación y el empleo durante 2027.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/maullin-participa-en-el-lanzamiento-del-fondo-de-fomento-productivo-municipal/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T15:26:22.000Z",
+    "detectado_en": "2026-12-19T15:36:19.113Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
