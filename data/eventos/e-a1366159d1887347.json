@@ -2,7 +2,7 @@
   "id": "e-a1366159d1887347",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Corte de luz y daños estructurales en Francke, Osorno",
+  "titulo": "Corte de luz y daños en viviendas en sector Francke, Osorno",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Vecinos del sector Francke en Osorno denuncian daños estructurales en sus viviendas por vibraciones de maquinaria pesada, ruidos molestos y cortes reiterados de luz asociados a una obra de la constructora Ararat. La comunidad exige fiscalización tras no obtener respuestas concretas de la empresa. La información fue reportada por BioBioChile.",
+  "resumen_actual": "Vecinos de Villa Las Rosas en el sector Francke acusan daños estructurales en sus viviendas por vibraciones de maquinaria pesada y reiterados cortes de luz asociados a una obra de la constructora Ararat. La comunidad exige fiscalización tras no obtener respuestas concretas de la empresa. Lo informó El Reporte Diario.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-rios/2026/12/19/vecinos-de-osorno-acusan-danos-en-casas-cortes-de-luz-y-contaminacion-acustica-por-obra-habitacional.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T20:17:15.000Z",
+      "texto": "Vecinos de Villa Las Rosas en el sector Francke de Osorno acusan daños estructurales en sus viviendas por vibraciones de maquinaria pesada y reiterados cortes de luz asociados a obras de construcción. La comunidad denuncia falta de respuestas de la empresa constructora y problemas en el suministro eléctrico. Lo informó El Reporte Diario.",
+      "fuente": "El Reporte Diario",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcW1mVG54dEtJbmZBM1Z5UktpekxxWFB6QnVwUzNfYURJcjhUbE5fT2VvYmNYUFRXNjhVYkh4SWd2N2dRcVJLV1YxOThnUG85T1g4d2ZQQ3lLWHBqWUFUZGFuM1ByY3oyeGh6a2tzNEtRalFDZmE3TVlyZkd5QVF0d2tyT3JlajR0ZThEaEZJN0hlckowT2t6YVBaMTBBS0pEWmszMHB6YnRPbWZWWUNBd05NOElrQXM4aTRXaA?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-19T19:52:13.000Z",
-  "actualizado_en": "2026-12-19T19:52:13.000Z",
+  "actualizado_en": "2026-12-19T20:17:15.000Z",
   "fijado": true
 }

@@ -1017,5 +1017,45 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "2f1911f78ce6ad8b",
+    "titulo": "Corte de luz y daños en casas de Villa Las Rosas, Osorno, por obras",
+    "resumen": "Vecinos de Villa Las Rosas en el sector Francke de Osorno acusan daños estructurales en sus viviendas por vibraciones de maquinaria pesada y reiterados cortes de luz asociados a obras de construcción. La comunidad denuncia falta de respuestas de la empresa constructora y problemas en el suministro eléctrico. Lo informó El Reporte Diario.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Reporte Diario",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcW1mVG54dEtJbmZBM1Z5UktpekxxWFB6QnVwUzNfYURJcjhUbE5fT2VvYmNYUFRXNjhVYkh4SWd2N2dRcVJLV1YxOThnUG85T1g4d2ZQQ3lLWHBqWUFUZGFuM1ByY3oyeGh6a2tzNEtRalFDZmE3TVlyZkd5QVF0d2tyT3JlajR0ZThEaEZJN0hlckowT2t6YVBaMTBBS0pEWmszMHB6YnRPbWZWWUNBd05NOElrQXM4aTRXaA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T20:17:15.000Z",
+    "detectado_en": "2026-12-19T20:26:44.918Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-a1366159d1887347",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-rios/2026/12/19/vecinos-de-osorno-acusan-danos-en-casas-cortes-de-luz-y-contaminacion-acustica-por-obra-habitacional.shtml",
+        "titulo": "Vecinos de Osorno acusan daños en casas, cortes de luz y contaminación acústica por obra habitacional"
+      }
+    ]
   }
 ]
