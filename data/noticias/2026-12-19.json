@@ -628,7 +628,16 @@
       "urgencia": 3,
       "alcance": 4
     },
-    "duplicada_de": "5c7e91639c454823"
+    "duplicada_de": "5c7e91639c454823",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTjdPMWtETDluLXNIT2NvYW1VNkxmbGFOWEsxU0JrS2g3LWNFeTA2RzVqcVZmNVNFZXVJSzBKb1VNa19NUnNnQUpqOXZiampiTnJzTmhlTGsyMzg0aE80VTNyWEdNd2JXVmtvNmFVWGltdnQtbFdKb3hONjJLdXFpSnBR?oc=5",
+        "titulo": "Puerto Montt suma 20 buses eléctricos y dos trenes nuevos"
+      }
+    ]
   },
   {
     "id": "b8242ea3db7077dc",
