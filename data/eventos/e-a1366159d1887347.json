@@ -1,0 +1,35 @@
+{
+  "id": "e-a1366159d1887347",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Corte de luz y daños estructurales en Francke, Osorno",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-19T19:52:13.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Vecinos del sector Francke en Osorno denuncian daños estructurales en sus viviendas por vibraciones de maquinaria pesada, ruidos molestos y cortes reiterados de luz asociados a una obra de la constructora Ararat. La comunidad exige fiscalización tras no obtener respuestas concretas de la empresa. La información fue reportada por BioBioChile.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-19T19:52:13.000Z",
+      "texto": "Vecinos del sector Francke en Osorno denuncian daños estructurales en sus viviendas por vibraciones de maquinaria pesada, ruidos molestos y cortes reiterados de luz asociados a una obra habitacional de la constructora Ararat. La comunidad exige fiscalización tras no obtener respuestas concretas de la empresa.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-rios/2026/12/19/vecinos-de-osorno-acusan-danos-en-casas-cortes-de-luz-y-contaminacion-acustica-por-obra-habitacional.shtml",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-19T19:52:13.000Z",
+  "actualizado_en": "2026-12-19T19:52:13.000Z",
+  "fijado": true
+}
