@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred mantiene Alerta Roja en Puerto Montt por tornado en Mirasol y Puerta Sur",
+  "titulo": "Senapred mantiene alerta roja en Puerto Montt por tornado en Mirasol y Puerta Sur",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred mantiene la Alerta Roja comunal tras el tornado que afectó a 81 viviendas y dejó tres lesionados. Equipos de emergencia, Carabineros y el Regimiento Sangra realizan labores de remoción de escombros y reparación de techos. El Gobierno y el municipio anunciaron la entrega de un bono y tarjetas de materiales para los damnificados.",
+  "resumen_actual": "El tornado deja 81 viviendas afectadas y tres lesionados en los sectores de Mirasol y Puerta Sur. El Gobierno y el municipio proyectan la entrega de tarjetas de materiales de 50 UF y bonos de hasta 1.500.000 pesos antes de Navidad, mientras el Ejército y equipos de emergencia realizan labores de reconstrucción. La información fue confirmada por el Serviu y el municipio de Puerto Montt.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -371,9 +371,17 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaV9rbURpcmRNVXFLeUkxanNvR3RGSF80MzJEWjE0bWcxamhoN01lQVVPMXBSdlJtcVU5YkV3dGhWQzBZUG9BRG9OOHRTT1JZWXhORld5WkRnaGtWSW5LZ2tiMHlSQVJLZjE3anVKTWZiM09VOGJoTWJ5a0RjM3R3RktTcjM4V3N5aDg3bGJFMEd5b2JuMU84Uk92VXJvbFRRRm1SSDNXRWRHRkxrTFBkN0d6dHg2cFQ0OHgzZV9iT0kycjRZS0xYUnBtbDgyM1pHQW8zOS1yR2NGd1pmVVFOa2E4RXdhbno2WGk0Qg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T18:53:13.000Z",
+      "texto": "El Serviu y el municipio de Puerto Montt completaron el catastro de viviendas dañadas tras el tornado y proyectan entregar tarjetas de 50 UF para materiales y bonos de hasta $1.500.000 antes de Navidad. Las autoridades realizarán un chequeo técnico de las fichas el lunes 21 de diciembre, mientras el municipio actuará como Entidad Patrocinante en los casos habitacionales más complejos.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/puerto-montt-completa-catastro-y-prepara-entrega-de-ayudas-a-familias-afectadas/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-19T18:30:26.000Z",
+  "actualizado_en": "2026-12-19T18:53:13.000Z",
   "fijado": true
 }

@@ -895,5 +895,96 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "d820a2883a0ac33d",
+    "titulo": "Ocho comunas de la Región de Los Lagos se preparan para traspasar su educación municipal",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oNEFQdUluMkdOa2JlOTlvN1N0Q1ZIMFpFa2ROMEtiekkwOUYtNl94TWtETmZYS1c1Z0ZDbFlMVVdlclgyZWQyVURSWndlUHR0bXZiUkhTMFRfa190TDJEZ3pYdDlEWWZkM1NSdktYa1dubVFYTF8yMw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T19:04:41.000Z",
+    "detectado_en": "2026-12-19T19:06:36.102Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "1fe36f98f086c564",
+    "titulo": "Municipio prepara renovación integral del Arena Puerto Montt tras adjudicación",
+    "resumen": "El Concejo Municipal de Puerto Montt aprobó la adjudicación de casi $1.800 millones del Fondo Nacional de Desarrollo Regional para renovar el Arena Puerto Montt. Los trabajos consideran una intervención completa de la cubierta, mejoramiento térmico, nueva fachada y el cambio del piso de básquetbol por una carpeta de alto estándar. El municipio espera entregar la obra a la empresa contratista durante la primera quincena de febrero de 2027.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/municipio-prepara-renovacion-integral-del-arena-puerto-montt-tras-adjudicacion/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T18:53:26.000Z",
+    "detectado_en": "2026-12-19T18:56:38.493Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "8758f5a4b7be61a4",
+    "titulo": "Puerto Montt completa catastro y prepara entrega de ayudas a familias afectadas",
+    "resumen": "El Serviu y el municipio de Puerto Montt completaron el catastro de viviendas dañadas tras el tornado y proyectan entregar tarjetas de 50 UF para materiales y bonos de hasta $1.500.000 antes de Navidad. Las autoridades realizarán un chequeo técnico de las fichas el lunes 21 de diciembre, mientras el municipio actuará como Entidad Patrocinante en los casos habitacionales más complejos.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/puerto-montt-completa-catastro-y-prepara-entrega-de-ayudas-a-familias-afectadas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T18:53:13.000Z",
+    "detectado_en": "2026-12-19T18:56:38.493Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
