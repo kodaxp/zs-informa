@@ -767,8 +767,8 @@
   },
   {
     "id": "7986de5f90eee773",
-    "titulo": "Controles de alcotest y narcotest se extienden a las 30 comunas de la Región de Los Lagos",
-    "resumen": "SENDA y Carabineros ampliaron las fiscalizaciones preventivas de alcohol y drogas a toda la región tras sumar a la provincia de Palena. La iniciativa contempla más de 330 operativos viales financiados por el Gobierno Regional hasta marzo de 2028. Las autoridades llamaron a la responsabilidad y el autocuidado durante las celebraciones de fin de año.",
+    "titulo": "Controles de alcotest y narcotest en las 30 comunas de la Región de Los Lagos hasta marzo de 2028",
+    "resumen": "La medida afecta a conductores de toda la región tras la incorporación de la provincia de Palena. El programa contempla más de 330 operativos viales y 60 intervenciones preventivas financiadas por el Gobierno Regional. Así lo informaron SENDA y Carabineros.",
     "categoria": "seguridad",
     "nivel": "medio",
     "comunas": [
@@ -823,6 +823,15 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/se-inician-controles-preventivos-de-alcotest-y-narcotest/",
+        "titulo": "Se inician controles preventivos de Alcotest y Narcotest"
+      }
+    ]
   }
 ]
