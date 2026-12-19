@@ -764,5 +764,65 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "7986de5f90eee773",
+    "titulo": "Controles de alcotest y narcotest se extienden a las 30 comunas de la Región de Los Lagos",
+    "resumen": "SENDA y Carabineros ampliaron las fiscalizaciones preventivas de alcohol y drogas a toda la región tras sumar a la provincia de Palena. La iniciativa contempla más de 330 operativos viales financiados por el Gobierno Regional hasta marzo de 2028. Las autoridades llamaron a la responsabilidad y el autocuidado durante las celebraciones de fin de año.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/19/controles-de-alcotest-y-narcotest-se-extienden-a-las-30-comunas-de-la-region-de-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T18:02:00.000Z",
+    "detectado_en": "2026-12-19T18:06:37.793Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
