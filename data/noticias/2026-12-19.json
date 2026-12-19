@@ -1088,5 +1088,68 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "1a8704e5a0e14ff1",
+    "titulo": "Alcaldes de Puerto Montt y Puerto Varas exigen plan nacional de prevención de tornados",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tercera",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQT1JWU0NrZWZCa3BmUHJ6bjRNSWhJU1BFT2pib2l4THFMTHZxZ0VwS2pqdmpsUmpma3NTZmt3bTcyalNyUTF4WUFSWUpQeS15a2lSeFVwYUpkbHVHeldCVmppV2pvLVJ3dUNCa2ZDUVAweUYwQU9HbVdSM2RzUGdsY3NlM0dvMGh1TkRwZlNKekx5NlZpVEJGT2kzNWdmWndtcFFnQXFkbjhGamJtS05fb1RiQzllU2RZX20ySUhBaXJ5Ul8xb0JIeXFMb3pBcFJtRFoySTkxVndLUXdxSkRzcU9Qblh1dmhpWHNQbVdn0gGPAkFVX3lxTE9kR1M5OEo3YXBnUFphS2JYU1MyZFpNT2V0YnVWVml3d2RLd2Ytd3drYTFwdWZzVHdLdVV5MUk2VmZ5cEl0bS0tYjVhX1NNSUtuM3lqMHczQ1dlNTlYRnNUVWxhcG5KY3M3UGl1a1VMaFdCM0MzajVVSmpreFFBdG8xOEZTRlA0STQwdXpBYUVZZ1R4ZlBUTXhEdWxOUU5CM3dBV2tPSkJWVXlkOHdySGVNdlZIMmRnNmhJLXl6RjlsdTM5SHpnSjNkR2NscWpqX3BwcEdsMHRYTXBpVmNRTGliSzAtNzRJSlZXVm5NbGFyVUY3V0kxR3gzb3NHdXRZZl9fZDFwWl9BM09lUXYwcEk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T20:48:31.000Z",
+    "detectado_en": "2026-12-19T21:06:50.143Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "5f17070c958db563",
+    "titulo": "Entregarán bonos de hasta 1,5 millones de pesos para damnificados por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Meganoticias",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN0wtQ2VhRlhOY0Z4bEdMeVUxOWZWbzZvUkxZUTN3SFhWM3otbEJTcFp4SXd3ejRUNk9GVnd3RHpPelFlTEF5cnBzNFI5el96VVVKYVROSzc0Q1BvMDFURnB0UDEyRGFULW41VUc5aHBabTg5NXFESG9YYnpPdjNZcGtmMXJQQU5QRlZsZERvN3FoMC16QlNaNWpKV2FURjZhUllaX09LOXB6WEg1cXVfdm8zRXREQzk1VC03Rkdad25xN2ltMlRwd2YyZ0pBOUg3aE1FY3BEek9WN1JmWkHSAeMBQVVfeXFMUG1WQTYwYi00aUJwTlZxSUdPRGlvOEZSTDZ4TzFhLUZtUVlaS21uSDA1Q1kzSThLM1B2bjYwMWFRb1h5Wm1QME5hR3FETUFfbFEzYkxTY2oyM2R1WHZac0p0YURaejZuZy1SUzJzclFXbU9uSkZnaEczZkwwNzJDcWFhUXVsVkJrYTkteWlOcU5yOTF5TDI1ZVMzTTRNMzhTby1taGlmMkE3RFRZYUp5VndLRnYxcXVhdXRBZHVVLVlaOWZ1WUdOWGd4OEY0blBxd3JOOEMySElENnBIMC15dTJiYVk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T20:48:00.000Z",
+    "detectado_en": "2026-12-19T21:06:50.143Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
