@@ -29,5 +29,67 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "398207602817f660",
+    "titulo": "Municipalidad de Puerto Varas conforma mesa de trabajo público-privada",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdklMOTliYXc1b1B4Z3dLbFpaVkc2ZktzQmxSVEhLX25VTVY3amRVc1h3VmUzekVKNEtxRUhmWkktY2swZC1MTmhUblF1dWlYeWVLUjVsckZpbVFpc2N0NjhQeDJIY0VBc2hqaVkwSWZNSkNkZVNOaTUzanFDWC15NEQ0V1JWYWhaSUdxbGNxbl9JR0tJQlBhV29QLXdIemZURGZlSjNWaVpzUnFRNEhCMzVmcVB1Y0NQVXRmRF9ZcXFVNWoteXBwVFFUblZLb3RaOVlDbGFVczZyMXNtV2JKckYtWGx2NU5ESmk0b2hNS1hWMFZWTEE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T09:30:00.000Z",
+    "detectado_en": "2026-12-19T10:56:01.270Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "953a65566f47ff8c",
+    "titulo": "Frutillar inició cuatro obras en salud, deporte y sedes sociales",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa2ozdExIY2gtNk9IbEVTdndWLWFaWFZnM1cwTGR0NTgwT2RrWS1jR0txM2o3aFBmQ1VGU3N2QjRYQktiQkdOZkxpUkdubU0yYTV1V0YySVhpQzFGT1BZUTNhRUR4ektjUkEwWWlkRmdrcUk1N09UTUl5TklHVVo1TzRUTmgwWkU0RVU4cmc4QkcwSlNMLU1zZzRIWjdMN1pKTTJHbWxKNVlTZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T09:27:00.000Z",
+    "detectado_en": "2026-12-19T10:56:01.270Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
