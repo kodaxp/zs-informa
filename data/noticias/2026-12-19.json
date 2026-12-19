@@ -585,7 +585,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUhicDV4ZDNPUnJOblE5WlZZUE00U2hlQ1k1alMwRWhVQjh0bDYzS2hKQm42dnRaTFZhX2tPaC1WT1N6VUhGMU9zcDVnOWtnajdCQkZyQnRZTTEzSjBLc2pGLUp3cXdUeU9TR05kS1pNemx2ZFFGMzl5a0JFN3dVTDlMMnpTWHBEY2dqdnhQcExDTXRQaDRiMXhhU29WcGIxQXpJM2FaRWh3N0JYOVJMNWR3d1I?oc=5",
+        "titulo": "Concejo Municipal aprueba adjudicación para renovar el techo y piso del Arena Puerto Montt"
+      }
+    ]
   },
   {
     "id": "d621ba5f471bdaca",
@@ -683,5 +692,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "13c263128f216458",
+    "titulo": "Concejo Municipal aprueba adjudicación para renovar el techo y piso del Arena Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaUhicDV4ZDNPUnJOblE5WlZZUE00U2hlQ1k1alMwRWhVQjh0bDYzS2hKQm42dnRaTFZhX2tPaC1WT1N6VUhGMU9zcDVnOWtnajdCQkZyQnRZTTEzSjBLc2pGLUp3cXdUeU9TR05kS1pNemx2ZFFGMzl5a0JFN3dVTDlMMnpTWHBEY2dqdnhQcExDTXRQaDRiMXhhU29WcGIxQXpJM2FaRWh3N0JYOVJMNWR3d1I?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T17:37:26.000Z",
+    "detectado_en": "2026-12-19T17:46:51.497Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "35a87ab862cc7cfa"
   }
 ]
