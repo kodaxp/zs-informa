@@ -1859,5 +1859,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "1969e984571ff078",
+    "titulo": "Pronóstico del tiempo en Puerto Varas para este sábado 19 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUUNCOE81MkdnWHJVZWNhSUp4cTJhTFl1Q2JPMzBXWmJzXzV3c3JZN2dqWm1mbER4WUZsYXpzenJXenQ2WEFTTHlVV0ZNY0YyczZoVm4zLW5sa1RSSTZYRl9RcjMtZ0tWS3plTU1DbGd2MkZjaXllWl9zSzN1RGFId0ZOamw2VHdCNHAxelpneHdqT29pWXlWMExKd3NXV29NNGJ3b19nWHNWX3ZtZ2ltcnhUZkVFLTYxaUNiOURoMjR5NWtmMHJn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T02:04:33.000Z",
+    "detectado_en": "2026-12-19T02:14:54.627Z",
+    "vigente_desde": "2026-12-19T03:00:00.000Z",
+    "vigente_hasta": "2026-12-20T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
