@@ -412,5 +412,36 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "6cec6142cdffb7af",
+    "titulo": "Alcalde de Puerto Montt propone Política Nacional de Tornados tras daños",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "UCV radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZHJ2eG1ILW9yUHpkZXJucTV3SHhmc1FBcEF4c29ZVElJVU01YjlaTVE1RXV3dDBzVTQ4ZFpmQ2dqb3Y1R3VsOFhvMnBCdHNqU2V0eFd4aFZSM2VFTnNwLU9Bb0JxLUtPeW5LMFRxQkNhYW9TampTaHdBejJxQjg1ZTllZnJCT1VjOF9XVDlBb3dYMzZuOXh3djc1bDNzdVhMM2gyVg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T16:01:25.000Z",
+    "detectado_en": "2026-12-19T16:06:21.612Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
