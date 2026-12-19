@@ -864,5 +864,36 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "dc092120caf94373",
+    "titulo": "Puerto Montt: Gobierno apura tarjeta de 50 UF y bonos para afectados",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTVdtUVdOSVljUUc1U3M2bEpIMGY0VG5VVjNGSE1RVzBKV2tGU3hSbmdJM2t4bkJnNFNwOC1oY3RsdFRINXZZMU54bVNPSzU1MnphVlZ2SjRqUmhMZWcyam1ZOGVFeDBXS2I4cS14QktwYXkwSUhvSS1pTHZyQVZXOGJ6d09jbEFYTVBqZzU5MGdza3BDSjU0ZGsyNkdWd1JkYXYxbHR2ckp6dmJpVWZRemR6eGRSTmQyd2g0YzA5ak40RkhrRW5JY3pkeWZOb0RRYU5hbnJaMmVYOUNyUVVVdXJFNNIBjAFBVV95cUxPd0lJNU5lREpsX1ROeExFUmt6bnh6Q0ZPMkdjeGFIbFYwVVd0aW9NNVRWM0V6a3JBQ01RSE41NGZzOTVzazVtRmZ5bi1vOWhRQWJreng2ZnBxTzBnMjF2RUxScm5lbzluYnE5MlVCdlRyZTV3WHYwTjc2Y0ZWMHBHYjRtbWlrOHJBNkFVcg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T18:30:00.000Z",
+    "detectado_en": "2026-12-19T18:46:46.721Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

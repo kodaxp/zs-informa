@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred mantiene alerta roja por tornado en Puerto Montt",
+  "titulo": "Senapred mantiene Alerta Roja en Puerto Montt por tornado en Mirasol y Puerta Sur",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Se aplica la ficha FIBE y se despliegan equipos municipales, de Carabineros y del Ejército en labores de remoción de escombros y reparación de techos, además de anunciar bonos y tarjetas de materiales. Lo informaron autoridades de Gobierno y municipales.",
+  "resumen_actual": "Senapred mantiene la Alerta Roja comunal tras el tornado que afectó a 81 viviendas y dejó tres lesionados. Equipos de emergencia, Carabineros y el Regimiento Sangra realizan labores de remoción de escombros y reparación de techos. El Gobierno y el municipio anunciaron la entrega de un bono y tarjetas de materiales para los damnificados.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -353,6 +353,14 @@
       "texto": "Anuncian tarjetas de 50 UF y bono de ayuda tras tornado en Puerto Montt",
       "fuente": "Paislobo Prensa",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HSFZSdVFiOThsWF9mLTNoUlNqbjg1ckxnZ19Ca0hQZDNWYWR6dkk4MGJ0czZrU3YzbE1RN1lEdGYySWIwcGRHSWpIMXlhWHZBUTgtbW9BUzV5YlN1UlRnQWIzbk1lR1A3MUJyMDRUc1hTRkx2cVhRdg?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-19T18:30:00.000Z",
+      "texto": "Puerto Montt: Gobierno apura tarjeta de 50 UF y bonos para afectados",
+      "fuente": "Cooperativa",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTVdtUVdOSVljUUc1U3M2bEpIMGY0VG5VVjNGSE1RVzBKV2tGU3hSbmdJM2t4bkJnNFNwOC1oY3RsdFRINXZZMU54bVNPSzU1MnphVlZ2SjRqUmhMZWcyam1ZOGVFeDBXS2I4cS14QktwYXkwSUhvSS1pTHZyQVZXOGJ6d09jbEFYTVBqZzU5MGdza3BDSjU0ZGsyNkdWd1JkYXYxbHR2ckp6dmJpVWZRemR6eGRSTmQyd2g0YzA5ak40RkhrRW5JY3pkeWZOb0RRYU5hbnJaMmVYOUNyUVVVdXJFNNIBjAFBVV95cUxPd0lJNU5lREpsX1ROeExFUmt6bnh6Q0ZPMkdjeGFIbFYwVVd0aW9NNVRWM0V6a3JBQ01RSE41NGZzOTVzazVtRmZ5bi1vOWhRQWJreng2ZnBxTzBnMjF2RUxScm5lbzluYnE5MlVCdlRyZTV3WHYwTjc2Y0ZWMHBHYjRtbWlrOHJBNkFVcg?oc=5",
       "nivel": "medio",
       "oficial": false
     },
