@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred mantiene alerta roja en Puerto Montt por tornado",
+  "titulo": "Senapred mantiene alerta roja por tornado en Puerto Montt",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Anuncian tarjetas de 50 UF y bono de ayuda tras tornado en Puerto Montt",
+  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Se aplica la ficha FIBE y se despliegan equipos municipales, de Carabineros y del Ejército en labores de remoción de escombros y reparación de techos, además de anunciar bonos y tarjetas de materiales. Lo informaron autoridades de Gobierno y municipales.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -355,9 +355,17 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HSFZSdVFiOThsWF9mLTNoUlNqbjg1ckxnZ19Ca0hQZDNWYWR6dkk4MGJ0czZrU3YzbE1RN1lEdGYySWIwcGRHSWpIMXlhWHZBUTgtbW9BUzV5YlN1UlRnQWIzbk1lR1A3MUJyMDRUc1hTRkx2cVhRdg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T18:30:26.000Z",
+      "texto": "Alcalde de Puerto Montt pide medidas al Gobierno tras tornado",
+      "fuente": "Radio Pauta 100.5",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaV9rbURpcmRNVXFLeUkxanNvR3RGSF80MzJEWjE0bWcxamhoN01lQVVPMXBSdlJtcVU5YkV3dGhWQzBZUG9BRG9OOHRTT1JZWXhORld5WkRnaGtWSW5LZ2tiMHlSQVJLZjE3anVKTWZiM09VOGJoTWJ5a0RjM3R3RktTcjM4V3N5aDg3bGJFMEd5b2JuMU84Uk92VXJvbFRRRm1SSDNXRWRHRkxrTFBkN0d6dHg2cFQ0OHgzZV9iT0kycjRZS0xYUnBtbDgyM1pHQW8zOS1yR2NGd1pmVVFOa2E4RXdhbno2WGk0Qg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-19T15:06:00.000Z",
+  "actualizado_en": "2026-12-19T18:30:26.000Z",
   "fijado": true
 }
