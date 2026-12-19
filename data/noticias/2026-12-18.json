@@ -1566,6 +1566,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnRZM3REaHVSMjJTTzZHeXNiUDRJS0ZyY2ZNb3lja0tYQU5RM2dJY0VNbkdXS0lLRHNmV1l4ZkNtdW52NXZ1VzJxdi1JZENIdVFjYmpNbmpFNWtKWXRtb2l0RmZhRE9BUzY4RzVVTEdYTkY4TTBiQW9BUGpFY2JhV0dQWGlxRW5aNk5fUTBRbHBZU2ZqOG5KYlNqQW1LUDZjUXlLQzBJLWlqYmMtSU80U09vSlJES3Q0QXpGbE1xdnY?oc=5",
         "titulo": "MeteoChile eleva a EF1 el tornado de Puerto Montt: vientos de hasta 177 km/h dañaron 80 viviendas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbVNpSEl5dHpob0loX0htLUlpTEQtLU9KbnBrX3NYcFhhTm9Qc0hzMXN3WFdNMDBwZlQtczd4T2RpdmVyVXVyX2p3cFBDVi1fNzZfckZoSWFFRXppLXM4Qm9xTDQtbXRvbzNxV1FtQW1Zc0JHN05lbk9uZ01OdTVDX1hYYy01QllWS1V1NGFUYWNtTVVqOEZjOA?oc=5",
+        "titulo": "Meteorología elevó a categoría EF-1 el tornado en Puerto Montt con vientos entre 138 y 177 km/h"
       }
     ]
   },

@@ -256,5 +256,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "5c7e91639c454823",
+    "titulo": "Presentan 20 nuevos buses eléctricos para el transporte público de Puerto Montt",
+    "resumen": "El Ministerio de Transportes y el Gobierno Regional presentaron 20 nuevos buses eléctricos para Puerto Montt, financiados mediante el programa Renueva Tu Micro. Doce máquinas se incorporarán a la Línea 1 hacia Alerce y ocho a la Línea 4 entre Chinquihue y Pelluco.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/presentan-20-nuevos-buses-electricos-para-el-transporte-publico-de-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T14:21:18.000Z",
+    "detectado_en": "2026-12-19T14:26:13.892Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
