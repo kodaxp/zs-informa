@@ -1151,5 +1151,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "c776db6be08fc9ed",
+    "titulo": "Licitación para mejorar ruta El Tepual de Puerto Montt será publicada el 30 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnhQSzdQOWpjZlVfOGlLUkowV3dMRWhrQXU0RzNwSGlWRkVpRHJLNTJLYk5qbzAxSkdMd0JFaHhNTW9TbzRGSENFajlkbXE0NmZScTBRWXlISkRpYkVkOVphVW8yTTRLSlR2dkhTemlESm5GbDg3VkNUMGd6RVM0NmdxVHZXU0FDLW1IcG54a3NLbmhpZWV2cFlB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T22:12:07.000Z",
+    "detectado_en": "2026-12-19T22:16:52.867Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
