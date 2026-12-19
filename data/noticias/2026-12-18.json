@@ -1787,7 +1787,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Electronico ELGONG.CL",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcDJkQkxLSnlnMlVFNVJEcTNTemdFRXhNazNXSG9oY1RZcGhsZGpNZ3hyWk9CTGdzckRfanFINTBJWEtkU19MRUVZTDZvcXhLUFZhdGJCY0JLU3Jjc0hDbFpOR2NLQWx5TGpMc2lYdVRHZ3FnOGNhbFFDM3FiU1Z4Q01ESXJWT0ZpUUQtWm1sZnJmeUFobTZENzlUdUtDUl9oMFRSLWRiVk5XRHBld29sdmVlWjlrOWZDWnBfT1huaEdZNk5VWGRZRWJpcnM5ZlJiX25pRXpyU1VUbFpFdlJySA?oc=5",
+        "titulo": "Cámara Chilena de la Construcción y Club de Leones donan materiales para reparar viviendas afectadas por tornado en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "889a6fe3591b0fe3",
