@@ -2,7 +2,7 @@
   "id": "e-60dff932bd0e5542",
   "tipo": "alerta",
   "categoria": "emergencias",
-  "titulo": "Invaden playa Mar Brava de Carelmapu, Maullín, con mil ejemplares de fragata portuguesa",
+  "titulo": "Prohibición de baño en playas de San Juan de la Costa y Maullín por fragata portuguesa",
   "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
@@ -18,7 +18,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Policía Marítima detectó unos 160 ejemplares de fragata portuguesa en Playa Maicolpue Central, Sur y Pucatrihue, en San Juan de la Costa. Personal ejecutó protocolos de recolección mientras la Seremi de Salud evalúa medidas sanitarias adicionales. Se instruye a la comunidad no bañarse ni tocar los ejemplares, estén vivos o muertos.",
+  "resumen_actual": "Se prohíbe el baño en tres playas de San Juan de la Costa y se detectaron ejemplares en Carelmapu, Maullín. La comunidad no debe bañarse ni tocar los ejemplares, estén vivos o muertos. Lo informó la Policía Marítima y la Seremi de Salud.",
   "cita_oficial": "No te bañes ni juegues en el agua si se detecta la presencia de esta especie",
   "actualizaciones": [
     {
@@ -36,10 +36,18 @@
       "url": "https://www.elcalbucano.cl/2026/12/avistamiento-y-hallazgo-de-fragata-portuguesa-en-playas-de-maicolpue/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T13:30:59.000Z",
+      "texto": "Prohíben el baño en tres playas de San Juan de la Costa por fragatas portuguesas",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWtkbkJzYmk0SGhtbHo1ZmszYmJrMDFGUU5qY0ptM0hxR0NVcktsV1JFY1Y4cnpPcXNBWlNyWEZhRmhOclV2UWpQanNSX296RW1SRHh1aWY2NnpkOENEY3c4eGhHdDFtbDRndlROdjRha0lXMUJTbXoyTXpKRGFqVzg2RjZVTG1HUVJYb2d6VXB4emI4OXQtaXh2WFMwQmgtQVBlVTJjTkthV2tueS1hSHZmYUV4UEVack9OSUhn?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-16T21:11:58.000Z",
-  "actualizado_en": "2026-12-18T16:36:25.000Z",
+  "actualizado_en": "2026-12-19T13:30:59.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-17T21:21:25.232Z"
 }

@@ -194,5 +194,36 @@
       "alcance": 2
     },
     "duplicada_de": "04b806c01bc86ac1"
+  },
+  {
+    "id": "56fed1633024ccd0",
+    "titulo": "Prohíben el baño en tres playas de San Juan de la Costa por fragatas portuguesas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMWtkbkJzYmk0SGhtbHo1ZmszYmJrMDFGUU5qY0ptM0hxR0NVcktsV1JFY1Y4cnpPcXNBWlNyWEZhRmhOclV2UWpQanNSX296RW1SRHh1aWY2NnpkOENEY3c4eGhHdDFtbDRndlROdjRha0lXMUJTbXoyTXpKRGFqVzg2RjZVTG1HUVJYb2d6VXB4emI4OXQtaXh2WFMwQmgtQVBlVTJjTkthV2tueS1hSHZmYUV4UEVack9OSUhn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T13:30:59.000Z",
+    "detectado_en": "2026-12-19T13:36:18.501Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-60dff932bd0e5542",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
