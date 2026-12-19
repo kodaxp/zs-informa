@@ -1057,5 +1057,36 @@
         "titulo": "Vecinos de Osorno acusan daños en casas, cortes de luz y contaminación acústica por obra habitacional"
       }
     ]
+  },
+  {
+    "id": "36fe0619e65578e4",
+    "titulo": "Obras del nuevo Hospital de Puerto Varas alcanzan 62% de avance",
+    "resumen": "El biministro de Obras Públicas y de Transportes y Telecomunicaciones recorrió el recinto y confirmó que la entrega está proyectada para marzo de 2028. El proyecto duplicará la capacidad de resonancia, incluirá un helipuerto e informó que el incendio registrado en diciembre no generó daños estructurales.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/autoridad-revisa-obras-del-hospital-de-puerto-varas-que-registra-62/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T20:52:57.000Z",
+    "detectado_en": "2026-12-19T20:56:46.409Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
