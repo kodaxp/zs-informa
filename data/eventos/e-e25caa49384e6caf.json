@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja ochenta y una viviendas afectadas en los sectores de Mirasol y Puerta Sur y tres personas lesionadas. Se aplica la Ficha Básica de Emergencia y se despliegan equipos municipales junto al Ejército para labores de reconstrucción. Lo informó Senapred y el municipio.",
+  "resumen_actual": "Anuncian tarjetas de 50 UF y bono de ayuda tras tornado en Puerto Montt",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -347,9 +347,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/tornado-en-puerto-montt-minvu-compromete-tarjetas-para-comprar-materiales-antes-de-navidad.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T15:06:00.000Z",
+      "texto": "Anuncian tarjetas de 50 UF y bono de ayuda tras tornado en Puerto Montt",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HSFZSdVFiOThsWF9mLTNoUlNqbjg1ckxnZ19Ca0hQZDNWYWR6dkk4MGJ0czZrU3YzbE1RN1lEdGYySWIwcGRHSWpIMXlhWHZBUTgtbW9BUzV5YlN1UlRnQWIzbk1lR1A3MUJyMDRUc1hTRkx2cVhRdg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-19T00:48:37.000Z",
+  "actualizado_en": "2026-12-19T15:06:00.000Z",
   "fijado": true
 }

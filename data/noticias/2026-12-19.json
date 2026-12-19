@@ -319,5 +319,36 @@
       "alcance": 2
     },
     "duplicada_de": "4fba8c786376af9d"
+  },
+  {
+    "id": "5e383c6ecdbc8603",
+    "titulo": "Anuncian tarjetas de 50 UF y bono de ayuda tras tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HSFZSdVFiOThsWF9mLTNoUlNqbjg1ckxnZ19Ca0hQZDNWYWR6dkk4MGJ0czZrU3YzbE1RN1lEdGYySWIwcGRHSWpIMXlhWHZBUTgtbW9BUzV5YlN1UlRnQWIzbk1lR1A3MUJyMDRUc1hTRkx2cVhRdg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T15:06:00.000Z",
+    "detectado_en": "2026-12-19T15:16:14.689Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
