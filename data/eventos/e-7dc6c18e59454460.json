@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Corte de luz en sector Mirasol, Puerto Montt",
-  "estado": "seguimiento",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -71,6 +71,7 @@
   ],
   "creado_en": "2026-12-16T14:45:03.000Z",
   "actualizado_en": "2026-12-18T14:04:58.000Z",
-  "fijado": true,
-  "hasta": "2026-12-22T02:59:00.000Z"
+  "fijado": false,
+  "hasta": "2026-12-22T02:59:00.000Z",
+  "finalizado_en": "2026-12-19T14:06:21.957Z"
 }
