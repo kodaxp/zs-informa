@@ -225,5 +225,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "e0cd44638ff1d38c",
+    "titulo": "Ever Alejandro se presenta este sábado en Dreams Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYmJERzB3NXRXSHJQWUpmNTRYbDR1ZGo5dVZpTFRHTnRZR1gydUdXdlhCZmdFdmdmd0I2clRVZVE0aEVNbVVHb0gxYkdBTUlSYkFpdllfbC1hZUgzaUNyVXJtS1g1TmdiVVhpZUw2ZURRaV9xcV9paDYybkcwZU9IbWVQRXktZVg3ZzJMSU1oZmxGbFNjQThGZ3QtNnF2OW1CV0doS0Nfbi1VODJobVBCX1RIVVdvWmo2d2dpa0JMek1Za0FtR1VMeNIBzgFBVV95cUxNMF92YTFsaG1pblNrNEt4WklVcDZibzdGT01KVkhWR0JSdXV0R0h6UTNrbGlld1BNN1ZlbEZ0RkhHNmtRemY4RzItb3RCcnhJNC00eDBRREtDQmNvTGxNeExwS19QN0hqSU01ZFZBdGF6SXFPVHFKVW1jYThZajM1UUJMNWp0Tmxkb2ZYR0pVdzNZbHE3c1ViTEkxNE1jeE5QZTV3bkZhd2xGVUtfemVOd2dnM0x3dUlaN2ljY0RWb1cwMDJuWm5VUlc1THE5QQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T09:23:00.000Z",
+    "detectado_en": "2026-12-19T13:46:03.530Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
