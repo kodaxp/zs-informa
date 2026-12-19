@@ -724,5 +724,45 @@
       "alcance": 4
     },
     "duplicada_de": "35a87ab862cc7cfa"
+  },
+  {
+    "id": "766493c34df5fe1e",
+    "titulo": "Amplian prohibicion a siete playas de Chiloe por fragata portuguesa",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT3U2cnNqRDRQZVhCMUREVFk3dVpqdkpHVnR6bUdaTnloMjVTcGFLd2p2YmRfcllzZ0pvWi16aVlEWVRfS2FCbTNkV0FJb0k0SUVHeXZmMUNGOU5BYkhBNDlXMjVZYWdETnF0ZzRHNEJPVXlFWlV6ZmtKYWkwV2dOdWJLc3o2MWc3YjF2bnFGQ0pVZ0FvckE0N0J1LWlMRHJPTGFjREJYOXI4Ykg4bnNJ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T17:47:06.000Z",
+    "detectado_en": "2026-12-19T17:56:49.476Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-60dff932bd0e5542",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]

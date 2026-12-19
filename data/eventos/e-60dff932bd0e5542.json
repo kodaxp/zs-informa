@@ -2,7 +2,7 @@
   "id": "e-60dff932bd0e5542",
   "tipo": "alerta",
   "categoria": "emergencias",
-  "titulo": "Prohibición de baño en playas de San Juan de la Costa por fragata portuguesa",
+  "titulo": "Prohibición de baño en siete playas de Chiloé y San Juan de la Costa",
   "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
@@ -13,12 +13,22 @@
   ],
   "comunas": [
     "maullin",
-    "san-juan-de-la-costa"
+    "san-juan-de-la-costa",
+    "castro",
+    "ancud",
+    "chonchi",
+    "curaco-de-velez",
+    "dalcahue",
+    "puqueldon",
+    "queilen",
+    "quellon",
+    "quemchi",
+    "quinchao"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La medida afecta a Maicolpue Central, Maicolpue Río Sur y Pucatrihue tras detectarse 160 ejemplares. Se instruye no bañarse ni tocar los organismos. La Seremi de Salud informó la prohibición.",
+  "resumen_actual": "Afecta a visitantes y residentes de las zonas costeras por presencia de fragata portuguesa. La Seremi de Salud prohibió el baño y actividades recreativas mientras persista el fenómeno. Se instruye no bañarse ni tocar los ejemplares, según informó la Seremi de Salud y medios locales.",
   "cita_oficial": "No te bañes ni juegues en el agua si se detecta la presencia de esta especie",
   "actualizaciones": [
     {
@@ -52,10 +62,18 @@
       "url": "https://clgmedios.cl/regional/seremi-de-salud-restringe-actividades-en-tres-playas-de-san-juan-de-la-costa/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T17:47:06.000Z",
+      "texto": "Amplian prohibicion a siete playas de Chiloe por fragata portuguesa",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT3U2cnNqRDRQZVhCMUREVFk3dVpqdkpHVnR6bUdaTnloMjVTcGFLd2p2YmRfcllzZ0pvWi16aVlEWVRfS2FCbTNkV0FJb0k0SUVHeXZmMUNGOU5BYkhBNDlXMjVZYWdETnF0ZzRHNEJPVXlFWlV6ZmtKYWkwV2dOdWJLc3o2MWc3YjF2bnFGQ0pVZ0FvckE0N0J1LWlMRHJPTGFjREJYOXI4Ykg4bnNJ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-16T21:11:58.000Z",
-  "actualizado_en": "2026-12-19T16:52:58.000Z",
+  "actualizado_en": "2026-12-19T17:47:06.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-17T21:21:25.232Z"
 }
