@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en sectores Mirasol y Puerta Sur, Puerto Montt",
+  "titulo": "Tornado en Mirasol y Puerta Sur, Puerto Montt",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El paso de un tornado categoría EF1 dejó cerca de 80 viviendas con daños, una persona lesionada y cortes de suministro eléctrico en Puerto Montt. Las familias afectadas recibirán un bono de reconstrucción y asistencia técnica, según informaron las autoridades locales. Equipos de emergencia y el municipio coordinaron albergues y trabajos en terreno.",
+  "resumen_actual": "El paso de un tornado categoría EF1 dejó decenas de viviendas con daños en los sectores de Mirasol y Puerta Sur, además de cortes de electricidad y personas lesionadas. La Dirección Meteorológica actualizó la intensidad del fenómeno tras una inspección en terreno. Las autoridades coordinaron albergues y la entrega de bonos de reconstrucción para los afectados, según informaron el alcalde Rodrigo Wainraihgt, el diputado Mauro González y la Dirección Meteorológica de Chile.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -343,9 +343,17 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVFNYTVA4YkNCMXFJYVEtY0hWcGpaYUpuTXNicnVYTUNDWWlxSk5fel9JVTBRM0ZIdlV3UkREVVpDamRnWmpRQ2NXb0hLOFpSV3FSUGw3UXh6T0ZHdjB3cHJLYS1wVldLYXlyZ2JPenJocFliUWJDNVh3WGRIeVZFQ0tuTFdEaVJBYVA3TXZ2aGNOYjZWR2g2aXp2WXdsR25QRkJ4LXBtNG5IMjlqM2pNNXhzM3hkSHhWaWdVcWo0RlFpVVBQUjY3ejRYUWk5bVRSQ2FlU0N1clh2RWVUUVAzOVRJWQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-19T11:18:32.000Z",
+      "texto": "Meteorología eleva intensidad del tornado de Puerto Montt a 177 km/h",
+      "fuente": "Publimicro",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRTJWLU9HelFuS01VNXpVcU1qdTRKT2dDNDV5MXpwOUhnaWVOSHJMZHZqYTdCV0FEMXRvZzJOSTFodE5GYzNoR3ZTVFUzRk5VU0U0OHNFelI4SlhlMlpoUVFkOVJTLTAxMDNHUlV6b0VlNEVqWFhEczhQZlRFQks0RlVwWnFjdGw4bkN4TUZZRjFLaTNxbW9INWx1d3laM1N2YnZ2YTl0dkotcGpseWR5M3ZHakY0VTItd3pHVlNPNmxvaGVLTi0tSGpQZjdEeHhPR1BaakRmbHlIcHFOdW1mS2RFdw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-19T09:25:23.000Z",
+  "actualizado_en": "2026-12-19T11:18:32.000Z",
   "fijado": true
 }
