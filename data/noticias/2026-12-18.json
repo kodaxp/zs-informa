@@ -1788,5 +1788,36 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "889a6fe3591b0fe3",
+    "titulo": "Meteoróloga detalla pronóstico de precipitaciones en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Megatiempo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGlvZW5KQnc1M0hUN0ljak50Ukdxc2hTVmJZUHBJc1c0ZXc5ODA2Tk5aSHh1dHpZczE5SW9iX3JmLXFIRkRhbTlpVHdzaHBDd2hqV1l6TGh0bkdsNEZaQ09kSS1yVjFwRTNZdHBZYXFBR3pLX043eDdyNW0zWF9yZVRfaXJaNWJNZzdnR1dhblhhekpzOUp1ckhiNA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-18T16:04:00.000Z",
+    "detectado_en": "2026-12-19T00:14:37.825Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

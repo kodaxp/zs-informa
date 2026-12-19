@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El paso de un tornado categoría EF1 dejó cerca de 80 viviendas con daños y un corte eléctrico preventivo que afectó a miles de hogares. El municipio habilitó un albergue en el Liceo Comercial y coordinó ayuda para cubrir techos ante las lluvias. Las familias afectadas recibirán un bono de reconstrucción y asistencia técnica, según informaron las autoridades locales.",
+  "resumen_actual": "La Dirección Meteorológica de Chile actualizó la clasificación del tornado registrado en los sectores de Puerta Sur y Mirasol, alcanzando la categoría EF1 con vientos entre 138 y 177 km/h. La modificación se realizó tras una inspección en terreno y el análisis de los antecedentes técnicos.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -309,6 +309,14 @@
       "texto": "Familias afectadas por el tornado en los sectores Mirasol y Puerta Sur recibir%an un bono de reconstrucci$n de hasta un mill$n y medio de pesos. La medida fue gestionada por autoridades locales y se complementa con tarjetas de materiales y asistencia t%cnica. Lo informaron el alcalde Rodrigo Wainraihgt y el diputado Mauro González.",
       "fuente": "El Calbucano",
       "url": "https://www.elcalbucano.cl/2026/12/alcalde-wainraihgt-y-diputado-mauro-gonzalez-gestionan-bono-de-reconstruccion/",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-18T16:04:00.000Z",
+      "texto": "Meteoróloga detalla pronóstico de precipitaciones en Puerto Montt",
+      "fuente": "Megatiempo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOGlvZW5KQnc1M0hUN0ljak50Ukdxc2hTVmJZUHBJc1c0ZXc5ODA2Tk5aSHh1dHpZczE5SW9iX3JmLXFIRkRhbTlpVHdzaHBDd2hqV1l6TGh0bkdsNEZaQ09kSS1yVjFwRTNZdHBZYXFBR3pLX043eDdyNW0zWF9yZVRfaXJaNWJNZzdnR1dhblhhekpzOUp1ckhiNA?oc=5",
       "nivel": "medio",
       "oficial": false
     },
