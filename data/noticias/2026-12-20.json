@@ -649,5 +649,36 @@
       "alcance": 2
     },
     "duplicada_de": "df308a7074a792b5"
+  },
+  {
+    "id": "fd00c65a440e05ed",
+    "titulo": "Choque entre furgón argentino y automóvil deja cuatro heridos en Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2xBeHE2aGgxT2F1c0IxbzNDeGRXTjY2aG4yZDFTc3RiUENMRjJEV2ZnZWh4UWYtZ2h2ZzIyNkF0Tk9Gdk5KT0ltQlRSRDFySXkwd0ZvQ2tMM3hQV3ZoVUJsLUctSVlmdDB5ckxLMGtyVWtGRW5NVEpXZVg3Ti1GNk0tTUZKS0lUcjh4UV9odzA3TTJtc1pxNjBvWW0teVRHdDRIdko4WXRxZTRj?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T23:20:16.000Z",
+    "detectado_en": "2026-12-20T23:46:48.952Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
