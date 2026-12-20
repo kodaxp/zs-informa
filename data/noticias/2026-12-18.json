@@ -1101,7 +1101,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "noticiaslosrios.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPU0lQRGNUeFhwV0xCdmw3LURHZkN3ZVhhc014MmNSSWlSa216bVdXQVdsakY5aTBfSjhpc2toVjRYejNqNjB3eE1kdDFFM0tJNk9lYm90UjEzZndJQjA0dURNVGQyU1VnaDdCTF9NX3VmS1FhUl9LZm1XRk5PS3FVdndDLW1NY3RMc2xPN3NCMDRndEhlVHYtalNtZkUyVEhHNkJjV2hvMkFVa3d5Ny12QlZYR291MWRFa0RmaThuOXRoMGh2NVFGUGVpMWo2UFVLYzZmY0pCRFF3Vk5QNXVGdm5ucGdobW1BVjJwMFkzNWQxVlRvbjJSTmlB?oc=5",
+        "titulo": "Nueve días sin rastros de Cristóbal Arcos en Osorno: su padre revela que cámaras lo captaron caminando por la ribera del río"
+      }
+    ]
   },
   {
     "id": "d48822fbbe43f613",
