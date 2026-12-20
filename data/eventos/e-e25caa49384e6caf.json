@@ -3,7 +3,7 @@
   "tipo": "alerta",
   "categoria": "comunidad",
   "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
-  "estado": "seguimiento",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -399,5 +399,6 @@
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
   "actualizado_en": "2026-12-19T20:48:00.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-20T20:57:51.904Z"
 }
