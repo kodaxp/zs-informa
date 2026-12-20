@@ -259,8 +259,8 @@
   },
   {
     "id": "5c7e91639c454823",
-    "titulo": "Presentan 20 nuevos buses eléctricos para el transporte público de Puerto Montt",
-    "resumen": "El Ministerio de Transportes y el Gobierno Regional presentaron 20 nuevos buses eléctricos para Puerto Montt, financiados mediante el programa Renueva Tu Micro. Doce máquinas se incorporarán a la Línea 1 hacia Alerce y ocho a la Línea 4 entre Chinquihue y Pelluco.",
+    "titulo": "Nuevos buses eléctricos y trenes en Puerto Montt y Llanquihue",
+    "resumen": "Se suman 20 microbuses eléctricos para recorridos hacia Alerce, Chinquihue y Pelluco, junto con dos trenes nuevos para el servicio estival hacia Llanquihue. Doce máquinas se incorporan a la Línea 1 y ocho a la Línea 4. Las autoridades llamaron a cuidar los vehículos y aplicarán sanciones a conductores imprudentes. La información fue entregada por el Gobierno Regional, el Ministerio de Transportes y los operadores.",
     "categoria": "servicios",
     "nivel": "medio",
     "comunas": [
@@ -301,6 +301,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR0Y2dFBIa3IzYU1TZ2k0dUxCTjV4VmlrcEJuUkdkd3ZiSDdXX3B4WE1kS3IwQXFJYkh5NHRTdE1qeUZUUy1XZmpJN1VSeTBWOU9xUzRkZ2QwTEk5ZE80T3QwN2d2aVNabjl2U1JrMjkyNk05N24yb1QxWFJOTVpMR24zaTBPYjlOYkg2Mm40MFliSy1kVjFRcDFxWVI4Qzl5Vk5ua3JHZFpQdF9zMzhrcw?oc=5",
         "titulo": "Puerto Montt moderniza su transporte con 20 buses eléctricos y dos nuevos trenes"
+      },
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/19/buses-de-ultima-generacion-y-nuevos-trenes-buscan-fortalecer-la-conectividad-en-la-region-de-los-lagos.shtml",
+        "titulo": "Incorporan 20 nuevos buses eléctricos y trenes para fortalecer la conectividad en Puerto Montt y Llanquihue"
       }
     ]
   },
@@ -1222,5 +1229,38 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "3d6427e1e0e295a4",
+    "titulo": "Incorporan 20 nuevos buses eléctricos y trenes para fortalecer la conectividad en Puerto Montt y Llanquihue",
+    "resumen": "Puerto Montt suma 20 microbuses eléctricos para recorridos hacia Chinquihue y Alerce, mientras que dos trenes nuevos reforzarán el servicio estival hacia Llanquihue. Las autoridades llamaron a cuidar las máquinas e instaron a aplicar severas sanciones a conductores imprudentes. La información fue dada a conocer por el Gobierno Regional y operadores de transporte.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/19/buses-de-ultima-generacion-y-nuevos-trenes-buscan-fortalecer-la-conectividad-en-la-region-de-los-lagos.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T00:20:38.000Z",
+    "detectado_en": "2026-12-20T00:27:12.524Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "5c7e91639c454823"
   }
 ]
