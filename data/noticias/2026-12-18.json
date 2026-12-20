@@ -85,6 +85,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVGx2YndMSE1NRTM1aVVrTng1ZDhPWFIyTzZHWHI0clFOTEE1NTVqVENTbHllY0VzQUNLczJSV3NVX0tfcjdJUElWWE9vNWtIdnIwRURLWEtCVVpzVGFEV3E5MGZWZE1xZXFadjVVWFFYZGREb0F3SUh1MFp6Z1lRNU9ab3ptSm50aDFaWGl4eG9OYVFKR1RJOTNVN2RRRzhZNklkbzl5aGJ1cUFQLXc?oc=5",
         "titulo": "Tornado en Puerto Montt deja 81 viviendas afectadas y tres lesionados"
+      },
+      {
+        "id": "google-news",
+        "nombre": "https://estapasando.cl/",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUmJjVllHcW1qT2lmbVpDQnNDMVQ1ZVJaNDdYTVBsZzdIaFlkVnkzRGQxSGxob2NOZWJNeVcwdGg5X3VqNW8tQkxFS3B2TjJYRHVJcmJjdk5TeTdQQzFLSUdVczJmTXZ6Y0RvZjZmT3pGMmNzc09IRXZGX2pqcG96OVU4OHEwNWNycDVpeQ?oc=5",
+        "titulo": "Tornado en Puerto Montt deja 81 viviendas afectadas"
       }
     ]
   },
