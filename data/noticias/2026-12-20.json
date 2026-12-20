@@ -456,5 +456,68 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "523980ac93de2c74",
+    "titulo": "Prohíben el baño en seis playas de Ancud por más de 2 mil fragatas portuguesas",
+    "resumen": "La Seremi de Salud de Los Lagos prohibió temporalmente el baño y las actividades recreativas en seis playas de Ancud tras detectar cerca de 2.240 fragatas portuguesas. La autoridad reforzó el monitoreo y advirtió que el contacto con la especie, incluso muerta, puede provocar lesiones graves y colapso cardiorrespiratorio.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/20/detectan-mas-de-2-mil-fragatas-portuguesas-en-varias-playas-de-ancud.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T18:01:39.000Z",
+    "detectado_en": "2026-12-20T18:35:51.865Z",
+    "vigente_desde": "2026-12-20T18:01:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-60dff932bd0e5542",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "6d6ff3276858a921",
+    "titulo": "Dos nuevos trenes refuerzan servicio Llanquihue-Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "llanquihue",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObE9ZaHVrcm5ib0V1NWJ4anRpcGtxTTdRYVNkQmNWcDRtNlMzdTMtRkhDYXh4ajZzYkF1OU1TWWhvMXFpRWJSWkhvdTc1QVdnXzJ6WWdtd3E5SEd5WERQYktfRVdHcE9hRUpOQ2hhUzVOUi1WbjhqM0NYZmhOeHdxOElHekQtQ2Jlbk5VWUpnUlpLMWU0bFdHRXJ1d1F6eXNPa2lMQ1pWNjNkY1NuMWZoRFktbnFGU2dkbGkwUTg2MkNkaHZ5NHlhbUdfNk9OQW1YR05FcEVoRFZHdlNzTEVYTmJ1aEHSAYwBQVVfeXFMTzl3TUZ0ck5wVG9PNGJPZGZjRC1MUkZFNlNPM2J5dTAwdFZOWFdjell6U3hrQTRLVFB3V3owUC1PWm9QMzR0Nms5NkVtd1FBdWpILUZSUmRycTI1MnFnZXVfd21BTFFDeW1NVnVUTkIxcXhTZHpVbllpa0hzZzhUSXRmdDV0VThjWGo0SGE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T17:37:00.000Z",
+    "detectado_en": "2026-12-20T18:35:51.865Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]

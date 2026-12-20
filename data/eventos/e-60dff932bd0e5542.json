@@ -2,7 +2,7 @@
   "id": "e-60dff932bd0e5542",
   "tipo": "alerta",
   "categoria": "emergencias",
-  "titulo": "Prohibición de baño en siete playas de Chiloé y San Juan de la Costa",
+  "titulo": "Prohibición de baño en siete playas de Chiloé y tres de San Juan de la Costa por fragata portuguesa",
   "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Afecta a visitantes y residentes de las zonas costeras por presencia de fragata portuguesa. La Seremi de Salud prohibió el baño y actividades recreativas mientras persista el fenómeno. Se instruye no bañarse ni tocar los ejemplares, según informó la Seremi de Salud y medios locales.",
+  "resumen_actual": "La medida afecta a los bañistas en las zonas costeras mencionadas ante la presencia de ejemplares de la especie. Se instruye a la comunidad no bañarse ni tocar los organismos, estén vivos o muertos. Informa la Seremi de Salud de Los Lagos.",
   "cita_oficial": "No te bañes ni juegues en el agua si se detecta la presencia de esta especie",
   "actualizaciones": [
     {
@@ -70,10 +70,18 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT3U2cnNqRDRQZVhCMUREVFk3dVpqdkpHVnR6bUdaTnloMjVTcGFLd2p2YmRfcllzZ0pvWi16aVlEWVRfS2FCbTNkV0FJb0k0SUVHeXZmMUNGOU5BYkhBNDlXMjVZYWdETnF0ZzRHNEJPVXlFWlV6ZmtKYWkwV2dOdWJLc3o2MWc3YjF2bnFGQ0pVZ0FvckE0N0J1LWlMRHJPTGFjREJYOXI4Ykg4bnNJ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-20T18:01:39.000Z",
+      "texto": "La Seremi de Salud de Los Lagos prohibió temporalmente el baño y las actividades recreativas en seis playas de Ancud tras detectar cerca de 2.240 fragatas portuguesas. La autoridad reforzó el monitoreo y advirtió que el contacto con la especie, incluso muerta, puede provocar lesiones graves y colapso cardiorrespiratorio.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/20/detectan-mas-de-2-mil-fragatas-portuguesas-en-varias-playas-de-ancud.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-16T21:11:58.000Z",
-  "actualizado_en": "2026-12-19T17:47:06.000Z",
+  "actualizado_en": "2026-12-20T18:01:39.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-17T21:21:25.232Z"
 }
