@@ -1814,7 +1814,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Telemedellín",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80cEdQcmFfdHpDSE9tenhuNGJqSmk1U2tUem1ycWplakFPUGJiWU5kbFEwcHEzU19zT1BBa1diUW5PMHNzNUFLaFRXRkhTM0V3NlgxeUNuRnhwQ3Atd0RlQ3VkSnV6SS1kZzNKQnNXSEQ4V1h4Y2tkdXQ2QQ?oc=5",
+        "titulo": "Captan un pudú albino en Chiloé, un avistamiento muy raro"
+      }
+    ]
   },
   {
     "id": "f40240f7605c8e40",
