@@ -425,5 +425,36 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "c7211b8e438fc4c7",
+    "titulo": "Este lunes comienza la licitación para el diseño del futuro Cementerio Lagunitas de Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGd5a01pWHRyQVNuOGZkNkxNMXRDdGwtZXFRNUNIYjIzUHNCRFR0MmhTdzc1UHBVSFZfLTZ0TjQwRXpyS2I5QVNWRzR0TmhabUh6aGVtRDIzeTExVnB2YUpuVmVJaGVsbUpuVzlnU1lxendyR1FFUnphRnZRWXplX1pjTHFkcTYxSzVwS01nWHhIM1RWbjJqbFg4eUVtVmJnMDg2dFAyUFFzYUtzenRtQWN5UQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T17:58:01.000Z",
+    "detectado_en": "2026-12-20T18:02:07.957Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
