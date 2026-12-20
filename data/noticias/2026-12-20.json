@@ -365,5 +365,65 @@
       "alcance": 4
     },
     "duplicada_de": "5c7e91639c454823"
+  },
+  {
+    "id": "3f6d16073fd6b54c",
+    "titulo": "Emiten aviso por posible formación de nubes tornádicas en Los Lagos para este lunes",
+    "resumen": "La Dirección Meteorológica de Chile emitió un aviso por el probable desarrollo de nubes convectivas con características tornádicas este lunes 21 de diciembre entre la mañana y la tarde, afectando a las regiones de La Araucanía, Los Ríos, Los Lagos y Aysén. El organismo llamó a seguir los canales oficiales y las recomendaciones de Senapred.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/20/a-dias-del-tornado-en-puerto-montt-emiten-aviso-por-posible-formacion-de-nubes-tornadicas-en-el-sur.shtml"
+    },
+    "cita_oficial": "Seguir los canales oficiales y las recomendaciones de Senapred",
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T17:40:26.000Z",
+    "detectado_en": "2026-12-20T17:52:03.139Z",
+    "vigente_desde": "2026-12-21T09:00:00.000Z",
+    "vigente_hasta": "2026-12-21T23:00:00.000Z",
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]

@@ -2,8 +2,8 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en Mirasol y Puerta Sur, Puerto Montt",
-  "estado": "seguimiento",
+  "titulo": "Tornado en sectores Mirasol y Puerta Sur, Puerto Montt",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -16,13 +16,42 @@
     }
   ],
   "comunas": [
-    "puerto-montt"
+    "puerto-montt",
+    "osorno",
+    "puerto-octay",
+    "purranque",
+    "puyehue",
+    "rio-negro",
+    "san-juan-de-la-costa",
+    "san-pablo",
+    "calbuco",
+    "cochamo",
+    "fresia",
+    "frutillar",
+    "los-muermos",
+    "llanquihue",
+    "maullin",
+    "puerto-varas",
+    "castro",
+    "ancud",
+    "chonchi",
+    "curaco-de-velez",
+    "dalcahue",
+    "puqueldon",
+    "queilen",
+    "quellon",
+    "quemchi",
+    "quinchao",
+    "chaiten",
+    "futaleufu",
+    "hualaihue",
+    "palena"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Un tornado categoría EF1 dejó cerca de 80 viviendas con daños, una persona lesionada y cortes eléctricos en Puerto Montt. El municipio habilitó un albergue en el Liceo Comercial y gestionó ayuda de emergencia con autoridades locales. Lo informaron el alcalde, la Dirección Meteorológica de Chile y Senapred.",
-  "cita_oficial": null,
+  "resumen_actual": "El paso de un tornado categoría EF1 dejó decenas de viviendas con daños y una persona lesionada en Puerto Montt. El municipio coordinó albergues y la entrega de ayudas para los afectados, mientras equipos de emergencia y autoridades locales evaluaron los daños. Lo informaron la Dirección Meteorológica de Chile, Senapred y el municipio.",
+  "cita_oficial": "Seguir los canales oficiales y las recomendaciones de Senapred",
   "actualizaciones": [
     {
       "hora": "2026-12-17T15:54:00.000Z",
@@ -375,9 +404,17 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGhkUmtsdnVCRFBhSEFRWkNaVlhMUjk4X2FwRUpmb2Z5U3VmZy1mVDZmTzd2MjhUSlRDVk4wYVFaWE1Wczk4QmV4QWNKR2tJZDBYcWdfV05XMV9mOUFraHBqSElzM0VyQVhYTWM3dFZsQ2wzWGhRb0JWUW0ycDRvbG5Xd3JzbTJWUzJLR2cxZmpRdHZDT1c2QnBoZm1DcGVhV3hnczJZbWxSY2U3dFY0aEZmT0pmUlB2LXVMRTBPTWJLd2VG?oc=5",
       "nivel": "informativo",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-20T17:40:26.000Z",
+      "texto": "La Dirección Meteorológica de Chile emitió un aviso por el probable desarrollo de nubes convectivas con características tornádicas este lunes 21 de diciembre entre la mañana y la tarde, afectando a las regiones de La Araucanía, Los Ríos, Los Lagos y Aysén. El organismo llamó a seguir los canales oficiales y las recomendaciones de Senapred.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/20/a-dias-del-tornado-en-puerto-montt-emiten-aviso-por-posible-formacion-de-nubes-tornadicas-en-el-sur.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-20T13:28:53.000Z",
+  "actualizado_en": "2026-12-20T17:40:26.000Z",
   "fijado": true
 }
