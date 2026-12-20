@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Corte de luz y daños en viviendas en sector Francke, Osorno",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -39,5 +39,6 @@
   ],
   "creado_en": "2026-12-19T19:52:13.000Z",
   "actualizado_en": "2026-12-19T20:17:15.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-20T20:18:10.296Z"
 }
