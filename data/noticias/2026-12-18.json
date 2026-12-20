@@ -1227,6 +1227,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHNRWEZWZXJSd00tUDRuWHNWRHR4V1o5UXdpQ29mbXBobGY5QnRhQ1FJbE43TGg4Z0ZLZHhIQVRYNTE2TG92NHBkZXpuVDRRRXNjb1NZcDhWcC1TOXB0X3FGbDNVNHQ1Vklab2YxUjAzWHRBRVloM1gxQVFFWnJudQ?oc=5",
         "titulo": "Prohíben baño en playas de San Juan de la Costa por fragata portuguesa"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/prohiben-el-bano-en-tres-playas-de-san-juan-de-la-costa-por-presencia-de-fragata-portuguesa/",
+        "titulo": "Prohíben el baño en tres playas de San Juan de la Costa por presencia de fragata portuguesa"
       }
     ]
   },
