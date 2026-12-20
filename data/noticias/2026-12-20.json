@@ -550,5 +550,65 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "ae739efd03235044",
+    "titulo": "Emiten aviso por posible formación de nubes tornádicas en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRDFnQk1yQlRILUFBVzhTa19kUXVCVGY0RmdsaG0yZ0xBaXFiMFhQTkliZ1E2NzRkdHhIeGJRTy1lSm9TY0hBa0s4VnBib0cxZWJpRTNfb3o2eTlOR0pmN3YyNmtPck40ODdEZW9fRk5UY0poQWYySXlkSWNiMFUwTmlwc0kzckRSNFJxNGFHeU9JY3I5NExN?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T20:37:24.000Z",
+    "detectado_en": "2026-12-20T20:47:42.373Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]

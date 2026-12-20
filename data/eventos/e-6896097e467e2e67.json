@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El paso de un tornado categoría EF1 dejó decenas de viviendas con daños y una persona lesionada en Puerto Montt. El municipio coordinó albergues y la entrega de ayudas para los afectados, mientras equipos de emergencia y autoridades locales evaluaron los daños. Lo informaron la Dirección Meteorológica de Chile, Senapred y el municipio.",
+  "resumen_actual": "Al menos 81 viviendas resultaron con daños y una persona quedó lesionada tras el paso de un tornado categoría EF1 con vientos de hasta 177 km/h, que además provocó un corte eléctrico preventivo que afectó a miles de hogares. El municipio habilitó un albergue en el Liceo Comercial y coordinó equipos de emergencia para cubrir techos. Las familias afectadas recibirán tarjetas de materiales y un bono de reconstrucción gestionado por autoridades locales.",
   "cita_oficial": "Seguir los canales oficiales y las recomendaciones de Senapred",
   "actualizaciones": [
     {
@@ -412,9 +412,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/20/a-dias-del-tornado-en-puerto-montt-emiten-aviso-por-posible-formacion-de-nubes-tornadicas-en-el-sur.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-20T20:37:24.000Z",
+      "texto": "Emiten aviso por posible formación de nubes tornádicas en la Región de Los Lagos",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRDFnQk1yQlRILUFBVzhTa19kUXVCVGY0RmdsaG0yZ0xBaXFiMFhQTkliZ1E2NzRkdHhIeGJRTy1lSm9TY0hBa0s4VnBib0cxZWJpRTNfb3o2eTlOR0pmN3YyNmtPck40ODdEZW9fRk5UY0poQWYySXlkSWNiMFUwTmlwc0kzckRSNFJxNGFHeU9JY3I5NExN?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-20T17:40:26.000Z",
+  "actualizado_en": "2026-12-20T20:37:24.000Z",
   "fijado": true
 }
