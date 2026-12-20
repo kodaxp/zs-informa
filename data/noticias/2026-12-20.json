@@ -174,5 +174,69 @@
       "alcance": 2
     },
     "duplicada_de": "df308a7074a792b5"
+  },
+  {
+    "id": "e7d29a28e8b6d8ac",
+    "titulo": "Alcaldes de Puerto Montt y Puerto Varas piden radares y una política nacional de prevención de tornados",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Epicentro Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdllHVm5Ba1FuVFFfSjVVbXlIakU4V094R3BSNEwzM3YzU1FrdlN6cGRhX3ktdk5obllkcjhwSFpTSmJXUW5fbVlvM3RsdGF0bVFXbUwtV19abmRhWmJBUXZvTUJlZEFZTDltWTdvckpQMkRUN1hnWXhDM04zRzhma2FLZ0hzZDZvZkp2TXI5TkR1eU9XV1pTQmJOZUV3aGdwZzdLdVF2ME1uMTR6aWxYUmhHQkY1UlNoZExyM3dMVTBQbmV1VVdPNWxhYTJtVmRERC1yMXZVRjF4MmdTWmlF?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T14:08:56.000Z",
+    "detectado_en": "2026-12-20T14:10:19.042Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    },
+    "duplicada_de": "1a8704e5a0e14ff1"
+  },
+  {
+    "id": "921cfb2adba7f2ff",
+    "titulo": "Tornado en Puerto Montt: categoría EF1, qué significa y cómo protegerte",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "DUPLOS.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHh5NkY0Q1pHZTh3WFFwUENGam12WmY4YXdVTU9LSmNiMXROclY5ZUlHc29iOTBwYWdyR0RjRXhhRV90NlU1bDlLVDdlVmhKVTcyTG4wZ004dVJuTzVmOXRkZDNSMTV0TlBQY05ld29mYjZJVDI4VzA1NE9OSXlabGphSEw0aVhmeDkwQkZCRy1ZTE03RkNObHdiZko1ZHdqWHc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-19T11:43:00.000Z",
+    "detectado_en": "2026-12-20T14:10:19.042Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]

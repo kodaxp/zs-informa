@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred mantiene Alerta Roja en Puerto Montt por tornado en Mirasol y Puerta Sur",
+  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred mantiene la Alerta Roja comunal tras el paso de un tornado categoría EF1 que dejó 81 viviendas afectadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Las familias damnificadas recibirán tarjetas de materiales de 50 UF y bonos de hasta 1.5 millones de pesos antes de Navidad, tras la aplicación de la ficha FIBE. Así lo informaron el municipio, el Serviu y el Ministerio de Vivienda.",
+  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Se aplica la ficha FIBE para entregar tarjetas de 50 UF para materiales y bonos de hasta 1,5 millones de pesos antes de Navidad. Así lo informaron los equipos municipales, el Ministerio de Vivienda y el Gobierno.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -345,6 +345,14 @@
       "texto": "El Gobierno adelantará la entrega de tarjetas del Banco de Materiales antes de Navidad para que las familias de Puerto Montt reparen las techumbres dañadas por el tornado. Los antecedentes catastrados serán revisados técnicamente este lunes, según informó el Ministerio de Vivienda.",
       "fuente": "BioBioChile",
       "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/tornado-en-puerto-montt-minvu-compromete-tarjetas-para-comprar-materiales-antes-de-navidad.shtml",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-19T11:43:00.000Z",
+      "texto": "Tornado en Puerto Montt: categoría EF1, qué significa y cómo protegerte",
+      "fuente": "DUPLOS.CL",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHh5NkY0Q1pHZTh3WFFwUENGam12WmY4YXdVTU9LSmNiMXROclY5ZUlHc29iOTBwYWdyR0RjRXhhRV90NlU1bDlLVDdlVmhKVTcyTG4wZ004dVJuTzVmOXRkZDNSMTV0TlBQY05ld29mYjZJVDI4VzA1NE9OSXlabGphSEw0aVhmeDkwQkZCRy1ZTE03RkNObHdiZko1ZHdqWHc?oc=5",
       "nivel": "medio",
       "oficial": false
     },
