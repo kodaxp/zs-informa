@@ -1008,7 +1008,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Red43",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ1dkOEg2N3pDVm5Va25vVUVXelRpbW4yVkdQTktSQnF1Ql8zV3hHYjZVWE1ENVVmZEZIWTltTl95VVRjaDlLMV9oV0JIRjZmdzA1QzdvU2FRekR2eTlmVVhOUXVLbW9VZWVpSVRzS1VIV2g2VmU3dnJCc1VBSDg4MlExSzJnWXhzeXdkMERQT3o3bGxzb0pZVFRtc21zcXAxQ2ZxaF9iaGZUcktfWXdsdlE2WFZuNXF6VnE2dUtFTnl3Sjd6QWRUNlY5TGwzc1U?oc=5",
+        "titulo": "Un tornado con vientos de hasta 177 km/h arrasó Puerto Montt y dejó graves destrozos"
+      }
+    ]
   },
   {
     "id": "a1366159d1887347",
