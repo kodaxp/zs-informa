@@ -332,5 +332,38 @@
       "alcance": 2
     },
     "duplicada_de": "4fba8c786376af9d"
+  },
+  {
+    "id": "def0ca36cbc4bced",
+    "titulo": "Nuevos trenes y 20 buses eléctricos inician operación en Puerto Montt y Llanquihue",
+    "resumen": "Los nuevos trenes del servicio La Paloma–Llanquihue operan desde el lunes 21 de diciembre con capacidad para 426 pasajeros. Además, el Ministerio de Transportes incorporó 20 buses eléctricos para las líneas 1 y 4 de Puerto Montt. El servicio de trenes sumará recorridos los sábados y reforzará su frecuencia durante enero y febrero de 2027.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/nuevas-unidades-elevaran-capacidad-del-transporte-entre-puerto-montt-y-llanquihue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T16:52:59.000Z",
+    "detectado_en": "2026-12-20T17:00:41.094Z",
+    "vigente_desde": "2026-12-21T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "5c7e91639c454823"
   }
 ]
