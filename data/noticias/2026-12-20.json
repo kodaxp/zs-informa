@@ -238,5 +238,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "ec0bdd8a5f137ab2",
+    "titulo": "Accidente en ruta a Calbuco deja tres adultos y cuatro menores lesionados",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "calbuco"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3l1TGlEZFZ4ZXJsSUFXd3dOTmd4dzhQOFlkTTZhTUpxUUZTVVUxNUp0SndLSTk3Z0ZmOEtscnUtaEZvc3dtSWxBd0hERzU0X001akFMcnZyZ0JBZmdyX0VzbC1HSkd1eUh3ak9Xb1ZZYWxvYUx1YlJ6MzFmWUxsYmZoU3NDWkh0TnJoTC1CRDhLZVRMaGhSM3YtMzlHVklHemJuUF9OT1RzaEdq?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T14:42:08.000Z",
+    "detectado_en": "2026-12-20T14:50:25.001Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
