@@ -1544,6 +1544,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3h1bG5jNXlnX2F6R2lteUhkUW9ZSlNhNmVyX0lyX1IyQjFQU0hkQ1E4U3hPenJQeWd3cHJYaUtubkVoWHhfT2Fac3FTYURFWVhzYkRrZzMySDkwekZoSkJQWGdmTlNuWkNlM0pFX1ZZc3Z6aE96eWtNTTRrWnNqNEttdm9Vb0k2S1lPWnllbEJBenFGR3lYdVFGbm5TbDdhdENr?oc=5",
         "titulo": "Tornado que azotó Puerto Montt fue reclasificado como EF1: vientos alcanzaron hasta 177 km/h"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Central Noticia",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmJ5SFJDVFEwSFhkZFF6MTQ4TFZHQ3hGdGNRWEFLQ2pRdTNad2JDWkJ1Y3ljQVRjWE9hQU5vYzREblNXZzIzTXExT05VTW1reE14ZmRuY3RHMDJfUnduYmNRN2N3X3lrWWlHLW5mMV9BS0c1VVhvR0tiQU9PUWxFSzN5Zlc5LUI2YUpic0dn?oc=5",
+        "titulo": "Tornado en Puerto Montt: Meteorología lo eleva a categoría EF1 con vientos de hasta 177 km/h"
       }
     ]
   },

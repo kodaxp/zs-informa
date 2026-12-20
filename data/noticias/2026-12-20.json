@@ -519,5 +519,36 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "309ec5a566b82f02",
+    "titulo": "Contrabando en Cardenal Samoré: decomisaron medicamentos veterinarios y bengalas marítimas",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Lmneuquen.com",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa0t5U3p1elhicjNtd3FGdXZtVWd3MjM4djFVQm55UFEzSzloVUtrZGJ4ZHVhd3FMZ0JuMHVRM2tubW1LU2c1emRNVU81Y3NUbWxKV2I0dnd3YlFOdlNwREYyNWxsQW8yQ0VDczdHNEV4Z3dVZFR4NEdUTlRsZTBrMjh5ZjNCMDhpOHZ1V1B3MUxkSm1TT1RYdkFlLVE0UUxRMmlueTRaa0sydmVoUkdxQ2hFdExnalRwSkJmcnZIY1NkaHFjS0pRWXlLMzbSAdIBQVVfeXFMUDdwcDVBZjloWWQxd09VV19zWHh1LS00ajU2TFl5UkdZTGgyVWFCbVZvUnNFVnlmdzN1b3RLT2ZSOUpzYnJvdkVSc25MMGFOeElZM01FaEVMUDM1bUJvdV90eVlaZnlTdGpqS2llQnB5dHQxNmExX3RnTVJxdGFORU5LMFlZTXd2NFFHUGlSVlF3VDRFb2E2QnFwejBVeGVUNmVLSWZyT1NGS21rdXRFZG1rS1k1MVFFbTdiZ2xIVThWMFNXUEhSbk9OcGJ2UjBtalln?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T19:00:00.000Z",
+    "detectado_en": "2026-12-20T19:07:34.711Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
