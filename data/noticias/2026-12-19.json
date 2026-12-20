@@ -847,6 +847,13 @@
         "tipo": "medio",
         "url": "https://www.elcalbucano.cl/2026/12/se-inician-controles-preventivos-de-alcotest-y-narcotest/",
         "titulo": "Se inician controles preventivos de Alcotest y Narcotest"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5idkdZWGkzMUtmcFVTMmNTbXA4bUZGdmtOR1ZOYnVmeUthOE9IVVBGbFc0NmJiTW1hZGJsNi0zdEFONUNYT3dVUDRLeU1XUUYteU05VTI0dlMwT0lySnV1bzZqZ2ljcGRQY3N6OVhsWEwyS3drQ3VzdnZ3?oc=5",
+        "titulo": "Controles de alcotest y narcotest llegan a la provincia de Palena"
       }
     ]
   },
@@ -1262,5 +1269,37 @@
       "alcance": 4
     },
     "duplicada_de": "5c7e91639c454823"
+  },
+  {
+    "id": "213f9d17389f30c6",
+    "titulo": "Controles de alcotest y narcotest llegan a la provincia de Palena",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "informativo",
+    "comunas": [
+      "palena"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5idkdZWGkzMUtmcFVTMmNTbXA4bUZGdmtOR1ZOYnVmeUthOE9IVVBGbFc0NmJiTW1hZGJsNi0zdEFONUNYT3dVUDRLeU1XUUYteU05VTI0dlMwT0lySnV1bzZqZ2ljcGRQY3N6OVhsWEwyS3drQ3VzdnZ3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T01:42:00.000Z",
+    "detectado_en": "2026-12-20T01:47:23.823Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "7986de5f90eee773"
   }
 ]
