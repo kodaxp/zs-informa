@@ -269,5 +269,68 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "2204cef1a359b386",
+    "titulo": "SISS investigará a Suralis por fallas sanitarias y vertimiento en Osorno",
+    "resumen": "La Superintendencia de Servicios Sanitarios iniciará un proceso de investigación contra Suralis tras la descarga de aguas servidas al río Rahue y el corte de agua que afectó a miles de clientes en Rahue Alto Norte. La sanitaria acordó instalar nuevos estanques, pagar compensaciones legales y mantener mesas de trabajo mensuales con dirigentes vecinales.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/siss-revisara-las-emergencias-de-suralis-tras-dos-fallas-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T14:53:00.000Z",
+    "detectado_en": "2026-12-20T15:00:40.130Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-2204cef1a359b386",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "157794a40484c85a",
+    "titulo": "Familia de joven desaparecido en Osorno exige reforzar búsqueda",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Publimicro",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRlctZnJBZ0JNQXhaUDRRZjM1Skw3aGRPTERIWVdGdkZEaDdCREtCRFMwdE44ajFxM0NGV183QkZVdnZKS19vRTZqZVJXQ3ZES3FWVWlDZEQ2SklBa2xVMzd2aEx4YkZPZ0RqbmUyRFp4VjdMcUV1VUx4LU9YY3RNaktRd2U1UlVJWWRUQlBINzNMLW9aZm1SYUh2MURBel9HaHJpczJNaFZpaXpPYUE4YmdFc2k3cm1aV0JUcEpxeF9lMncwQldZaHdHV0VQUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T13:34:58.000Z",
+    "detectado_en": "2026-12-20T15:00:40.130Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "4fba8c786376af9d"
   }
 ]
