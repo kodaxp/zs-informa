@@ -1,0 +1,33 @@
+[
+  {
+    "id": "381872728b48e074",
+    "titulo": "Hallan fuegos artificiales ocultos en bus hacia Puerto Montt",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Tiempo21",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWV6Z3EzMW9XaV91bDl0Zl9tb0VtT3lBR0c3cEtjVWFvb085bHNYUUcyM0djR195Zy1MaU9iWGFfY3J1dXlEWXJfVTF6aVhIeEd6SlE1ellSYktwUFE1SUxUUWFIb0RtTTFWbllqT29Ua1RzRXB4NzhlSjRjRm1Ha2NSVXlDdG8xV1N5SkIwTjJHb2tOZjJHbWJtbWRYTWJ6M3dVc0pNSjM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T12:51:31.000Z",
+    "detectado_en": "2026-12-20T13:00:15.028Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  }
+]
