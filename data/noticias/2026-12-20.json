@@ -106,7 +106,7 @@
   {
     "id": "df308a7074a792b5",
     "titulo": "Colisión en el bypass de Castro deja un fallecido y un herido",
-    "resumen": "",
+    "resumen": "Una persona falleció y otra resultó lesionada tras una colisión de alta energía en el sector La Chacra. El tránsito permaneció suspendido temporalmente por trabajos de emergencia y peritajes de la SIAT de Carabineros. Así lo informaron Paislobo Prensa y Radio Sago.",
     "categoria": "servicios",
     "nivel": "medio",
     "comunas": [
@@ -140,6 +140,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaG1KSlZvNXF5cUpEUUtGNmpsQzI5NW9TUzRmSnFXdjB4dXdpanRiNGRBNmdLWnk2MHM5TTVqY2xPLUx3LUlnUkU3Y0ZDVnNnX1czYWJEZ2Z5VWVleTlWMTFlRHAzUXlJMXpPNU0xOXNURmlGOUpIOHQwcjRqRVBka1VKcDQyWV9hMGttX1J2RHVLTkFJbERCa2hyR1ZSYTA?oc=5",
         "titulo": "Choque de dos vehículos en el bypass de Castro deja un conductor fallecido"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/colision-de-alta-energia-deja-un-fallecido-y-un-lesionado-en-bypass-de-castro/",
+        "titulo": "Colisión fatal suspende el tránsito en el bypass de Castro"
       }
     ]
   },
@@ -610,5 +617,37 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "e0de536a33a43f2f",
+    "titulo": "Colisión fatal suspende el tránsito en el bypass de Castro",
+    "resumen": "Una persona falleció y otra resultó lesionada tras una colisión de alta energía en el bypass de Castro, sector La Chacra. El tránsito permaneció suspendido temporalmente por trabajos de emergencia y peritajes de la SIAT de Carabineros.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/colision-de-alta-energia-deja-un-fallecido-y-un-lesionado-en-bypass-de-castro/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T19:48:00.000Z",
+    "detectado_en": "2026-12-20T21:57:48.712Z",
+    "vigente_desde": "2026-12-20T19:48:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "duplicada_de": "df308a7074a792b5"
   }
 ]
