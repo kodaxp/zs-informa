@@ -1142,7 +1142,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Meganoticias",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbG9pM3o4MEIyblkxMTlBdEV3b2tMTGZnbUZpUTJaMWtib1ZFai1tcjJscnU2OEFXWmFzUl9PUUVIQlZrWFhrdnVTbTM5NUkxRzdKc21lMVNXQlA1ZVNpdGFxSWdPY3ZpUEFQWjFuS3FucDFUZkZjeEhIbzZWNHZRN3lwV3lUelI5Rlhndkh4WF9ZMXBaQmF6b2g4WFdWekswM3NabUJOdC1QWnN4RmhPV1FRSDUtLW5yaXdBMzk5Q1M3ZzVEdDEzMNIBzgFBVV95cUxQZ0NZSWdmZVdKb3hUV2RWVms4SkFxblZZR1ZFZ0xuYzlKTzF5Y0kxN1ZRT1RtY0pnZTVZOFJfOUJMXzZXQWI2Wm45OTV6VVBxWnFsc2toWDNZSHdReWFoUlNvNm45YnBPS1hUU0RnRHVGOFRoUk9fTHF3d3hQb3p2cjZVME1OTXRTclRxN281TXJySDdYbHpWV25zSE5xY2xCa3NJc1pYX3hLOVdfanNjUUNFblJ6YVp5TDZwcnkyUkxOR1dnN1EwMkt3MjBXUQ?oc=5",
+        "titulo": "Alcaldes de Puerto Montt y Puerto Varas exigen política nacional contra tornados"
+      }
+    ]
   },
   {
     "id": "5f17070c958db563",
@@ -1301,5 +1310,37 @@
       "alcance": 4
     },
     "duplicada_de": "7986de5f90eee773"
+  },
+  {
+    "id": "ddb7fcf98e2c641f",
+    "titulo": "Pronóstico del tiempo en Puerto Varas para el domingo 20 de diciembre de 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE9pZDhZOS1ZcTU2NkxOLUlvdTd1bHJ4S2xjaVJSNWh0M3E0YTRpMWNPTHd3aGNPUVFxSldUR0FEYWRJMWpUZnhpbWxBSUgyQU9sTEZrVkx3dTVEam5QdTQ2VHpFX2VNZ3ZpMlBfVm5TUnhQNnE4YnRxbFpGQnpUbXQxc0RfQ2xFZ1U5NUp5dFM3NVMyOWFRNHU1TkNJVF9qSmxfUUk3ZC1QMTNNdHZsUUhMMnEyNV93bzI4VXEyMFBHTzRKTnd4RGZuSQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T02:03:43.000Z",
+    "detectado_en": "2026-12-20T02:17:31.226Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "1969e984571ff078"
   }
 ]
