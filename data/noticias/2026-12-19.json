@@ -308,6 +308,13 @@
         "tipo": "medio",
         "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/19/buses-de-ultima-generacion-y-nuevos-trenes-buscan-fortalecer-la-conectividad-en-la-region-de-los-lagos.shtml",
         "titulo": "Incorporan 20 nuevos buses eléctricos y trenes para fortalecer la conectividad en Puerto Montt y Llanquihue"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Publimicro",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2hFOWZINzNtdnVFQjFXU1lGMmFxdXBBRXo4SGNDWnYwUWNWX0NfaG1zUzl4UHpzbk45WUhndmt0UjNJNVpsaXV1VzFtUTFkV2ZoR0NxNWJJMnlLekcwOC1KZ3NSRWwtS2JpQzF3d1hGMUpzZmx4NkY2Q1gyZDZnLVkycWNLcndhNUxvUDVwVHl6alhhRXN6T2REZ2xKLTJWQ0FlaS1Wa3l3TV9QbnhkZjc2b0Jyb2dQa2c?oc=5",
+        "titulo": "Puerto Montt incorpora 20 buses eléctricos y dos nuevos trenes"
       }
     ]
   },

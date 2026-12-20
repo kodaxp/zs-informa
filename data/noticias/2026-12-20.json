@@ -29,5 +29,109 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "f0b5530dfca3ab03",
+    "titulo": "Alcalde de Puerto Montt solicitará estrategia nacional para enfrentar tornados",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Publimicro",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGhkUmtsdnVCRFBhSEFRWkNaVlhMUjk4X2FwRUpmb2Z5U3VmZy1mVDZmTzd2MjhUSlRDVk4wYVFaWE1Wczk4QmV4QWNKR2tJZDBYcWdfV05XMV9mOUFraHBqSElzM0VyQVhYTWM3dFZsQ2wzWGhRb0JWUW0ycDRvbG5Xd3JzbTJWUzJLR2cxZmpRdHZDT1c2QnBoZm1DcGVhV3hnczJZbWxSY2U3dFY0aEZmT0pmUlB2LXVMRTBPTWJLd2VG?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T13:28:53.000Z",
+    "detectado_en": "2026-12-20T13:30:12.215Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "c149c61d3e27a3e7",
+    "titulo": "Puerto Montt incorpora 20 buses eléctricos y dos nuevos trenes",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Publimicro",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2hFOWZINzNtdnVFQjFXU1lGMmFxdXBBRXo4SGNDWnYwUWNWX0NfaG1zUzl4UHpzbk45WUhndmt0UjNJNVpsaXV1VzFtUTFkV2ZoR0NxNWJJMnlLekcwOC1KZ3NSRWwtS2JpQzF3d1hGMUpzZmx4NkY2Q1gyZDZnLVkycWNLcndhNUxvUDVwVHl6alhhRXN6T2REZ2xKLTJWQ0FlaS1Wa3l3TV9QbnhkZjc2b0Jyb2dQa2c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T13:28:52.000Z",
+    "detectado_en": "2026-12-20T13:30:12.215Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUXlnZ3N0YjVUU1lHWHVMckpLUERzeURVRGFuM094Q1F6eHppbkJENzBoOGVHQjhlamFLbGVxdzFsZjZwYlFIOE9IX1E2bWRIa1A5NjJXOGo0YkRYRDN6dUczc1AwT2NJSmM2aHc0V1pWZmtjaFFBdUp1Z2Vxd0ZGU3lKS3p4a3l0ajdNYXF4SzByUnhieFg0N3JXQQ?oc=5",
+        "titulo": "Puerto Montt presenta buses eléctricos y nuevos trenes hacia Llanquihue"
+      }
+    ],
+    "duplicada_de": "5c7e91639c454823"
+  },
+  {
+    "id": "df308a7074a792b5",
+    "titulo": "Colisión en el bypass de Castro deja un fallecido y un herido",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1POUt2OHJjV1RraHBMU0FNcXdaUDBrVzMyT3MxbjMzbEthOFhweUFoRlNDbk1sZ1R4aUs0Y0tNVWhFdVBkTzVPd1JaTGNZak50MjNPWmUtdzlRVEg0OUdyZS1LSGVzUzV1MVB5R3hUb2tqS2g5eWx5VGc3bU82TlU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T13:23:00.000Z",
+    "detectado_en": "2026-12-20T13:30:12.215Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en sectores Mirasol y Puerta Sur, Puerto Montt",
+  "titulo": "Tornado en Mirasol y Puerta Sur, Puerto Montt",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El paso de un tornado categoría EF1 dejó decenas de viviendas con daños en las techumbres y una persona lesionada en Puerto Montt. Se dispuso un corte eléctrico preventivo, la habilitación de un albergue en el Liceo Comercial y la entrega de bonos y tarjetas de materiales para los afectados. Lo informaron la Dirección Meteorológica de Chile, Senapred, el municipio y las autoridades locales.",
+  "resumen_actual": "Un tornado categoría EF1 dejó cerca de 80 viviendas con daños, una persona lesionada y cortes eléctricos en Puerto Montt. El municipio habilitó un albergue en el Liceo Comercial y gestionó ayuda de emergencia con autoridades locales. Lo informaron el alcalde, la Dirección Meteorológica de Chile y Senapred.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -367,9 +367,17 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWmxTdmF0dGZZMktqbVlnd0Z1M3pxTF84NDBlY3dLY193bExxOVZIM1Jra1QwaVQyRlgtcmlsbk1jMUQwVmUwVm0zOGpNVFhhVzZpd0pySGZudUpIcTh6TDhIMW40VXY1dE5HNktxZHZYa2pNdlJDQmxMT3V2R3MxQWdRMkw1U1BybWM1bnRtRVJxNDJ6QUp4TWh0a0VTeGM?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-20T13:28:53.000Z",
+      "texto": "Alcalde de Puerto Montt solicitará estrategia nacional para enfrentar tornados",
+      "fuente": "Publimicro",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGhkUmtsdnVCRFBhSEFRWkNaVlhMUjk4X2FwRUpmb2Z5U3VmZy1mVDZmTzd2MjhUSlRDVk4wYVFaWE1Wczk4QmV4QWNKR2tJZDBYcWdfV05XMV9mOUFraHBqSElzM0VyQVhYTWM3dFZsQ2wzWGhRb0JWUW0ycDRvbG5Xd3JzbTJWUzJLR2cxZmpRdHZDT1c2QnBoZm1DcGVhV3hnczJZbWxSY2U3dFY0aEZmT0pmUlB2LXVMRTBPTWJLd2VG?oc=5",
+      "nivel": "informativo",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-19T17:32:53.000Z",
+  "actualizado_en": "2026-12-20T13:28:53.000Z",
   "fijado": true
 }
