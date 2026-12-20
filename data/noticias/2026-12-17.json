@@ -3011,7 +3011,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Neuquino",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGk1ODFwY2pwMnNlT2Zib3Y3Q2xTTkp3R0c1a0wybmlMdlktTndMWlRTalhXWjlsZE15Q2xDS0U1bDJHR0liazNiM2Zfb0QyVVRYeExrNGFhRFliNTIyY2RzNWpQd1J0V3UzSXNGNGc5S0xERExGc05RNF83cjV1c2xMbUgwQlRiVDE5bmo3WFQwcEl3TmZkN1ZsdW1mQkpMYnBHbE1MWm9CMmd0U2xLZnBxaFNjQmRFaTF5WXRZWQ?oc=5",
+        "titulo": "Videos – Un tornado con vientos de hasta 137 km/h dejó 81 viviendas afectadas en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "0d09840e2757b1c4",
