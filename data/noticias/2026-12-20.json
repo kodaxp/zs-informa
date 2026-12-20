@@ -132,6 +132,47 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaG1KSlZvNXF5cUpEUUtGNmpsQzI5NW9TUzRmSnFXdjB4dXdpanRiNGRBNmdLWnk2MHM5TTVqY2xPLUx3LUlnUkU3Y0ZDVnNnX1czYWJEZ2Z5VWVleTlWMTFlRHAzUXlJMXpPNU0xOXNURmlGOUpIOHQwcjRqRVBka1VKcDQyWV9hMGttX1J2RHVLTkFJbERCa2hyR1ZSYTA?oc=5",
+        "titulo": "Choque de dos vehículos en el bypass de Castro deja un conductor fallecido"
+      }
+    ]
+  },
+  {
+    "id": "066a31583c78d002",
+    "titulo": "Choque de dos vehículos en el bypass de Castro deja un conductor fallecido",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaG1KSlZvNXF5cUpEUUtGNmpsQzI5NW9TUzRmSnFXdjB4dXdpanRiNGRBNmdLWnk2MHM5TTVqY2xPLUx3LUlnUkU3Y0ZDVnNnX1czYWJEZ2Z5VWVleTlWMTFlRHAzUXlJMXpPNU0xOXNURmlGOUpIOHQwcjRqRVBka1VKcDQyWV9hMGttX1J2RHVLTkFJbERCa2hyR1ZSYTA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T13:55:57.000Z",
+    "detectado_en": "2026-12-20T14:00:15.649Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "duplicada_de": "df308a7074a792b5"
   }
 ]
