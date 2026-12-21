@@ -707,5 +707,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "23aeddf9295ca792",
+    "titulo": "Puerto Montt sumará 20 monitores para reforzar seguridad en verano",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYTV3dW9MSGctRTBCWWlFMUdXd2E4WVBEanYzSDFsRm44RFFCMkhaRWp1WHkwaWZfWU1BRWlRdzJCejQ2aVQ1NXB1MHRCZGdtcDBzXzVBMVJzak5nMGR6LWNGS3dtX3VFY1NHazM2dWUtSGQ3Z3drOEdVd2R1eGpTRkZDNmRmZGlmN3RERktxV0hocXRQTV9aMFhpSmhPeUd1UlE1X2xxQ3YwdFE1?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T19:47:22.000Z",
+    "detectado_en": "2026-12-21T19:51:24.291Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
