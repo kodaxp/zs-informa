@@ -1028,5 +1028,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "08d32cebeb8224c9",
+    "titulo": "Municipio de Puerto Montt presenta Política Comunal de Vivienda",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ON0NEUFlkYUhqaGcyVDgzZXJJSzdsUVdVa1p3bkJPZDhMdmhoYmo1WnZkeUxfWXpfNGNLRjdjcHpCb01KS3Q5QzZkWC1jVjduc0ZwUzRtUHlOQWpwdEZ4TDdMYVpzZkhyYzlKMnFZY2VCbUlLVUlVTjdGNA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T21:41:00.000Z",
+    "detectado_en": "2026-12-21T21:51:38.288Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
