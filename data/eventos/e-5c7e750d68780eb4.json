@@ -1,0 +1,64 @@
+{
+  "id": "e-5c7e750d68780eb4",
+  "tipo": "alerta",
+  "categoria": "clima",
+  "titulo": "Alerta Temprana Preventiva por precipitaciones y vientos en Los Lagos hasta el miércoles 23 de diciembre",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-21T16:53:30.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt",
+    "osorno",
+    "puerto-octay",
+    "purranque",
+    "puyehue",
+    "rio-negro",
+    "san-juan-de-la-costa",
+    "san-pablo",
+    "calbuco",
+    "cochamo",
+    "fresia",
+    "frutillar",
+    "los-muermos",
+    "llanquihue",
+    "maullin",
+    "puerto-varas",
+    "castro",
+    "ancud",
+    "chonchi",
+    "curaco-de-velez",
+    "dalcahue",
+    "puqueldon",
+    "queilen",
+    "quellon",
+    "quemchi",
+    "quinchao",
+    "chaiten",
+    "futaleufu",
+    "hualaihue",
+    "palena"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Se pronostican entre 20 y 80 milímetros de lluvia y rachas de viento de hasta 70 kilómetros por hora. Se recomienda evitar desplazamientos por lugares abiertos o expuestos durante los episodios de viento intenso. La información fue emitida por la Dirección Regional de Senapred.",
+  "cita_oficial": "Adoptar medidas de autocuidado y evitar desplazamientos por lugares abiertos o expuestos durante episodios de viento intenso, tormentas eléctricas o granizadas",
+  "actualizaciones": [
+    {
+      "hora": "2026-12-21T16:53:30.000Z",
+      "texto": "La Dirección Regional de Senapred modificó la Alerta Temprana Preventiva y reforzó la vigilancia ante precipitaciones, fuertes vientos y riesgo de nubes tornádicas proyectadas hasta el miércoles 23 de diciembre. Se pronostican entre 20 y 80 milímetros de lluvia y rachas de viento de hasta 70 kilómetros por hora. Se recomienda evitar desplazamientos por lugares abiertos o expuestos durante los episodios de viento intenso.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/senapred-refuerza-vigilancia-y-coordinacion-ante-lluvias-y-riesgo-tornadico-en-los-lagos/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-21T16:53:30.000Z",
+  "actualizado_en": "2026-12-21T16:53:30.000Z",
+  "fijado": false
+}
