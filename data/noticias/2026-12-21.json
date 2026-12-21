@@ -284,7 +284,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeE5hT2U1TTV0WXNmUU9YWUdSWlFKeVktN2dZeVU2Tkx3NkxRVDZ0VlRNYUg2OVE5MkFXY0duRnFBLUt0NkRCMFA2Q3M3YVZnN0h4ZHNfV0M1b2MtR29JTkNUS1ZZVkVZRzhuRU9OektQQWFBTDFDTWFWOHhZdkswcDV1c3lWaHpSZFA2UFpYWHBtTjN3UHV1NkZYdVVVcnBJTHFzUkdYSUlGdw?oc=5",
+        "titulo": "San Juan de la Costa evalúa medidas de emergencia ante crisis de agua en Maicolpué"
+      }
+    ]
   },
   {
     "id": "475255756604f81a",
@@ -378,7 +387,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "PressLatam",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT3pEc3NWckNvM2JVYy0tem5GbUlNTHJ6UmhyVHZwVV90MlhqWFpOV0VGT1NwdUo4aUVsWUFJQzl3RFQwSGVCazJUcUVncmhOUEE0S21LdjdtMFBlRnpmQkZyMGxIT3Y4OU1RTUM4NVM1S3ZEUkpfdnVvSDhScF9FOW9qcVlKT05KdXdNVnhuWVJRbUZZSVpFTWhlVXo5ZGtlX2dRNnF1OWp5MUlpN3BOLUVMY1drTnVwcWpzeFE2cFphLTlhZHlGRGpHYTVjLVXSAc8BQVVfeXFMT096RHNzVnJDbzNiVWMtLXpuRm1JTUxyelJoclR2cFVfdDJYalhaTldFRk9TcHVKOGlFbFlBSUM5d0RUMEhlQmsyVHFFZ3JoTlBBNEttS3Y3bTBQZUZ6ZkJGcjBsSE92ODlNUU1DODVTNUt2RFJKX3Z1b0g4UnBfRTlvanFZSk9OSnV3TVZ4bllSUW1GWUlaRU1oZVV6OWRrZV9nUTZxdTlqeTFJaTdwTi1FTGNXa051cHFqc3hRNnBaYS05YWR5RkRqR2E1Yy1V?oc=5",
+        "titulo": "MTT y Gobierno Regional presentan 20 nuevos buses eléctricos para el transporte público de Puerto Montt"
+      }
+    ]
   },
   {
     "id": "3bcf1b07e433451c",
