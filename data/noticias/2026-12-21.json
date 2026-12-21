@@ -348,5 +348,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "45b01e5f2f79dea1",
+    "titulo": "Puerto Montt renueva su transporte público con 20 buses eléctricos y 2 trenes",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNlpQdXlBamJ0d2Y2MlpSclN5bTBiRENMMHMyX0lBUXFRMXVMMWVyYW1OM2NmYTZVZ1VXMEZPTHJXUV81VmpMa3I0MXMxU1E3OFNJUmVWSjBTMVgxOWdBbThlSGJZTklZaUdSTHF6VGVuLWMwNXlOOGdhX19tLTZNNjloZ1IwMGZjWXk4RVFUYV9EckFVekYyeXluNHVnWVduSlJnem0zclNhZ1RlemFTck9rZ0hKeTgydUNGMi13WmxmZmhZZ3Q0dEFHMjZxOVJSek1jV2VRQjlZNGZYSkM2c29FVkt4b2thMkVIbGhxMVl0Zw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T15:07:00.000Z",
+    "detectado_en": "2026-12-21T15:40:52.312Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
