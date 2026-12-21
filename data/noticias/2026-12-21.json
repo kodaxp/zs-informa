@@ -29,5 +29,37 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "6d24232afe19bfb3",
+    "titulo": "Controles preventivos de alcohotest y narcotest en la Provincia de Palena",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "palena"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario El Huemul",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaUhvUlBsYlJ0VGVENldqa3IzQ1ByZ0hOVzBUTjVRSjNHNHNxVC1zOGNhcmFtdGhYbU1qR3dFb1FLQlpqc0Q0UnRhMktBd2k5OFM4YWlvQUVFdXYzakRSZE02MjBXZlZtSWJvVmQ2bXlDT3lWSDJSQmxzTzE4NHRtcWJXTDNwLTBIUDFhWEhIQTN3UDg5RU5ZZGhqT01WeFM4YWRwd3Bqb2J6Qlg5X1ZXZXJIZGJmLUliX1E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T10:35:05.000Z",
+    "detectado_en": "2026-12-21T10:40:14.392Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "7986de5f90eee773"
   }
 ]
