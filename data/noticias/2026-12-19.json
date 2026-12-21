@@ -1133,7 +1133,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Electronico ELGONG.CL",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPejFReEI1QWFTS0luZnVqZFAwdzJUREZPbWFGZ1dGNnJ4WFNHTGZ1Nnh5SlBqRHVsZExHMW4yaGVxc0FsSUNaelFOam1fNzFOUGdmVFdhRUtuZlhiQXE1VGlvSldkdzhlUjRCOWlXOFdqQVcxRl9yODNLTzgyd1NSVDFNSUlzSGtVTXhEMWJqUVd6UkFOZHQ5VWJsVG1pUnJ5SWZJWG1tVktDckh5M3Z0VTJoUQ?oc=5",
+        "titulo": "Nuevo Hospital de Puerto Varas supera el 60% de avance y proyecta su entrega para marzo de 2028"
+      }
+    ]
   },
   {
     "id": "1a8704e5a0e14ff1",

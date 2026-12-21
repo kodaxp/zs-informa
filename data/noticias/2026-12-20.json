@@ -803,5 +803,37 @@
       "alcance": 2
     },
     "duplicada_de": "1969e984571ff078"
+  },
+  {
+    "id": "b7b9741f69a1c75d",
+    "titulo": "Nuevo Hospital de Puerto Varas supera el 60% de avance y proyecta su entrega para marzo de 2028",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Electronico ELGONG.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPejFReEI1QWFTS0luZnVqZFAwdzJUREZPbWFGZ1dGNnJ4WFNHTGZ1Nnh5SlBqRHVsZExHMW4yaGVxc0FsSUNaelFOam1fNzFOUGdmVFdhRUtuZlhiQXE1VGlvSldkdzhlUjRCOWlXOFdqQVcxRl9yODNLTzgyd1NSVDFNSUlzSGtVTXhEMWJqUVd6UkFOZHQ5VWJsVG1pUnJ5SWZJWG1tVktDckh5M3Z0VTJoUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-20T20:47:13.000Z",
+    "detectado_en": "2026-12-21T02:58:30.600Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    },
+    "duplicada_de": "36fe0619e65578e4"
   }
 ]
