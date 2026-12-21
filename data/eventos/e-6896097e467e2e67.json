@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Alerta por lluvias, vientos y posibles tornados en la Región de Los Lagos hasta el 24 de diciembre",
+  "titulo": "Tornado en Puerto Sur y Mirasol, Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Los Lagos bajo alerta por lluvias, fuertes vientos y posibles tornados en Puerto Montt",
+  "resumen_actual": "El fenómeno afectó a más de ochenta viviendas y dejó una persona lesionada. Se habilitó un albergue en el Liceo Comercial y se gestionó un bono de reconstrucción y tarjetas de materiales para los afectados. Lo informaron el alcalde Rodrigo Wainraihgt, el diputado Mauro González y el Minvu.",
   "cita_oficial": "Asegurar techos y objetos expuestos al viento, y buscar refugio bajo techo ante tormentas eléctricas o posibles tornados",
   "actualizaciones": [
     {
@@ -444,9 +444,17 @@
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVUpXNG5FY2xPX1l6QTgxcHZ3V2RaSV9XZGVsWXNLTGRfd2E5R2kwY2k5UG5uYU1JZEEwMlYwTGZ2cGRpQlpNbGZCYkhRQmZCZVlJX1dWVHc4WDFoaEdxYnZmeU9ua1ZTdi0xZEFCcW50S3d4RXMtMDZOdVByaDdCMmJvREs1ZWFrNUlnUk5wWWE3OF9VRE1DbUFKeFFlUkxfUzRFVXViZDJLaWQ3ZFd2X1pkT3BsYmtIRFhPRzhqRzRpWmVCM1Ayd3VhMkdlTzlLb0l5SWNEdGNKXzJQeWZZV1kyWXVQZEZzWnNrNFJlMkRXYm9EQUNNdTNBbW5QYld4RG9LZUYzNlFocUE?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-21T17:34:34.000Z",
+      "texto": "Temporal provoca caída de señalética y árboles en Quellón",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVFdrR2ctNC1nV0ZFOVpaR3I5d3gtV19VeHJHZUluaFRDbE5KdF9oVnQ1cDdwWENLeTNsMTFnTnkwZU02aTJMcExhTFBEOGlyV3hvY19oMW80bFJwaWFCQVBYWkdKaGtVaVpWSVRhRnpXWVZkSkZCdFVYc2RRQUFMQzJqMXNFZS1UWXhyaTVGMk0zSk5j?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-21T13:42:00.000Z",
+  "actualizado_en": "2026-12-21T17:34:34.000Z",
   "fijado": true
 }

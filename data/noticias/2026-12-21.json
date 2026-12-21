@@ -550,5 +550,67 @@
       "urgencia": 4,
       "alcance": 5
     }
+  },
+  {
+    "id": "aa88d8f0813f5102",
+    "titulo": "Temporal provoca caída de señalética y árboles en Quellón",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVFdrR2ctNC1nV0ZFOVpaR3I5d3gtV19VeHJHZUluaFRDbE5KdF9oVnQ1cDdwWENLeTNsMTFnTnkwZU02aTJMcExhTFBEOGlyV3hvY19oMW80bFJwaWFCQVBYWkdKaGtVaVpWSVRhRnpXWVZkSkZCdFVYc2RRQUFMQzJqMXNFZS1UWXhyaTVGMk0zSk5j?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T17:34:34.000Z",
+    "detectado_en": "2026-12-21T17:41:09.997Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4c17ab24a5b1b6e7",
+    "titulo": "Lanzan en Osorno ruta patrimonial por los 100 años de la Virgen del Carmen",
+    "resumen": "El Ministerio de Bienes Nacionales lanzó en la Parroquia El Carmen de Osorno una ruta patrimonial que rescata cien años de historia y tradición religiosa. La iniciativa contempla cinco hitos en la Región de Los Lagos dentro de la denominada ruta de la madera.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/lanzan-en-osorno-la-ruta-patrimonial-de-la-virgen-del-carmen-iniciativa-que-rescata-cien-anos-de-historia-y-tradicion/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T12:52:14.000Z",
+    "detectado_en": "2026-12-21T17:51:10.285Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
