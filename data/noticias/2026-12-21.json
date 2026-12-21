@@ -957,5 +957,76 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "b574b9a5f6a65a39",
+    "titulo": "Incendio afecta a planta de reciclaje en el Parque Industrial de Puerto Montt",
+    "resumen": "Un incendio en la planta de reciclaje Mi Gran Chile movilizó a 10 compañías de Bomberos, obligando a evacuar a 12 trabajadores y a empresas colindantes de forma preventiva. El combate se vio dificultado por material inflamable, vientos de 30 km/h y problemas de abastecimiento de agua en el sector. La emergencia fue informada por Senapred.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/bomberos-combate-incendio-en-planta-de-reciclaje-en-puerto-montt-genera-columna-de-humo.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T20:58:51.000Z",
+    "detectado_en": "2026-12-21T21:01:30.450Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUVqUDlwMVh1Sk52NGFvb2VOS3F0NkpXUEVwR3g0V3VMOEdnc0JkSmljcjEtaUp3a0NGTWRJUFFYZjJOR3pVMzgyMVNJc3NVNGV3TzRXeThmS3Y0VndESUlDU2I0ZjVtU19CWndPZTVrQ0JQNmdWYWJ0bVNINEktZk5STjZjTmFrZ29kVUJDRjBUbXNDS3JKUU1xSnVqRk5qOF9EbzJwVERqMUFqbFNFMkJ3?oc=5",
+        "titulo": "Viento complica incendio en planta de reciclaje en sector Parque Industrial de Puerto Montt"
+      }
+    ]
+  },
+  {
+    "id": "819e7c3dbed21f6a",
+    "titulo": "Municipio de San Juan de la Costa evaluará medidas de emergencia para Maicolpué",
+    "resumen": "El municipio se reunirá con vecinos para analizar dificultades de abastecimiento de agua potable y gestionar camiones aljibes ante fallas en la red APR. La situación afecta al balneario ante la proximidad de la temporada estival. Lo informó el alcalde José Luis Muñoz.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/municipio-de-san-juan-de-la-costa-analizara-apoyo-de-emergencia-para-maicolpue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T20:52:59.000Z",
+    "detectado_en": "2026-12-21T21:01:30.450Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-9f480f6dd479a8fc",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

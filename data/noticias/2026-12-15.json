@@ -211,7 +211,16 @@
       "urgencia": 3,
       "alcance": 2
     },
-    "duplicada_de": "3836df8a10c9a610"
+    "duplicada_de": "3836df8a10c9a610",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Electronico ELGONG.CL",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOGZBdlZGN3BwT0l6ZjNQWVdscFJBcUtHN1haMWxwR2FwMV8wejhSamxXQXVUazVlQjd2LVJjSFhQVkRjMXVzUGlRWDhqcXJqcmtYb2NxYUdrNjdWbDZZbHZXZGNiRUprUnJQVUJpVXdWMnc4MkxBRHFPak5WT1R6Njl0N25lU19tSjlETVhuV1JKaFV3OEpTVkFGYUdndjQ1TGU1Q3JxZ2licTJVbTA4ajRwaFVrUFRw?oc=5",
+        "titulo": "CORE aborda cierre de Aldea Infantil SOS de Puerto Varas y evalúa alternativas para su continuidad"
+      }
+    ]
   },
   {
     "id": "082e7bf0aa94a5e9",

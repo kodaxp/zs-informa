@@ -2,7 +2,7 @@
   "id": "e-9f480f6dd479a8fc",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Buscan alternativas para enfrentar crisis del agua en balneario Maicolpué, San Juan de la Costa",
+  "titulo": "Corte de agua en Maicolpué, San Juan de la Costa",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Vecinos y autoridades de San Juan de la Costa buscan alternativas para enfrentar los continuos cortes de agua en el balneario Maicolpué, que afectan a residentes y preocupan ante la llegada de turistas. El municipio evalúa el uso de camiones aljibes y mejoras en el sistema rural ante las fallas por desgaste.",
+  "resumen_actual": "La situación afecta a residentes y preocupa ante la llegada de turistas por fallas en la red APR. El municipio evalúa el uso de camiones aljibes y mejoras en el sistema rural tras reunirse con la comunidad. Lo informó el alcalde José Luis Muñoz.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/buscan-alternativas-para-enfrentar-crisis-del-agua-en-balneario-maicolpue-en-san-juan-de-la-costa.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-21T20:52:59.000Z",
+      "texto": "El municipio se reunirá con vecinos para analizar dificultades de abastecimiento de agua potable y gestionar camiones aljibes ante fallas en la red APR. La situación afecta al balneario ante la proximidad de la temporada estival. Lo informó el alcalde José Luis Muñoz.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/municipio-de-san-juan-de-la-costa-analizara-apoyo-de-emergencia-para-maicolpue/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-21T13:54:48.000Z",
-  "actualizado_en": "2026-12-21T13:54:48.000Z",
+  "actualizado_en": "2026-12-21T20:52:59.000Z",
   "fijado": true
 }

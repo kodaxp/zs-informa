@@ -2,7 +2,7 @@
   "id": "e-ea8fd166080b1c75",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio afecta a empresa de reciclaje y Quinta Zona Naval en Puerto Montt",
+  "titulo": "Incendio en planta de reciclaje de Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El fuego afecta al Parque Industrial y a la Quinta Zona Naval en Puerto Montt. Las unidades de emergencia trabajan en el lugar. La información fue difundida por medios locales.",
+  "resumen_actual": "Diez compañías de Bomberos combaten el fuego que obligó a evacuar a 12 trabajadores y a empresas colindantes de forma preventiva. El trabajo se dificulta por material inflamable, vientos y problemas de agua. La emergencia fue informada por Senapred.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRU1KRUp3WEdnQVM2UjFXVFVrSC1SNExqSVhwNDcxNkJqWWYwWTJobkxFRjVCNUNTUXAwMmFFSWR0YlJUZnQyRDFiZm5Sa3hEUFFrT1NCbTlDbTRZZFotS1R2SXdOSnhPcU5VMHdUelgwWnQ2NlVLOG1hY19KQVFSWFRB?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-21T20:58:51.000Z",
+      "texto": "Un incendio en la planta de reciclaje Mi Gran Chile movilizó a 10 compañías de Bomberos, obligando a evacuar a 12 trabajadores y a empresas colindantes de forma preventiva. El combate se vio dificultado por material inflamable, vientos de 30 km/h y problemas de abastecimiento de agua en el sector. La emergencia fue informada por Senapred.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/bomberos-combate-incendio-en-planta-de-reciclaje-en-puerto-montt-genera-columna-de-humo.shtml",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-21T13:47:48.000Z",
-  "actualizado_en": "2026-12-21T20:42:00.000Z",
+  "actualizado_en": "2026-12-21T20:58:51.000Z",
   "fijado": true
 }
