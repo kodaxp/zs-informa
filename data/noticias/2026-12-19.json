@@ -657,6 +657,20 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTjdPMWtETDluLXNIT2NvYW1VNkxmbGFOWEsxU0JrS2g3LWNFeTA2RzVqcVZmNVNFZXVJSzBKb1VNa19NUnNnQUpqOXZiampiTnJzTmhlTGsyMzg0aE80VTNyWEdNd2JXVmtvNmFVWGltdnQtbFdKb3hONjJLdXFpSnBR?oc=5",
         "titulo": "Puerto Montt suma 20 buses eléctricos y dos trenes nuevos"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Portal Metropolitano",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNazNvM2FCcWJZMlQwWTlJWlVHdVhUMnpRRXRTNlJTSEdjcHhfUXNDbTRtZDZaOXc0VkdydmYyd3J6NngwRUFqMzBZQnU5SkFZdnJSQkVVREhCSUM4aDRfZ1BMRUw0bE1WZC1KVzZlY0NtcWtVZGMzQUd2cF9PTHhUQ3JB?oc=5",
+        "titulo": "Ministerio de Transportes suma 20 nuevos buses eléctricos para Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "EFE",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZkdidmpIOUNYRTRaMDh3TjhrMlVXZUwwWk1ZWk1FWUc4UDVfdFFDOFh1X0lTRjR5WTVoZFF1V0ZhMHFGSk5ldUV2TGx5X1pseTVEaS0wSGdOTjBrNGVNRHAwSnB5QXpRNXE3ZGh0V0VHVFYybWtFOEE4YlhUWkUwZHV1N0hLZzRGbVRaUndRVl9oNC0wa3l2LVhtU2o0MW02TzJ5THotWG8ySk1vOTRfZThTY3JNWVpJUlRadHpkLTR2Y2lXZlRXcVpQd3B3UQ?oc=5",
+        "titulo": "EFE recibe dos nuevos trenes para reforzar el servicio ferroviario Llanquihue-Puerto Montt durante el verano 2027"
       }
     ]
   },

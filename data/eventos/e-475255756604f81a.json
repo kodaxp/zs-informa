@@ -1,0 +1,37 @@
+{
+  "id": "e-475255756604f81a",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Cortes de luz en Puerto Montt y Castro el 21 y 22 de diciembre",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-21T14:54:18.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt",
+    "castro"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Cortes de luz en Puerto Montt y Castro el 21 y 22 de diciembre",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-21T14:54:18.000Z",
+      "texto": "Cortes de luz en Puerto Montt y Castro el 21 y 22 de diciembre",
+      "fuente": "El Repuertero",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUzl3M2FRa09sSkFjNFR0SnRtQnBPSVE1Y0g1dnNGenhOTUpFQm55ZkhTNXhHamk4UTY1dnBLa2RqZ1hHeFVMLVZXQ2k5QVVSaFJwejdyTXB5SzRTakVPREcxRkdsM3IxajVLOFA0bENjMlNBZVdNYlZEZ1hhY0xmemNEUXpTdDFzXzB2M1NGYWdxM0ZnMUQ4MDlJaGkzbXRqNGJ4YWRrUnVrazg4LWh2ZE1YWk5hU1hlLXJuU1ZDaHZHTXM3OVlV?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-21T14:54:18.000Z",
+  "actualizado_en": "2026-12-21T14:54:18.000Z",
+  "fijado": true,
+  "hasta": "2026-12-23T02:59:00.000Z"
+}

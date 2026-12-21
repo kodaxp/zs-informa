@@ -244,7 +244,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcE0tZHpfR09fcXlDa3lzaFBlNVN5c0lmQlJpMXFRTXd1S0c1LTdmVTlfU1pla3ZDbko5N2NlY2R6LXdqVkNJYlh5V1BkaEdPRGhialFqUEdzWF83U0tKcnRRa0pDSVladk4zcDRYTUJaaVpsTG1SdE5FSk1YYnVBbEtTdndmN05YLWZPLTJwdGNHaDRDWGtVTE4yVm1SNWlLYmJnaDljU3NhZkt4alA5ci1ZMGdzaW84RHJIVW0zRVR0d1NIZkE?oc=5",
+        "titulo": "Gobierno en alerta: refuerzan medidas ante riesgo de tornado y fuertes lluvias en la Región de Los Lagos"
+      }
+    ]
   },
   {
     "id": "9f480f6dd479a8fc",
@@ -274,6 +283,69 @@
     "validacion": "aprobada",
     "puntajes": {
       "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "475255756604f81a",
+    "titulo": "Cortes de luz en Puerto Montt y Castro el 21 y 22 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "castro"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUzl3M2FRa09sSkFjNFR0SnRtQnBPSVE1Y0g1dnNGenhOTUpFQm55ZkhTNXhHamk4UTY1dnBLa2RqZ1hHeFVMLVZXQ2k5QVVSaFJwejdyTXB5SzRTakVPREcxRkdsM3IxajVLOFA0bENjMlNBZVdNYlZEZ1hhY0xmemNEUXpTdDFzXzB2M1NGYWdxM0ZnMUQ4MDlJaGkzbXRqNGJ4YWRrUnVrazg4LWh2ZE1YWk5hU1hlLXJuU1ZDaHZHTXM3OVlV?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T14:54:18.000Z",
+    "detectado_en": "2026-12-21T15:00:54.194Z",
+    "vigente_desde": "2026-12-21T03:00:00.000Z",
+    "vigente_hasta": "2026-12-23T02:59:00.000Z",
+    "evento_id": "e-475255756604f81a",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "aa6330f075aeb488",
+    "titulo": "Tribunal fija plazo de 15 días para pago de indemnización a docente en Osorno",
+    "resumen": "El Juzgado de Letras del Trabajo de Osorno ordenó un plazo de 15 días para que el municipio ejecute el pago de una indemnización pendiente de más de 10 millones de pesos a una docente de la Escuela México. La medida incluye un apercibimiento y una multa al alcalde tras rechazar un recurso de nulidad. La información fue dada a conocer por el Colegio de Profesoras y Profesores de Chile, Directorio Comunal Osorno.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/tribunal-fija-15-dias-para-que-osorno-pague-indemnizacion-a-docente/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T14:53:18.000Z",
+    "detectado_en": "2026-12-21T15:00:54.194Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
       "alcance": 2
     }
   }
