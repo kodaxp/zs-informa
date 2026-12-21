@@ -379,5 +379,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "3bcf1b07e433451c",
+    "titulo": "Corte de luz en la provincia de Osorno el miércoles 23 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVNJRGlQLTkwaHV6d3NSWDFxdFd6MUlxXzNxd2xPcnpaXzFzMDFfZ2l6M1dZT2ZzcG9Vb1NGSUxaQl9rSlhlRU9ZMHhVWW1mSzNRVEZfLWJRSlM0dFZMRDRQU1BQSWN0MURua1g5ZFhmN1c0ZGwwaVZlUUhCbnl3RWVXY2hhNzZXS0I0MDl2S1JTbS04R21hZ0RuQnU5b3V5empGaU00TkNNdXZvUTlwZnZhMHRiaVpEQm5hc2Ntekd4R05o?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T15:59:52.000Z",
+    "detectado_en": "2026-12-21T16:01:01.852Z",
+    "vigente_desde": "2026-12-23T03:00:00.000Z",
+    "vigente_hasta": "2026-12-24T02:59:00.000Z",
+    "evento_id": "e-3bcf1b07e433451c",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]

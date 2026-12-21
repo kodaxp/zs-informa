@@ -1,0 +1,36 @@
+{
+  "id": "e-3bcf1b07e433451c",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Corte de luz en la provincia de Osorno el miércoles 23 de diciembre",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-21T15:59:52.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Corte de luz en la provincia de Osorno el miércoles 23 de diciembre",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-21T15:59:52.000Z",
+      "texto": "Corte de luz en la provincia de Osorno el miércoles 23 de diciembre",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVNJRGlQLTkwaHV6d3NSWDFxdFd6MUlxXzNxd2xPcnpaXzFzMDFfZ2l6M1dZT2ZzcG9Vb1NGSUxaQl9rSlhlRU9ZMHhVWW1mSzNRVEZfLWJRSlM0dFZMRDRQU1BQSWN0MURua1g5ZFhmN1c0ZGwwaVZlUUhCbnl3RWVXY2hhNzZXS0I0MDl2S1JTbS04R21hZ0RuQnU5b3V5empGaU00TkNNdXZvUTlwZnZhMHRiaVpEQm5hc2Ntekd4R05o?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-21T15:59:52.000Z",
+  "actualizado_en": "2026-12-21T15:59:52.000Z",
+  "fijado": true,
+  "hasta": "2026-12-24T02:59:00.000Z"
+}
