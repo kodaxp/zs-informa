@@ -1253,5 +1253,36 @@
         "titulo": "Bomberos combaten incendio en planta de reciclaje en Puerto Montt: genera columna de humo"
       }
     ]
+  },
+  {
+    "id": "22d48b8724eaf90d",
+    "titulo": "Fiscalizan jugueterías en Los Lagos y entregan recomendaciones para compras de Navidad",
+    "resumen": "La Seremi de Salud de Los Lagos ha realizado más de 50 fiscalizaciones en la región para verificar el etiquetado y seguridad de los juguetes. Las autoridades llaman a comprar solo en comercio establecido, exigir boleta y revisar las advertencias de edad. Las denuncias por irregularidades se pueden realizar en www.oirs.minsal.cl.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/21/mas-de-50-fiscalizaciones-a-jugueterias-en-los-lagos-autoridades-llaman-a-extremar-precauciones-antes-de-navidad/"
+    },
+    "cita_oficial": "Comprar en establecimientos autorizados",
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T23:02:57.000Z",
+    "detectado_en": "2026-12-21T23:11:43.213Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
