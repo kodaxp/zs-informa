@@ -2,7 +2,7 @@
   "id": "e-ea8fd166080b1c75",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Evacuan Quinta Zona Naval en Puerto Montt por incendio",
+  "titulo": "Incendio afecta a empresa de reciclaje y Quinta Zona Naval en Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia ocurre en el casino del recinto. SoyChile.cl informa la situación.",
+  "resumen_actual": "El fuego afecta al Parque Industrial y a la Quinta Zona Naval en Puerto Montt. Las unidades de emergencia trabajan en el lugar. La información fue difundida por medios locales.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHVxU3ZxWUpZZ3U2anE5N3pzNWl1NThTMndjeXJFQVBPQVNtc3lQYmdrSnVPeF9YTkx2djRIRmlxLVQwbFAxd1BYS0tIbHJNb2hKNHJKanFHanlNY0d6Z1JabE9vMHZqbmNFNzk5Uko2NTZfM3Zha0phMHRncmZ5YU15cVVPTTBia1A3Z2NSclpMbTlRZWRZR1RiRnZnUVdtN0VVQw?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-21T20:42:00.000Z",
+      "texto": "Incendio afecta a empresa de reciclaje en Parque Industrial de Puerto Montt",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRU1KRUp3WEdnQVM2UjFXVFVrSC1SNExqSVhwNDcxNkJqWWYwWTJobkxFRjVCNUNTUXAwMmFFSWR0YlJUZnQyRDFiZm5Sa3hEUFFrT1NCbTlDbTRZZFotS1R2SXdOSnhPcU5VMHdUelgwWnQ2NlVLOG1hY19KQVFSWFRB?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-21T13:47:48.000Z",
-  "actualizado_en": "2026-12-21T13:47:48.000Z",
+  "actualizado_en": "2026-12-21T20:42:00.000Z",
   "fijado": true
 }

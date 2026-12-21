@@ -832,5 +832,130 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "79b18441bf6b42d3",
+    "titulo": "Incendio afecta a empresa de reciclaje en Parque Industrial de Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRU1KRUp3WEdnQVM2UjFXVFVrSC1SNExqSVhwNDcxNkJqWWYwWTJobkxFRjVCNUNTUXAwMmFFSWR0YlJUZnQyRDFiZm5Sa3hEUFFrT1NCbTlDbTRZZFotS1R2SXdOSnhPcU5VMHdUelgwWnQ2NlVLOG1hY19KQVFSWFRB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T20:42:00.000Z",
+    "detectado_en": "2026-12-21T20:51:51.115Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "8052b27f7902ff9b",
+    "titulo": "Pronóstico para Puerto Montt este martes 22 de diciembre",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXhwUzNBTVFWOU1tNlYzV3RKYWZwOEo1Szhoa3BNSFVEN0Z6eDV3QnliZ0tqdERoeVZiRjJ1MlI4U3Y5QzJEQ0tHR1NVQ3pJT0lmemhFWG1pRGNJWUVRZGVJQVhWOGpZTGRJVmJFZXpVMm1RbWszUWlKbHRvdlJRTEZ6dnQtMzg3UjJHYWRYVEtwdEhZeHhJTWxiNGNwdDNlaHVEQTA0N012UjZxcEFObV8tNFlfbGdQNkRHRnVRR0paNWlGVklN?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T20:46:23.000Z",
+    "detectado_en": "2026-12-21T20:51:51.115Z",
+    "vigente_desde": "2026-12-22T03:00:00.000Z",
+    "vigente_hasta": "2026-12-23T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "e3a87c4c844e086a",
+    "titulo": "Nuevos trenes EFE para el servicio Llanquihue y Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "llanquihue",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUldrSWtRZk9NdmtmY3p2cTFkV2phTGJtbnVkY0pXZmZBVElXVF9rcExRaHVQaVpaNFIzMWhVaEtuMzFtTGhwMzBiaDlDWDlHUlBUTnlILUF4TjB4RlVVUVllLV9yMVRSSXB0WllJdTItRk1uVFowNU90bE0teHQ5Q0l1UUJFRVdzRXZoekNWeVQ2dnBSSVlNRFZDNk9IQ2VReGlwOE1lcE1QQVFtaDZGX2tFUVlodVNNYXgzaFRaOVBBTkduN3kw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T20:46:23.000Z",
+    "detectado_en": "2026-12-21T20:51:51.115Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "15a298c983f3ea63",
+    "titulo": "Pronóstico para Osorno este martes 22 de diciembre",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVkdaM01FVVdEWmVMNHJ6cXgxQ3hZZVdfMkVJaGxFR3pENzRSQjhYOFZIczMtOHNCUHVvRVVsMVJmR0xUdFZQVlh3R1prZVB5WVR6WFhtMlY0bURsNnZ1Y2lVWmlYcXRDOEQyLVI5a3A1SzJaOWFvZnhFWXZvS05TcFI4eUdPQ1RjeVp0Nmd3LUJDM0ZqV09WQ0pOXzA0VVdMa25uSXhOR2J2c3FJTkZXQnQyak9TcV9EdGw2b29fM0hLckdk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T20:45:45.000Z",
+    "detectado_en": "2026-12-21T20:51:51.115Z",
+    "vigente_desde": "2026-12-22T03:00:00.000Z",
+    "vigente_hasta": "2026-12-23T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
