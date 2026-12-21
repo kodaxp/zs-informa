@@ -1213,5 +1213,45 @@
       "alcance": 4
     },
     "duplicada_de": "08d32cebeb8224c9"
+  },
+  {
+    "id": "a9e819ac9f02992d",
+    "titulo": "Incendio en planta de reciclaje en el Parque Industrial de Puerto Montt",
+    "resumen": "Diez carros de Bomberos combaten un incendio en la planta de reciclaje Mi Gran Chile en Puerto Montt, que obligó a evacuar a trabajadores y empresas colindantes. La emergencia se complicó por material inflamable, viento y problemas de abastecimiento de agua. Lo informó Senapred.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHBxNVBrUk1lZkt6MXgxU01pcVRhcHVDajJjYjhYV2g0b3VXQjJOZEdFUEg3SFZDcEkzQWZWaGtpRmZKZFlOTklwbXllMDJtUVRzNjR0TVgwTFIzNzcwaUFvckVJSEc0Y3p0SXFkSXlneEVlck9DS2hNQ05lY3JiU0F0RDFYR2dwVWRkZU5rX0JhQ19mVXhpdGVIcw?oc=5"
+    },
+    "cita_oficial": "Se establece un puesto de mando unificado y también se verifica que las personas hayan evacuado correctamente",
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T22:53:50.000Z",
+    "detectado_en": "2026-12-21T23:01:48.500Z",
+    "vigente_desde": "2026-12-21T22:53:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/bomberos-combate-incendio-en-planta-de-reciclaje-en-puerto-montt-genera-columna-de-humo.shtml",
+        "titulo": "Bomberos combaten incendio en planta de reciclaje en Puerto Montt: genera columna de humo"
+      }
+    ]
   }
 ]

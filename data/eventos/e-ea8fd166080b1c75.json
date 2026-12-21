@@ -2,7 +2,7 @@
   "id": "e-ea8fd166080b1c75",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio en planta de reciclaje de Puerto Montt",
+  "titulo": "Incendio en planta de reciclaje en Parque Industrial de Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,8 +17,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Diez compañías de Bomberos combaten el fuego que obligó a evacuar a 12 trabajadores y a empresas colindantes de forma preventiva. El trabajo se dificulta por material inflamable, vientos y problemas de agua. La emergencia fue informada por Senapred.",
-  "cita_oficial": null,
+  "resumen_actual": "Diez compañías de Bomberos combaten el fuego que obligó a evacuar a 12 trabajadores y empresas colindantes de forma preventiva. El combate se complica por material inflamable, vientos de 30 km/h y problemas de abastecimiento de agua en el sector. La emergencia fue informada por Senapred.",
+  "cita_oficial": "Se establece un puesto de mando unificado y también se verifica que las personas hayan evacuado correctamente",
   "actualizaciones": [
     {
       "hora": "2026-12-21T13:47:48.000Z",
@@ -43,9 +43,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/bomberos-combate-incendio-en-planta-de-reciclaje-en-puerto-montt-genera-columna-de-humo.shtml",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-21T22:53:50.000Z",
+      "texto": "Diez carros de Bomberos combaten un incendio en la planta de reciclaje Mi Gran Chile en Puerto Montt, que obligó a evacuar a trabajadores y empresas colindantes. La emergencia se complicó por material inflamable, viento y problemas de abastecimiento de agua. Lo informó Senapred.",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHBxNVBrUk1lZkt6MXgxU01pcVRhcHVDajJjYjhYV2g0b3VXQjJOZEdFUEg3SFZDcEkzQWZWaGtpRmZKZFlOTklwbXllMDJtUVRzNjR0TVgwTFIzNzcwaUFvckVJSEc0Y3p0SXFkSXlneEVlck9DS2hNQ05lY3JiU0F0RDFYR2dwVWRkZU5rX0JhQ19mVXhpdGVIcw?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-21T13:47:48.000Z",
-  "actualizado_en": "2026-12-21T20:58:51.000Z",
+  "actualizado_en": "2026-12-21T22:53:50.000Z",
   "fijado": true
 }
