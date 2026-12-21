@@ -737,7 +737,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGtocGZjODdneWh6VzBJRjJVZjIxeUtWZWQzdVo0UHNlTXFmQkt4RElKcWt1UkcxaHh5cUtUSWFZeXBHMkJ4a1djN0k2eUFjY3FYcGlyRnYxemlQWmU0SlRGUlRxN01HS0Izb0FCZ3FyREVqMG1HMV9OZGR4aDQxVW44Y243UUdaTHpsTHZycEJmRklZYk1KRVd3dXZTWnFjLTJTSmFRN3luNmVUNTh5SUg1SDZiWndOa0ZlNw?oc=5",
+        "titulo": "Despliegan 20 monitores de seguridad en Puerto Montt para el Plan Verano"
+      }
+    ]
   },
   {
     "id": "b44ec4145fc8cba5",
@@ -800,7 +809,8 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "duplicada_de": "e143da4bf46aee86"
   },
   {
     "id": "d5e3d80dc27fe632",
@@ -1058,6 +1068,109 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
+    }
+  },
+  {
+    "id": "4c264d0fc97c4271",
+    "titulo": "Despliegan 20 monitores de seguridad en Puerto Montt para el Plan Verano",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGtocGZjODdneWh6VzBJRjJVZjIxeUtWZWQzdVo0UHNlTXFmQkt4RElKcWt1UkcxaHh5cUtUSWFZeXBHMkJ4a1djN0k2eUFjY3FYcGlyRnYxemlQWmU0SlRGUlRxN01HS0Izb0FCZ3FyREVqMG1HMV9OZGR4aDQxVW44Y243UUdaTHpsTHZycEJmRklZYk1KRVd3dXZTWnFjLTJTSmFRN3luNmVUNTh5SUg1SDZiWndOa0ZlNw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T22:15:01.000Z",
+    "detectado_en": "2026-12-21T22:22:10.023Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "23aeddf9295ca792"
+  },
+  {
+    "id": "e143da4bf46aee86",
+    "titulo": "Feriados irrenunciables de comercio en Navidad y Año Nuevo",
+    "resumen": "Los trabajadores del comercio inician el descanso obligatorio el 24 de diciembre a las 20:00 hasta el 26 de diciembre a las 06:00, y para Año Nuevo desde el 31 de diciembre a las 20:00 hasta el 2 de enero. Se habilitan consultas y denuncias de 09:00 a 15:00 horas en el sitio web www.dt.gob.cl o al teléfono 600 4500 400. La información fue entregada por la Seremi del Trabajo y la Dirección del Trabajo.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/21/feriados-irrenunciables-de-navidad-y-ano-nuevo-autoridades-de-los-lagos-recuerdan-horarios-excepciones-y-canales-de-denuncia/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T21:55:30.000Z",
+    "detectado_en": "2026-12-21T22:01:38.730Z",
+    "vigente_desde": "2026-12-24T23:00:00.000Z",
+    "vigente_hasta": "2027-01-02T09:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/autoridades-del-trabajo-llaman-a-respetar-feriados-irrenunciables-de-navidad-y-ano-nuevo/",
+        "titulo": "Llaman a respetar feriados irrenunciables de comercio en Navidad y Año Nuevo"
+      }
+    ]
+  },
+  {
+    "id": "c9c2c1afb029c8a9",
+    "titulo": "Sancionan con multa millonaria a empresa por extracción de áridos en Ancud",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Superintendencia Del Medio Ambiente",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNDUzS3ZLaG10MFBZSE9SQ1AtQkNnSElDb0RRemxnczdWU2lnQUV2bmRVdkVZNEJXMVhVUkhSbDVleFdLRjRscUliQXVPdTVpbTdFYXhPUEMwVHgzYnJzNG5HWFJ1OGZ0Q0lBbHRSSDNMMEppb2k1TW1qNkJyYm1WeG9CbW9iTHpSNkg2Ty1kUXJqeFRHMUxaRTV0anF5b2lGdy1DYVZGSmxOTGVFTnpvZW9WanVDbHFLcW1zRWdNTEZyTkFuM1BEOHRaXy02a0d5UEJ3djcwN2ZmY3ZfWHFpb3A5M1N5QmlMd0xsMnBHNmZ1ZHFILTJv?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T21:47:39.000Z",
+    "detectado_en": "2026-12-21T22:01:38.730Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
     }
   }
 ]
