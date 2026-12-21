@@ -92,5 +92,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "1b19770bdfe66172",
+    "titulo": "Frigorífico de Osorno concreta su primera exportación de carne bovina a Dubái",
+    "resumen": "Frigosorno concretó el primer envío de carne bovina chilena a Emiratos Árabes Unidos con una exportación de 219 kilos de cortes deshuesados hacia Dubái. La operación fue certificada por el Servicio Agrícola y Ganadero de la Región de Los Lagos, consolidando la apertura de este nuevo mercado internacional para la ganadería local.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/21/frigosorno-concreta-primer-envio-de-carne-bovina-chilena-a-emiratos-arabes-unidos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T13:19:20.000Z",
+    "detectado_en": "2026-12-21T13:20:34.518Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
