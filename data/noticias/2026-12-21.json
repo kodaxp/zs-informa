@@ -1,0 +1,33 @@
+[
+  {
+    "id": "f0fdf6b994cdd005",
+    "titulo": "Puerto Montt concentra nuevas vacantes en acuicultura",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Revista AQUA",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcndxeURSS1czQUpIcXpWUGdNNnJWSUhXY0dFblpQNWFSbDdxa3hBN2IzWWtLX2k5MVlLaWtsMi0zekpEQWhPOHdtU0wyZVY1eXp6SzdUTF9YSU5GenVlLUtpdkJjVWhMd0Q5SWFvYzh3a2ExT1VVRHpOa29sNDljeFJBVF95YXpDb1hZWlZqSlFpM2ZHenpOMWRMdTE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T09:53:40.000Z",
+    "detectado_en": "2026-12-21T10:00:01.478Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  }
+]
