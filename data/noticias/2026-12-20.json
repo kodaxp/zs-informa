@@ -740,5 +740,36 @@
       "urgencia": 4,
       "alcance": 5
     }
+  },
+  {
+    "id": "db866704d586a039",
+    "titulo": "Puerto Montt activa medidas preventivas por sistema frontal",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Patagonia Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSW5ZTlF1REktS2k2Vml3alNUYmJkNE1wQWVDWDRMSFVtZlNGajQ1R2c5bFBZWEc3MV8yN2xwenJuWnZzZlZhNmU1TUl6UkJVRWpuQ3dPNFA4NDdXanZhYURTX1NCSE1IT2Rob1RxT0VzLUQ1QmRNR3VHcFhDWDNKMkQ5eDI0S1BFUFk2dkJnS0k3T3dJamFNRGdWaEg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T00:49:00.000Z",
+    "detectado_en": "2026-12-21T01:08:21.292Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]

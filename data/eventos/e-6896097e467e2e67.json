@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado y alerta preventiva en Puerto Montt y sectores de la Región de Los Lagos hasta el 24 de diciembre",
+  "titulo": "Alerta por lluvias, vientos y posibles tornados en la Región de Los Lagos hasta el 24 de diciembre",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Alrededor de 81 viviendas resultaron dañadas y miles de hogares sufrieron cortes de luz tras un tornado categoría EF1 en los sectores de Puerta Sur y Mirasol en Puerto Montt, dejando una persona lesionada y un albergue habilitado. Senapred modificó la Alerta Temprana Preventiva ante el pronóstico de lluvias de hasta 80 milímetros, vientos de hasta 80 km/h y posibles nubes tornádicas desde el lunes 21 hasta el jueves 24 de diciembre, recomendando asegurar techos y buscar refugio. Autoridades locales informaron sobre la gestión de bonos de reconstrucción y tarjetas de materiales para los afectados.",
+  "resumen_actual": "Senapred modificó la Alerta Temprana Preventiva ante el pronóstico de precipitaciones de hasta 80 milímetros, vientos de hasta 80 km/h, tormentas eléctricas y posibles nubes tornádicas desde el lunes 21 hasta el jueves 24 de diciembre en la Región de Los Lagos. Se recomienda asegurar techos y objetos expuestos al viento, además de buscar refugio bajo techo ante tormentas eléctricas o posibles tornados. Informó Senapred.",
   "cita_oficial": "Asegurar techos y objetos expuestos al viento, y buscar refugio bajo techo ante tormentas eléctricas o posibles tornados",
   "actualizaciones": [
     {
@@ -418,6 +418,14 @@
       "texto": "Emiten aviso por posible formación de nubes tornádicas en la Región de Los Lagos",
       "fuente": "Periódico El Insular",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRDFnQk1yQlRILUFBVzhTa19kUXVCVGY0RmdsaG0yZ0xBaXFiMFhQTkliZ1E2NzRkdHhIeGJRTy1lSm9TY0hBa0s4VnBib0cxZWJpRTNfb3o2eTlOR0pmN3YyNmtPck40ODdEZW9fRk5UY0poQWYySXlkSWNiMFUwTmlwc0kzckRSNFJxNGFHeU9JY3I5NExN?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-21T00:49:00.000Z",
+      "texto": "Puerto Montt activa medidas preventivas por sistema frontal",
+      "fuente": "Patagonia Radio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSW5ZTlF1REktS2k2Vml3alNUYmJkNE1wQWVDWDRMSFVtZlNGajQ1R2c5bFBZWEc3MV8yN2xwenJuWnZzZlZhNmU1TUl6UkJVRWpuQ3dPNFA4NDdXanZhYURTX1NCSE1IT2Rob1RxT0VzLUQ1QmRNR3VHcFhDWDNKMkQ5eDI0S1BFUFk2dkJnS0k3T3dJamFNRGdWaEg?oc=5",
       "nivel": "medio",
       "oficial": false
     },
