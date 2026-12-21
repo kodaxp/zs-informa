@@ -185,5 +185,96 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "3faa5078a3a85021",
+    "titulo": "Los Lagos bajo alerta por lluvias, fuertes vientos y posibles tornados en Puerto Montt",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVUpXNG5FY2xPX1l6QTgxcHZ3V2RaSV9XZGVsWXNLTGRfd2E5R2kwY2k5UG5uYU1JZEEwMlYwTGZ2cGRpQlpNbGZCYkhRQmZCZVlJX1dWVHc4WDFoaEdxYnZmeU9ua1ZTdi0xZEFCcW50S3d4RXMtMDZOdVByaDdCMmJvREs1ZWFrNUlnUk5wWWE3OF9VRE1DbUFKeFFlUkxfUzRFVXViZDJLaWQ3ZFd2X1pkT3BsYmtIRFhPRzhqRzRpWmVCM1Ayd3VhMkdlTzlLb0l5SWNEdGNKXzJQeWZZV1kyWXVQZEZzWnNrNFJlMkRXYm9EQUNNdTNBbW5QYld4RG9LZUYzNlFocUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T13:42:00.000Z",
+    "detectado_en": "2026-12-21T14:00:33.441Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "9f480f6dd479a8fc",
+    "titulo": "Buscan alternativas para enfrentar crisis del agua en balneario Maicolpué, San Juan de la Costa",
+    "resumen": "Vecinos y autoridades de San Juan de la Costa buscan alternativas para enfrentar los continuos cortes de agua en el balneario Maicolpué, que afectan a residentes y preocupan ante la llegada de turistas. El municipio evalúa el uso de camiones aljibes y mejoras en el sistema rural ante las fallas por desgaste.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/buscan-alternativas-para-enfrentar-crisis-del-agua-en-balneario-maicolpue-en-san-juan-de-la-costa.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T13:54:48.000Z",
+    "detectado_en": "2026-12-21T14:00:33.441Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-9f480f6dd479a8fc",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

@@ -1,0 +1,35 @@
+{
+  "id": "e-9f480f6dd479a8fc",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Buscan alternativas para enfrentar crisis del agua en balneario Maicolpué, San Juan de la Costa",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-21T13:54:48.000Z"
+    }
+  ],
+  "comunas": [
+    "san-juan-de-la-costa"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Vecinos y autoridades de San Juan de la Costa buscan alternativas para enfrentar los continuos cortes de agua en el balneario Maicolpué, que afectan a residentes y preocupan ante la llegada de turistas. El municipio evalúa el uso de camiones aljibes y mejoras en el sistema rural ante las fallas por desgaste.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-21T13:54:48.000Z",
+      "texto": "Vecinos y autoridades de San Juan de la Costa buscan alternativas para enfrentar los continuos cortes de agua en el balneario Maicolpué, que afectan a residentes y preocupan ante la llegada de turistas. El municipio evalúa el uso de camiones aljibes y mejoras en el sistema rural ante las fallas por desgaste.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/buscan-alternativas-para-enfrentar-crisis-del-agua-en-balneario-maicolpue-en-san-juan-de-la-costa.shtml",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-21T13:54:48.000Z",
+  "actualizado_en": "2026-12-21T13:54:48.000Z",
+  "fijado": true
+}

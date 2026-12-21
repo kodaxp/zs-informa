@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred modificó la Alerta Temprana Preventiva ante el pronóstico de precipitaciones de hasta 80 milímetros, vientos de hasta 80 km/h, tormentas eléctricas y posibles nubes tornádicas desde el lunes 21 hasta el jueves 24 de diciembre en la Región de Los Lagos. Se recomienda asegurar techos y objetos expuestos al viento, además de buscar refugio bajo techo ante tormentas eléctricas o posibles tornados. Informó Senapred.",
+  "resumen_actual": "Los Lagos bajo alerta por lluvias, fuertes vientos y posibles tornados en Puerto Montt",
   "cita_oficial": "Asegurar techos y objetos expuestos al viento, y buscar refugio bajo techo ante tormentas eléctricas o posibles tornados",
   "actualizaciones": [
     {
@@ -436,9 +436,17 @@
       "url": "https://clgmedios.cl/regional/senapred-coordina-medidas-preventivas-ante-sistema-meteorologico-en-los-lagos/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-21T13:42:00.000Z",
+      "texto": "Los Lagos bajo alerta por lluvias, fuertes vientos y posibles tornados en Puerto Montt",
+      "fuente": "Diario De Puerto Montt",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVUpXNG5FY2xPX1l6QTgxcHZ3V2RaSV9XZGVsWXNLTGRfd2E5R2kwY2k5UG5uYU1JZEEwMlYwTGZ2cGRpQlpNbGZCYkhRQmZCZVlJX1dWVHc4WDFoaEdxYnZmeU9ua1ZTdi0xZEFCcW50S3d4RXMtMDZOdVByaDdCMmJvREs1ZWFrNUlnUk5wWWE3OF9VRE1DbUFKeFFlUkxfUzRFVXViZDJLaWQ3ZFd2X1pkT3BsYmtIRFhPRzhqRzRpWmVCM1Ayd3VhMkdlTzlLb0l5SWNEdGNKXzJQeWZZV1kyWXVQZEZzWnNrNFJlMkRXYm9EQUNNdTNBbW5QYld4RG9LZUYzNlFocUE?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-21T00:52:59.000Z",
+  "actualizado_en": "2026-12-21T13:42:00.000Z",
   "fijado": true
 }
