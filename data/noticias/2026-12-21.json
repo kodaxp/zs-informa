@@ -738,5 +738,37 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "b44ec4145fc8cba5",
+    "titulo": "Ruta marítima entre Quellón y Chaitén se reactivará en enero",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "quellon",
+      "chaiten"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmFBOTBXWGVuYzNHekthb0phU1ZBbXpiWWl4ekVhQWZnc2NQVVZ5TjNzd1BabHBrbTRsVUx2S3NlVUNLUThxWWpXVnhvVU5iVkZIVFRQSTZkQnVHUU9aUGU4Q0JXc25CRG9Xc2hXYUpwbE40RnZrODJLMFJBdXFDTng5NVlGT2FnamtRaDV2MmVweVZ3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T19:54:38.000Z",
+    "detectado_en": "2026-12-21T20:01:27.859Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
