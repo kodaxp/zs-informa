@@ -410,5 +410,67 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "7668492382969c4f",
+    "titulo": "Un muerto en colisión de vehículo y camión en Ruta 5 Sur, Fresia",
+    "resumen": "Una persona murió este lunes tras una colisión entre un camión y un vehículo menor en el sector de Cañal en la Ruta 5 Sur, comuna de Fresia. La víctima quedó atrapada y falleció en el lugar pese a las labores de rescate de Bomberos. Carabineros resguardó el sitio del suceso a la espera del Servicio Médico Legal y los peritajes de la Fiscalía.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "fresia"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/un-hombre-muere-en-colision-de-vehiculo-con-camion-en-fresia.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T16:27:58.000Z",
+    "detectado_en": "2026-12-21T16:31:05.749Z",
+    "vigente_desde": "2026-12-21T16:27:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "b32147b2cfb5b7b5",
+    "titulo": "Chonchi prohíbe limpiar parabrisas y pedir dinero en calzadas desde enero de 2027",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "chonchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNG5OdlppWnZRVk5PNEdhd1h1cnUzMTBRRGNsRWxQRklFOTB1bWQ5M2Q2ekZ1d0p0NTJyUGotZkdObXgyV1F0ZHVKcXJoWHJEcDZNM2NZaEgyNWowbmxoemV6UWRWUnFXS2JpSnBPd25ISGZzUWcxUGhHMkJlanE5c0ltOFpOQmJfLWJfVk5xQ2FOQ2JKbHBmTFNLRFZsMkRYUzB4aG9LUVJnUVVWRld4TA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T16:17:31.000Z",
+    "detectado_en": "2026-12-21T16:20:57.641Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
