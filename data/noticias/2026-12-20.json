@@ -680,5 +680,65 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "d5f54be616ebfa02",
+    "titulo": "Senapred modifica Alerta Temprana Preventiva por sistema meteorológico en Los Lagos",
+    "resumen": "Senapred modificó la Alerta Temprana Preventiva ante el pronóstico de lluvias de hasta 80 milímetros, vientos de hasta 80 km/h, tormentas eléctricas y posibles nubes tornádicas desde este lunes 21 y hasta el jueves 24 de diciembre en la Región de Los Lagos. Se recomienda asegurar techos y objetos expuestos al viento, además de buscar refugio bajo techo ante tormentas eléctricas o posibles tornados. Informó Senapred.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/senapred-coordina-medidas-preventivas-ante-sistema-meteorologico-en-los-lagos/"
+    },
+    "cita_oficial": "Asegurar techos y objetos expuestos al viento, y buscar refugio bajo techo ante tormentas eléctricas o posibles tornados",
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T00:52:59.000Z",
+    "detectado_en": "2026-12-21T00:58:19.816Z",
+    "vigente_desde": "2026-12-21T03:00:00.000Z",
+    "vigente_hasta": "2026-12-24T08:00:00.000Z",
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 5
+    }
   }
 ]
