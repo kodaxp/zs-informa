@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Senapred declara alerta roja en Puerto Montt por tornado",
+  "titulo": "Reconstrucción y entrega de ayudas tras tornado en Puerto Montt",
   "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia deja 81 viviendas dañadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Se aplica la ficha FIBE para entregar tarjetas de 50 UF para materiales y bonos de hasta 1,5 millones de pesos antes de Navidad. Así lo informaron los equipos municipales, el Ministerio de Vivienda y el Gobierno.",
+  "resumen_actual": "A tres días del tornado categoría EF1 que dejó 81 viviendas dañadas y tres lesionados en Mirasol y Puerta Sur, continúan las labores de despeje y reparación con apoyo del Ejército. Se anunció la entrega de bonos de hasta un millón y medio de pesos y tarjetas de materiales de 50 UF antes de Navidad tras la aplicación de la ficha FIBE, mientras persisten críticas municipales a Senapred por el retraso en la Alerta Roja. Lo informó el municipio, el Gobierno y Senapred.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -395,10 +395,18 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN0wtQ2VhRlhOY0Z4bEdMeVUxOWZWbzZvUkxZUTN3SFhWM3otbEJTcFp4SXd3ejRUNk9GVnd3RHpPelFlTEF5cnBzNFI5el96VVVKYVROSzc0Q1BvMDFURnB0UDEyRGFULW41VUc5aHBabTg5NXFESG9YYnpPdjNZcGtmMXJQQU5QRlZsZERvN3FoMC16QlNaNWpKV2FURjZhUllaX09LOXB6WEg1cXVfdm8zRXREQzk1VC03Rkdad25xN2ltMlRwd2YyZ0pBOUg3aE1FY3BEek9WN1JmWkHSAeMBQVVfeXFMUG1WQTYwYi00aUJwTlZxSUdPRGlvOEZSTDZ4TzFhLUZtUVlaS21uSDA1Q1kzSThLM1B2bjYwMWFRb1h5Wm1QME5hR3FETUFfbFEzYkxTY2oyM2R1WHZac0p0YURaejZuZy1SUzJzclFXbU9uSkZnaEczZkwwNzJDcWFhUXVsVkJrYTkteWlOcU5yOTF5TDI1ZVMzTTRNMzhTby1taGlmMkE3RFRZYUp5VndLRnYxcXVhdXRBZHVVLVlaOWZ1WUdOWGd4OEY0blBxd3JOOEMySElENnBIMC15dTJiYVk?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-21T12:12:24.000Z",
+      "texto": "A tres días del tornado que afectó a Puerto Montt, el alcalde y Senapred discrepan por la activación de la Alerta Roja cinco horas después del fenómeno. El municipio exigió un sumario y una revisión de los protocolos mientras continúan las labores de reconstrucción para las familias damnificadas.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/tornado-en-puerto-montt-alcalce-dice-que-alerta-roja-se-activo-tarde-y-senapred-defiende-protocolos.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-19T20:48:00.000Z",
+  "actualizado_en": "2026-12-21T12:12:24.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-20T20:57:51.904Z"
 }
