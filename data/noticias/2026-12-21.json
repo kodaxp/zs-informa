@@ -1284,5 +1284,37 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "5231a8467b2dc462",
+    "titulo": "Programa De la escuela a la tierra valorizó más de 7 toneladas de residuos en Frutillar y Llanquihue",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar",
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Chiloé",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU1htaTlFamdKRU9uRW1GYnFrR0M5RTdnX3M2dWdVZWFyQlpvTk1GeXU3T1pKMlp3S195UjFHTTJZcUhPMXhRZ0pGU2FZSWQwQjI0Q1JlZ1hvWmpfNXJLdTBXRW55Qy1DdDU1NW8xRVJrWVZzLXRVT2E0Ti13VExMbTVGd0NES3o0RGJoLW5DR3FLUkRvQVdTQVhNS1d4cWJqU0JaQW9mT3Ayd1NRQUdDWE5TRjRtcE9GTEM0RGJ3QkdNMVdEQmxtWXlZZ1ZkYVR2ZXN6NHlXZHZ3NkYw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T23:45:01.000Z",
+    "detectado_en": "2026-12-21T23:51:45.420Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
