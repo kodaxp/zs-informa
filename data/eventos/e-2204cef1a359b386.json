@@ -3,7 +3,7 @@
   "tipo": "corte_agua",
   "categoria": "servicios",
   "titulo": "Investigación contra Suralis por descarga en río Rahue y corte en Rahue Alto Norte",
-  "estado": "seguimiento",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-20T14:53:00.000Z",
   "actualizado_en": "2026-12-20T14:53:00.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-21T15:01:09.325Z"
 }
