@@ -1068,7 +1068,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3ZBMnZCNXlqbTZJcktyaDBuR3dpMHJsYnlxX3h6RHUtdExDNDZnQzlVd3dna0pfRjR1c19KT3lDT1p5YWk2bE5CdGZrWU5ZLUFpdWhLZWh5dlpYRVdRQUdkU1dWWGhxUUpOS0hyMUd2c3VyODFYdFQxUHhBanJPSVg0ZGtxQmszMUd3elFlZGhuQ1lyTnN0SDUwV09GNjdMdG9rR2xORmlKamVJUGs3WHBybnFPTjJMYlE?oc=5",
+        "titulo": "Puerto Montt presentó su Política Comunal de Vivienda"
+      }
+    ]
   },
   {
     "id": "4c264d0fc97c4271",
@@ -1172,5 +1181,37 @@
       "urgencia": 2,
       "alcance": 2
     }
+  },
+  {
+    "id": "5bd0d47ec18c750f",
+    "titulo": "Puerto Montt presentó su Política Comunal de Vivienda",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3ZBMnZCNXlqbTZJcktyaDBuR3dpMHJsYnlxX3h6RHUtdExDNDZnQzlVd3dna0pfRjR1c19KT3lDT1p5YWk2bE5CdGZrWU5ZLUFpdWhLZWh5dlpYRVdRQUdkU1dWWGhxUUpOS0hyMUd2c3VyODFYdFQxUHhBanJPSVg0ZGtxQmszMUd3elFlZGhuQ1lyTnN0SDUwV09GNjdMdG9rR2xORmlKamVJUGs3WHBybnFPTjJMYlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T22:22:42.000Z",
+    "detectado_en": "2026-12-21T22:41:51.579Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "08d32cebeb8224c9"
   }
 ]
