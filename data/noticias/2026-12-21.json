@@ -676,5 +676,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "fc995bfe1ddc6ac0",
+    "titulo": "Tromba marina registrada en la costa de Quellón",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUFNRDFiZmIzanU3ZFE5VUhfSXRyT0R6T2ZhSU9INk5ILWE1dk1icnF3SWQ3WGx2U3JRR2Znbmt6NnRhQi00MEFGMXFaeXZHVERJWWFsRWxJZFVtUVhEakxpWWZqUWtsTmt2ODU0R1lDOVhac2p1NFRRano5ZDFDcW1HOHNuQ2VYOGxiYg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T19:23:07.000Z",
+    "detectado_en": "2026-12-21T19:31:16.763Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Tornado en Puerto Sur y Mirasol, Puerto Montt",
+  "titulo": "Alerta temprana preventiva por sistema frontal y posibles tornados en la Región de Los Lagos hasta el 24 de diciembre",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El fenómeno afectó a más de ochenta viviendas y dejó una persona lesionada. Se habilitó un albergue en el Liceo Comercial y se gestionó un bono de reconstrucción y tarjetas de materiales para los afectados. Lo informaron el alcalde Rodrigo Wainraihgt, el diputado Mauro González y el Minvu.",
+  "resumen_actual": "Senapred modificó la Alerta Temprana Preventiva ante el pronóstico de lluvias de hasta 80 milímetros, vientos de hasta 80 km/h, tormentas eléctricas y posibles nubes tornádicas desde el lunes 21 y hasta el jueves 24 de diciembre en la Región de Los Lagos. Se recomienda asegurar techos y objetos expuestos al viento, además de buscar refugio bajo techo ante tormentas eléctricas o posibles tornados. Informó Senapred.",
   "cita_oficial": "Asegurar techos y objetos expuestos al viento, y buscar refugio bajo techo ante tormentas eléctricas o posibles tornados",
   "actualizaciones": [
     {
@@ -452,9 +452,17 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVFdrR2ctNC1nV0ZFOVpaR3I5d3gtV19VeHJHZUluaFRDbE5KdF9oVnQ1cDdwWENLeTNsMTFnTnkwZU02aTJMcExhTFBEOGlyV3hvY19oMW80bFJwaWFCQVBYWkdKaGtVaVpWSVRhRnpXWVZkSkZCdFVYc2RRQUFMQzJqMXNFZS1UWXhyaTVGMk0zSk5j?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-21T19:23:07.000Z",
+      "texto": "Tromba marina registrada en la costa de Quellón",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUFNRDFiZmIzanU3ZFE5VUhfSXRyT0R6T2ZhSU9INk5ILWE1dk1icnF3SWQ3WGx2U3JRR2Znbmt6NnRhQi00MEFGMXFaeXZHVERJWWFsRWxJZFVtUVhEakxpWWZqUWtsTmt2ODU0R1lDOVhac2p1NFRRano5ZDFDcW1HOHNuQ2VYOGxiYg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-21T17:34:34.000Z",
+  "actualizado_en": "2026-12-21T19:23:07.000Z",
   "fijado": true
 }
