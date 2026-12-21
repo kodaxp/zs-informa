@@ -612,5 +612,69 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "9cb9d28d75eaf36a",
+    "titulo": "Alcaldes de Puerto Montt y Puerto Varas piden radares meteorológicos ante tornados",
+    "resumen": "Los jefes comunales de Puerto Montt y Puerto Varas insistieron en la necesidad de contar con una red nacional de radares meteorológicos para anticipar eventos extremos. Las autoridades criticaron el centralismo tras los recientes daños por tornados en la zona y recomendaron seguir las alertas vigentes de Senapred.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/alcaldes-de-puerto-montt-y-puerto-varas-piden-radares-meteorologicos-ante-tornados.shtml"
+    },
+    "cita_oficial": "Me molesta mucho que se haya decidido avanzar en la construcción de un radar meteorológico porque ocurrió un tornado en Santiago con una magnitud menor y con un efecto mucho menor que lo ocurrido en mi comuna, en Puerto Varas",
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T19:08:48.000Z",
+    "detectado_en": "2026-12-21T19:11:17.054Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "1a8704e5a0e14ff1"
+  },
+  {
+    "id": "50d3dc5cf4312974",
+    "titulo": "Realizan llamado a donar sangre en apoyo a estudiante de escuela especial de Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZFBIZGhsOGNsdnpHeDRlWGo3MExLZUdLSnVScEw0cmxFUmhYQkQ5S2xyRHZpSEd0MU9mUXR2OU82VWpVa3hmWXIyMkM0dlAtRmxtTGV5MkNZSnB5cXFXOWYwLWNhY0ZnU3NuTUtuY3M3Q1A2bXlwS2wyYWc2dFhBRG5KckxnLXJTZjZhQW82VnJfbW4zZnFnNTZkR250XzZibm5MWEk2R2JheDdod21qT1VqSVhURVRXQnBDMmFoVFROOUo2ZVpQdlh6ZzdvT0hMcm1vX0l4cw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T19:00:01.000Z",
+    "detectado_en": "2026-12-21T19:11:17.054Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
