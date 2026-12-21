@@ -123,5 +123,67 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "ea8fd166080b1c75",
+    "titulo": "Evacuan Quinta Zona Naval de la Armada en Puerto Montt por incendio en casino",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbHVxU3ZxWUpZZ3U2anE5N3pzNWl1NThTMndjeXJFQVBPQVNtc3lQYmdrSnVPeF9YTkx2djRIRmlxLVQwbFAxd1BYS0tIbHJNb2hKNHJKanFHanlNY0d6Z1JabE9vMHZqbmNFNzk5Uko2NTZfM3Zha0phMHRncmZ5YU15cVVPTTBia1A3Z2NSclpMbTlRZWRZR1RiRnZnUVdtN0VVQw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T13:47:48.000Z",
+    "detectado_en": "2026-12-21T13:50:36.568Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "cb0177fa20ce399f",
+    "titulo": "Colegio de Profesores de Osorno acusa incumplimiento municipal en indemnización",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRWJDaVNOX08waWJOand6Y2c1ckhNdW50Ql9QQnBmSXhScHowaGlRVmk3S1BYV2ctdE1EaDVJRUhXWFMyM1IteEV1MEExTHozdk1UVHAtek5XVENGZ1RMQWVDU0NkaG05VFVOWGFmQmJKcE5yTGVqVWVwdk4yWTQ4dFZzck1ETFpBenBwaXRTX0tuZ3p6QzJWMVEtWU9Rc0FXWlprNDJoMHduZUEwVHZ0NHZOTU13YmJ1eFAwQUFPRUhKMHROSzlWdi1mb3pibTdGUUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-21T13:30:11.000Z",
+    "detectado_en": "2026-12-21T13:40:35.103Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
