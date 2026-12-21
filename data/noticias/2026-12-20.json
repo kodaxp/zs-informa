@@ -834,6 +834,15 @@
       "urgencia": 1,
       "alcance": 3
     },
-    "duplicada_de": "36fe0619e65578e4"
+    "duplicada_de": "36fe0619e65578e4",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Peru Construye",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUxmc3FuaHdnaWJWNno2dTVEcWRsVDBhM0pCVlFQazdHbDczeld0X1J4dkNXanB6c2J5UkhhX1AzeVRLNGdYbDVsZUp1YVJfbDMzb2E0Ty13b3IzaXB0Y1MySjd1aTZkZ2pfdTVDd3FqZHhTS0UtLXRIejdtWFYwRTVBWnUxTFU?oc=5",
+        "titulo": "Chile: Hospital de Puerto Varas supera el 60% de avance y estaría listo en 2028"
+      }
+    ]
   }
 ]
