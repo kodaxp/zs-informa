@@ -890,5 +890,38 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "1ecfd13ab7359694",
+    "titulo": "Chaitén, Futaleufú y Palena sin playas aptas para el baño este verano",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "chaiten",
+      "futaleufu",
+      "palena"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHNuUGlvVzV6TlF2Rmpla1RpR0lpUG9paVJXRm5ocTUtTE1UeVVqNV92RWlsZUNGZFFQQU1DUmJXdXNtZ1Y2UGtiaVBHWjd1c0szZ1hIekhyNUdId1pubnZVRnROYklldG9uNGxnTFVQRFZJc3VwdEM1c2FoMVpHSkZQR1dxMFRQc1BGSkdtZDNpMTFv?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T19:42:11.000Z",
+    "detectado_en": "2026-12-22T19:44:18.260Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
