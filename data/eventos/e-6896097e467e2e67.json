@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Sistema frontal con lluvias y vientos en la Región de Los Lagos hasta el jueves 24 de diciembre",
+  "titulo": "Tornado y temporal en sectores Puerta Sur y Mirasol, Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Región de Los Lagos mantiene una alerta temprana preventiva por precipitaciones acumuladas que podrían alcanzar hasta 300 mm, ráfagas de viento de hasta 80 km/h y posibles tormentas o nubes tornádicas durante la semana de Navidad. El temporal ya ha dejado voladura de señalética y árboles en Quellón, además de una tromba marina en la costa. Lo informó Senapred y Meteored.",
+  "resumen_actual": "Alrededor de 81 viviendas resultaron con daños y una persona quedó lesionada tras el paso de un tornado catalogado como EF1 con vientos de hasta 177 km/h. Se habilitó un albergue en el Liceo Comercial y se gestionaron bonos de reconstrucción y tarjetas de materiales para las familias afectadas. Senapred mantiene Alerta Temprana Preventiva en la Región de Los Lagos por un sistema frontal con pronóstico de lluvias, vientos y posibles nuevas tormentas tornádicas.",
   "cita_oficial": "Asegurar techos y objetos expuestos al viento, y buscar refugio bajo techo ante tormentas eléctricas o posibles tornados",
   "actualizaciones": [
     {
@@ -468,9 +468,17 @@
       "url": "https://soydeosorno.cl/2026/12/22/pronostican-mas-de-300-mm-de-lluvia-en-sectores-de-la-region-de-los-lagos-durante-la-semana-de-navidad/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-22T22:48:06.000Z",
+      "texto": "Pronóstico de posibles tormentas y lluvia en Puerto Montt para este miércoles 23",
+      "fuente": "www.elrepuertero.cl",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUR5cXFJY3JqX1pJNmozUmwxdmZpeFpHSkd6czh6UzRPSWRlamwzSHE1b3k0bE1DNWN3WW0wRmlYNld2Z092X21NeE10RXhJWnp4WEE0eUktWFZjTklTdy15R09mcDhTVUNoZWNSZGZJTnozUmg4ZndoR3Y0UmczZ3NXcVZVM2FOeWVQeEllR0Z0azkxTlR2UjR5M0ZaZkRBVzdfUG1iRDJvMzBLX3EzdjZUNGUyS1dYWnJRMmIxQ09xSnFsS2pz?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-22T16:16:17.000Z",
+  "actualizado_en": "2026-12-22T22:48:06.000Z",
   "fijado": true
 }

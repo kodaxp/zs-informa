@@ -1129,5 +1129,36 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "2a584ab9cd5c34cc",
+    "titulo": "Pronóstico de posibles tormentas y lluvia en Puerto Montt para este miércoles 23",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUR5cXFJY3JqX1pJNmozUmwxdmZpeFpHSkd6czh6UzRPSWRlamwzSHE1b3k0bE1DNWN3WW0wRmlYNld2Z092X21NeE10RXhJWnp4WEE0eUktWFZjTklTdy15R09mcDhTVUNoZWNSZGZJTnozUmg4ZndoR3Y0UmczZ3NXcVZVM2FOeWVQeEllR0Z0azkxTlR2UjR5M0ZaZkRBVzdfUG1iRDJvMzBLX3EzdjZUNGUyS1dYWnJRMmIxQ09xSnFsS2pz?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T22:48:06.000Z",
+    "detectado_en": "2026-12-22T22:55:02.515Z",
+    "vigente_desde": "2026-12-23T03:00:00.000Z",
+    "vigente_hasta": "2026-12-24T02:59:00.000Z",
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
