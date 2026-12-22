@@ -1378,5 +1378,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "1eb2946145c26e25",
+    "titulo": "Iglesias de Puerto Montt se preparan con horarios de misas para celebrar Navidad",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Electronico ELGONG.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGNWS3BIUXNjVjZxLVFSRXY0Sm5CQmdMa2hZT2c3UnZzZHB1NmVkM2RNSjhVblhGZllLT004UU4yYXg3ZDI3UERzSjhmaER0bHdCbHZqUHd3dzd1dUpaSlhwUU5EZzRyNlp0TkxUU3BlemtqaHM3WFkwWDA5aVN4bUdKejZHZmNBdTRDM1J1aE9YRjBONUVpbGtWVkxnTnF6WlNWRUVOZk9oQm9wNXF6Yzdid2RGQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T00:47:57.000Z",
+    "detectado_en": "2026-12-22T01:11:58.731Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
   }
 ]
