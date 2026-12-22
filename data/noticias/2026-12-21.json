@@ -1041,8 +1041,8 @@
   },
   {
     "id": "08d32cebeb8224c9",
-    "titulo": "Municipio de Puerto Montt presenta Política Comunal de Vivienda",
-    "resumen": "",
+    "titulo": "Política Comunal de Vivienda en Puerto Montt para el período 2025-2028",
+    "resumen": "La iniciativa municipal busca cubrir casi un 30% del déficit habitacional en la comuna, que alcanza las 5.500 viviendas. El plan contempla ocho proyectos en ejecución que suman 1.690 viviendas para beneficiar a más de 12.000 vecinos de Puerto Montt y Alerce. La información fue entregada por la Municipalidad de Puerto Montt, el Departamento de Vivienda, el Serviu y dirigentes de comités habitacionales.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -1076,6 +1076,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS3ZBMnZCNXlqbTZJcktyaDBuR3dpMHJsYnlxX3h6RHUtdExDNDZnQzlVd3dna0pfRjR1c19KT3lDT1p5YWk2bE5CdGZrWU5ZLUFpdWhLZWh5dlpYRVdRQUdkU1dWWGhxUUpOS0hyMUd2c3VyODFYdFQxUHhBanJPSVg0ZGtxQmszMUd3elFlZGhuQ1lyTnN0SDUwV09GNjdMdG9rR2xORmlKamVJUGs3WHBybnFPTjJMYlE?oc=5",
         "titulo": "Puerto Montt presentó su Política Comunal de Vivienda"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/plan-de-vivienda-del-municipio-busca-cubrir-el-30-del-deficit-habitacional-en-puerto-montt/",
+        "titulo": "Plan de vivienda del municipio busca cubrir el 30% del déficit habitacional en Puerto Montt"
       }
     ]
   },

@@ -954,5 +954,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "891b8aaa4798f084",
+    "titulo": "Ampliación de planta de residuos en Maullín será votada en enero",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzNxcEtxQzc5UjhnM001MFZvaDVGYlB6YkpidEVpaDBaRTBPNHFJVmN1Q2phRks3dDJaWU5HTTdwWDA3Y3ZSLUxmSTFEVEJrTzJxZHpuUkhXcEpQaFJSNHdBclkyTjQ1cl9JcHZ3YlBvMjVaUDMxMHZUSHVTR1UyYWZ1aTJiUVprOWRxODliZWNHbjg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T20:12:05.000Z",
+    "detectado_en": "2026-12-22T20:14:24.313Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
