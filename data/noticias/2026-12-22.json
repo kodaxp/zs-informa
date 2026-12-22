@@ -266,5 +266,37 @@
         "titulo": "Buscan a desaparecido tras volcamiento de bote auxiliar en el canal Dalcahue"
       }
     ]
+  },
+  {
+    "id": "1e878e86c3471252",
+    "titulo": "Productores apícolas solicitan controles sanitarios en Pargua y Chacao",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "calbuco",
+      "ancud"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMEtKcVR3ejd1b0UwSDJkWTFLUEVydkpSVDRXejhIcnh5cW5iWXhETnFkUUR2ckFlc0F3Umw4ZEVhLUgyVlg5OXVSQUtqNWVmZWVWbmdaYnBURVJpT3ZILW1MV3RaSXNfbTNFX2hrQnNhOGxZMFh6dGxLeW9qZ1FPNVowR1FLaGpydzlxS1FwYW1CN21ZSWRYay1VaFR3RzBWZThlTHFn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T13:50:49.000Z",
+    "detectado_en": "2026-12-22T13:53:29.788Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
