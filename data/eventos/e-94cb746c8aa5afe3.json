@@ -1,0 +1,35 @@
+{
+  "id": "e-94cb746c8aa5afe3",
+  "tipo": "otro",
+  "categoria": "servicios",
+  "titulo": "Descarga de aguas servidas al Río Rahue en Osorno",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-22T20:45:31.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Descarga de aguas servidas al Río Rahue en Osorno",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-22T20:45:31.000Z",
+      "texto": "Descarga de aguas servidas al Río Rahue en Osorno",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2FqdGVsb1BvbkhwbUg2MFd2WXd5VldQZ0lBdGZLc2xuMldCa1dlajRwZDdHTXY1eGh3S3ZnM2lfLXlWbDZUVTJBNU1NeHFmSVZUYTY4bEYwZmZQa1c3WDRpMnZYcktuQzV1ZjJlZ3AxaWFXcThuUXNuaml6cHpGODZMRWN4bEg5Vm96OTBKNmNBOVpmeG9BSDhzY1ZfTmxSZVZpd0NkV3NRRmtQTmhXTzE5Z25fQ0JFOGtQdVE4QVpQcTVX?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-22T20:45:31.000Z",
+  "actualizado_en": "2026-12-22T20:45:31.000Z",
+  "fijado": false
+}
