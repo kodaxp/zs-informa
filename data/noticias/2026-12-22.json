@@ -1097,5 +1097,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "380c6d64fd398dca",
+    "titulo": "Comunidades educativas de Frutillar y Llanquihue cambian destino de desechos durante 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "frutillar",
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PM3BRQS1rYm54cHp5OEktUVJUZUdqTndXeFVNS0RYNDdOZ3J4eGxaSC1vbEFybU9rRkV1bTNsdEVtcHU3NS1UUGFxV2tmampXZlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T22:04:34.000Z",
+    "detectado_en": "2026-12-22T22:14:36.167Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
