@@ -123,6 +123,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81NVVFbUZNMEFIS3FpQTRSeVVzQVhsaUc1Ykx1N1IwTjlBM05CUFNmYm5odkNydDg2WWdaOUZ1cHlSQU55MHU1UDZ2QUxPOVRwMHBBSW1tUkcwa2ljRmJ0empmOW1aY0F1TEk1ME4wel9WUTdrZXJJ?oc=5",
         "titulo": "Armada activa búsqueda en canal Dalcahue tras volcamiento de bote"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Repuertero",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQemh1RklkSGN1SlV4UVlrSUN6aUl1QUthekh6cUgyMXk4eUNDVHJaWGFEejNJeGNSRkM0Y3p3cy10eFZWN1ZFU1NKdW5RdzREUUVmeHNIM3NrclF2VkE5cU04NUZCLS1QaUlZbV9majhxdkYtZzIyX0VGSHM3UVVkdEo3SGFRMXpxTzZrV2w4MGo1dnRCeFNXa2p6aVBaQ0VUQnAtTENJRjV5NUd6d2hxWEdDY09Qd3h0ckw4U0pWNnYxbkdJYkFZ?oc=5",
+        "titulo": "Encuentran muerto a pescador desaparecido tras accidente marítimo en Chiloé: Entregan detalles | Videos"
       }
     ]
   },
@@ -1189,6 +1196,37 @@
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "17abb7b663607985",
+    "titulo": "Accidente vehicular con sustancias peligrosas en Ruta 5 Sur, Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM1kyaGFmVnRJNXdKOUZqMGhqeGtTMXVLMHBCNFkzREpKbmNlU0tEQ2N5VXN6dDdrRk1pMXFPMjE5ZzNjOG5nQmpEYmNoSGZtTzRWX1Z3NFgwSmVYOVZXRTVyak9jcUpNOGl4YklTRG5nSDgtLU80REFFZ2F2MUd3YWxTOWxtNXRSSHBuMUxrcml0ZEdud2VUdkg5MXVxM0pyNG5SaUVKR25md3FLZlhvREhPaEQ1ZHNWN2l4d3RIT0VTVnhTLXdhZU4tUi1Ea3lN?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T23:27:00.000Z",
+    "detectado_en": "2026-12-22T23:54:43.557Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-17abb7b663607985",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
       "alcance": 2
     }
   }
