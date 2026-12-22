@@ -789,7 +789,16 @@
       "urgencia": 2,
       "alcance": 2
     },
-    "duplicada_de": "c9c2c1afb029c8a9"
+    "duplicada_de": "c9c2c1afb029c8a9",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tc3hsUXJIQlZjdFhMUk50ei1mQWxmbi1MZ2R1QWV6dWhXUl9LaGptVXNJQ1dyTHFlejBtaHRFd01pVmtqYm5ER2tQMUlDTGVfa0FXdDM3TnJvRDZucjdYOUxPVkxFTWxMWWFmTEJRTTQ2WklvX1EyODQ4UQ?oc=5",
+        "titulo": "Extracción de áridos en Chiloé: SMA aplica multa millonaria por elusión"
+      }
+    ]
   },
   {
     "id": "34ce0c4e6f245b2c",
