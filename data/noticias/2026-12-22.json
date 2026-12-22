@@ -679,7 +679,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8teWNyMnJWWHhDRmdVNnhSR2Rka2h2eFRDSWw2M1ZqOUFmWEQ2czAyQk5CeVlwSlpNanNBNnM1dG1uMjVLVExXTjAzNVktV1dqLUlSYUExWE5DYUZsNUY4VHFiZlJYbWIxd3h4VXVPcVRoNkNLeTBrMC1KbVQ?oc=5",
+        "titulo": "Autoridades refuerzan fiscalización a jugueterías en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "50152d1b44d31ef6",
@@ -708,6 +717,37 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 5
+    }
+  },
+  {
+    "id": "d7be8d0bb17ebfa7",
+    "titulo": "Inician licitación para pintar la fachada de la Iglesia San Francisco en Castro",
+    "resumen": "El Programa Revive Castro anunció la próxima licitación para pintar y recuperar la fachada de la Iglesia San Francisco, hito patrimonial de la comuna. La iniciativa cuenta con una inversión cercana a los 150 millones de pesos ya transferidos al municipio por la Subdere.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/programa-revive-castro-lidera-proyecto-para-pintar-la-fachada/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T19:18:34.000Z",
+    "detectado_en": "2026-12-22T19:24:11.765Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
     }
   }
 ]
