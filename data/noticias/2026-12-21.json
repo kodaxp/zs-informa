@@ -1180,7 +1180,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CNjE2SFVaZnp0c0NhSzl5TmdrQTZtMlBPc3J6SVY1bHFoUHlYQTNsZ1ViZjNDQXc4UnRBeUZhSl9peXF5a0RtQXVCZDZ6RXo4Y2lpY2VEaFVRaFo3Uk5hNzNIVUpQeTl3ME9PclhMSGg?oc=5",
+        "titulo": "Multan con más de $1.100 millones a empresa de áridos en Ancud"
+      }
+    ]
   },
   {
     "id": "5bd0d47ec18c750f",

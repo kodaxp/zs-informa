@@ -748,6 +748,147 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 3
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLTJUY1B6dE15SXhpSHg1X2Q4RlRxYTNfaHVjT0JNcElleVBlNzl0UzZIOWVfRDJieDFOZHphSHUtZ1J0QUw5N1BRc0VQU25WVFNzWVQxc0gxNUdjSGdkQ0ZOWENDZWdkZ29ZZDRXTEs5NklwTDQ4M01oSmQxbFo2Zw?oc=5",
+        "titulo": "Restauración cromática de la Iglesia San Francisco de Castro por $150 millones"
+      }
+    ]
+  },
+  {
+    "id": "f86bbed21e3f8c5c",
+    "titulo": "Multan con más de $1.100 millones a empresa de áridos en Ancud",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CNjE2SFVaZnp0c0NhSzl5TmdrQTZtMlBPc3J6SVY1bHFoUHlYQTNsZ1ViZjNDQXc4UnRBeUZhSl9peXF5a0RtQXVCZDZ6RXo4Y2lpY2VEaFVRaFo3Uk5hNzNIVUpQeTl3ME9PclhMSGg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T19:32:07.000Z",
+    "detectado_en": "2026-12-22T19:34:18.172Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    },
+    "duplicada_de": "c9c2c1afb029c8a9"
+  },
+  {
+    "id": "34ce0c4e6f245b2c",
+    "titulo": "Puerto Varas implementa estrategia de detección precoz del cáncer colorrectal",
+    "resumen": "La Municipalidad de Puerto Varas y el Servicio de Salud Del Reloncaví pusieron en marcha una estrategia de detección precoz del cáncer colorrectal mediante un test de sangre oculta en deposiciones. La iniciativa busca reducir las listas de espera para colonoscopías y ampliar la cobertura a usuarios de la Atención Primaria de Salud independiente de su sistema previsional.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/puerto-varas-implementa-estrategia-de-deteccion-precoz-del-cancer-colorrectal/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T19:29:51.000Z",
+    "detectado_en": "2026-12-22T19:34:18.172Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "38b0df62ce232d51",
+    "titulo": "Restauración cromática de la Iglesia San Francisco de Castro por $150 millones",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLTJUY1B6dE15SXhpSHg1X2Q4RlRxYTNfaHVjT0JNcElleVBlNzl0UzZIOWVfRDJieDFOZHphSHUtZ1J0QUw5N1BRc0VQU25WVFNzWVQxc0gxNUdjSGdkQ0ZOWENDZWdkZ29ZZDRXTEs5NklwTDQ4M01oSmQxbFo2Zw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T19:29:00.000Z",
+    "detectado_en": "2026-12-22T19:34:18.172Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    },
+    "duplicada_de": "d7be8d0bb17ebfa7"
+  },
+  {
+    "id": "edcb2e15d91c8417",
+    "titulo": "MOP impulsará 8 iniciativas de bordes costeros en Los Lagos por $33.800 millones",
+    "resumen": "El Ministerio de Obras Públicas impulsará ocho iniciativas de mejoramiento y conservación de bordes costeros en la Región de Los Lagos por más de $33.800 millones. La cartera considera proyectos en las comunas de Puyehue, Puerto Varas, Llanquihue, Los Muermos, Chonchi, Queilén y Curaco de Vélez para fortalecer el desarrollo turístico y la economía local.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puyehue",
+      "puerto-varas",
+      "llanquihue",
+      "los-muermos",
+      "chonchi",
+      "queilen",
+      "curaco-de-velez"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/mop-impulsara-8-iniciativas-de-mejoramiento-y-conservacion-de-bordes-costeros-en-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T19:27:11.000Z",
+    "detectado_en": "2026-12-22T19:34:18.172Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
     }
   }
 ]
