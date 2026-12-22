@@ -2,8 +2,8 @@
   "id": "e-ea8fd166080b1c75",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio en planta de reciclaje en Parque Industrial de Puerto Montt",
-  "estado": "en_curso",
+  "titulo": "Incendio controlado en planta de reciclaje en Puerto Montt",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Bomberos coordinan control de incendio en Puerto Montt",
+  "resumen_actual": "El incendio en la planta de reciclaje Mi Gran Chile en el Parque Industrial de Puerto Montt obligó a evacuar preventivamente a 12 trabajadores y empresas colindantes debido al material inflamable y los vientos. Diez compañías de Bomberos trabajaron en el control de la emergencia a pesar de los problemas de abastecimiento de agua en el sector. Personal de Labocar investiga ahora el origen del fuego, según informó Senapred.",
   "cita_oficial": "Se establece un puesto de mando unificado y también se verifica que las personas hayan evacuado correctamente",
   "actualizaciones": [
     {
@@ -59,9 +59,17 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNnJVdnNZaG9lUk9lMlYxUEFaWEVlNEotc04zdVpxRzJoeG8yUGJFY0UxNXdSMVBsWGFKVUVraXRGX0dCeHlHaWFIUG5jRGdpcHlHREcyUm5EUWFWV19OWW1fLVB3d0dnNl9uZ2JoYUFiaW00X3J2a3ZQODdyNVdRT3NxeTlOLUZ5OUpwT1B1aVUyZDNIaEtCNzRnMUdsdVV5N1gzZmxNaVZpYzFMa1Vn?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-22T16:37:17.000Z",
+      "texto": "Labocar investiga origen del incendio en planta de reciclaje en Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3VyRDdQVmRSZ240eHBsZlJXNWZESXZQaWs2NU5vN0Y2LTM3ZDhnaW5jLUkwczZrVkRVVGwxR2pNRDFDbVJIUVVwXzJsdTlHSzF2T0p3dGJrVjFrbGlvS1NQSnNrbTE3bmNmMkd5QnNPbTFCWDJpR041TGNUczZVYUdnNkF3SUtxbGVIdFhQeURtZnV3cjdYcUxiSWNNeEI0SkRjTw?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-21T13:47:48.000Z",
-  "actualizado_en": "2026-12-22T00:56:31.000Z",
+  "actualizado_en": "2026-12-22T16:37:17.000Z",
   "fijado": true
 }

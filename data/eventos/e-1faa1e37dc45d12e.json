@@ -1,0 +1,36 @@
+{
+  "id": "e-1faa1e37dc45d12e",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Cortes de luz en la provincia de Osorno para el lunes 28 de diciembre",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-22T16:09:15.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Se programan cortes de suministro eléctrico en la provincia de Osorno para la jornada del lunes 28 de diciembre. La información fue difundida por medios locales de la zona.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-22T16:09:15.000Z",
+      "texto": "Cortes de luz en la provincia de Osorno el lunes 28 de diciembre",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmZOTzNMQzNKd1p5Y1czaDQxUkh6Sk9URWtrTlI0b0UtZVhQVHpJSUF1SUdZMkt2RW9KTVVjclJraWl5aENJWWs2Nm9mdUNYcFNqSnlQWWQ1LVdSZUJpSDdxUVN5VzRnTi1OczhKcXpIZmZOXzE3Y1ZqckowRjBKd0JxM1NPcER4YW9aMWpnOUdtR0x5N0ZqT3hHQ0QybTVvVVdGaW1WejRoRERaOHE4enljQzd6VHFoSjJyQktRVzJhODZo?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-22T16:09:15.000Z",
+  "actualizado_en": "2026-12-22T16:09:15.000Z",
+  "fijado": true,
+  "hasta": "2026-12-29T02:59:00.000Z"
+}

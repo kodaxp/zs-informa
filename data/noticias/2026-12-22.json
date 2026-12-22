@@ -400,5 +400,176 @@
       "urgencia": 2,
       "alcance": 5
     }
+  },
+  {
+    "id": "2e106ea638268d8a",
+    "titulo": "Armada despliega unidades y buzos para ampliar búsqueda en canal Dalcahue",
+    "resumen": "La Armada activó un procedimiento de búsqueda y salvamento en fase de peligro en el canal Dalcahue tras el volcamiento de un bote auxiliar. En el operativo participan una patrulla de Policía Marítima, la Lancha de Servicio Rápido LSR-4426, buzos de salvataje y la Lancha de Servicio General Chiloé para dar con la persona desaparecida.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/armada-despliega-unidades-y-buzos-para-ampliar-busqueda-en-dalcahue/"
+    },
+    "cita_oficial": "Usar chaleco salvavidas durante la navegación",
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T16:53:17.000Z",
+    "detectado_en": "2026-12-22T16:54:00.481Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-8cabf4b6425a376b",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "c03fc072d969c9a9",
+    "titulo": "Labocar investiga origen del incendio en planta de reciclaje en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3VyRDdQVmRSZ240eHBsZlJXNWZESXZQaWs2NU5vN0Y2LTM3ZDhnaW5jLUkwczZrVkRVVGwxR2pNRDFDbVJIUVVwXzJsdTlHSzF2T0p3dGJrVjFrbGlvS1NQSnNrbTE3bmNmMkd5QnNPbTFCWDJpR041TGNUczZVYUdnNkF3SUtxbGVIdFhQeURtZnV3cjdYcUxiSWNNeEI0SkRjTw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T16:37:17.000Z",
+    "detectado_en": "2026-12-22T16:43:56.859Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "49b7cf7fc4036c28",
+    "titulo": "Disponen 210 empleos de emergencia para construcción de cortafuegos en Los Lagos",
+    "resumen": "CONAF y el Ministerio de Agricultura ampliaron el Programa de Empleo de Emergencia en la Región de Los Lagos con 210 cupos adicionales para labores de prevención. Las labores se concentran en la disminución de material combustible y construcción de cortafuegos en ocho comunas prioritarias de la región.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "calbuco",
+      "puerto-montt",
+      "puerto-varas",
+      "osorno",
+      "ancud",
+      "castro",
+      "chonchi",
+      "dalcahue"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/conaf-y-ministerio-de-agricultura-disponen-210-empleos-de-emergencia-para-la-construccion-de-cortafuegos-en-la-region-de-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T15:44:44.000Z",
+    "detectado_en": "2026-12-22T15:53:53.546Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWhjb1lYeGVmeUJ5TndPVUlGX1BySXR6eHoxZVlkU3VVMEtXcUJDemZBYWtaN1NxeWNzQ2NiRkNtTXMyVjFlV3oyZmtjZG5tSzV5aTQ4cHlTYkFjY0thQThrNHlHa1ZQTmFFS2RoQ085OVRDdlJfbjUtaHNDcE5mbg?oc=5",
+        "titulo": "Conaf genera 210 cupos de empleo en la Región de Los Lagos"
+      }
+    ]
+  },
+  {
+    "id": "9cb26dd6d96d3d09",
+    "titulo": "Pronostican más de 300 mm de lluvia en sectores de la Región de Los Lagos",
+    "resumen": "Meteored pronostica precipitaciones acumuladas de hasta 300 mm en los sectores más afectados de la Región de Los Lagos debido a un río atmosférico. La condición meteorológica se extenderá durante toda la semana de Navidad e incluirá ráfagas de viento de hasta 80 km/h y posibles tormentas.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/22/pronostican-mas-de-300-mm-de-lluvia-en-sectores-de-la-region-de-los-lagos-durante-la-semana-de-navidad/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T16:16:17.000Z",
+    "detectado_en": "2026-12-22T16:23:47.529Z",
+    "vigente_desde": "2026-12-21T03:00:00.000Z",
+    "vigente_hasta": "2026-12-28T02:59:00.000Z",
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "1faa1e37dc45d12e",
+    "titulo": "Cortes de luz en la provincia de Osorno el lunes 28 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmZOTzNMQzNKd1p5Y1czaDQxUkh6Sk9URWtrTlI0b0UtZVhQVHpJSUF1SUdZMkt2RW9KTVVjclJraWl5aENJWWs2Nm9mdUNYcFNqSnlQWWQ1LVdSZUJpSDdxUVN5VzRnTi1OczhKcXpIZmZOXzE3Y1ZqckowRjBKd0JxM1NPcER4YW9aMWpnOUdtR0x5N0ZqT3hHQ0QybTVvVVdGaW1WejRoRERaOHE4enljQzd6VHFoSjJyQktRVzJhODZo?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T16:09:15.000Z",
+    "detectado_en": "2026-12-22T16:14:03.186Z",
+    "vigente_desde": "2026-12-28T03:00:00.000Z",
+    "vigente_hasta": "2026-12-29T02:59:00.000Z",
+    "evento_id": "e-1faa1e37dc45d12e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]

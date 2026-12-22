@@ -2,7 +2,7 @@
   "id": "e-8cabf4b6425a376b",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Persona desaparecida tras volcamiento de bote auxiliar en canal Dalcahue",
+  "titulo": "Búsqueda de persona desaparecida tras volcamiento de bote en el canal Dalcahue",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -18,8 +18,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Una persona está desaparecida y otra fue rescatada tras el accidente marítimo ocurrido en medio de un temporal de viento y lluvia. La Armada, Bomberos, Carabineros y salud participan en las labores de búsqueda en la zona. La emergencia fue informada por la Gobernación Marítima de Castro.",
-  "cita_oficial": null,
+  "resumen_actual": "Una persona permanece desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue, mientras que otra fue rescatada en buen estado durante un temporal de viento y lluvia. La Armada activó un procedimiento de búsqueda con una patrulla de Policía Marítima, la Lancha de Servicio Rápido LSR-4426, buzos de salvataje y la Lancha de Servicio General Chiloé. La emergencia fue informada por la Gobernación Marítima de Castro.",
+  "cita_oficial": "Usar chaleco salvavidas durante la navegación",
   "actualizaciones": [
     {
       "hora": "2026-12-22T12:03:11.000Z",
@@ -60,9 +60,17 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcVFaYmFyZzF3VHJGc1VKZzFsVGU1b2hMNzdmd0xtZnRpQjJiT0xjU0xNeXB3RzU1Y0I2M0stcUdqMGpYcy1Nd01sbGEwVko2WmNvdjhhWHhucXlGaEg0UzU2M2x3enNTQTlxbk5qb1cxWXFqa2NwSFpCb2JaTTJIZlF5eGwyc2VQYW10YXRYZ1Nac2tQMFZPaGhzZTREaFVEY1ozMjVuWW1DN3dmVU9rSDJFNnVfcTBqT0xCTUFVQ3locF91azNwY0lMNGUzckduWnB3d2luSGdaNWh2T1I4c0JDamNERC1zbms3a3dR?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-22T16:53:17.000Z",
+      "texto": "La Armada activó un procedimiento de búsqueda y salvamento en fase de peligro en el canal Dalcahue tras el volcamiento de un bote auxiliar. En el operativo participan una patrulla de Policía Marítima, la Lancha de Servicio Rápido LSR-4426, buzos de salvataje y la Lancha de Servicio General Chiloé para dar con la persona desaparecida.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/armada-despliega-unidades-y-buzos-para-ampliar-busqueda-en-dalcahue/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-22T12:03:11.000Z",
-  "actualizado_en": "2026-12-22T15:00:00.000Z",
+  "actualizado_en": "2026-12-22T16:53:17.000Z",
   "fijado": false
 }

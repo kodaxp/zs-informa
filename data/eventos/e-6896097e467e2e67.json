@@ -2,7 +2,7 @@
   "id": "e-6896097e467e2e67",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Alerta temprana preventiva por sistema frontal y posibles tornados en la Región de Los Lagos hasta el 24 de diciembre",
+  "titulo": "Sistema frontal con lluvias y vientos en la Región de Los Lagos hasta el jueves 24 de diciembre",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -50,7 +50,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Senapred modificó la Alerta Temprana Preventiva ante el pronóstico de lluvias de hasta 80 milímetros, vientos de hasta 80 km/h, tormentas eléctricas y posibles nubes tornádicas desde el lunes 21 y hasta el jueves 24 de diciembre en la Región de Los Lagos. Se recomienda asegurar techos y objetos expuestos al viento, además de buscar refugio bajo techo ante tormentas eléctricas o posibles tornados. Informó Senapred.",
+  "resumen_actual": "La Región de Los Lagos mantiene una alerta temprana preventiva por precipitaciones acumuladas que podrían alcanzar hasta 300 mm, ráfagas de viento de hasta 80 km/h y posibles tormentas o nubes tornádicas durante la semana de Navidad. El temporal ya ha dejado voladura de señalética y árboles en Quellón, además de una tromba marina en la costa. Lo informó Senapred y Meteored.",
   "cita_oficial": "Asegurar techos y objetos expuestos al viento, y buscar refugio bajo techo ante tormentas eléctricas o posibles tornados",
   "actualizaciones": [
     {
@@ -460,9 +460,17 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUFNRDFiZmIzanU3ZFE5VUhfSXRyT0R6T2ZhSU9INk5ILWE1dk1icnF3SWQ3WGx2U3JRR2Znbmt6NnRhQi00MEFGMXFaeXZHVERJWWFsRWxJZFVtUVhEakxpWWZqUWtsTmt2ODU0R1lDOVhac2p1NFRRano5ZDFDcW1HOHNuQ2VYOGxiYg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-22T16:16:17.000Z",
+      "texto": "Meteored pronostica precipitaciones acumuladas de hasta 300 mm en los sectores más afectados de la Región de Los Lagos debido a un río atmosférico. La condición meteorológica se extenderá durante toda la semana de Navidad e incluirá ráfagas de viento de hasta 80 km/h y posibles tormentas.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/22/pronostican-mas-de-300-mm-de-lluvia-en-sectores-de-la-region-de-los-lagos-durante-la-semana-de-navidad/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T15:54:00.000Z",
-  "actualizado_en": "2026-12-21T19:23:07.000Z",
+  "actualizado_en": "2026-12-22T16:16:17.000Z",
   "fijado": true
 }
