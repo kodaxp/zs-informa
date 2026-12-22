@@ -1160,5 +1160,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "8e0ddaf5af7088e2",
+    "titulo": "Pronóstico de tormentas en Osorno para este miércoles 23 de diciembre",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUUsxdS1UR0w0elJ1ZzhfeFhqSzdUN2hFcGpoS2RnR3hTSUtoT0FjelYxR19lS3AwX19RbVp6VFlmejIyUERVNmZvYkJWeTc0SVFWNFlXbEFOTkZIQ29KRzU0b2tuNFNRV3czR3MwaFRrVk1YaDRIS2N5SkMxOFB1a2swc01xWGpqZkZBbnpuQnNLNjRQM2VCa0xuM0dKQ0xFX2NFdUFuY2J3aGhLd3g4SnViQjYtZnhaOWQ3SzhQY2I?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T23:07:01.000Z",
+    "detectado_en": "2026-12-22T23:14:43.292Z",
+    "vigente_desde": "2026-12-23T03:00:00.000Z",
+    "vigente_hasta": "2026-12-24T02:59:00.000Z",
+    "evento_id": "e-6896097e467e2e67",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
