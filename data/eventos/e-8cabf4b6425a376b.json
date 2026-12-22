@@ -2,8 +2,8 @@
   "id": "e-8cabf4b6425a376b",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Búsqueda de persona desaparecida tras volcamiento de bote en el canal Dalcahue",
-  "estado": "en_curso",
+  "titulo": "Cuerpo de pescador encontrado tras volcamiento de bote en canal Dalcahue",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -13,12 +13,13 @@
   ],
   "comunas": [
     "dalcahue",
-    "quinchao"
+    "quinchao",
+    "curaco-de-velez"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Una persona permanece desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue, mientras que otra fue rescatada en buen estado durante un temporal de viento y lluvia. La Armada activó un procedimiento de búsqueda con una patrulla de Policía Marítima, la Lancha de Servicio Rápido LSR-4426, buzos de salvataje y la Lancha de Servicio General Chiloé. La emergencia fue informada por la Gobernación Marítima de Castro.",
+  "resumen_actual": "La persona desaparecida fue hallada sin vida en un sector de Curaco de Vélez tras el operativo de búsqueda en el canal Dalcahue. La Fiscalía instruyó las diligencias al Servicio Médico Legal. La emergencia fue informada por la Gobernación Marítima de Castro.",
   "cita_oficial": "Usar chaleco salvavidas durante la navegación",
   "actualizaciones": [
     {
@@ -68,9 +69,18 @@
       "url": "https://clgmedios.cl/regional/armada-despliega-unidades-y-buzos-para-ampliar-busqueda-en-dalcahue/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-22T17:28:52.000Z",
+      "texto": "Personal de la Armada y equipos de rescate hallaron el cuerpo del pescador que era buscado tras el volcamiento de un bote auxiliar en el canal Dalcahue. El operativo se desarrolló en medio de un temporal y el cuerpo fue encontrado en un sector de Curaco de Vélez. La Fiscalía instruyó las diligencias al Servicio Médico Legal.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/22/encuentran-muerto-a-pescador-que-se-extravio-tras-volcamiento-de-bote-en-canal-dalcahue.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-22T12:03:11.000Z",
-  "actualizado_en": "2026-12-22T16:53:17.000Z",
-  "fijado": false
+  "actualizado_en": "2026-12-22T17:28:52.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-22T17:28:52.000Z"
 }

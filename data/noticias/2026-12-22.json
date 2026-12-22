@@ -571,5 +571,47 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "b48e60eeb4626870",
+    "titulo": "Encuentran sin vida a pescador desaparecido tras volcamiento de bote en canal Dalcahue",
+    "resumen": "Personal de la Armada y equipos de rescate hallaron el cuerpo del pescador que era buscado tras el volcamiento de un bote auxiliar en el canal Dalcahue. El operativo se desarrolló en medio de un temporal y el cuerpo fue encontrado en un sector de Curaco de Vélez. La Fiscalía instruyó las diligencias al Servicio Médico Legal.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue",
+      "curaco-de-velez",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/22/encuentran-muerto-a-pescador-que-se-extravio-tras-volcamiento-de-bote-en-canal-dalcahue.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T17:28:52.000Z",
+    "detectado_en": "2026-12-22T17:33:57.622Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-8cabf4b6425a376b",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDhOZ19ka25IZGNYZHFUbnhwZUdRekRHTjBfWURnMUN4NnVKZkVPaWtfYmJVejF6eC0yaEp6bTNVQmctUmExa2laeGV6aVdSVEZKWG44NEotUTlaSkJfbUdkR1NRVkhZcXJpQ01ialM4VUduMTB4Z2t3NEJTZnlzaWFTWE5nQjNCZ2RveTdJeFpBTkp0NVlob01PSXluYi01RTFQSDhOX3pZUQ?oc=5",
+        "titulo": "Hallan sin vida a persona desaparecida tras volcamiento de bote en Dalcahue"
+      }
+    ]
   }
 ]
