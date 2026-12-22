@@ -680,5 +680,34 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "50152d1b44d31ef6",
+    "titulo": "Borde costero de la Región de Los Lagos recibirá inversión de $33.800 millones",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaEFGbnhUYkFyQk1tS25ZU0M5NVlVRmZaOW9xTTc0N1dCX0taTkVDQ09pWXBNakl1clduUGl6Q2VoakhZTlpOUktCdUQ0RmhBMkIwc0hQZzNuM3VwNDFoMjM1REM5c0MyZHN2SXBjekVqZW1WWVgyMnNKUUNLX2NyaGpaM1ROVTZOamtwSFlLSFNlbTRocUtZLWxGVWtuNlh4T2hvYw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T18:57:18.000Z",
+    "detectado_en": "2026-12-22T19:04:10.439Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
