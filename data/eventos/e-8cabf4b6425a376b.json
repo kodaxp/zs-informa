@@ -18,9 +18,17 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Una persona se encuentra desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue, mientras que otra fue rescatada en buen estado. Personal de la Armada, Bomberos, Carabineros y salud participan en las labores de búsqueda en medio de un temporal. La emergencia fue informada por la Gobernación Marítima de Castro.",
+  "resumen_actual": "Una persona continúa desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue. Unidades de la Armada, Bomberos, Carabineros y salud participan en la búsqueda en medio de un temporal de viento y lluvia.",
   "cita_oficial": null,
   "actualizaciones": [
+    {
+      "hora": "2026-12-22T12:03:11.000Z",
+      "texto": "Una persona permanece desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue, operativo que se desarrolla en medio de un temporal de viento y lluvia. La emergencia moviliza a la Armada, Bomberos, Carabineros y personal de salud en la zona.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/22/una-persona-esta-desaparecida-tras-volcamiento-de-bote-en-el-canal-dalcahue.shtml",
+      "nivel": "medio",
+      "oficial": false
+    },
     {
       "hora": "2026-12-22T12:18:00.000Z",
       "texto": "Una persona se encuentra desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue, mientras que otra fue rescatada en buen estado. Personal de la Armada, Bomberos, Carabineros y salud participan en las labores de búsqueda en medio de un temporal. La emergencia fue informada por la Gobernación Marítima de Castro.",
@@ -28,9 +36,17 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlFkQnVQR1dBdmVkejVHbWgwWXlHNWpVelNsQkJZLVJCRTk1clVza1hNTE81Q2dUaTR6REF2V3Z5LXBJWS1VS1pFMU1uNG1yUmptXzJicXJhbmJLZFpSSUw0eWJNcGRYclBaZXRVOUxkYjhuT1dQSDF4M2xQY0xFNDNLT1VycVZNQWVTX2M4eXpTZW5nV0FuNmhsdlVmckE1S1dBcmM5OC1CN3hral9QcXpobzVMbkkwd0VBYQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-22T13:02:45.000Z",
+      "texto": "Una persona continúa desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue. Unidades de la Armada, Bomberos, Carabineros y salud participan en la búsqueda en medio de un temporal de viento y lluvia.",
+      "fuente": "Enfoque Digital TV",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVdWc3Z3LUdGaGZrLU83U1JkRmQwaUtNMnc1QVlxLS10dl9vNzJkdzk4UWwzT2czUUtOYWFQNmYyT1E0R0U5WDJMNE84a0RlWHE4SUtDUEZaeG5GWFhrQkR0bzZDa0Rfak1OLW5wR3o0c0hrdzZsblZmcmxmSTl3WUZ3VFNhdVJ1RUZ1dVNjRjF1bEJUQnFzaFZtLWlrT0dNZHY0ZmdNV1hoekJPUGpkQ2E0bjRFOUFReGpPOHpTNA?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
-  "creado_en": "2026-12-22T12:18:00.000Z",
-  "actualizado_en": "2026-12-22T12:18:00.000Z",
+  "creado_en": "2026-12-22T12:03:11.000Z",
+  "actualizado_en": "2026-12-22T13:02:45.000Z",
   "fijado": false
 }

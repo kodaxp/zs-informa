@@ -55,7 +55,7 @@
     "detectado_en": "2026-12-22T12:13:17.768Z",
     "vigente_desde": "2026-12-22T07:20:00.000Z",
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-8cabf4b6425a376b",
     "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
@@ -100,7 +100,132 @@
         "tipo": "medio",
         "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/22/una-persona-esta-desaparecida-tras-volcamiento-de-bote-en-el-canal-dalcahue.shtml",
         "titulo": "Una persona está desaparecida tras volcamiento de bote en el canal Dalcahue"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbTlFdS05bFJBdFRYN2JWLTNLZHc4SXVVNlJSZnRWbHh1bkp2LXpzLUJnbXI5WkhlZXNLMjJfeU9femt0ajFuc0QwMkZKWi15TTZHUThpSklDTDgxYV9nQmw2MHo3Rlh2OXdDcWxTbEtmLXJJakRvdnVjaW4xNkw1YkJlN3dQODY4OGc?oc=5",
+        "titulo": "Rastrean a una persona que cayó al canal Dalcahue"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81NVVFbUZNMEFIS3FpQTRSeVVzQVhsaUc1Ykx1N1IwTjlBM05CUFNmYm5odkNydDg2WWdaOUZ1cHlSQU55MHU1UDZ2QUxPOVRwMHBBSW1tUkcwa2ljRmJ0empmOW1aY0F1TEk1ME4wel9WUTdrZXJJ?oc=5",
+        "titulo": "Armada activa búsqueda en canal Dalcahue tras volcamiento de bote"
       }
     ]
+  },
+  {
+    "id": "562424cd06dea28d",
+    "titulo": "Buscan a persona desaparecida tras volcamiento de bote en canal Dalcahue",
+    "resumen": "Una persona continúa desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue. Unidades de la Armada, Bomberos, Carabineros y salud participan en la búsqueda en medio de un temporal de viento y lluvia.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Enfoque Digital TV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVdWc3Z3LUdGaGZrLU83U1JkRmQwaUtNMnc1QVlxLS10dl9vNzJkdzk4UWwzT2czUUtOYWFQNmYyT1E0R0U5WDJMNE84a0RlWHE4SUtDUEZaeG5GWFhrQkR0bzZDa0Rfak1OLW5wR3o0c0hrdzZsblZmcmxmSTl3WUZ3VFNhdVJ1RUZ1dVNjRjF1bEJUQnFzaFZtLWlrT0dNZHY0ZmdNV1hoekJPUGpkQ2E0bjRFOUFReGpPOHpTNA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T13:02:45.000Z",
+    "detectado_en": "2026-12-22T13:03:23.923Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-8cabf4b6425a376b",
+    "validacion": "sin_verificar",
+    "nivel_propuesto": "alto",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/22/una-persona-esta-desaparecida-tras-volcamiento-de-bote-en-el-canal-dalcahue.shtml",
+        "titulo": "Una persona está desaparecida tras volcamiento de bote en el canal Dalcahue"
+      }
+    ]
+  },
+  {
+    "id": "f7b93d6b796eefed",
+    "titulo": "Municipio de Puerto Montt expone avances de ocho proyectos habitacionales",
+    "resumen": "El municipio de Puerto Montt presentó su Política Comunal de Vivienda ante representantes de 58 comités, detallando ocho proyectos que contemplan 1.690 viviendas para la comuna y el sector de Alerce. La iniciativa busca reducir un déficit habitacional estimado en 5.500 viviendas con respaldo del Serviu.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/municipio-de-puerto-montt-expone-avances-de-ocho-proyectos-habitacionales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T12:52:57.000Z",
+    "detectado_en": "2026-12-22T12:53:21.906Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOEZhWl9KemNQMVNvbFk4bzdOeFZVU0pJLVRnUjd5MGJuQ05GS0VackJ2a0p0OUlTZDNlMlFMWVBuRU1LM0V1cnZ6My1YRlpGMzhMOHBJTGxrV3psdzYxc0NMT25sWEZERXJSejZaYjNKSWhvWFF2dXpHaFZoaXNGdG9fQXcyUzNCRnNvNGVySlk2RFFaVWVzc1lDaHpaSEREUjNGckRHNU9DUExQSDRVMVFKZTI?oc=5",
+        "titulo": "Puerto Montt proyecta 1.690 nuevas viviendas y busca reducir un 30% su déficit habitacional"
+      }
+    ]
+  },
+  {
+    "id": "be24649279d3b39e",
+    "titulo": "Inician primer Programa Territorial Integrado de Economía Circular en Los Lagos",
+    "resumen": "La Región de Los Lagos dio inicio al primer Programa Territorial Integrado especializado en economía circular, impulsado por Corfo junto al Gobierno Regional y ejecutado por Codesser. La iniciativa cuenta con 73 beneficiarios, tres años de ejecución y busca conectar a grandes empresas con pymes y emprendimientos para valorizar residuos.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/se-pone-en-marcha-el-primer-programa-territorial-integrado-de-economia-circular-de-chile-en-la-region-de-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T12:42:46.000Z",
+    "detectado_en": "2026-12-22T12:53:21.906Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
