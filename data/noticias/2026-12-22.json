@@ -143,8 +143,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-8cabf4b6425a376b",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
