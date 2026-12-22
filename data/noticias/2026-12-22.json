@@ -60,7 +60,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "noticiaslosrios.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd3F6X0VRUTRFQ3Rsa096aVZmM3lNT3U4enFZRkFDZWx6MUg2dHlhTl9rY0Y0M2tWOXBWdkJSN2R0WmRVby1VS0ZEMTU3MllmV3RWdXZDeHRRVzg1OWxweEUwckl5Vk9IcTI3OXlHOFJVZ1NhaFVyR3BDMWRSV2NBMFZ2eVo1dmpLVHdxN2tLT0pIQUM5aWl5ZlpiNXJPV2pid3hMZm01Tmd0SkZ0eGFCQzVVeG5XZl9NSHZWZGVB?oc=5",
+        "titulo": "Una persona desaparecida y otra rescatada deja volcamiento de bote en Dalcahue"
+      }
+    ]
   },
   {
     "id": "8cabf4b6425a376b",
@@ -297,6 +306,99 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
+    }
+  },
+  {
+    "id": "a48c8994f5e02145",
+    "titulo": "Accidente marítimo en Dalcahue deja una persona desaparecida",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcVFaYmFyZzF3VHJGc1VKZzFsVGU1b2hMNzdmd0xtZnRpQjJiT0xjU0xNeXB3RzU1Y0I2M0stcUdqMGpYcy1Nd01sbGEwVko2WmNvdjhhWHhucXlGaEg0UzU2M2x3enNTQTlxbk5qb1cxWXFqa2NwSFpCb2JaTTJIZlF5eGwyc2VQYW10YXRYZ1Nac2tQMFZPaGhzZTREaFVEY1ozMjVuWW1DN3dmVU9rSDJFNnVfcTBqT0xCTUFVQ3locF91azNwY0lMNGUzckduWnB3d2luSGdaNWh2T1I4c0JDamNERC1zbms3a3dR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T15:00:00.000Z",
+    "detectado_en": "2026-12-22T15:14:01.371Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-8cabf4b6425a376b",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "f2302f75af4f40fc",
+    "titulo": "Cortes de luz en Llanquihue y Chiloé el miércoles 23 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "llanquihue",
+      "castro"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUttRWxGdFVYa1gxUVY3ZnV4Q2FJSDJZalloQWtiY0ZYZkJIRE9KY2ZqWGJ1UVcxTkIzTTJBNmNkdjRYQlZTeWM2QmNGNmRjQ1dYRmpvejdUU3ZQMjBTb3ZsOWdDWjBEOTQ2ZDYxUEMwMGdvZU5rOVU3SVhjRTJYQ0pvLVlyaGVNNEdkS3VCSEJvMkpzR0ZlOUNYVmJVT1FXRHhxeWR5VHVlUGtuNWwxejRrQ3liSERrWkxOYWpLUVRkekVON2pv?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T15:06:59.000Z",
+    "detectado_en": "2026-12-22T15:14:01.371Z",
+    "vigente_desde": "2026-12-23T03:00:00.000Z",
+    "vigente_hasta": "2026-12-24T02:59:00.000Z",
+    "evento_id": "e-f2302f75af4f40fc",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "85d5c5666e723937",
+    "titulo": "M\"as de 50 fiscalizaciones a juguetes por Navidad en la Regi\"on de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd2phMHRkZGV3WUxTdGR3WHgxM3pyLUJJOGVIYWdqLUVMQnJYOVVPMFQxY1diTzI4bjk5MEc2SGdpM3d1LVYxLUZSSm5vWUlZODRQcl8zbHEyWFZ5R01yOHdHWndBMXhlTnZoZFJ4VFV0RXZiNS1qUUl6TkROZWNQWVFhcUJqYzFhU1ROM1p3YnN2WENkNHVxQWFRUXczSDNMMXN6VEJ1QVNwTjVMTlNSbG9xLVl1TzFvQ0U2T3lhSVBtVHg4c0EtSFE1dmtlN0VjUWE0?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T14:38:01.000Z",
+    "detectado_en": "2026-12-22T14:43:34.145Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
     }
   }
 ]

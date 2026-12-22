@@ -2,7 +2,7 @@
   "id": "e-8cabf4b6425a376b",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Búsqueda de persona desaparecida por bote volcado en canal Dalcahue",
+  "titulo": "Persona desaparecida tras volcamiento de bote auxiliar en canal Dalcahue",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -18,7 +18,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Una persona sigue desaparecida y otra fue rescatada tras el volcamiento de un bote auxiliar en medio de un temporal de viento y lluvia. La Armada, Bomberos, Carabineros y salud realizan el rastreo en la zona. La emergencia fue informada por la Gobernación Marítima de Castro.",
+  "resumen_actual": "Una persona está desaparecida y otra fue rescatada tras el accidente marítimo ocurrido en medio de un temporal de viento y lluvia. La Armada, Bomberos, Carabineros y salud participan en las labores de búsqueda en la zona. La emergencia fue informada por la Gobernación Marítima de Castro.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -52,9 +52,17 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcU1wNWxZeXpsdldOYlNub3prS2VvckR3R0pnODZUWndWbjZmcnp6N3lzX2VaenBUWmlfcWFwMlBMRmc2d0t2c2NtYnVUY2JvUW9nQlp2LVFBaVIzZ244WUd2VTJVallXbTllYzFKWUtDUVB0aTRfN3FKRlM3MklqVTAzYnNyaXJSX0ZaMEdkMUR6TkU0bTNRdXBjQkd6ZmEwdXBTc0l0RzBMVUtHcUE?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-22T15:00:00.000Z",
+      "texto": "Accidente marítimo en Dalcahue deja una persona desaparecida",
+      "fuente": "Diario De Puerto Montt",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcVFaYmFyZzF3VHJGc1VKZzFsVGU1b2hMNzdmd0xtZnRpQjJiT0xjU0xNeXB3RzU1Y0I2M0stcUdqMGpYcy1Nd01sbGEwVko2WmNvdjhhWHhucXlGaEg0UzU2M2x3enNTQTlxbk5qb1cxWXFqa2NwSFpCb2JaTTJIZlF5eGwyc2VQYW10YXRYZ1Nac2tQMFZPaGhzZTREaFVEY1ozMjVuWW1DN3dmVU9rSDJFNnVfcTBqT0xCTUFVQ3locF91azNwY0lMNGUzckduWnB3d2luSGdaNWh2T1I4c0JDamNERC1zbms3a3dR?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-22T12:03:11.000Z",
-  "actualizado_en": "2026-12-22T13:16:39.000Z",
+  "actualizado_en": "2026-12-22T15:00:00.000Z",
   "fijado": false
 }

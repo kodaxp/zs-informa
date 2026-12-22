@@ -1,0 +1,37 @@
+{
+  "id": "e-f2302f75af4f40fc",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Cortes de luz en Llanquihue y Chiloé el miércoles 23 de diciembre",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-22T15:06:59.000Z"
+    }
+  ],
+  "comunas": [
+    "llanquihue",
+    "castro"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Interrupciones del suministro eléctrico afectarán a las comunas de Llanquihue y Chiloé durante la jornada del miércoles 23 de diciembre. La situación fue informada por El Repuertero.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-22T15:06:59.000Z",
+      "texto": "Cortes de luz en Llanquihue y Chiloé el miércoles 23 de diciembre",
+      "fuente": "El Repuertero",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUttRWxGdFVYa1gxUVY3ZnV4Q2FJSDJZalloQWtiY0ZYZkJIRE9KY2ZqWGJ1UVcxTkIzTTJBNmNkdjRYQlZTeWM2QmNGNmRjQ1dYRmpvejdUU3ZQMjBTb3ZsOWdDWjBEOTQ2ZDYxUEMwMGdvZU5rOVU3SVhjRTJYQ0pvLVlyaGVNNEdkS3VCSEJvMkpzR0ZlOUNYVmJVT1FXRHhxeWR5VHVlUGtuNWwxejRrQ3liSERrWkxOYWpLUVRkekVON2pv?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-22T15:06:59.000Z",
+  "actualizado_en": "2026-12-22T15:06:59.000Z",
+  "fijado": true,
+  "hasta": "2026-12-24T02:59:00.000Z"
+}
