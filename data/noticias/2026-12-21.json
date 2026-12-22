@@ -1347,5 +1347,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "331bd8446c90b7c2",
+    "titulo": "Bomberos coordinan control de incendio en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNnJVdnNZaG9lUk9lMlYxUEFaWEVlNEotc04zdVpxRzJoeG8yUGJFY0UxNXdSMVBsWGFKVUVraXRGX0dCeHlHaWFIUG5jRGdpcHlHREcyUm5EUWFWV19OWW1fLVB3d0dnNl9uZ2JoYUFiaW00X3J2a3ZQODdyNVdRT3NxeTlOLUZ5OUpwT1B1aVUyZDNIaEtCNzRnMUdsdVV5N1gzZmxNaVZpYzFMa1Vn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T00:56:31.000Z",
+    "detectado_en": "2026-12-22T01:01:57.510Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
