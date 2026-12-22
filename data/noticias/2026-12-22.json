@@ -923,5 +923,36 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "f4971dcc28b6f01b",
+    "titulo": "Samu Ancud traslada su base al nuevo hospital",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTlR6ZFMxUFV2VEF1NjRZcXNxNFlmZWtzRHQ3SHV2RlVkTVRnQUhWUFh1UnpxcDVtMnpPX0NrSFBDR05xc2hUeEJkdDJHb3I0amgtMFI1cFpBeWNOLV9QNmYzdzB5bnhTUVBiSDNfVERaZGJNVGxUT2IyQVZlZG5ESFNsOERlZ2NCX1R4SUVuUVNzNGlHRzk0a2VBUm0?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T19:53:34.000Z",
+    "detectado_en": "2026-12-22T19:54:18.348Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
