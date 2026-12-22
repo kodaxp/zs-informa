@@ -29,5 +29,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "eb98fb6677c6f236",
+    "titulo": "Buscan a persona desaparecida tras volcamiento de bote en canal Dalcahue",
+    "resumen": "Una persona permanece desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue, operativo que se desarrolla en medio de un temporal de viento y lluvia. La emergencia moviliza a la Armada, Bomberos, Carabineros y personal de salud en la zona.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/22/una-persona-esta-desaparecida-tras-volcamiento-de-bote-en-el-canal-dalcahue.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T12:03:11.000Z",
+    "detectado_en": "2026-12-22T12:13:17.768Z",
+    "vigente_desde": "2026-12-22T07:20:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
