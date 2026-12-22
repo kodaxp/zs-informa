@@ -611,7 +611,74 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDhOZ19ka25IZGNYZHFUbnhwZUdRekRHTjBfWURnMUN4NnVKZkVPaWtfYmJVejF6eC0yaEp6bTNVQmctUmExa2laeGV6aVdSVEZKWG44NEotUTlaSkJfbUdkR1NRVkhZcXJpQ01ialM4VUduMTB4Z2t3NEJTZnlzaWFTWE5nQjNCZ2RveTdJeFpBTkp0NVlob01PSXluYi01RTFQSDhOX3pZUQ?oc=5",
         "titulo": "Hallan sin vida a persona desaparecida tras volcamiento de bote en Dalcahue"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ1dYdkpubnJuakNzbWR4ZjhaZnM4MGpncTdvdFk0RG02ekx1c01DWHktRnZIV3ppeVVZNXRITWhDTWtoc3lRMVBicmJfT001aUVwZ0dfNmE2MWJES25NZlNBNm1sdERaVG10R1J3WkJjWmlsZ2JuYkpReGhsRGJsekNlMnJPRkMtbWs3cTFnOA?oc=5",
+        "titulo": "Hallan cuerpo de un hombre que cayó al canal Dalcahue"
       }
     ]
+  },
+  {
+    "id": "8d01b5b8c2dd9cfd",
+    "titulo": "Prohíben faenas a Movitex en Huicha, Ancud, tras extraer áridos sin autorización",
+    "resumen": "La Superintendencia del Medio Ambiente ordenó a Movitex Construcción ingresar obligatoriamente su proyecto al SEIA y prohibió retomar las faenas hasta contar con una RCA favorable. La empresa fue sancionada con una multa de más de 1.100 millones de pesos por extraer más de 115 mil metros cúbicos de áridos y cortar bosque nativo sin autorización.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/sma-obliga-a-movitex-a-evaluar-proyecto-antes-de-reanudar-extraccion-en-ancud/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T18:53:28.000Z",
+    "detectado_en": "2026-12-22T18:54:23.950Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "25a128890c3f316e",
+    "titulo": "Autoridad sanitaria retiene juguetes sin normas de seguridad en la región",
+    "resumen": "La Seremi de Salud ha realizado más de 50 fiscalizaciones a locales comerciales en la Región de Los Lagos para prevenir riesgos en Navidad. Las inspecciones detectaron juguetes sin etiquetado en español, sin advertencias o sin edad recomendada, los cuales fueron retenidos hasta acreditar el cumplimiento normativo.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/autoridad-sanitaria-retiene-juguetes-que-incumplen-normas-en-los-lagos/"
+    },
+    "cita_oficial": "Adquirir productos en establecimientos autorizados y exigir la boleta",
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T18:53:15.000Z",
+    "detectado_en": "2026-12-22T18:54:23.950Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
