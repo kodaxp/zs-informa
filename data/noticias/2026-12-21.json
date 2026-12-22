@@ -1316,5 +1316,36 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "9a6a424b145b5dce",
+    "titulo": "Gran Show de Navidad en Puyehue con actividades y buses de acercamiento",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMFRja2haY3Ftbkh2Z2Nmcm50bjdUTlp3MnQ0N2gyY1VxVVJqZlh5YkM3S3NSMExsQm1WempEM1VFZEtheUw2RDhNejEtZE5OamtyakQyeHV4QzZ2X0Y5LWpFeDFfd01qOVNjb21fcTNxMnJ0Ukk2ejJmQkk0OHpjYm41MUJjT0NFcnBYX1hlOXMtUU54MjBfYVY5cE5CVUFhdHJfTlRFdk95SEJ6eUdHLV94ZmRFa1hfdTE4aS1BX29KalBQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T00:39:02.000Z",
+    "detectado_en": "2026-12-22T00:51:51.633Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
