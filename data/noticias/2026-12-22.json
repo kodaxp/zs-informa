@@ -829,7 +829,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRTRsX0tVc25IVW1LUk9kN0huRnRjc1NfRzRsczd5MlhkcENNREJ6WGJ4NWFoSld2Q3ZDRmJEMDlJSGNlRWQ1bFVzTEpKakRfOXotd01PNklNM2VxRm5ZaTE2ZDludE44SnVOdnJWOTRRVGg0bXRlOHhzeFJzSWEtSFB3?oc=5",
+        "titulo": "Puerto Varas inicia detección precoz de cáncer colorrectal con FIT"
+      }
+    ]
   },
   {
     "id": "38b0df62ce232d51",
@@ -1025,5 +1034,37 @@
       "urgencia": 2,
       "alcance": 2
     }
+  },
+  {
+    "id": "d20ea774fee99f00",
+    "titulo": "Puerto Varas inicia detección precoz de cáncer colorrectal con FIT",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRTRsX0tVc25IVW1LUk9kN0huRnRjc1NfRzRsczd5MlhkcENNREJ6WGJ4NWFoSld2Q3ZDRmJEMDlJSGNlRWQ1bFVzTEpKakRfOXotd01PNklNM2VxRm5ZaTE2ZDludE44SnVOdnJWOTRRVGg0bXRlOHhzeFJzSWEtSFB3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T20:30:00.000Z",
+    "detectado_en": "2026-12-22T20:44:26.325Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "34ce0c4e6f245b2c"
   }
 ]
