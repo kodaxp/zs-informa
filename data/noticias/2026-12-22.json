@@ -226,5 +226,45 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "f32f272caaa64bb9",
+    "titulo": "Armada rastrea el canal Dalcahue tras volcamiento de bote",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcU1wNWxZeXpsdldOYlNub3prS2VvckR3R0pnODZUWndWbjZmcnp6N3lzX2VaenBUWmlfcWFwMlBMRmc2d0t2c2NtYnVUY2JvUW9nQlp2LVFBaVIzZ244WUd2VTJVallXbTllYzFKWUtDUVB0aTRfN3FKRlM3MklqVTAzYnNyaXJSX0ZaMEdkMUR6TkU0bTNRdXBjQkd6ZmEwdXBTc0l0RzBMVUtHcUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-22T13:16:39.000Z",
+    "detectado_en": "2026-12-22T13:23:40.450Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-8cabf4b6425a376b",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU0dtTlVxMTgzenRsTzh0LW1GQlRpS1NXeWp2QXBTQzJwQ0hVa2NtUGFzN0RLY3R0ckZIUVN1M1ZkeUZqMWNkRW9relg3aW9ibTVVZHFyYXZNa1hDSFlOc3B4MV8taGtXb2pNQmFUMGRzSXJnclFHSGhVTHhpRWFNUVFzZ0tWbVZKb0wyZk5MY1VxWGJnbklBai1ZOGJjZU5aQkhLVzRQbkVrem55?oc=5",
+        "titulo": "Buscan a desaparecido tras volcamiento de bote auxiliar en el canal Dalcahue"
+      }
+    ]
   }
 ]

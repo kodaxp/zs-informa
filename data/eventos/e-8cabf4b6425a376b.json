@@ -2,7 +2,7 @@
   "id": "e-8cabf4b6425a376b",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Buscan a persona desaparecida tras volcamiento de bote en canal Dalcahue",
+  "titulo": "Búsqueda de persona desaparecida por bote volcado en canal Dalcahue",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -18,7 +18,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Una persona continúa desaparecida tras el volcamiento de un bote auxiliar en el canal Dalcahue. Unidades de la Armada, Bomberos, Carabineros y salud participan en la búsqueda en medio de un temporal de viento y lluvia.",
+  "resumen_actual": "Una persona sigue desaparecida y otra fue rescatada tras el volcamiento de un bote auxiliar en medio de un temporal de viento y lluvia. La Armada, Bomberos, Carabineros y salud realizan el rastreo en la zona. La emergencia fue informada por la Gobernación Marítima de Castro.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -44,9 +44,17 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVdWc3Z3LUdGaGZrLU83U1JkRmQwaUtNMnc1QVlxLS10dl9vNzJkdzk4UWwzT2czUUtOYWFQNmYyT1E0R0U5WDJMNE84a0RlWHE4SUtDUEZaeG5GWFhrQkR0bzZDa0Rfak1OLW5wR3o0c0hrdzZsblZmcmxmSTl3WUZ3VFNhdVJ1RUZ1dVNjRjF1bEJUQnFzaFZtLWlrT0dNZHY0ZmdNV1hoekJPUGpkQ2E0bjRFOUFReGpPOHpTNA?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-22T13:16:39.000Z",
+      "texto": "Armada rastrea el canal Dalcahue tras volcamiento de bote",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcU1wNWxZeXpsdldOYlNub3prS2VvckR3R0pnODZUWndWbjZmcnp6N3lzX2VaenBUWmlfcWFwMlBMRmc2d0t2c2NtYnVUY2JvUW9nQlp2LVFBaVIzZ244WUd2VTJVallXbTllYzFKWUtDUVB0aTRfN3FKRlM3MklqVTAzYnNyaXJSX0ZaMEdkMUR6TkU0bTNRdXBjQkd6ZmEwdXBTc0l0RzBMVUtHcUE?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-22T12:03:11.000Z",
-  "actualizado_en": "2026-12-22T13:02:45.000Z",
+  "actualizado_en": "2026-12-22T13:16:39.000Z",
   "fijado": false
 }

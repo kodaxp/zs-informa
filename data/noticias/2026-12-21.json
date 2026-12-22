@@ -1315,7 +1315,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQblZSVml2TUIwRHVwWjJhbDJFN0FOVDA2c0dfYkVpdWZ0dnVrTWV0cURqcm1EWVM1a04tTEpBMlhUODB3Tk1jU19IZWI1RWV4LTc2R1pXTy1LcGJjZlhjMlZjdEVPWEhRVENFUElIWTNmU1dpeWxQeU1HbS1fam9aZDZiQ3VzRlNsT2tuYVBxVnoxaXg4dEFXOFVTSG84WG9JX0o5ZDVfRnlLaTTSAbABQVVfeXFMTmZDMFpOVDJJUldUc1hoMWFiYUlBTzlpRV9TdkJnM09KZjd0V2M4TU1sMjV6Q2JOd2Fla0FFRzZ3c3hMM2k1bWNUQm9Cc01URW9xRkFKeGJOXzZSNTZmODJEZk8tQUVvM2hyRDY2b3dBQ3JjYzA3MXpibTZMMVZCamZwM0tobEVyY1FpVWdSbm1ScE9tX1RGM2d3Z1RmX2I4UExUME5fd1FCZGFFaHJkcHg?oc=5",
+        "titulo": "Escuelas de Frutillar y Llanquihue rescatan más de 7 toneladas de residuos"
+      }
+    ]
   },
   {
     "id": "9a6a424b145b5dce",
