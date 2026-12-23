@@ -560,5 +560,36 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "a24d31364d972130",
+    "titulo": "Contraloría ordena nueva votación por Relleno Sanitario en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SRG5sYXBrd1kzcmdENy1QQmlnbTZxajlOaUMza0tRcmZGdlJTZ1hoSUdCMWNMbE42VWpmZGNXRkpYaG1uVHdPOGNxNHdrOHJnclFsS1FnbFNqT2FhYmgtaFUzTlRhTXFrQUZkblZVOEw5ZkhvWmxvZjlkLWNBaVE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T18:11:00.000Z",
+    "detectado_en": "2026-12-23T18:17:12.771Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
