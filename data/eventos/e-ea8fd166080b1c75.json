@@ -2,7 +2,7 @@
   "id": "e-ea8fd166080b1c75",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio en planta de reciclaje en Parque Industrial de Puerto Montt",
+  "titulo": "Incendio en planta de reciclaje en Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Diez compañías de Bomberos y Labocar investigan el origen del siniestro que afectó a trabajadores y empresas colindantes de forma preventiva. La emergencia se vio dificultada por material inflamable, vientos de 30 km/h y problemas de abastecimiento de agua. Lo informó Senapred.",
+  "resumen_actual": "Diez compañías de Bomberos combatieron el fuego que afectó a la planta de reciclaje Mi Gran Chile y obligó a evacuar a trabajadores y empresas colindantes en el Parque Industrial. El combate se vio dificultado por material inflamable, vientos y problemas de abastecimiento de agua. Labocar investiga el origen del siniestro, tras constatarse que la planta carecía de permisos sanitarios. La emergencia fue informada por Senapred.",
   "cita_oficial": "Se establece un puesto de mando unificado y también se verifica que las personas hayan evacuado correctamente",
   "actualizaciones": [
     {
@@ -83,9 +83,17 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFljNmlRbVNOUUItVGdmVTh6bE1RdjNENlZaQ0lRcy1Nc0QtMUw5NjJYekZPT2F6MzJRX25oalVET2tSYVZybll2aGRVczJpS2MwbXZpaEswaFBzaHh3bDRLclpJTHd1cFFUaGdVeGVPXzFnSUt5aDlyQm1QTFRseE5mQUNyWEcwdTFneS0wV3pNTkdKSWZCWGZReXRYeDhYSGQ3enE0bHM?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T13:18:25.000Z",
+      "texto": "Incendiada planta de reciclaje en Puerto Montt carecia de permisos sanitarios",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGxOVHJIclNkUTlnTEd0RnFTWUpqZWFxQ3M0UjFPSUw0RjlmNF93VDdDc0QxLU5DUE9DdVo0QmNoRFQ4TGpTaU4wanVlY3d3S28tNUpCcFhQcEFjNVFzVHVSeDZEQ01MNXJvbnVZMnUxYkZCZ21OdkQ3RzZpTUxSOHZZTDg3WEVZN2NmNDNRcnY3cUlsMGFMRTE2Njl5cTAxV1ZheTlpZ2hWeHRiOXpJLW5XVGQ?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-21T13:47:48.000Z",
-  "actualizado_en": "2026-12-23T12:52:59.000Z",
+  "actualizado_en": "2026-12-23T13:18:25.000Z",
   "fijado": true
 }

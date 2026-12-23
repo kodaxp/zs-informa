@@ -258,5 +258,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "a02c36e69aa37ba4",
+    "titulo": "Incendiada planta de reciclaje en Puerto Montt carecia de permisos sanitarios",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGxOVHJIclNkUTlnTEd0RnFTWUpqZWFxQ3M0UjFPSUw0RjlmNF93VDdDc0QxLU5DUE9DdVo0QmNoRFQ4TGpTaU4wanVlY3d3S28tNUpCcFhQcEFjNVFzVHVSeDZEQ01MNXJvbnVZMnUxYkZCZ21OdkQ3RzZpTUxSOHZZTDg3WEVZN2NmNDNRcnY3cUlsMGFMRTE2Njl5cTAxV1ZheTlpZ2hWeHRiOXpJLW5XVGQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T13:18:25.000Z",
+    "detectado_en": "2026-12-23T13:26:22.089Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
