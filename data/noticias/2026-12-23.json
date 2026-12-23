@@ -608,7 +608,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRVBlLWJWZkwzUEx2cWhER3lwdlFCekh5MThzamlZZFVRNUg2dE9kR3FMSDlBSXlfd1R3bWJJNnZXczNZQlA3RU1DR3g3NkhsNlVqWHZidHc2NmVQR0FtVldDMk4wT1hIaTROWHAwZW8zZkpmdHNCWjF3d0NIYUxVSEVrV3A5aDBZMUtCSi01aWE2N0FuWGtscHJ3akVwY2k2d2N2WHZSbU40MlVlNUJic2h4SVNkSk5HMVNHd05FSkg1VklwRWljN0prQ2xPX1ZlYlVIaEwzQjBMTmM?oc=5",
+        "titulo": "Contraloría declara ilegal rechazo a licitación del relleno sanitario La Laja en Puerto Varas"
+      }
+    ]
   },
   {
     "id": "6768a916516339d4",
@@ -1072,5 +1081,37 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "8efc9714eca94198",
+    "titulo": "Contraloría declara ilegal rechazo a licitación del relleno sanitario La Laja en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRVBlLWJWZkwzUEx2cWhER3lwdlFCekh5MThzamlZZFVRNUg2dE9kR3FMSDlBSXlfd1R3bWJJNnZXczNZQlA3RU1DR3g3NkhsNlVqWHZidHc2NmVQR0FtVldDMk4wT1hIaTROWHAwZW8zZkpmdHNCWjF3d0NIYUxVSEVrV3A5aDBZMUtCSi01aWE2N0FuWGtscHJ3akVwY2k2d2N2WHZSbU40MlVlNUJic2h4SVNkSk5HMVNHd05FSkg1VklwRWljN0prQ2xPX1ZlYlVIaEwzQjBMTmM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T22:03:16.000Z",
+    "detectado_en": "2026-12-23T22:07:19.326Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "a24d31364d972130"
   }
 ]
