@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El incendio en la planta de reciclaje Mi Gran Chile en el Parque Industrial de Puerto Montt obligó a evacuar preventivamente a 12 trabajadores y empresas colindantes debido al material inflamable y los vientos. Diez compañías de Bomberos trabajaron en el control de la emergencia a pesar de los problemas de abastecimiento de agua en el sector. Personal de Labocar investiga ahora el origen del fuego, según informó Senapred.",
+  "resumen_actual": "Labocar investiga origen del incendio en planta de reciclaje en Puerto Montt",
   "cita_oficial": "Se establece un puesto de mando unificado y también se verifica que las personas hayan evacuado correctamente",
   "actualizaciones": [
     {
@@ -58,6 +58,14 @@
       "fuente": "CLG Medios",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNnJVdnNZaG9lUk9lMlYxUEFaWEVlNEotc04zdVpxRzJoeG8yUGJFY0UxNXdSMVBsWGFKVUVraXRGX0dCeHlHaWFIUG5jRGdpcHlHREcyUm5EUWFWV19OWW1fLVB3d0dnNl9uZ2JoYUFiaW00X3J2a3ZQODdyNVdRT3NxeTlOLUZ5OUpwT1B1aVUyZDNIaEtCNzRnMUdsdVV5N1gzZmxNaVZpYzFMa1Vn?oc=5",
       "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-22T04:16:52.000Z",
+      "texto": "Viento complicó incendio en planta de reciclaje en Parque Industrial de Puerto Montt",
+      "fuente": "www.soy-chile.cl",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaGp4OWlEMmtZS3BjS0tvc3FfSnpZMnhxUE1TWE5rbHh4OFBRWnV2NnZkMHloZS1JYW13d3dnWDk1R3A3RWtyMkRFUjhCdmtOZHIwT3YtLUZ3cW45VklTeWlETFdEdGhyMW1KWU94OXBuUU1DX0VSNFBfcUxKbm9XYWJxRWhoNlNacHhuSGxWaGlEMm05aUlBRmpmb0VOLWtOVTU5dExWdEppa2lsX0l6d1V3?oc=5",
+      "nivel": "medio",
       "oficial": false
     },
     {
