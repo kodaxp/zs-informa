@@ -122,5 +122,41 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "00b6f4056fca3fa0",
+    "titulo": "45 familias de la provincia de Osorno reciben sus títulos de dominio",
+    "resumen": "Un total de 45 familias de Osorno, Puerto Octay, Purranque, Puyehue, San Pablo y San Juan de la Costa recibieron sus títulos de dominio en una ceremonia encabezada por la Seremi de Bienes Nacionales. La regularización otorga mayor seguridad jurídica sobre las propiedades y acceso a beneficios estatales. La actividad se realizó en la Casa del Folclor de Osorno.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "san-pablo",
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/23/a-dias-de-navidad-45-familias-de-la-provincia-de-osorno-recibieron-sus-titulos-de-dominio/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T11:51:47.000Z",
+    "detectado_en": "2026-12-23T11:56:06.421Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
