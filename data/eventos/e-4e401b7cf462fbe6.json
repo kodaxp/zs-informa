@@ -2,7 +2,7 @@
   "id": "e-4e401b7cf462fbe6",
   "tipo": "alerta",
   "categoria": "emergencias",
-  "titulo": "Prohibición de baño en 15 sectores costeros de la Región de Los Lagos",
+  "titulo": "Prohibición de baño en sectores costeros de la Región de Los Lagos por fragata portuguesa",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -19,9 +19,17 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Afecta a bañistas en 15 sectores costeros debido a la presencia de fragata portuguesa. La autoridad sanitaria llamó a evitar contacto o manipulación de ejemplares en la arena y mantuvo la prohibición temporal. Lo informó la Seremi de Salud.",
+  "resumen_actual": "La medida afecta a 15 sectores costeros de la región debido a la presencia del ejemplar. No se registran personas afectadas. La autoridad llama a evitar todo contacto o manipulación de ejemplares en la arena e informó la Seremi de Salud.",
   "cita_oficial": "No tocar ni manipular ejemplares encontrados en la arena",
   "actualizaciones": [
+    {
+      "hora": "2026-12-23T14:08:42.000Z",
+      "texto": "Seremi mantiene prohibición de baño en sectores costeros de la Región de Los Lagos",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUNqaWRHeTIzajJJcWZER3lsdnBUN1BKWmZRVjJ5NmI0OGU5U2tWdGRLMDFRSjZPdEtydXpGR09FUEZ5QW55VGd4cjV4WmtZaTNsTWZhS2x6MmdINlh6NmpxdkRhSEkyRUZ0OFpYeG5PMjFmRFNfYnJibmViVG56U01zeUFKSlhlMG44eTU3R1NsNTNMcmlON284X29CTDVkOXJoRGdMQ25JUQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
     {
       "hora": "2026-12-23T14:53:28.000Z",
       "texto": "La Seremi de Salud mantiene la prohibición temporal de baño y actividades recreativas en 15 sectores costeros debido a la presencia de fragata portuguesa. La autoridad sanitaria indicó que no hay personas afectadas y llamó a evitar todo contacto o manipulación de ejemplares en la arena.",

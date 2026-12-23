@@ -456,5 +456,38 @@
         "titulo": "Puyehue suspende entrega de juguetes navideños por observaciones de Contraloría"
       }
     ]
+  },
+  {
+    "id": "ac8b321f4f5cf6c8",
+    "titulo": "Seremi mantiene prohibición de baño en sectores costeros de la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "maullin",
+      "ancud",
+      "san-juan-de-la-costa"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUNqaWRHeTIzajJJcWZER3lsdnBUN1BKWmZRVjJ5NmI0OGU5U2tWdGRLMDFRSjZPdEtydXpGR09FUEZ5QW55VGd4cjV4WmtZaTNsTWZhS2x6MmdINlh6NmpxdkRhSEkyRUZ0OFpYeG5PMjFmRFNfYnJibmViVG56U01zeUFKSlhlMG44eTU3R1NsNTNMcmlON284X29CTDVkOXJoRGdMQ25JUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T14:08:42.000Z",
+    "detectado_en": "2026-12-23T15:06:32.148Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4e401b7cf462fbe6",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
