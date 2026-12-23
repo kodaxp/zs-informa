@@ -979,8 +979,8 @@
   },
   {
     "id": "f4971dcc28b6f01b",
-    "titulo": "Samu Ancud traslada su base al nuevo hospital",
-    "resumen": "",
+    "titulo": "Traslado de la base del Samu a las dependencias del nuevo hospital en Ancud",
+    "resumen": "El Servicio de Salud Chiloé concretó el traslado de la base SAMU desde calle Almirante Latorre a las instalaciones del nuevo Hospital de Ancud. El servicio mantiene sus dos móviles operativos las 24 horas del día para la atención de emergencias prehospitalarias. La información fue difundida por medios locales y el Servicio de Salud Chiloé.",
     "categoria": "servicios",
     "nivel": "medio",
     "comunas": [
@@ -1014,6 +1014,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd2R0YV91SVNrUEtjVVpPclhWWEhzeWR5VVIxXzlxR1NXZVZubFlpZlM2eHdjMzlVbmdNZTk4cmRuVFp6Wk9ORFhTYWNoSWliOGtPNzhSTFRUY2dqalA5NUtoUjNMUUV2ZGJtNjNSS0ZvNWN3ZXA1eGtHbnFfbmNCQzNWQVR4NFZwM3BDVEZtYw?oc=5",
         "titulo": "SAMU Ancud inicia funcionamiento en el nuevo hospital"
+      },
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/samu-ancud-inicia-funcionamiento-en-dependencias-del-nuevo-hospital-de-ancud/",
+        "titulo": "SAMU Ancud opera en las nuevas dependencias del nuevo Hospital de Ancud"
       }
     ]
   },
