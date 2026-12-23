@@ -1,0 +1,31 @@
+[
+  {
+    "id": "15fca8b97187b4fe",
+    "titulo": "Congreso despachó reajuste del sector público con bono infantil y prohibición de casas de apuestas online",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "nacional",
+    "fuente": {
+      "id": "nacional",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeGdzVjBaQktucXhKUHloZkdWdlZoNF9YS0pSQ190Q0NPU1lFdGRvRU80ZUNELUJYQ21CWDBkSTJOSGdUSklHZ01QdFNqWUFud3VMMi00eU9xd2l6N3NYVmVOTHlfU1htM21ZYXl2cFE2SUlTU3AwMjQxMXF5a1pSM2JPZVN6UUp5SjctMUdLeTAwYjMxWGw3Wk5pdVM3d0J0WkU2emNCbWxUWkxuc3BUekJvZGt2RzQ3dmFyZHFhTU1NdFpQUk5XSFRveEgzaVZuY3RjbtIBjAFBVV95cUxNbVZpc1k1S1pOSXNDQzIwMjhfYkY0VDZfZmYwaVpPeG9STld2WWNjOEt0Y3pKU3ltUmgyOUZaQVhqZm8zUDhxOFQyN1VOVG1BckIyZnN6YjJaSUJabEx6NlVPSlpXcmNWaGxVRlMybmVaREphSTIzWHlOdzlsREtsWlBDaEJBbDUtaE15dA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T00:00:21.000Z",
+    "detectado_en": "2026-12-23T03:35:17.408Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  }
+]
