@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Reconstrucción y entrega de ayudas tras tornado en Puerto Montt",
+  "titulo": "Tornado en Puerto Montt deja 81 viviendas dañadas y tres lesionados",
   "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "A tres días del tornado categoría EF1 que dejó 81 viviendas dañadas y tres lesionados en Mirasol y Puerta Sur, continúan las labores de despeje y reparación con apoyo del Ejército. Se anunció la entrega de bonos de hasta un millón y medio de pesos y tarjetas de materiales de 50 UF antes de Navidad tras la aplicación de la ficha FIBE, mientras persisten críticas municipales a Senapred por el retraso en la Alerta Roja. Lo informó el municipio, el Gobierno y Senapred.",
+  "resumen_actual": "La emergencia afectó los sectores de Mirasol y Puerta Sur con vientos de hasta 177 km/h. Equipos municipales, el Ejército y personal de Carabineros realizan labores de remoción de escombros y reconstrucción, mientras se gestiona la entrega de bonos de emergencia y tarjetas de materiales antes de Navidad. La información fue confirmada por Senapred y la municipalidad.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -403,10 +403,18 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/21/tornado-en-puerto-montt-alcalce-dice-que-alerta-roja-se-activo-tarde-y-senapred-defiende-protocolos.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T00:15:01.000Z",
+      "texto": "Municipio de Puerto Montt asume como Entidad Patrocinante para reconstruir casas",
+      "fuente": "Diario De Puerto Montt",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0taRW5ZWUowZ1lZRms4OUxfTDFQZW1RWm42b18xNVFESW1zSTFHTXV1LTF2T3hBenZtVGtCZGcyeEQyX1A5RGFKOEs5TW5YUEhXUXNEbWZvaFVqWkV4RzNuZDA4UHRWZzl3TEhMc25xbkxBZjRwb3RxczNlUVhfMHRiTXJldnA0VWxhVXRnN09DdmxSU3pnRVBNOXp1TS1HSXE0RXo0WGdVd2d1MXpMbmlqSkpycUpJUDgtb2pBUXZyb3NjWWMw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-21T12:12:24.000Z",
+  "actualizado_en": "2026-12-23T00:15:01.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-20T20:57:51.904Z"
 }

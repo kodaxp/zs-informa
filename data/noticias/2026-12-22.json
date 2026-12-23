@@ -1229,5 +1229,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "01817ac01a8fb625",
+    "titulo": "Municipio de Puerto Montt asume como Entidad Patrocinante para reconstruir casas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0taRW5ZWUowZ1lZRms4OUxfTDFQZW1RWm42b18xNVFESW1zSTFHTXV1LTF2T3hBenZtVGtCZGcyeEQyX1A5RGFKOEs5TW5YUEhXUXNEbWZvaFVqWkV4RzNuZDA4UHRWZzl3TEhMc25xbkxBZjRwb3RxczNlUVhfMHRiTXJldnA0VWxhVXRnN09DdmxSU3pnRVBNOXp1TS1HSXE0RXo0WGdVd2d1MXpMbmlqSkpycUpJUDgtb2pBUXZyb3NjWWMw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T00:15:01.000Z",
+    "detectado_en": "2026-12-23T00:24:51.516Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
