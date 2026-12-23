@@ -511,7 +511,16 @@
       "urgencia": 3,
       "alcance": 4
     },
-    "duplicada_de": "5c7e91639c454823"
+    "duplicada_de": "5c7e91639c454823",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Revista Electricidad",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMzdWR0FmS2JUT1N2NXR6VFIwazdZdjBtVVZIRTQySUJrcnBwRjNjOGN3NVd4UHJUNHJMb2N6Y1BlSzlQUlVEcURjM2w3NkdsRjNDeDNfcEVKVDItQlFORWFOVUhhdUpDQ0l0SXhSczhnS1gzSGtEUFNhZkk4S1d3WFVIcGtMbTA0ZzZUalhpZkdWdkhXX0V6RjNIM2JYcXBfRk9KbkJPZGdrblROaDliWWRyQVQycEI4VGJhZW42ZkhiWWYxUzB0R1EwaXdNdVE?oc=5",
+        "titulo": "Puerto Montt aumenta su flota de buses eléctricos para el transporte público con inversión de $2.531 millones"
+      }
+    ]
   },
   {
     "id": "a4779e376cee9faa",
