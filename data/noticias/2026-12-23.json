@@ -157,7 +157,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYk1zVmM1eXNqRDR2eHVDSlhydjU4RktaWUJhYi1RZ2pkUlkxOXVzV1hUZUptSmF2MVlhOUlVVm9FRVpxVmE3RkNteTMzNmRXa1B1OThtSW9iNHFvTVVLUWRGTVZ4cTFtWEVHX3QyVV9QdjFSX0FZaWRUSzZNRDFYWUhB?oc=5",
+        "titulo": "Bienes Nacionales entrega 45 títulos de dominio en Osorno"
+      }
+    ]
   },
   {
     "id": "fa3f0a16f9ea07fd",
@@ -1026,6 +1035,41 @@
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "d93852410250fa2c",
+    "titulo": "Refuerzan turnos y urgencias en hospitales de Chiloé para fiestas de fin de año",
+    "resumen": "La red asistencial de la provincia de Chiloé implementó planes de contingencia en los hospitales de Ancud, Castro, Quellón, Achao y Queilen para asegurar la atención de urgencia y turnos reforzados durante Navidad y Año Nuevo.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud",
+      "castro",
+      "quellon",
+      "quinchao",
+      "queilen"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/red-asistencial-de-chiloe-refuerza-su-preparacion-para-las-fiestas-de-fin-de-ano/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T21:09:13.000Z",
+    "detectado_en": "2026-12-23T21:17:20.715Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
       "alcance": 4
     }
   }
