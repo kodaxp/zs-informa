@@ -90,5 +90,37 @@
       "alcance": 4
     },
     "duplicada_de": "f4971dcc28b6f01b"
+  },
+  {
+    "id": "9cf98bd3da760c34",
+    "titulo": "Renunció director de Sociedad Concesionaria Tramo Chacao - Chonchi",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "ancud",
+      "chonchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Estrategia",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3NGajNSaTRrWVNYYVlrRl9CcG1lNEhvUU9NcnFLcW10aG5VcDVtUHgyZ1I1MklEQXJoMlQzakNBR2FoZkFYRUwwdVBYTzc5UldEQ2xCcXF0ZXhhdHQyQ3hOeVJackljYlBpaW5BVjE2cEM3VGtkdVhfcGJIYWI2Z254QldyRURydlljQ05MV01zR2Q0dHFhMHZjeURBQUdGWjVEbVlXUWo0SWViWFRRc3ByX1RaTUFXZVlaYWVPRQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T11:37:31.000Z",
+    "detectado_en": "2026-12-23T11:46:03.385Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
