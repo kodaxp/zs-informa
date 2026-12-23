@@ -1260,5 +1260,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "0189708e2c23ac3b",
+    "titulo": "Pronóstico en Puerto Montt para este miércoles 23 de diciembre",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNalJXcERlelNUTEpVWEVzdmNrN09lbHVzTlpoRldyLTdIWTFkQ1dIUHZ3TE5JbDdlNm1pdENFZ1FPTmlib1NwSngzdVctMmZHZlkxTWxWem9HMk5nU293a191SDRQbVBoT3BDNU9YVXRXSzBNeG1lRlpsUG45OVp4V2xJVW1FVTVGZktvc01OMkhhNmQxd3FRT0JUNlg3VkpQU3dNYnJnS19VUnZSd1k3RDExdTktVTh6M295UDZXc3FGaXJPR0hhOWZfd2theDg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T02:02:39.000Z",
+    "detectado_en": "2026-12-23T02:15:04.122Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
