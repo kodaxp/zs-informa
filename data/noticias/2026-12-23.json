@@ -188,7 +188,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Sernapesca",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVVCVHJCWlRpMFlZN0xpMnFmbjJ4UVlOalZpYXNVTHZlLUo1S0QxOWUzaGVWUjN3Q3VGaHRha2tWTjFnbWxvVWg5RWVoczhvVlhhcWJqZ1NiNHBRQldWS3JMWENIWV95R2M5U19WcC1SSjZZbXBwcjNLZWxTU3RGUWNn?oc=5",
+        "titulo": "Encuentran ballena sei sin vida en Ancud"
+      }
+    ]
   },
   {
     "id": "93e4f0ae5c8da794",
