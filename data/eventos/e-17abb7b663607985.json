@@ -2,7 +2,7 @@
   "id": "e-17abb7b663607985",
   "tipo": "ruta",
   "categoria": "emergencias",
-  "titulo": "Accidente vehicular con sustancias peligrosas en Ruta 5 Sur, Osorno",
+  "titulo": "Colisión, volcamiento y derrame de sustancias peligrosas en Ruta 5 Sur, Osorno",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Se registra un accidente vehicular que involucra sustancias peligrosas en la Ruta 5 Sur, en la comuna de Osorno. La situación se encuentra en desarrollo según lo informado por el Diario de Osorno.",
+  "resumen_actual": "El accidente deja dos personas lesionadas en la comuna. Equipos de emergencia trabajan en el lugar del incidente. La información fue difundida por Diario de Osorno.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM1kyaGFmVnRJNXdKOUZqMGhqeGtTMXVLMHBCNFkzREpKbmNlU0tEQ2N5VXN6dDdrRk1pMXFPMjE5ZzNjOG5nQmpEYmNoSGZtTzRWX1Z3NFgwSmVYOVZXRTVyak9jcUpNOGl4YklTRG5nSDgtLU80REFFZ2F2MUd3YWxTOWxtNXRSSHBuMUxrcml0ZEdud2VUdkg5MXVxM0pyNG5SaUVKR25md3FLZlhvREhPaEQ1ZHNWN2l4d3RIT0VTVnhTLXdhZU4tUi1Ea3lN?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T22:04:00.000Z",
+      "texto": "Colisión y volcamiento deja dos lesionados en Osorno",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTWVxc2JXSmRvM3FIX2owTkQxVU94T3RZRUctRXRaajhMaVk0WW82M0tkdnZqbFEyUzVPZ1NVQUJVZFF0UnAxR3RFbktyVGVqS3V6VjBfSWdENEJEeWhMZFVXR3dYenNjUXJfa0N4UTVWUWd2YXJYc0JBcTlVSFFwZ1B3SzRiaUNGWDhrTUVjRExMcTBBUjJCeXo0a3FLNDJVaUNDN0RrMVpBOUtCTFpEZ3UwbnlkV3Bf?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-22T23:27:00.000Z",
-  "actualizado_en": "2026-12-22T23:27:00.000Z",
+  "actualizado_en": "2026-12-23T22:04:00.000Z",
   "fijado": true
 }
