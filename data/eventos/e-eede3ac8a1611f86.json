@@ -1,0 +1,35 @@
+{
+  "id": "e-eede3ac8a1611f86",
+  "tipo": "corte_agua",
+  "categoria": "servicios",
+  "titulo": "Descarga de aguas servidas al río Rahue en Osorno por rotura de tubería",
+  "estado": "seguimiento",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-23T19:15:31.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La Superintendencia de Servicios Sanitarios confirma que la rotura de una tubería de Suralis provocó la descarga de aguas servidas al río Rahue en Osorno. La situación fue informada por noticiaslosrios.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-23T19:15:31.000Z",
+      "texto": "SISS confirma que rotura de tubería de Suralis provocó descarga de aguas servidas al río Rahue en Osorno",
+      "fuente": "noticiaslosrios.cl",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVkltRXBIc1ZmdXBlSWtSY3Rld1pta2xqeWlqV0ZCdlZsdXpzRlpPR0tDbmlfNjUxOWcyMEI3YzNuUWZ0OVA1b0U4ZWVNZUt2NWZYUzJOeXNhZ3dldllEaFFSNXVOeGtlaWJSMkhHbkNTaU0tRi1JSGtjdHl5MElkY2lEY2diTjdYempWbHV2ODd3QmFHSllnR1p5Q2RSaTYzVjM2ZHlDbVJ2cXZHeHYzbkJCTGp2T3k1c20tZEtzNVhZOGlqYzdRV0ZLNFJmOXBUWHlNWnZsalQ0Q19jaFZVQg?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-23T19:15:31.000Z",
+  "actualizado_en": "2026-12-23T19:15:31.000Z",
+  "fijado": true
+}

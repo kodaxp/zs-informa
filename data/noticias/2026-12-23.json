@@ -793,5 +793,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "eede3ac8a1611f86",
+    "titulo": "SISS confirma que rotura de tubería de Suralis provocó descarga de aguas servidas al río Rahue en Osorno",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "noticiaslosrios.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVkltRXBIc1ZmdXBlSWtSY3Rld1pta2xqeWlqV0ZCdlZsdXpzRlpPR0tDbmlfNjUxOWcyMEI3YzNuUWZ0OVA1b0U4ZWVNZUt2NWZYUzJOeXNhZ3dldllEaFFSNXVOeGtlaWJSMkhHbkNTaU0tRi1JSGtjdHl5MElkY2lEY2diTjdYempWbHV2ODd3QmFHSllnR1p5Q2RSaTYzVjM2ZHlDbVJ2cXZHeHYzbkJCTGp2T3k1c20tZEtzNVhZOGlqYzdRV0ZLNFJmOXBUWHlNWnZsalQ0Q19jaFZVQg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T19:15:31.000Z",
+    "detectado_en": "2026-12-23T19:17:03.256Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-eede3ac8a1611f86",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "2c1ab01c70ee4c6d",
+    "titulo": "Municipalidad de Osorno anuncia información sobre el paso del camión de la basura durante Navidad y Año Nuevo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3AwTHdLNWttdjBtUksxaWtkdUlLU1dGZlBrY015VUlnT2h1RDYzRWU4SEVHUE9nZWtzbWcwc3M4SkpVLW1SRi1oWUlQdERsLTF0OFQ5bXlGXzhJS1BnV05hWGNNaGl0VHZpa21NMlFEeFBqbldOVTBKbllETzRIb0lYazlzdUN4TElMVVloWk9JaE1ldm1qWi0zVjJXRnlIX2JkNm9TVmduWFVaRUJvY1diU3lRMWFzektkdVcxR19ITXdJ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T19:07:14.000Z",
+    "detectado_en": "2026-12-23T19:17:03.256Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
