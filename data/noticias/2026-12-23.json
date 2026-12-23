@@ -670,7 +670,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ05lcVU4ckR6ZWwwcmFRNmFVa0VjU1M0NmdPc2xlNFJqZTl5WFZGX0FkVmxhNjJCV001c3FCTUJZZDdxWEpfaDBmaFhDSXQtZHZ3MnNUMnM3R1o3cV9oVTZTYjRSUU0tRHF2eEZSMnlLcXVfR29rcGItRld2UmkzQnhKcE1KSURmb0tVN2NjYjdSNmY0ZWd6QzhkV195dWVQTEQ2VkRrQVRETmFLWWh6UDlUZnk4dw?oc=5",
+        "titulo": "Incendio destruyó vivienda de dos pisos y dejó tres damnificados en Carelmapu"
+      }
+    ]
   },
   {
     "id": "484189719da16b9c",
@@ -894,6 +903,130 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 3
+    }
+  },
+  {
+    "id": "5d88de72622d4cff",
+    "titulo": "Pronóstico de posibles lluvias débiles y ráfagas para este jueves en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2J5d3hPdG5ra0M3SFBZcHRpYVd5NzJzQ3M4Q2c2WmtKdHZtOWpoTnpfMk9VYkRqek9udTBOODVnRkhlU010elhrbWdKT0tyQXlmcjBtUEZBbkpSN2h4bUtCb0kyNXNlU0NCcmV4VUs3YmpJdjFuVVh6a1E0bE9lOWpteDAwbnIyVnZXNUhrVzZBVUN1ckY4WEticUh5SF9CR3MtQXlrRlVhbGJVNVY4VFV4dzhIRmZPWFBPcWZPX3VzOG12Rm9Z?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T20:47:08.000Z",
+    "detectado_en": "2026-12-23T20:57:16.050Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "6393623e9497e607",
+    "titulo": "Oficio solicita evaluar ampliación del tren hasta Osorno tras reunir apoyo ciudadano",
+    "resumen": "Una campaña impulsada en Osorno reunió 1.300 firmas para extender hasta la capital provincial el servicio ferroviario que une Llanquihue y Puerto Montt. La petición fue presentada mediante un oficio dirigido al Ministerio de Transportes, a EFE y a la Seremi de Transportes de Los Lagos para evaluar su factibilidad técnica y económica.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/oficio-solicita-evaluar-ampliacion-del-tren-hasta-osorno-tras-reunir-apoyo-ciudadano/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T20:53:30.000Z",
+    "detectado_en": "2026-12-23T20:57:16.050Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "14a500fc377f2843",
+    "titulo": "Fiscalizaciones sanitarias detectan incumplimientos en comercio de juguetes en Osorno",
+    "resumen": "La Seremi de Salud y la Delegación Presidencial Provincial realizaron fiscalizaciones en locales comerciales de Osorno en el marco de más de 50 inspecciones regionales por Navidad. Las autoridades llamaron a revisar que las etiquetas estén en español e informen la edad recomendada y las advertencias de seguridad.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/fiscalizaciones-sanitarias-detectan-incumplimientos-en-comercios-de-juguetes-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T20:53:14.000Z",
+    "detectado_en": "2026-12-23T20:57:16.050Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "e4fb311fb8b74c6a",
+    "titulo": "Consejero regional solicitará a Contraloría revisar equipos del laboratorio de Osorno",
+    "resumen": "El consejero regional Francisco Reyes anunció que presentará antecedentes ante la Contraloría General de la República para que revise el estado y uso de equipos del Laboratorio de Salud Pública de Osorno. La presentación busca examinar el equipamiento adquirido hace ocho años que permanecería embalado y sin utilizarse.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/reyes-solicitara-a-contraloria-revisar-equipos-del-laboratorio-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T20:52:59.000Z",
+    "detectado_en": "2026-12-23T20:57:16.050Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
     }
   }
 ]
