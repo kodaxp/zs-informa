@@ -616,7 +616,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Chiloé",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWFNzdFVFNWhSdlQ2by1nTnhIQmhDM1BRell1d25vSnllVElfbm95alB6VXhmdFpGWWFmNlZhTWxFRDRYeEdpamxLRExHaVladE5hUU1NR0xWQkxzVFVGTnRISDNCeDh3MzAzWFY1Y0RNajVndWd1OUxhZ21UcHQ0aUk5WU1OaGNOeVVsdEZ5cGlqUjA5T3RjSFNRd1pYbWtMREFhR0RUYUJpdGtGWnBmOGc0ZUxUeG1EMUFPemR3VkFsa0p2dXFUWmRnQU93bXVLcERzb0xDVElFZ2UwMDFkUkZhZHAyRzAtYXhnOEpLRzlkQQ?oc=5",
+        "titulo": "Emiten aviso por posibles tormentas eléctricas y formación de nubes tornádicas en la Región de Los Lagos"
+      }
+    ]
   },
   {
     "id": "e0de536a33a43f2f",

@@ -621,6 +621,108 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "quintadimension.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVThqREpRT0htX3dEeEdHZkF2Y1JDTlBzTU9xcHZXRjJSVkhYZGdpb2txd3pBOEN5dHVGU1Nad0FQZzhDeVBWbGNrU0dsaGNyVDh0M0NOUFhkX1JNUnZGRHZFanhFQ0Vsa2t4cE50WXpPRWVJVVI2MFpBRll3aEJucnBQM1A2YmZUWi12d0FSQjI0OFFnNXh2Y2FqRlFKZHlwTWE5bHhqRjVZdjB0eXRVZEVCOWNfcXdiWjhCT0Vsaw?oc=5",
+        "titulo": "INFORMAN HORARIOS DE ATENCIÓN DE CESFAM Y SAPU DE OSORNO EN NAVIDAD Y AÑO NUEVO"
+      }
+    ]
+  },
+  {
+    "id": "2f338e0f5c3ba8a5",
+    "titulo": "Incendio destruye vivienda y deja damnificados en Carelmapu",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BenJnSzUzYm1BOU9YU2JfNzVrUjg1dVhuMHdITjN1ZWRvUG5iX0pFc1VQSzZRbm05MG13LTRsYzFlOU9jX2VoSzQ3akxLQS1zWjlTQ2h6a0dXU2d0VXFISVRkODhtYk9JMUNPd01PcTJDYmdfTE9aS3Nn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T18:37:00.000Z",
+    "detectado_en": "2026-12-23T18:46:59.201Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-2f338e0f5c3ba8a5",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "484189719da16b9c",
+    "titulo": "Refuerzan prevención y controles de seguridad en el centro de Maullín",
+    "resumen": "Carabineros, Senda y el municipio desarrollaron controles vehiculares y entregaron recomendaciones de autocuidado para prevenir accidentes y delitos durante las fiestas de fin de año en Maullín.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/en-maullin-carabineros-senda-y-municipio-refuerzan-prevencion-durante-las-fiestas-de-fin-de-ano/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T18:30:32.000Z",
+    "detectado_en": "2026-12-23T18:37:02.814Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "402690bd6921ada2",
+    "titulo": "Confirman muerte de otra ballena tras varar en Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY3hFVDc1NU5iS0dNdldMd2NDWTNMeXEzeF9DbDNLWWlwaHNfdXhiYkdSUEgtQ0JWX1dtclFWZjNaR1RxUExJVElxQjBjLUNmMmp6dC1PZkJ6RV9VRnZCWjdPamRBX1JwNmdSX09TMlhEdWtVdVNFTWs5ZE9Ma3M5STNoVW1lWnNDLVJXRnB3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T18:36:10.000Z",
+    "detectado_en": "2026-12-23T18:37:02.814Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fa3f0a16f9ea07fd",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
     }
   }
 ]
