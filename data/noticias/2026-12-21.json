@@ -841,7 +841,8 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "duplicada_de": "2cb27ac9828d864f"
   },
   {
     "id": "79b18441bf6b42d3",

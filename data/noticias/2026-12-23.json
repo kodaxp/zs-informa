@@ -321,5 +321,140 @@
       "alcance": 2
     },
     "duplicada_de": "f4971dcc28b6f01b"
+  },
+  {
+    "id": "6b1657612bb4f50b",
+    "titulo": "Incendio destruye vivienda y deja ocho damnificados en Villa Olímpica, Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Chiloé",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONFd2bFQzZ1lsZWNDdmpIbV9DSE9rdl8ybVFmWEs0S2NQeHNEaXBfeldaNk01WGk0Q3Z2QkVfZzRWRHNOZmFKdGE0dU05TEZFQlpvZWd1WUFaTkxtNE1jLWY4LTM5VENMZ0hFZ3o5YWtBMTBEaHcyUFM3akdaR1dVU2t3Vzk3NFhsUEgzOVh6RWxQUUpvd2k2bWNtTURNbGllOG5lYmkwN0d2T3gtMG5lQnJ6bkxCUFdMaE8xUU9KQ3hidWsxendrTi1tc1Jnb1JCaWI2cTF3M18tNVRkbDAzTlRoQzdfbTZ4QVUzX05vLUpUNHJmam1QY0V2dWU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T14:13:00.000Z",
+    "detectado_en": "2026-12-23T14:26:45.042Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "f45b546ca90b95e4",
+    "titulo": "Corte de luz en Osorno el 29 de diciembre por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnZXdExNZTMxMVFPbVh0d2w4M3I5YlZIdkx5TktlNUg3bjI5MXZQRGxUby1rZFNRSk1Oa1d5bElwOW5Fa2pWRzJRMnFRNkpITV9peDNfbHQ1RlI0UThDYmJDRm90ZTNLV0g5SVhmd3BfaENhU0pZbU5RNkg4NVNIbXJtNmM5NWU4OHRsSXYzd2FUNDN0a2tIVk92bDBLSjEwbDJOVV9hYkVKQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T14:55:16.000Z",
+    "detectado_en": "2026-12-23T14:56:31.236Z",
+    "vigente_desde": "2026-12-29T03:00:00.000Z",
+    "vigente_hasta": "2026-12-30T02:59:00.000Z",
+    "evento_id": "e-1faa1e37dc45d12e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4e401b7cf462fbe6",
+    "titulo": "Prohibición de baño en 15 sectores costeros de Maullín, Ancud y San Juan de la Costa por fragata portuguesa",
+    "resumen": "La Seremi de Salud mantiene la prohibición temporal de baño y actividades recreativas en 15 sectores costeros debido a la presencia de fragata portuguesa. La autoridad sanitaria indicó que no hay personas afectadas y llamó a evitar todo contacto o manipulación de ejemplares en la arena.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "maullin",
+      "ancud",
+      "san-juan-de-la-costa"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/autoridad-sanitaria-sostiene-restricciones-en-15-sectores-costeros-de-los-lagos/"
+    },
+    "cita_oficial": "No tocar ni manipular ejemplares encontrados en la arena",
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T14:53:28.000Z",
+    "detectado_en": "2026-12-23T14:56:31.236Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4e401b7cf462fbe6",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "2cb27ac9828d864f",
+    "titulo": "Puyehue reemplaza entrega de juguetes navideños por actividades comunitarias",
+    "resumen": "La Municipalidad de Puyehue impulsará actividades recreativas y comunitarias en reemplazo de la tradicional entrega generalizada de regalos. La medida responde a los requisitos de la Contraloría sobre el uso de recursos públicos y la evaluación socioeconómica para evitar la exclusión.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/puyehue-impulsara-actividades-navidenas-inclusivas-en-reemplazo-de-regalos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T14:53:14.000Z",
+    "detectado_en": "2026-12-23T14:56:31.236Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHBKdzhxVDdkMmRjdGprVGRsRXhjTjRoX3FsOWpCUE9vN2NiZkVSakgyOHhkNmtjRHBpOWxRalFPeUFxWFd1VjlSa1l2djdLSVZhLW5OcjFwR0MxRDFVNmdkcEptSUc3anE1UHBvQWdSdHJaRmN2MnVEYmxTWEJKTUhEZ3NNd0d4dmg3ZGJpMFB4b1RINlFzend0VkFXVVV4UDZUanVXZ2ZwMVR1UDFNMGJtdFJJWVdGTjJVUkFvVk9ncXdBNGl6ZlVtRTEySWtJWXc?oc=5",
+        "titulo": "Puyehue suspende entrega de juguetes navideños por observaciones de Contraloría"
+      }
+    ]
   }
 ]

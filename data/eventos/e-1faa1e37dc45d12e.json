@@ -2,7 +2,7 @@
   "id": "e-1faa1e37dc45d12e",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Cortes de luz en la provincia de Osorno para el lunes 28 de diciembre",
+  "titulo": "Corte de luz en Osorno el 29 de diciembre por 6 horas",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Se programan cortes de suministro eléctrico en la provincia de Osorno para la jornada del lunes 28 de diciembre. La información fue difundida por medios locales de la zona.",
+  "resumen_actual": "Afecta a clientes en Osorno y la provincia de Osorno durante el 28 y 29 de diciembre. La información fue entregada por el medio informante.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,10 +27,18 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmZOTzNMQzNKd1p5Y1czaDQxUkh6Sk9URWtrTlI0b0UtZVhQVHpJSUF1SUdZMkt2RW9KTVVjclJraWl5aENJWWs2Nm9mdUNYcFNqSnlQWWQ1LVdSZUJpSDdxUVN5VzRnTi1OczhKcXpIZmZOXzE3Y1ZqckowRjBKd0JxM1NPcER4YW9aMWpnOUdtR0x5N0ZqT3hHQ0QybTVvVVdGaW1WejRoRERaOHE4enljQzd6VHFoSjJyQktRVzJhODZo?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T14:55:16.000Z",
+      "texto": "Corte de luz en Osorno el 29 de diciembre por 6 horas",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnZXdExNZTMxMVFPbVh0d2w4M3I5YlZIdkx5TktlNUg3bjI5MXZQRGxUby1rZFNRSk1Oa1d5bElwOW5Fa2pWRzJRMnFRNkpITV9peDNfbHQ1RlI0UThDYmJDRm90ZTNLV0g5SVhmd3BfaENhU0pZbU5RNkg4NVNIbXJtNmM5NWU4OHRsSXYzd2FUNDN0a2tIVk92bDBLSjEwbDJOVV9hYkVKQQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-22T16:09:15.000Z",
-  "actualizado_en": "2026-12-22T16:09:15.000Z",
+  "actualizado_en": "2026-12-23T14:55:16.000Z",
   "fijado": true,
-  "hasta": "2026-12-29T02:59:00.000Z"
+  "hasta": "2026-12-30T02:59:00.000Z"
 }

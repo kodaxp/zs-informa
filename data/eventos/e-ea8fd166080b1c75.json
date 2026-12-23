@@ -2,7 +2,7 @@
   "id": "e-ea8fd166080b1c75",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio en planta de reciclaje en Puerto Montt",
+  "titulo": "Incendio en planta de reciclaje y vivienda en Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Diez compañías de Bomberos combatieron el fuego que afectó a la planta de reciclaje Mi Gran Chile y obligó a evacuar a trabajadores y empresas colindantes en el Parque Industrial. El combate se vio dificultado por material inflamable, vientos y problemas de abastecimiento de agua. Labocar investiga el origen del siniestro, tras constatarse que la planta carecía de permisos sanitarios. La emergencia fue informada por Senapred.",
+  "resumen_actual": "Afecta a trabajadores, empresas colindantes y ocho damnificados en el Parque Industrial y Villa Olímpica en Puerto Montt. Bomberos y Senapred coordinaron el combate de la emergencia y la evacuación preventiva. Labocar investiga el origen del siniestro.",
   "cita_oficial": "Se establece un puesto de mando unificado y también se verifica que las personas hayan evacuado correctamente",
   "actualizaciones": [
     {
@@ -91,9 +91,17 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGxOVHJIclNkUTlnTEd0RnFTWUpqZWFxQ3M0UjFPSUw0RjlmNF93VDdDc0QxLU5DUE9DdVo0QmNoRFQ4TGpTaU4wanVlY3d3S28tNUpCcFhQcEFjNVFzVHVSeDZEQ01MNXJvbnVZMnUxYkZCZ21OdkQ3RzZpTUxSOHZZTDg3WEVZN2NmNDNRcnY3cUlsMGFMRTE2Njl5cTAxV1ZheTlpZ2hWeHRiOXpJLW5XVGQ?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T14:13:00.000Z",
+      "texto": "Incendio destruye vivienda y deja ocho damnificados en Villa Olímpica, Puerto Montt",
+      "fuente": "Diario Chiloé",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONFd2bFQzZ1lsZWNDdmpIbV9DSE9rdl8ybVFmWEs0S2NQeHNEaXBfeldaNk01WGk0Q3Z2QkVfZzRWRHNOZmFKdGE0dU05TEZFQlpvZWd1WUFaTkxtNE1jLWY4LTM5VENMZ0hFZ3o5YWtBMTBEaHcyUFM3akdaR1dVU2t3Vzk3NFhsUEgzOVh6RWxQUUpvd2k2bWNtTURNbGllOG5lYmkwN0d2T3gtMG5lQnJ6bkxCUFdMaE8xUU9KQ3hidWsxendrTi1tc1Jnb1JCaWI2cTF3M18tNVRkbDAzTlRoQzdfbTZ4QVUzX05vLUpUNHJmam1QY0V2dWU?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-21T13:47:48.000Z",
-  "actualizado_en": "2026-12-23T13:18:25.000Z",
+  "actualizado_en": "2026-12-23T14:13:00.000Z",
   "fijado": true
 }
