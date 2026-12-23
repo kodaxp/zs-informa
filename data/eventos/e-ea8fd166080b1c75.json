@@ -2,8 +2,8 @@
   "id": "e-ea8fd166080b1c75",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio controlado en planta de reciclaje en Puerto Montt",
-  "estado": "seguimiento",
+  "titulo": "Incendio en planta de reciclaje en Parque Industrial de Puerto Montt",
+  "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Labocar investiga origen del incendio en planta de reciclaje en Puerto Montt",
+  "resumen_actual": "Diez compañías de Bomberos y Labocar investigan el origen del siniestro que afectó a trabajadores y empresas colindantes de forma preventiva. La emergencia se vio dificultada por material inflamable, vientos de 30 km/h y problemas de abastecimiento de agua. Lo informó Senapred.",
   "cita_oficial": "Se establece un puesto de mando unificado y también se verifica que las personas hayan evacuado correctamente",
   "actualizaciones": [
     {
@@ -75,9 +75,17 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3VyRDdQVmRSZ240eHBsZlJXNWZESXZQaWs2NU5vN0Y2LTM3ZDhnaW5jLUkwczZrVkRVVGwxR2pNRDFDbVJIUVVwXzJsdTlHSzF2T0p3dGJrVjFrbGlvS1NQSnNrbTE3bmNmMkd5QnNPbTFCWDJpR041TGNUczZVYUdnNkF3SUtxbGVIdFhQeURtZnV3cjdYcUxiSWNNeEI0SkRjTw?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T12:52:59.000Z",
+      "texto": "Cinco compañías de Bomberos se movilizaron a incendio en Villa Olímpica, Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFljNmlRbVNOUUItVGdmVTh6bE1RdjNENlZaQ0lRcy1Nc0QtMUw5NjJYekZPT2F6MzJRX25oalVET2tSYVZybll2aGRVczJpS2MwbXZpaEswaFBzaHh3bDRLclpJTHd1cFFUaGdVeGVPXzFnSUt5aDlyQm1QTFRseE5mQUNyWEcwdTFneS0wV3pNTkdKSWZCWGZReXRYeDhYSGQ3enE0bHM?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-21T13:47:48.000Z",
-  "actualizado_en": "2026-12-22T16:37:17.000Z",
+  "actualizado_en": "2026-12-23T12:52:59.000Z",
   "fijado": true
 }

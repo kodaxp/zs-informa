@@ -189,5 +189,74 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "93e4f0ae5c8da794",
+    "titulo": "Conaf despliega cuadrillas para construir cortafuegos en comunas de Los Lagos",
+    "resumen": "La Corporación Nacional Forestal habilitó 210 cupos laborales para construir cortafuegos en sectores de alto riesgo de incendios forestales en la Región de Los Lagos. Las labores se distribuyen entre las provincias de Osorno, Llanquihue, Chiloé y Palena, priorizando comunas como Calbuco, Puerto Montt, Puerto Varas, Ancud, Castro, Chonchi y Dalcahue. La información fue entregada por la Seremi de Agricultura y la dirección regional de Conaf.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "calbuco",
+      "puerto-montt",
+      "puerto-varas",
+      "ancud",
+      "castro",
+      "chonchi",
+      "dalcahue"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/conaf-despliega-cuadrillas-para-construir-cortafuegos-en-comunas-de-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T12:52:59.000Z",
+    "detectado_en": "2026-12-23T12:56:24.531Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "610b2bf5b2c445b4",
+    "titulo": "Cinco compañías de Bomberos se movilizaron a incendio en Villa Olímpica, Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbFljNmlRbVNOUUItVGdmVTh6bE1RdjNENlZaQ0lRcy1Nc0QtMUw5NjJYekZPT2F6MzJRX25oalVET2tSYVZybll2aGRVczJpS2MwbXZpaEswaFBzaHh3bDRLclpJTHd1cFFUaGdVeGVPXzFnSUt5aDlyQm1QTFRseE5mQUNyWEcwdTFneS0wV3pNTkdKSWZCWGZReXRYeDhYSGQ3enE0bHM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T12:52:59.000Z",
+    "detectado_en": "2026-12-23T12:56:24.531Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-ea8fd166080b1c75",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
