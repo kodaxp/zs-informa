@@ -1072,7 +1072,16 @@
       "urgencia": 3,
       "alcance": 2
     },
-    "duplicada_de": "34ce0c4e6f245b2c"
+    "duplicada_de": "34ce0c4e6f245b2c",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xSEZJNWpOVVVMWjBkOUJYVXBKR2JLOUcxOThYSUMtVk05NEVSM3FJWWNZV0RpQ1pGZnczOEphQzRIYTJzTUJrNEZkY3VvME51X2c?oc=5",
+        "titulo": "La Municipalidad de Puerto Varas, en coordinación con el Servicio de Salud Del Reloncaví, puso en marcha la Estrategia de Detección Precoz de Cáncer Colorrectal mediante la incorporación del test inmunoquímico fecal cuantitativo (FIT), una herramienta q"
+      }
+    ]
   },
   {
     "id": "94cb746c8aa5afe3",
