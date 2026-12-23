@@ -591,5 +591,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "6768a916516339d4",
+    "titulo": "Informan horarios de Cesfam y SAPU en Osorno para Navidad y Año Nuevo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM2toVE9NZjNFRTQzWTdwYjZrU0VMNVFEWjdvd3RQaG5YeDVXWFRmYjRjbnR1bGRRY2pnWVAtRFZvSTVmamI4M3JEVndFb3JkcWVkTmJLWENlYkdKVzlTLUdwS1lRbU4xekg1MC0zNEJtNi1XVmJSV1F2bGMwWlFLWW5YWldzd2VSSjloRE1Nb19lNXRrM2Z6TTAwR01GNW00d1JXTmR0XzVlVExoX3p6aHREbEs0YnBEN0dlWXVFaUdqTlhSaGdiRnI2R25BT01jZFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T18:15:01.000Z",
+    "detectado_en": "2026-12-23T18:26:54.162Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
