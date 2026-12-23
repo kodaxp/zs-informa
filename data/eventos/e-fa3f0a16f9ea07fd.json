@@ -2,7 +2,7 @@
   "id": "e-fa3f0a16f9ea07fd",
   "tipo": "otro",
   "categoria": "servicios",
-  "titulo": "Cerca de 200 trabajadores del Puente Chacao podrían realizar paralización de brazos caídos",
+  "titulo": "Paralización de trabajadores y colapso de aguas lluvias en Ancud",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Cerca de 200 trabajadores del proyecto Puente Chacao podrían sumarse a una paralización de brazos caídos para denunciar hacinamiento, deficiencias en alojamiento y alimentación. La movilización coincide con una mesa de seguridad con autoridades y advierten que las protestas podrían escalar si no hay diálogo.",
+  "resumen_actual": "Cerca de 200 trabajadores del proyecto Puente Chacao evalúan una paralización por hacinamiento y problemas de alojamiento y alimentación. En tanto, colapsó el sistema de aguas lluvias en la costanera de Ancud. La información fue reportada por BioBioChile y Periódico El Insular.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/23/proyecto-puente-chacao-cerca-de-200-trabajadores-podrian-sumarse-a-paralizacion-de-brazos-caidos.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T16:01:06.000Z",
+      "texto": "Colapsa sistema de aguas lluvias en la costanera de Ancud",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTzZhdHNhWUZRRDJmbjlpZVhEbWszM1VESjBCWDFwTE1Pc2VYXzFxeTNBV25remF6Zkg2aTdoTmRiQ2ZDRXBKZHRmYjNlLVI5MmdLUFZLT0lZZWFqQUZ6cVNaSktFeE12WlRIcUtYd0hubVdISEJDWlhCcFhEQ19SRUlTbndibG5lWUN3SHJyM1B2SkdY?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-23T12:04:29.000Z",
-  "actualizado_en": "2026-12-23T12:04:29.000Z",
+  "actualizado_en": "2026-12-23T16:01:06.000Z",
   "fijado": false
 }
