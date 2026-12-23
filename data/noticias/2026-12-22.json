@@ -1291,5 +1291,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "4d8bf4bffe081ea0",
+    "titulo": "Pronóstico del tiempo en Puerto Varas para este 23 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVGE1c0FMbjFuTHd2QlBFRnpUMFhJZE5Yd3Z3MlY0TVE3V2Rfei1CbUNHbnBrVTZBYmhUb2tmREhOdVFTb25uQmtHZ3BFS2tGSmx0VHRHZFVkVElIODdiRFZ3Z0hHenNCbEkxSER4bU5jNTdhU2hoTExBbS1UV013TFNaS2RKTk1jLTdvYlA5R1EyM29RYTRHYnU1NDN0aGN0WFplZjMxczRSSnNLWThOeDcyUW9vYWc2RjUxcjdBaWp1c0ZrMkJ6MjBMZTZ1QQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T02:02:57.000Z",
+    "detectado_en": "2026-12-23T02:25:02.948Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
