@@ -777,6 +777,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLTJUY1B6dE15SXhpSHg1X2Q4RlRxYTNfaHVjT0JNcElleVBlNzl0UzZIOWVfRDJieDFOZHphSHUtZ1J0QUw5N1BRc0VQU25WVFNzWVQxc0gxNUdjSGdkQ0ZOWENDZWdkZ29ZZDRXTEs5NklwTDQ4M01oSmQxbFo2Zw?oc=5",
         "titulo": "Restauración cromática de la Iglesia San Francisco de Castro por $150 millones"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORnBPNGR5cEtDQmcyVWkyZXBRaXYwM2NrVjR3N3hTNTdxdTZRMzJYQ1I2RVlUYzAxcUJ5N0FDRmExdTV6eUE3QUtCbDRoeVF0Vkdpd0o2MkViY1NHbU5PdG9OWDVlQVI5aUpubXBYZDNGaVNjc2I4bHoyYnpfek9IM3lULS0xZG1hTUlWdWxRaHc?oc=5",
+        "titulo": "Pintarán fachada de la iglesia San Francisco de Castro"
       }
     ]
   },
