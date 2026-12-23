@@ -985,7 +985,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd2R0YV91SVNrUEtjVVpPclhWWEhzeWR5VVIxXzlxR1NXZVZubFlpZlM2eHdjMzlVbmdNZTk4cmRuVFp6Wk9ORFhTYWNoSWliOGtPNzhSTFRUY2dqalA5NUtoUjNMUUV2ZGJtNjNSS0ZvNWN3ZXA1eGtHbnFfbmNCQzNWQVR4NFZwM3BDVEZtYw?oc=5",
+        "titulo": "SAMU Ancud inicia funcionamiento en el nuevo hospital"
+      }
+    ]
   },
   {
     "id": "891b8aaa4798f084",
