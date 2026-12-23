@@ -1246,5 +1246,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "a69d44fa03afbc0c",
+    "titulo": "Minvu confirma tres líneas de apoyo a familias afectadas por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWw1QzB0SjZNcGd3WEtUV2NRTFpMb1NURE5SVjM5bWE3Sk81MTNjem54dmt0RGZBQVFPY3ZtUEQ0cEd0X3BUQjlSZ28yeWdQeFF6cG4yakw1SkhGbzFXUjg0Y0Qxd0hGcXB4czIyZGtpeThQU0tiR2d6NXRIY29IaDQxYk95QzRmM3lnUmNxbDVSSDExY3diUTZMdFlSZUREamo3clpSUWF3MW9Jekp1VS1YTlQzRVhQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T19:01:04.000Z",
+    "detectado_en": "2026-12-23T23:07:25.946Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

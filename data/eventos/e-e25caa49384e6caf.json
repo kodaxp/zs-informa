@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Tornado y daños en viviendas en Puerto Montt",
+  "titulo": "Reconstrucción y entrega de ayuda tras tornado en Puerto Montt",
   "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Comienza la entrega de tarjetas de materiales para los vecinos afectados por el tornado que dañó 81 viviendas y dejó tres lesionados en los sectores de Mirasol y Puerta Sur. Las autoridades coordinan la entrega de bonos de hasta 1,5 millones de pesos y tarjetas de 50 UF para la reconstrucción. Lo informó SoyChile.cl.",
+  "resumen_actual": "Comienza la entrega de tarjetas de materiales para los vecinos afectados por el tornado que dejó 81 viviendas dañadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Las familias recibirán bonos de ayuda y tarjetas del Banco de Materiales de hasta 50 UF para reparar las techumbres. La información fue confirmada por el municipio y el Ministerio de Vivienda.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -409,6 +409,14 @@
       "texto": "Municipio de Puerto Montt asume como Entidad Patrocinante para reconstruir casas",
       "fuente": "Diario De Puerto Montt",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0taRW5ZWUowZ1lZRms4OUxfTDFQZW1RWm42b18xNVFESW1zSTFHTXV1LTF2T3hBenZtVGtCZGcyeEQyX1A5RGFKOEs5TW5YUEhXUXNEbWZvaFVqWkV4RzNuZDA4UHRWZzl3TEhMc25xbkxBZjRwb3RxczNlUVhfMHRiTXJldnA0VWxhVXRnN09DdmxSU3pnRVBNOXp1TS1HSXE0RXo0WGdVd2d1MXpMbmlqSkpycUpJUDgtb2pBUXZyb3NjWWMw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-23T19:01:04.000Z",
+      "texto": "Minvu confirma tres líneas de apoyo a familias afectadas por tornado en Puerto Montt",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWw1QzB0SjZNcGd3WEtUV2NRTFpMb1NURE5SVjM5bWE3Sk81MTNjem54dmt0RGZBQVFPY3ZtUEQ0cEd0X3BUQjlSZ28yeWdQeFF6cG4yakw1SkhGbzFXUjg0Y0Qxd0hGcXB4czIyZGtpeThQU0tiR2d6NXRIY29IaDQxYk95QzRmM3lnUmNxbDVSSDExY3diUTZMdFlSZUREamo3clpSUWF3MW9Jekp1VS1YTlQzRVhQ?oc=5",
       "nivel": "medio",
       "oficial": false
     },
