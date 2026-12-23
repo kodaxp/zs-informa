@@ -1277,5 +1277,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "9730ced566365825",
+    "titulo": "Conadi certifica concursos públicos por más de 980 millones de pesos en Chiloé y Palena",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "palena"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.conadi.gob.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQkZxbF9HZG54el9fMkZjdEpvdzBaNFA5ODI3OVpBS2FtdE5VVHRrVDdYTFBPanBkNkNVY1h2OU4yUWVVYWpYTlZYYlZzZWpTZW1BTWM2eW1iRHU2YkZTbDAxSUNlZldralBYdUFPM1NheEZyRVhMcVF5dG9nUXV3TzVyZmVqWW12czZxc2dsb3l0bXBlOHFiWWtDQlJRbVhuQ3Jzc0RoUHZadjB5QkJCTmVzcElkaDBmcDZrREhsLVhRaXJaVXFzNmc4R25vTWJQcWxLUVlPcVIxWmg3WUVxaVhQOTJNdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T19:01:26.000Z",
+    "detectado_en": "2026-12-23T23:37:28.954Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
