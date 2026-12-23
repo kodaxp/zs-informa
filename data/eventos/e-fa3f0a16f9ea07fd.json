@@ -1,0 +1,35 @@
+{
+  "id": "e-fa3f0a16f9ea07fd",
+  "tipo": "otro",
+  "categoria": "servicios",
+  "titulo": "Cerca de 200 trabajadores del Puente Chacao podrían realizar paralización de brazos caídos",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-23T12:04:29.000Z"
+    }
+  ],
+  "comunas": [
+    "ancud"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Cerca de 200 trabajadores del proyecto Puente Chacao podrían sumarse a una paralización de brazos caídos para denunciar hacinamiento, deficiencias en alojamiento y alimentación. La movilización coincide con una mesa de seguridad con autoridades y advierten que las protestas podrían escalar si no hay diálogo.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-23T12:04:29.000Z",
+      "texto": "Cerca de 200 trabajadores del proyecto Puente Chacao podrían sumarse a una paralización de brazos caídos para denunciar hacinamiento, deficiencias en alojamiento y alimentación. La movilización coincide con una mesa de seguridad con autoridades y advierten que las protestas podrían escalar si no hay diálogo.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/23/proyecto-puente-chacao-cerca-de-200-trabajadores-podrian-sumarse-a-paralizacion-de-brazos-caidos.shtml",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-23T12:04:29.000Z",
+  "actualizado_en": "2026-12-23T12:04:29.000Z",
+  "fijado": false
+}

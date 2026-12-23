@@ -935,7 +935,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Revista Electricidad",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd29FOEdoZXp6UTJUNF8wUDh4TlBacl9NYktyS3ZjbUlwUFdlYm4wT1k5YVlZZ2FkQnV1dVg2ZE9ZYVg5ZW9DY21va3ByWHNDVVc3Z1dnSWplVUVXSTFadWtXallHdkJhTXR1WmYxRnpHLUNBMV9VN2c1YzNfNktUb1dXdlZOOUlmLWRCbFJJMlJjMk1lMDVxamxwV2dFYVJxOS1HNm51TFAyc1N2c1gtNmVQSlFreXE0MjduczMyb3JDdw?oc=5",
+        "titulo": "EFE incorpora nuevos trenes al servicio ferroviario Llanquihue-Puerto Montt para el verano de 2027"
+      }
+    ]
   },
   {
     "id": "15a298c983f3ea63",
