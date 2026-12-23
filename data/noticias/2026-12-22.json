@@ -381,8 +381,8 @@
   },
   {
     "id": "85d5c5666e723937",
-    "titulo": "M\"as de 50 fiscalizaciones a juguetes por Navidad en la Regi\"on de Los Lagos",
-    "resumen": "",
+    "titulo": "Fiscalización de juguetes en locales comerciales de Osorno por Navidad",
+    "resumen": "La medida deja un sumario sanitario y más de 100 juguetes retenidos en la región. Las autoridades revisan el etiquetado en español, la edad recomendada y las advertencias de seguridad en los productos. La información fue entregada por la seremi de Salud de Los Lagos y la delegación presidencial provincial de Osorno.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [],
@@ -406,7 +406,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/23/que-tan-seguros-son-los-juguetes-que-regalamos-autoridades-entregaron-claves-para-una-compra-segura/",
+        "titulo": "¿QUÉ TAN SEGUROS SON LOS JUGUETES QUE REGALAMOS? AUTORIDADES ENTREGARON CLAVES PARA UNA COMPRA SEGURA"
+      }
+    ]
   },
   {
     "id": "2e106ea638268d8a",
