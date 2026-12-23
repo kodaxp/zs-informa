@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Tornado en Puerto Montt deja 81 viviendas dañadas y tres lesionados",
+  "titulo": "Tornado y daños en viviendas en Puerto Montt",
   "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La emergencia afectó los sectores de Mirasol y Puerta Sur con vientos de hasta 177 km/h. Equipos municipales, el Ejército y personal de Carabineros realizan labores de remoción de escombros y reconstrucción, mientras se gestiona la entrega de bonos de emergencia y tarjetas de materiales antes de Navidad. La información fue confirmada por Senapred y la municipalidad.",
+  "resumen_actual": "Comienza la entrega de tarjetas de materiales para los vecinos afectados por el tornado que dañó 81 viviendas y dejó tres lesionados en los sectores de Mirasol y Puerta Sur. Las autoridades coordinan la entrega de bonos de hasta 1,5 millones de pesos y tarjetas de 50 UF para la reconstrucción. Lo informó SoyChile.cl.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -411,10 +411,18 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0taRW5ZWUowZ1lZRms4OUxfTDFQZW1RWm42b18xNVFESW1zSTFHTXV1LTF2T3hBenZtVGtCZGcyeEQyX1A5RGFKOEs5TW5YUEhXUXNEbWZvaFVqWkV4RzNuZDA4UHRWZzl3TEhMc25xbkxBZjRwb3RxczNlUVhfMHRiTXJldnA0VWxhVXRnN09DdmxSU3pnRVBNOXp1TS1HSXE0RXo0WGdVd2d1MXpMbmlqSkpycUpJUDgtb2pBUXZyb3NjWWMw?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T22:32:26.000Z",
+      "texto": "Comienza entrega de tarjetas de materiales para vecinos afectados por el tornado en Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHFLajVpUnVQQ2ZqMnJRV3Z1QUNzSWFUUC1xYkdtUERTZDhIalIwXzNSaDVrczZBYmdMY2VIX1kxYUtPTmFKMXFMSy1sendtdFBuRmViZU1uVmhSdEJ6ZHM0ZGZXbUlrZ0ExeVFyOVZzcjllMEZ0ajFHOENQanZrcXZldTlVTFBEQnl0VnN4M3pRdjJlQnBqYzVOVDNHWW5QaXFNeWstS2tKRjl1Ymc?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-23T00:15:01.000Z",
+  "actualizado_en": "2026-12-23T22:32:26.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-20T20:57:51.904Z"
 }

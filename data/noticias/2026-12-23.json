@@ -581,8 +581,8 @@
   },
   {
     "id": "a24d31364d972130",
-    "titulo": "Contraloría ordena nueva votación por Relleno Sanitario en Puerto Varas",
-    "resumen": "",
+    "titulo": "Nueva votación por relleno sanitario en Puerto Varas",
+    "resumen": "La medida afecta al Concejo Municipal tras declarar ilegal el rechazo inicial a la licitación del Alvéolo 3 y operación del relleno La Laja. El dictamen instruye repetir la votación y permite rechazar nuevamente solo si se fundamenta en una infracción normativa. La información fue entregada por la Contraloría Regional y el alcalde de Puerto Montt.",
     "categoria": "comunidad",
     "nivel": "medio",
     "comunas": [
@@ -616,6 +616,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRVBlLWJWZkwzUEx2cWhER3lwdlFCekh5MThzamlZZFVRNUg2dE9kR3FMSDlBSXlfd1R3bWJJNnZXczNZQlA3RU1DR3g3NkhsNlVqWHZidHc2NmVQR0FtVldDMk4wT1hIaTROWHAwZW8zZkpmdHNCWjF3d0NIYUxVSEVrV3A5aDBZMUtCSi01aWE2N0FuWGtscHJ3akVwY2k2d2N2WHZSbU40MlVlNUJic2h4SVNkSk5HMVNHd05FSkg1VklwRWljN0prQ2xPX1ZlYlVIaEwzQjBMTmM?oc=5",
         "titulo": "Contraloría declara ilegal rechazo a licitación del relleno sanitario La Laja en Puerto Varas"
+      },
+      {
+        "id": "medios",
+        "nombre": "CLG Medios",
+        "tipo": "medio",
+        "url": "https://clgmedios.cl/regional/contraloria-instruye-nueva-votacion-por-licitacion-del-relleno-la-laja/",
+        "titulo": "Contraloría instruye nueva votación por licitación del relleno La Laja en Puerto Varas"
       }
     ]
   },
@@ -1140,6 +1147,101 @@
     "vigente_hasta": null,
     "evento_id": "e-17abb7b663607985",
     "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "490dab16aaffc000",
+    "titulo": "Incendio destruye vivienda de dos pisos en Carelmapu, Maullín",
+    "resumen": "Un incendio destruyó una vivienda de dos pisos en el sector de la población Tierra Verde en Carelmapu, dejando tres personas damnificadas. Bomberos de Carelmapu y Maullín trabajaron en el control de la emergencia, mientras Carabineros resguardó el sector.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "maullin"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/incendio-afecto-a-vivienda-de-dos-pisos-en-carelmapu/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T22:31:01.000Z",
+    "detectado_en": "2026-12-23T22:37:25.014Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-2f338e0f5c3ba8a5",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "138a339fc5f70572",
+    "titulo": "Contraloría instruye nueva votación por licitación del relleno La Laja en Puerto Varas",
+    "resumen": "La Contraloría Regional declaró ilegal el rechazo inicial del Concejo Municipal de Puerto Varas a la licitación del Alvéolo 3 y operación del relleno sanitario La Laja, instruyendo repetir la votación. El dictamen permite rechazar nuevamente solo si se fundamenta en una infracción normativa, mientras el alcalde de Puerto Montt advirtió sobre riesgos para la disposición de residuos.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/contraloria-instruye-nueva-votacion-por-licitacion-del-relleno-la-laja/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T22:53:29.000Z",
+    "detectado_en": "2026-12-23T22:57:30.975Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "a24d31364d972130"
+  },
+  {
+    "id": "93c239a2c6fcca43",
+    "titulo": "Comienza entrega de tarjetas de materiales para vecinos afectados por el tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHFLajVpUnVQQ2ZqMnJRV3Z1QUNzSWFUUC1xYkdtUERTZDhIalIwXzNSaDVrczZBYmdMY2VIX1kxYUtPTmFKMXFMSy1sendtdFBuRmViZU1uVmhSdEJ6ZHM0ZGZXbUlrZ0ExeVFyOVZzcjllMEZ0ajFHOENQanZrcXZldTlVTFBEQnl0VnN4M3pRdjJlQnBqYzVOVDNHWW5QaXFNeWstS2tKRjl1Ymc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T22:32:26.000Z",
+    "detectado_en": "2026-12-23T22:37:25.014Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 4,
       "alcance": 2

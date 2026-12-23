@@ -2,7 +2,7 @@
   "id": "e-2f338e0f5c3ba8a5",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio destruye vivienda en Carelmapu",
+  "titulo": "Incendio en Carelmapu, Maullín",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Un incendio destruye una vivienda y deja damnificados en Carelmapu. La información fue difundida por Paislobo Prensa.",
+  "resumen_actual": "Un incendio destruye una vivienda de dos pisos en la población Tierra Verde y deja tres personas damnificadas. Bomberos de Carelmapu y Maullín trabajan en el control de la emergencia, mientras Carabineros resguarda el sector. Lo informó El Calbucano.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BenJnSzUzYm1BOU9YU2JfNzVrUjg1dVhuMHdITjN1ZWRvUG5iX0pFc1VQSzZRbm05MG13LTRsYzFlOU9jX2VoSzQ3akxLQS1zWjlTQ2h6a0dXU2d0VXFISVRkODhtYk9JMUNPd01PcTJDYmdfTE9aS3Nn?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-23T22:31:01.000Z",
+      "texto": "Un incendio destruyó una vivienda de dos pisos en el sector de la población Tierra Verde en Carelmapu, dejando tres personas damnificadas. Bomberos de Carelmapu y Maullín trabajaron en el control de la emergencia, mientras Carabineros resguardó el sector.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/incendio-afecto-a-vivienda-de-dos-pisos-en-carelmapu/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-23T18:37:00.000Z",
-  "actualizado_en": "2026-12-23T18:37:00.000Z",
+  "actualizado_en": "2026-12-23T22:31:01.000Z",
   "fijado": true
 }
