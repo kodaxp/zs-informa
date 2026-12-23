@@ -855,5 +855,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "9e2576010cfd4746",
+    "titulo": "Proyecto eléctrico Gamboa-Chonchi vuelve a evaluación ambiental",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "chonchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVpjekdlMFk1dUpTaXNQcE51RmJfeElzNHBzU2JyZEVqLWVhX25TUjMwSUtLNnpFWEJxTXJIalFOWDVjcDYtTzcwN2VQeWR3Y2dMb19XYXZJQjM5RXZubVNXN1JHZmNnRzEycDA0OGJ5YVZhaG1uUUNzcTV5NHVjSUxzVHlOc01wckNJUDdaaU9td1RMVWt0V3Z3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T19:58:22.000Z",
+    "detectado_en": "2026-12-23T20:07:07.363Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
   }
 ]
