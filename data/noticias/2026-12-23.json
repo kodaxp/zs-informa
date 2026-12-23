@@ -724,5 +724,74 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "e6aa0c88df2a5e45",
+    "titulo": "Traspaso educativo al SLEP del Reloncaví en ocho comunas desde enero",
+    "resumen": "A partir del 1 de enero de 2027, el SLEP del Reloncaví asumirá la administración de 191 establecimientos y 39 jardines infantiles en Puerto Montt, Calbuco, Maullín, Cochamó, Hualaihué, Chaitén, Futaleufú y Palena. El proceso involucra a cerca de 31 mil estudiantes y unos seis mil funcionarios, enfocándose inicialmente en garantizar remuneraciones, funcionamiento y conectividad en zonas apartadas.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "calbuco",
+      "maullin",
+      "cochamo",
+      "hualaihue",
+      "chaiten",
+      "futaleufu",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/slep-del-reloncavi-prepara-traspaso-educativo-en-ocho-comunas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T18:53:14.000Z",
+    "detectado_en": "2026-12-23T18:57:04.146Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "fed317ae76cce03d",
+    "titulo": "Estudio advierte riesgo sísmico en obras del Liceo Carmela Carvajal en Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1FqX1psTEI0dVFaRFBId09kZ2xpd09XcFdXX2pJeDRud1lWdVVsMVdxMFRORms0UThYeERoNWp0cGNtWVJpRE9KTFVnY3g5b1lMbzE5ZEFaYV9FeXNGTHU5QUk2R2c2VmY3azhaSG5LS0NmNmFaZVdIQmJXSEhfVw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T18:47:00.000Z",
+    "detectado_en": "2026-12-23T18:57:04.146Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
