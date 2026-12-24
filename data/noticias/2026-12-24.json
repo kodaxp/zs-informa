@@ -1118,5 +1118,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "595d04ba6a69fae6",
+    "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt, hasta Año Nuevo por falla en APR",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQczJlZGpMTEstdGtLSTJaNHI2bVZtckRkRWhxMmtCMVYyZmNRdWRFbnhhaDl6c04wY0NVOUF2ZG5UdjdzYURsMkZZUVdlU3RoTWdWQlpDVUcwbmdqejdBak1TcWlVbmo3RGUxb3d0cXRoNWMyeVZDLXJjaTlRQzUtYldpaVNweTgxZGl6UEhaZFBiQWtTdmZTVEdOM1dLQzcyc2Z6ZTFFcXJwQ09YQzFFUVhSLUg2V3Fyc1BINkFxcmdNdFFwaWdIb09KeXhMaU91TDhldDRHZ3E5RmVBNzR6ekJMTmw2MU5nV181UXp5M3BFS2taX096bDBOZ25ueC1YNkFfN3NSSEVta2c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T23:22:20.000Z",
+    "detectado_en": "2026-12-24T23:30:13.471Z",
+    "vigente_desde": "2026-12-24T23:22:00.000Z",
+    "vigente_hasta": "2027-01-01T03:00:00.000Z",
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
