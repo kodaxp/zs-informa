@@ -1262,7 +1262,16 @@
       "urgencia": 3,
       "alcance": 4
     },
-    "duplicada_de": "a24d31364d972130"
+    "duplicada_de": "a24d31364d972130",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZkliZXpaX1NDQklwRkNzVTg5VnR3RTU0TC0wdVNGb2hzSl9CZ29LdFBjN29rVFFrUTRWSVd1d1FRTTA4VFd3YnlNaFpYVTVIYnNZX2xnTm0tek1Lb090d0JDRGpvV3JvUFFvUGg1dm1lNkFsRjl0Z1diVjFHQVFyaUZ4V3RGczJpMFRQQ2ZRR2xFOWVmZ3ZjUWdJOEZ6NHotYnBR?oc=5",
+        "titulo": "Concejo de Puerto Varas deberá repetir la votación para licitar del relleno sanitario La Laja"
+      }
+    ]
   },
   {
     "id": "93c239a2c6fcca43",
