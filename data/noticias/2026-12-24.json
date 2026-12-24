@@ -920,5 +920,34 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "4d775e391d236c18",
+    "titulo": "Reducen cuota de captura de sardina austral en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlljYWxVMXJhZkRGNG1heXlJWEtRUEV4X3RSUUdCaTR5aDlqRGs5YTlYZ0dvWHc4OW51SXFsa3ZUTVI2NTNpSVdPRDRkNkowbFFDWUJxQmpQOXJDUFd1UTFmaDY1YUEwS0w1Wl8tS2dtMzdIaDRKSGwweU1BYjZJZk1QMWFxZE9ZYWlZT2ZzMEVFQmZ5OTh5OTdUa2w4TjZmbmxyazZaNXlXdzk4YTUzRDZqcVRTMkVxd2RJ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T19:27:59.000Z",
+    "detectado_en": "2026-12-24T19:29:59.337Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
