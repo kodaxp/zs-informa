@@ -521,5 +521,46 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "341a4a6240c498c6",
+    "titulo": "Hospitales de Chiloé preparan planes de contingencia para Navidad y Año Nuevo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmRhZmV6clMtR0tFMzdmNHdDd3c5MmVqbkEzbkctS1NVWDZWOExjU1pzVkx1ZGN6LU94MHhtcy1kUkw2NV83NE5zcmxibzVBeWxxeFVjZV9HZzlhZlhSNDhYcURjcjVvSFMzQ0haRUFCcWdJQzJTV3FyWHJkalh3ZzVJT20zSjFNSFBXZW1nVGp4U2RhMGwwVVlqM3AzNHo2bHNPQ0FKMzk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T15:17:48.000Z",
+    "detectado_en": "2026-12-24T15:19:25.403Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "d93852410250fa2c"
   }
 ]

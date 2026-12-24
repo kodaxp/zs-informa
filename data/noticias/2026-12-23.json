@@ -1119,7 +1119,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmRhZmV6clMtR0tFMzdmNHdDd3c5MmVqbkEzbkctS1NVWDZWOExjU1pzVkx1ZGN6LU94MHhtcy1kUkw2NV83NE5zcmxibzVBeWxxeFVjZV9HZzlhZlhSNDhYcURjcjVvSFMzQ0haRUFCcWdJQzJTV3FyWHJkalh3ZzVJT20zSjFNSFBXZW1nVGp4U2RhMGwwVVlqM3AzNHo2bHNPQ0FKMzk?oc=5",
+        "titulo": "Hospitales de Chiloé preparan planes de contingencia para Navidad y Año Nuevo"
+      }
+    ]
   },
   {
     "id": "8efc9714eca94198",
