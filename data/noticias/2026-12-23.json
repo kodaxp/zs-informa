@@ -1128,7 +1128,16 @@
       "urgencia": 3,
       "alcance": 4
     },
-    "duplicada_de": "a24d31364d972130"
+    "duplicada_de": "a24d31364d972130",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Chiloé",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcGt2ZzA4N3J1UVdzYm10cVRpcVpfRUNrbVFnREF3WXhhOGV2X1NTdmdvazRfRWkzWTJ6eWdGd1hsOVVqaWQ1d0Njb2J2WlRHZ0tQT2E0LUNITFRMM051RlRhNzF6Vnc3dlhqTjhvM00yRGh6SHU5OEhPcFJ1NXFpT09NTFpac05yZU5tSUxwVC1qSlB4SnoyOWZjZGlWS1dUNWxEZ1hsMGUxU2RZdVQ1aHg3aWV0WXlVWVU5MkVxcE9uQQ?oc=5",
+        "titulo": "Contraloría determinó que rechazo del Concejo de Puerto Varas a licitación del Alvéolo 3 no se ajustó a derecho"
+      }
+    ]
   },
   {
     "id": "1630a9e80c81fc30",
