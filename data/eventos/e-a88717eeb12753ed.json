@@ -1,0 +1,38 @@
+{
+  "id": "e-a88717eeb12753ed",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Corte de luz en Puerto Montt, Puerto Varas y Frutillar el 28, 29 y 30 de diciembre",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-24T17:08:57.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt",
+    "puerto-varas",
+    "frutillar"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La interrupción del suministro eléctrico afectará a las comunas mencionadas durante las fechas indicadas. La información fue difundida por El Repuertero.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-24T17:08:57.000Z",
+      "texto": "Cortes de luz en Puerto Montt, Puerto Varas y Frutillar el 28, 29 y 30 de diciembre",
+      "fuente": "El Repuertero",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN1d2ZWRoWks2V3E0R3ZaZE9lNG9tZTZ5X1llUmJOZ3pwbzB2OFN6MzA1aWI4UTNxaVBobW4yaDFzMUdFeHVnYmJ0dVBoUXBXTTNXQnM2TmN6MXJHdzFINGE4OW94Sm9aX2NyQTlrN1pCMVNLZ3dleU9ISERVTWx1RVY1VWpwM3Rhc1pfM0lSYUZjZ2tGSUlqUTdmY0g1QlJXS3lZWndKUXVJZVI3M3ZMUHE3cGxTUzBBZGNhOW80N2Y0b3d1bEpB?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-24T17:08:57.000Z",
+  "actualizado_en": "2026-12-24T17:08:57.000Z",
+  "fijado": true,
+  "hasta": "2026-12-31T02:59:00.000Z"
+}

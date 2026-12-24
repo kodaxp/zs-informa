@@ -736,5 +736,38 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "a88717eeb12753ed",
+    "titulo": "Cortes de luz en Puerto Montt, Puerto Varas y Frutillar el 28, 29 y 30 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "puerto-varas",
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN1d2ZWRoWks2V3E0R3ZaZE9lNG9tZTZ5X1llUmJOZ3pwbzB2OFN6MzA1aWI4UTNxaVBobW4yaDFzMUdFeHVnYmJ0dVBoUXBXTTNXQnM2TmN6MXJHdzFINGE4OW94Sm9aX2NyQTlrN1pCMVNLZ3dleU9ISERVTWx1RVY1VWpwM3Rhc1pfM0lSYUZjZ2tGSUlqUTdmY0g1QlJXS3lZWndKUXVJZVI3M3ZMUHE3cGxTUzBBZGNhOW80N2Y0b3d1bEpB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T17:08:57.000Z",
+    "detectado_en": "2026-12-24T17:19:37.065Z",
+    "vigente_desde": "2026-12-28T03:00:00.000Z",
+    "vigente_hasta": "2026-12-31T02:59:00.000Z",
+    "evento_id": "e-a88717eeb12753ed",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
