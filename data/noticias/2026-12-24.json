@@ -458,5 +458,68 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "6f4a495813ff5c98",
+    "titulo": "Pronostican Navidad lluviosa en Puerto Montt y la zona sur",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Howl.link",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5NdlRfQnRGMXFtVHBKclY1aHQwR3VMRTdyUVI0ZjI5QW82WHppVVZMLTJUWHcySF9DY2o4?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T14:14:00.000Z",
+    "detectado_en": "2026-12-24T14:59:26.627Z",
+    "vigente_desde": "2026-12-24T03:00:00.000Z",
+    "vigente_hasta": "2026-12-25T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "a1f91e2f8a4f7ac7",
+    "titulo": "Cuarenta estudiantes públicos de Chonchi y Quellón obtienen certificación Cambridge",
+    "resumen": "Cuarenta escolares de establecimientos públicos de Chonchi y Quellón lograron la certificación internacional de inglés de la Universidad de Cambridge tras rendir exámenes en el Liceo Bicentenario Paulo Freire y el IDEMAR. La preparación incluyó becas y talleres docentes, según informó el director ejecutivo del SLEP Chiloé, Pablo Baeza.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "chonchi",
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/slep-chiloe-informa-certificacion-cambridge-obtenida-por-40-estudiantes-publicos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T14:53:24.000Z",
+    "detectado_en": "2026-12-24T14:59:26.627Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
