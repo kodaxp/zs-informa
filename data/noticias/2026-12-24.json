@@ -1006,5 +1006,36 @@
       "alcance": 4
     },
     "duplicada_de": "ad4a5932a939512d"
+  },
+  {
+    "id": "91dce17597b8165a",
+    "titulo": "Paso Cardenal Samoré opera con normalidad y refuerza atención por Navidad",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOFdRaVVXdXAwNGpiMlhnRTlkOVZ3Wkhqay1hSU5QUExoVmVTOGxNd2NWUl82NHVEWFhsbnhhbXR4YUJpclNJQVRPLTNuODRBOEJ4VWZxNHA4SDFYYnhiNEZkSllWSTBTaFZjdmFYdmo1cHVDdFhrRllJQXEzYnl2MFU0NHA3SGJWRjEySTd5VWxUdmtiMnZqOEF0T19VNlFVaUQ5T3lzVEszQ0s3eEdCYjFMQ0RFTGVKb2ltVV9PSXZYNGRqM3BJWFpxdmZIcTlo?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T21:00:02.000Z",
+    "detectado_en": "2026-12-24T21:09:52.243Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
