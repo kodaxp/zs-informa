@@ -273,7 +273,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDFkR1dxQ0JIVmtYUy1aMVQxN0tCTVJGa1FQc2dGLXl6bEttSjd4SUtZNWFUNV9zbFZuVGhGMW9vYnpWSkhqUEZGTG5xT0RGcUIyUVJHRG5jUFA0cE41cVp0MmNLNm1XbENnekYtdHV1SFlwelFJLW9VblhTZXM4TXd6N0dSM2QtdHFUaVhBaThucE5xS2kyQlJPTllLSW1v?oc=5",
+        "titulo": "Plan de bordes costeros contempla casi $10 mil millones para Chiloé"
+      }
+    ]
   },
   {
     "id": "0e77c30b6d9e0c65",
@@ -956,5 +965,46 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "22297c7402df7dff",
+    "titulo": "Plan de bordes costeros contempla casi $10 mil millones para Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDFkR1dxQ0JIVmtYUy1aMVQxN0tCTVJGa1FQc2dGLXl6bEttSjd4SUtZNWFUNV9zbFZuVGhGMW9vYnpWSkhqUEZGTG5xT0RGcUIyUVJHRG5jUFA0cE41cVp0MmNLNm1XbENnekYtdHV1SFlwelFJLW9VblhTZXM4TXd6N0dSM2QtdHFUaVhBaThucE5xS2kyQlJPTllLSW1v?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T20:02:41.000Z",
+    "detectado_en": "2026-12-24T20:10:07.719Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "ad4a5932a939512d"
   }
 ]
