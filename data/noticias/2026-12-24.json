@@ -860,5 +860,36 @@
       "urgencia": 4,
       "alcance": 5
     }
+  },
+  {
+    "id": "87a5bc3f1168a76d",
+    "titulo": "Puerto Montt coordina reparto de agua por corte en APR La Vara",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mTlRBSy0tY2Uyb3NvWDg3WExUeVpVRWVucWNEcjlBaXVmSnZISWNBd00wV2FHYU45ODRVdXhKRVoxNnMwMUE5SE9oUl9fQTE4OGhDRGpMRHdKUjF1Sl9uVi1aVS1hZU5MT242ZktHdWJmbW1wMi1TWE9zVnR2S3c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T18:53:00.000Z",
+    "detectado_en": "2026-12-24T18:59:40.068Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

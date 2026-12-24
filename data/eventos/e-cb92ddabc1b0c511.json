@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción afecta a cerca de 10.000 personas tras quemarse la bomba principal del sistema de APR. Como medida de emergencia se dispuso un camión aljibe y se coordinará la instalación de estanques en puntos de acopio. Lo informó el Comité de Agua Potable Rural La Vara.",
+  "resumen_actual": "La interrupción afecta a cerca de 10.000 personas por la quema de la bomba principal. Se dispuso un camión aljibe y se coordinará la instalación de estanques en puntos de acopio con la Municipalidad y Suralis. Lo informó el Comité de Agua Potable Rural La Vara.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://clgmedios.cl/regional/apr-coordina-reemplazo-de-bomba-y-puntos-de-abastecimiento-en-puerto-montt/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-24T18:53:00.000Z",
+      "texto": "Puerto Montt coordina reparto de agua por corte en APR La Vara",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mTlRBSy0tY2Uyb3NvWDg3WExUeVpVRWVucWNEcjlBaXVmSnZISWNBd00wV2FHYU45ODRVdXhKRVoxNnMwMUE5SE9oUl9fQTE4OGhDRGpMRHdKUjF1Sl9uVi1aVS1hZU5MT242ZktHdWJmbW1wMi1TWE9zVnR2S3c?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-24T16:53:23.000Z",
+  "actualizado_en": "2026-12-24T18:53:00.000Z",
   "fijado": true
 }
