@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Incendio en planta de reciclaje y vivienda en Puerto Montt",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -103,5 +103,6 @@
   ],
   "creado_en": "2026-12-21T13:47:48.000Z",
   "actualizado_en": "2026-12-23T14:13:00.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-24T14:19:14.307Z"
 }
