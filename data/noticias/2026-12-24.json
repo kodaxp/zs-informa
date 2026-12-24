@@ -831,5 +831,34 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "4649ae99ca0b196c",
+    "titulo": "Feriado irrenunciable del comercio rige desde las 20:00 del jueves hasta el sábado",
+    "resumen": "La Dirección del Trabajo recordó que el descanso obligatorio comienza este jueves a las 20:00 y finaliza el sábado a las 06:00, exceptuando a restaurantes, farmacias de turno y locales atendidos por sus dueños. Las multas por incumplimiento van de 5 a 20 UTM por trabajador afectado.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "nacional",
+    "fuente": {
+      "id": "nacional",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/dt-llama-a-respetar-feriado-irrenunciable-del-25-y-anuncia-multas-de-hasta-20-utm-por-trabajador.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T18:14:56.000Z",
+    "detectado_en": "2026-12-24T18:39:37.840Z",
+    "vigente_desde": "2026-12-24T23:00:00.000Z",
+    "vigente_hasta": "2026-12-26T09:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 5
+    }
   }
 ]
