@@ -562,5 +562,36 @@
       "alcance": 4
     },
     "duplicada_de": "d93852410250fa2c"
+  },
+  {
+    "id": "cb92ddabc1b0c511",
+    "titulo": "Senda Norte, Senda Sur y La Vara en Puerto Montt estarán 12 días sin agua tras falla de APR",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUltMnBpS0FGM3F0WERsM1FNWDhTd3d6dE9yeDJEelJNX2c2WEhJUzFFS3U1djVFRXpoNTU4QkV6TzA0dHBFRTByWnctb28zWFdaT2F5X2NxTkI3WkxsUU9PMS1vNmhuMUx2aWdjUUg2YnROT0tPZWtlSVlvaU5yZGFsV01YVHFjQzRQX3ZhaHBuWC1oQTVv?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T15:18:36.000Z",
+    "detectado_en": "2026-12-24T15:29:27.218Z",
+    "vigente_desde": "2026-12-24T15:18:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
   }
 ]
