@@ -593,5 +593,36 @@
       "urgencia": 5,
       "alcance": 3
     }
+  },
+  {
+    "id": "c0e393693ec51295",
+    "titulo": "Osorno informa suspensión de retiro de basura para feriados",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb1BGbG9TRFZqTU8zc21iTzkyb2ZLdVF6T1piQVFCckc5Q3VTRGdEY1hHdk9ON0dyYjAwOEx1bjkwRGFYRnh0eWZReDdoZ0xFLTZKRjMxeHUxbzJxNkJkd2NURnk5dGc4c1BxTXVpZnR2Q1BVb21kb3BQdU10ZHlXQmkxVkNfVnNUYkhmS0YtS3BUWFFvaUw0UHJQQUw5TzJkNklmcUo2VGtCbFp4ZGJjYXNURU44czQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T15:43:00.000Z",
+    "detectado_en": "2026-12-24T15:49:31.726Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
