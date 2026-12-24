@@ -426,7 +426,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xdWlJWjRlTk9YbEY0Q0YxdW5lUnBaNmZsUmlrejZuYU02YmZSOVNoM2tRWXZBM3lsTkNuZm1Yek9oTzVmcEVycTZrSmU1QTFxdXdWaXlWWkMzSWhqR1Z3am1BeHhFSWFfWFFYMl9FZk5kbUZm?oc=5",
+        "titulo": "Frutillar realizará dos shows simultáneos de Año Nuevo en Frutillar y Casma"
+      }
+    ]
   },
   {
     "id": "e03c7d6cdf8926a0",
@@ -592,7 +601,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM242c2Z5YV9FSExxZTRUcGx5ZWlEUm9FVEpKLUdPSDBCNlhicXdCUDdjVmRSQUM2N0RLdkdWalhESTRHMlNCZnV1LVRxVEVpSk91Vjl2NzVaU0ZIY3ZXcERCWjRkd09HNTRwTUFaUkNVbWRBX25wMm16Z1J1aWdORW1JaGhKeWhLRzd3UWZJMA?oc=5",
+        "titulo": "Falla en La Vara deja sin agua a tres sectores de Puerto Montt"
+      }
+    ]
   },
   {
     "id": "c0e393693ec51295",
@@ -624,5 +642,37 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "bb6501f612be63d2",
+    "titulo": "Frutillar realizará dos shows simultáneos de Año Nuevo en Frutillar y Casma",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xdWlJWjRlTk9YbEY0Q0YxdW5lUnBaNmZsUmlrejZuYU02YmZSOVNoM2tRWXZBM3lsTkNuZm1Yek9oTzVmcEVycTZrSmU1QTFxdXdWaXlWWkMzSWhqR1Z3am1BeHhFSWFfWFFYMl9FZk5kbUZm?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T16:37:00.000Z",
+    "detectado_en": "2026-12-24T16:49:31.086Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "28dc34372e315e3f"
   }
 ]
