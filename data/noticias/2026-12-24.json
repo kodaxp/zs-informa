@@ -153,5 +153,77 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "2f8df3a9087044d2",
+    "titulo": "33 médicos se forman para reforzar la atención especializada en Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPekZabS1nV0RsRFJjbExySnNOelAzdzJWak5vdXhsWE9NeDdZS3I5MmJ5UWI4QmJhVWJxdVd5NEkxVThMT2RxZmhEWVFiMXdvNDZJOFdIeWdxdUl0SmxDZm93THhKc3NILXNTLXNZWnBsZXdaMkhZemNGaXVURHc2bjEtUEFRMWxkX2RLVzZDSUFhRTVpNlREZG1MdWtwTVNiWWxmbGdR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T11:02:27.000Z",
+    "detectado_en": "2026-12-24T11:08:49.080Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "4efbd7bda1ac548f"
+  },
+  {
+    "id": "c47ea87bc63dfbcb",
+    "titulo": "CORE Los Lagos aprueba actualización del Plan Regulador Comunal de Fresia",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "fresia"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWWVJOFJfemNyTW9USWFLVWRhSkZCX1c1cHJhRl8xOGlCY1NSbFN2bkh6YWVaZ3FHdXFJdExSVDhkU3RiVVY4UV9JN1Q4eXNxQjUwMUJ2dVV4WkRXaU5YZzQzd3RzUk1tQk5adU9UbFl5eExxV2VnYlJ6d3RhVm1YV01Wcmd5MUxCcmtHS1k4SWt6TVV5bGRnR2F1NGFqaUUxN0ZWYV9kNHExalcyVV9EdU1vUkludUhnLWwxbTlHR0lMOGI0WWdTU3RsYnQ0Wko3eERlN2s0UDhkSjFWT3dlYzNfbV9LOUVsdGVv0gHwAUFVX3lxTE9FX1VtcFVNZ3p3RnhUZkJhWW1PZFJ1dE10Z0tXUC1lbmowUjZhY1U2ZW92dzQ3YkhHT3NBeWZLSURYSjJxaXY4ZXNkVTBra1RERDhTVjR3a1M4WUJ5SWpGUUZBN0VCMmc4MzRQQk9jYWg0aFd3ZWlGejZWbVlxQUxScW9MQk1CNG5WYXZ6ckNQUE8weldlUTlvZWJRUnZlNy1IdFFxbGNWQXZmRGZvTG5RQlYxYlJOV3p4VFlFVHhLUWxkSXVBVUN3RVFPeENnNW5oSENkWEtHbVJjTjNNS054SC1iZkdTemp1VzEzNjlyQw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T09:12:00.000Z",
+    "detectado_en": "2026-12-24T11:08:49.080Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
   }
 ]

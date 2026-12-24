@@ -593,7 +593,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPekZabS1nV0RsRFJjbExySnNOelAzdzJWak5vdXhsWE9NeDdZS3I5MmJ5UWI4QmJhVWJxdVd5NEkxVThMT2RxZmhEWVFiMXdvNDZJOFdIeWdxdUl0SmxDZm93THhKc3NILXNTLXNZWnBsZXdaMkhZemNGaXVURHc2bjEtUEFRMWxkX2RLVzZDSUFhRTVpNlREZG1MdWtwTVNiWWxmbGdR?oc=5",
+        "titulo": "33 médicos se forman para reforzar la atención especializada en Chiloé"
+      }
+    ]
   },
   {
     "id": "a24d31364d972130",
