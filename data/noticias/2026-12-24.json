@@ -396,5 +396,36 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "28dc34372e315e3f",
+    "titulo": "Shows de Sonora Dinamita y Los Talismanes en Frutillar y Casma este 31 de diciembre",
+    "resumen": "La Municipalidad de Frutillar organizar dos celebraciones simultáneas de Año Nuevo el jueves 31 de diciembre desde las 22:00 horas, con la participación de la Sonora Dinamita en Frutillar y Los Talismanes del Ritmo y del Amor en Casma. El evento incluir espectáculos artísticos y stands gastronómicos para las familias y visitantes.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/sonora-dinamita-y-los-talismanes-del-ritmo-y-del-amor-seran-parte-de-los-espectaculos-preparados/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T14:07:14.000Z",
+    "detectado_en": "2026-12-24T14:09:13.013Z",
+    "vigente_desde": "2027-01-01T01:00:00.000Z",
+    "vigente_hasta": "2027-01-01T07:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
