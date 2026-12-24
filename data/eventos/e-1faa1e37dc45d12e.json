@@ -2,13 +2,17 @@
   "id": "e-1faa1e37dc45d12e",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Corte de luz en Osorno el 29 de diciembre por 6 horas",
+  "titulo": "Cortes de luz en Osorno el 29 y 30 de diciembre",
   "estado": "finalizado",
-  "nivel": "alto",
+  "nivel": "medio",
   "historial_nivel": [
     {
       "nivel": "alto",
       "desde": "2026-12-22T16:09:15.000Z"
+    },
+    {
+      "nivel": "medio",
+      "desde": "2026-12-24T17:48:26.000Z"
     }
   ],
   "comunas": [
@@ -17,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Afecta a clientes en Osorno y la provincia de Osorno durante el 28 y 29 de diciembre. La información fue entregada por el medio informante.",
+  "resumen_actual": "La interrupción afecta a la provincia de Osorno durante los días 28, 29 y 30 de diciembre, con una duración de 6 horas en algunas jornadas. La información fue difundida por El Vacanudo.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,11 +39,19 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnZXdExNZTMxMVFPbVh0d2w4M3I5YlZIdkx5TktlNUg3bjI5MXZQRGxUby1rZFNRSk1Oa1d5bElwOW5Fa2pWRzJRMnFRNkpITV9peDNfbHQ1RlI0UThDYmJDRm90ZTNLV0g5SVhmd3BfaENhU0pZbU5RNkg4NVNIbXJtNmM5NWU4OHRsSXYzd2FUNDN0a2tIVk92bDBLSjEwbDJOVV9hYkVKQQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-24T17:48:26.000Z",
+      "texto": "Cortes de luz en Osorno el 29 y 30 de diciembre",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdE1wZFhHV1dOTlhPY01wZ3FJaDNYUmxJTjJVdEkyekIzV2VpeXpHcEZOam5lS2tmSXpiMjBMNXhuSlB5ZGhPRXhLbDBGS2RFRjBhNHVVdWhTZm1UOXlSa0NZU2xfVE5GR1VwYV9zdFFiUE55b20wcXFzUldxOEFXeWRUSGZWc1pPaGJpNlFoUnBHZEtyTE5jaUZfaUxNWTJ5bWVxX3UtNDRNOWFEOTFJZ3g0NWw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-22T16:09:15.000Z",
-  "actualizado_en": "2026-12-23T14:55:16.000Z",
+  "actualizado_en": "2026-12-24T17:48:26.000Z",
   "fijado": false,
-  "hasta": "2026-12-30T02:59:00.000Z",
+  "hasta": "2026-12-31T02:59:00.000Z",
   "finalizado_en": "2026-12-24T14:59:50.627Z"
 }

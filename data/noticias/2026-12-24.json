@@ -800,5 +800,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "218e5c9ba0bd932b",
+    "titulo": "Cortes de luz en Osorno el 29 y 30 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdE1wZFhHV1dOTlhPY01wZ3FJaDNYUmxJTjJVdEkyekIzV2VpeXpHcEZOam5lS2tmSXpiMjBMNXhuSlB5ZGhPRXhLbDBGS2RFRjBhNHVVdWhTZm1UOXlSa0NZU2xfVE5GR1VwYV9zdFFiUE55b20wcXFzUldxOEFXeWRUSGZWc1pPaGJpNlFoUnBHZEtyTE5jaUZfaUxNWTJ5bWVxX3UtNDRNOWFEOTFJZ3g0NWw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T17:48:26.000Z",
+    "detectado_en": "2026-12-24T17:49:46.275Z",
+    "vigente_desde": "2026-12-29T03:00:00.000Z",
+    "vigente_hasta": "2026-12-31T02:59:00.000Z",
+    "evento_id": "e-1faa1e37dc45d12e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
