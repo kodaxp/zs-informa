@@ -1308,5 +1308,36 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "b2c8cf400ade0ff1",
+    "titulo": "Camión con acoplado volcó contra una vivienda en Achao",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVlZhU1ZaSHp3RUZSQzR4V0VtbXMtMk5OWjE4ekwtRC1GZnF1ZUlObkphMUZTeTc1MkpJOXRpLXVER2l1RldBaFM1OFU1UnV6VHhxRkw3OGRNRVU5cjFYOFZVdEtxbERQX0lLWG5fQnEyVzBXQ0FQVU5qSEVjNk1COERxdExFRk44NU9yUHpHcVY?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T23:57:26.000Z",
+    "detectado_en": "2026-12-24T00:07:36.188Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
