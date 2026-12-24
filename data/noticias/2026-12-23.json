@@ -1378,5 +1378,37 @@
       "alcance": 5
     },
     "duplicada_de": "15fca8b97187b4fe"
+  },
+  {
+    "id": "845448af26a7355e",
+    "titulo": "Tiempo hoy en Puerto Varas: jornada del 24 de diciembre de 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUotR3pKSUNSUWJmd3pzSllsS3MxWGh2ZmtpbUo1bklwMnlyRkliS1pJaXNXM3REdmMxZGNVT0h1WlRNZVFGcy0wRURQbHVyMDg2c0ZoUVVqU1o1dF9CZklvUkxZWVA3SWN0X0FzZUw2WTYzYXFIelFhWHJJR3g4alpGRGpqWEwwOUJrU1gyeE1wVjBhWGVQWG1acHB5cElqcjljSkZSR1U4RjlaZGYyWUdHOHlsTE9jYm9MSnl1a0FGZGRwSTI5SWZ4czZKMS1VNEE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T02:04:57.000Z",
+    "detectado_en": "2026-12-24T02:18:03.845Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "4d8bf4bffe081ea0"
   }
 ]

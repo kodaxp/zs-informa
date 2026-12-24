@@ -1383,6 +1383,15 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "VLN Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZUotR3pKSUNSUWJmd3pzSllsS3MxWGh2ZmtpbUo1bklwMnlyRkliS1pJaXNXM3REdmMxZGNVT0h1WlRNZVFGcy0wRURQbHVyMDg2c0ZoUVVqU1o1dF9CZklvUkxZWVA3SWN0X0FzZUw2WTYzYXFIelFhWHJJR3g4alpGRGpqWEwwOUJrU1gyeE1wVjBhWGVQWG1acHB5cElqcjljSkZSR1U4RjlaZGYyWUdHOHlsTE9jYm9MSnl1a0FGZGRwSTI5SWZ4czZKMS1VNEE?oc=5",
+        "titulo": "Tiempo hoy en Puerto Varas: jornada del 24 de diciembre de 2026"
+      }
+    ]
   }
 ]
