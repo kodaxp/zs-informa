@@ -265,5 +265,65 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "0e77c30b6d9e0c65",
+    "titulo": "Senapred mantiene alerta temprana preventiva por probables remociones en masa y trombas marinas en Los Lagos",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tercera",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVVNxa2kzU09QT0dqNUtvczBjU0FKTUlLWGxPMUllbVk2a1B0LWFkbW5rdjV2YWF3ZGstRnpFdGw3SGN5M0VXR3FPLU4wM21oZGMwcUF2S0lLd1U2cjZ6Qk9Na1FXdkZhZG5wRHBXSzVkTy1OWmpSWlBfUmMzc2xQdUZ6NVpVMm9Ma0lGTXp2UGxlT3cxUnpqcHBndU9TNTQ0eGVLTjhLbXlYQWRteWJ4eEFGY1RiWnlHdzFMRnRfQjJjVTJWN0FEdUM1QmlMTERuR1ZYRkdxSllycmtPUjFaRExGSFVkdkhGcGpnWVkyc0x5MEtCWUHSAZcCQVVfeXFMT3htV1JRb2VOTjVsR0NuZVRmaGM3VDJEMWVtOXZBSThMbWt1SDdlMW1HNmJqM1g4dktYYmNTLTBvT25lcU5vc2ZFaUNzQ08zNTU1UUdzRlMxcUZXR0NKemtPQ2ZpbmFiNm04d2FTeGZ1RG5lNXdEaWhGWlVod2lzbmI0X01Ldm13MnJ3cHB3REhJRXllX0RwWDNCdE1TXzBGWmhRNWwxMkNYTGhhdWVrejA4TjRsMG9GcUhfR2pudDl5MmxtcUZIc18xclo1WUlzRjdPRkZhcnVXaVJ2MlBydERrQXl5TUdiVG04WDBJXzRuNWJKR056dGY1VTRFVWVFVkZZTld5SW12eDNITW4wNUNodHdTR1RF?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T12:23:25.000Z",
+    "detectado_en": "2026-12-24T12:49:04.344Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4e401b7cf462fbe6",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
