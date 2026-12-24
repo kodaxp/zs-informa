@@ -427,5 +427,36 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "e03c7d6cdf8926a0",
+    "titulo": "Paro temporal afecta a faenas del Puente Chacao en Ancud",
+    "resumen": "Un paro de brazos caídos de tres horas afectó al 90% de las faenas del Puente Chacao por denuncias de condiciones de alojamiento. El dirigente Luis Cortés informó sobre desvinculaciones y posibles retrasos en la instalación del cable guía hasta marzo.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/24/paro-de-brazos-caidos-afecto-durante-tres-horas-al-90-de-las-faenas-del-puente-chacao.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T14:25:55.000Z",
+    "detectado_en": "2026-12-24T14:29:14.020Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fa3f0a16f9ea07fd",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
