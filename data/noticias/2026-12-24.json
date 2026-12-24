@@ -404,7 +404,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcndDbGJQLUNQazlkekFzV0hiQ1FiNmRrVUdRVzNhTFFQcFhjY19wTUFwazJvUE05aGJHLUZZbFJOMkJ5V2dRbExQeXRHMUtSMGpubmdkYlFmZmJJUUZhckxtYnpTdFNIa1lrZENSMGlHOHdQVzREMGhROXBMS1dhT2txWnc4VmMyMG5MVmdqZE94MnExQ0RsS3lxUUlsZnBIVDB2d3VmLUJFSnNmSmh0eEI1Vi15V0pIdHc?oc=5",
+        "titulo": "Refuerzan controles de narcotest a conductores en el Terminal de Buses de Puerto Montt"
+      }
+    ]
   },
   {
     "id": "28dc34372e315e3f",
@@ -906,7 +915,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario De Puerto Montt",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWFJpQjNJMzRaZHhxTjkxTnIzR3hYUWdTemFKd0ZXT09wX0Y3SUgxbFBvMjdQbzlsV1BSRjlzdWJERE5NaXpxZDFaVVMyMTc0eDlTOXgwNllHWGR4dWRRcnd4c1hNeUNqWGVaQ0tvc1lwMnJpMWFSdXBNOGZROEVlWVFoZkJKSzFGZ1RPNjBOSEJBdGJ1VDlmUDRHbmF6R25KWUwxVjVpUHB0WGl5d0MtLWVYWFdjVFNNVmVDMw?oc=5",
+        "titulo": "Municipio de Puerto Montt coordina entrega de agua por corte del APR La Vara"
+      }
+    ]
   },
   {
     "id": "65c18a6fe76cf952",
@@ -1037,5 +1055,37 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "21081eeb1ea92728",
+    "titulo": "Refuerzan controles de narcotest a conductores en el Terminal de Buses de Puerto Montt",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcndDbGJQLUNQazlkekFzV0hiQ1FiNmRrVUdRVzNhTFFQcFhjY19wTUFwazJvUE05aGJHLUZZbFJOMkJ5V2dRbExQeXRHMUtSMGpubmdkYlFmZmJJUUZhckxtYnpTdFNIa1lrZENSMGlHOHdQVzREMGhROXBMS1dhT2txWnc4VmMyMG5MVmdqZE94MnExQ0RsS3lxUUlsZnBIVDB2d3VmLUJFSnNmSmh0eEI1Vi15V0pIdHc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T22:05:57.000Z",
+    "detectado_en": "2026-12-24T22:10:10.612Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "f5d31d67c7fe61a8"
   }
 ]

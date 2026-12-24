@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "emergencias",
   "titulo": "Colisión, volcamiento y derrame de sustancias peligrosas en Ruta 5 Sur, Osorno",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -39,5 +39,6 @@
   ],
   "creado_en": "2026-12-22T23:27:00.000Z",
   "actualizado_en": "2026-12-23T22:04:00.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-24T22:10:25.309Z"
 }
