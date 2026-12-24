@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La suspensión afecta a los sectores de Senda Norte, Senda Sur y La Vara debido a una falla en el sistema APR. La información fue difundida por SoyChile.cl.",
+  "resumen_actual": "La interrupción afecta a cerca de 10.000 personas tras quemarse la bomba principal del sistema de APR. Como medida de emergencia se dispuso un camión aljibe y se coordinará la instalación de estanques en puntos de acopio. Lo informó el Comité de Agua Potable Rural La Vara.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUltMnBpS0FGM3F0WERsM1FNWDhTd3d6dE9yeDJEelJNX2c2WEhJUzFFS3U1djVFRXpoNTU4QkV6TzA0dHBFRTByWnctb28zWFdaT2F5X2NxTkI3WkxsUU9PMS1vNmhuMUx2aWdjUUg2YnROT0tPZWtlSVlvaU5yZGFsV01YVHFjQzRQX3ZhaHBuWC1oQTVv?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-24T16:53:23.000Z",
+      "texto": "La interrupción del suministro por cañería en Senda Norte, Senda Sur y La Vara afectará a cerca de 10.000 personas tras quemarse la bomba principal, con un plazo estimado de 12 días para su reemplazo. Como medida de emergencia se dispuso un camión aljibe y se coordinará la instalación de estanques en puntos de acopio con la Municipalidad y Suralis. Lo informó el Comité de Agua Potable Rural La Vara.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/apr-coordina-reemplazo-de-bomba-y-puntos-de-abastecimiento-en-puerto-montt/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-24T15:18:36.000Z",
+  "actualizado_en": "2026-12-24T16:53:23.000Z",
   "fijado": true
 }

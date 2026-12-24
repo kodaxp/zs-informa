@@ -674,5 +674,67 @@
       "alcance": 2
     },
     "duplicada_de": "28dc34372e315e3f"
+  },
+  {
+    "id": "0cdc48e23df44c9a",
+    "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt, por 12 días",
+    "resumen": "La interrupción del suministro por cañería en Senda Norte, Senda Sur y La Vara afectará a cerca de 10.000 personas tras quemarse la bomba principal, con un plazo estimado de 12 días para su reemplazo. Como medida de emergencia se dispuso un camión aljibe y se coordinará la instalación de estanques en puntos de acopio con la Municipalidad y Suralis. Lo informó el Comité de Agua Potable Rural La Vara.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/apr-coordina-reemplazo-de-bomba-y-puntos-de-abastecimiento-en-puerto-montt/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T16:53:23.000Z",
+    "detectado_en": "2026-12-24T16:59:31.031Z",
+    "vigente_desde": "2026-12-24T16:53:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "b9ea80a70442ed97",
+    "titulo": "Detectan ejemplares de fragata portuguesa en costas de isla Lin Lin en Quinchao",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNVdUdGFxYzdrWnBUODI0QUhGY1FKbG02UXRBR1pRRmFxRkZvQktHNzZxTzZTMDNOQ1p0b0VPXzZFakFvQWtnbTRNcUl0SmMxR0ktaHlsZlZNNmlaVm9FdUxndTlpaHVLV2lEbkZUeWszYjNIQU1iblJ1VW03RVNOM1pKT0t6WTdCWlVZV2pDVGpDVW9pRHE3RTJvYVl3bVNZbDUzV1JEMHluRWot?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T16:53:12.000Z",
+    "detectado_en": "2026-12-24T16:59:31.031Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4e401b7cf462fbe6",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

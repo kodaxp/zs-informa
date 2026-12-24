@@ -2,7 +2,7 @@
   "id": "e-4e401b7cf462fbe6",
   "tipo": "alerta",
   "categoria": "emergencias",
-  "titulo": "Prohibición de baño en sectores costeros de la Región de Los Lagos por fragata portuguesa",
+  "titulo": "Prohibición de baño y alerta preventiva en costas de la Región de Los Lagos",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -46,7 +46,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La autoridad sanitaria mantiene la prohibición temporal de baño en 15 sectores costeros y en Bahía San Pedro en Purranque por la presencia de ejemplares. Se llama a evitar todo contacto con la especie y no hay personas afectadas. Además, Senapred mantiene una alerta temprana preventiva por probables remociones en masa y trombas marinas en la región, según informó la Seremi de Salud y Senapred.",
+  "resumen_actual": "La medida afecta a 15 sectores costeros y a Bahía San Pedro en Purranque por la presencia de fragata portuguesa. Además, Senapred mantiene alerta temprana preventiva por remociones en masa y trombas marinas. Lo informaron la Seremi de Salud, Senapred y medios locales.",
   "cita_oficial": "No tocar ni manipular ejemplares encontrados en la arena",
   "actualizaciones": [
     {
@@ -80,9 +80,17 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVVNxa2kzU09QT0dqNUtvczBjU0FKTUlLWGxPMUllbVk2a1B0LWFkbW5rdjV2YWF3ZGstRnpFdGw3SGN5M0VXR3FPLU4wM21oZGMwcUF2S0lLd1U2cjZ6Qk9Na1FXdkZhZG5wRHBXSzVkTy1OWmpSWlBfUmMzc2xQdUZ6NVpVMm9Ma0lGTXp2UGxlT3cxUnpqcHBndU9TNTQ0eGVLTjhLbXlYQWRteWJ4eEFGY1RiWnlHdzFMRnRfQjJjVTJWN0FEdUM1QmlMTERuR1ZYRkdxSllycmtPUjFaRExGSFVkdkhGcGpnWVkyc0x5MEtCWUHSAZcCQVVfeXFMT3htV1JRb2VOTjVsR0NuZVRmaGM3VDJEMWVtOXZBSThMbWt1SDdlMW1HNmJqM1g4dktYYmNTLTBvT25lcU5vc2ZFaUNzQ08zNTU1UUdzRlMxcUZXR0NKemtPQ2ZpbmFiNm04d2FTeGZ1RG5lNXdEaWhGWlVod2lzbmI0X01Ldm13MnJ3cHB3REhJRXllX0RwWDNCdE1TXzBGWmhRNWwxMkNYTGhhdWVrejA4TjRsMG9GcUhfR2pudDl5MmxtcUZIc18xclo1WUlzRjdPRkZhcnVXaVJ2MlBydERrQXl5TUdiVG04WDBJXzRuNWJKR056dGY1VTRFVWVFVkZZTld5SW12eDNITW4wNUNodHdTR1RF?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-24T16:53:12.000Z",
+      "texto": "Detectan ejemplares de fragata portuguesa en costas de isla Lin Lin en Quinchao",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNVdUdGFxYzdrWnBUODI0QUhGY1FKbG02UXRBR1pRRmFxRkZvQktHNzZxTzZTMDNOQ1p0b0VPXzZFakFvQWtnbTRNcUl0SmMxR0ktaHlsZlZNNmlaVm9FdUxndTlpaHVLV2lEbkZUeWszYjNIQU1iblJ1VW03RVNOM1pKT0t6WTdCWlVZV2pDVGpDVW9pRHE3RTJvYVl3bVNZbDUzV1JEMHluRWot?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-23T14:53:28.000Z",
-  "actualizado_en": "2026-12-24T12:23:25.000Z",
+  "actualizado_en": "2026-12-24T16:53:12.000Z",
   "fijado": false
 }
