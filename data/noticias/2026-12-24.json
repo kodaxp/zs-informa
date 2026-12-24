@@ -225,5 +225,45 @@
       "urgencia": 2,
       "alcance": 2
     }
+  },
+  {
+    "id": "ad4a5932a939512d",
+    "titulo": "Presupuesto 2027 del Gobierno Regional contempla $23.333 millones para Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0Y2dFRUUnBWekVuWG9hTDdINXQyQ01oWmpJWjB3UVQ0bnpSaWdGMUNva3hXRllMOXdsdVBqdWJIVFZTUGNmWEprMjNWeXhuVG9hejZQeGhhZFU4WlpuTFFYZWZ6azVGaU84ZUJEamdjQ1FETVJBdHFteEJUZjdEZG96T2lqLVFFYkNnNjhYRWxha21zdUdlS0drNHhFZVdrVXZzUVpyZGNEckxXOFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T12:02:35.000Z",
+    "detectado_en": "2026-12-24T12:08:57.563Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
