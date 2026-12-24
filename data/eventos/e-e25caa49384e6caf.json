@@ -2,7 +2,7 @@
   "id": "e-e25caa49384e6caf",
   "tipo": "alerta",
   "categoria": "comunidad",
-  "titulo": "Reconstrucción y entrega de ayuda tras tornado en Puerto Montt",
+  "titulo": "Finaliza emergencia por tornado en Puerto Montt y comienza entrega de ayuda",
   "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Comienza la entrega de tarjetas de materiales para los vecinos afectados por el tornado que dejó 81 viviendas dañadas y tres lesionados en los sectores de Mirasol y Puerta Sur. Las familias recibirán bonos de ayuda y tarjetas del Banco de Materiales de hasta 50 UF para reparar las techumbres. La información fue confirmada por el municipio y el Ministerio de Vivienda.",
+  "resumen_actual": "Comenzó la entrega de tarjetas de materiales y bonos para las familias damnificadas por el tornado categoría EF1 que afectó a 81 viviendas y dejó tres lesionados en Mirasol y Puerta Sur. Las autoridades desplegaron al Ejército, habilitaron albergues y aplicaron la ficha FIBE para la reconstrucción habitacional. Lo informaron el municipio, Senapred y el Ministerio de Vivienda.",
   "cita_oficial": "Dado que estamos aquí en la zona sur de nuestro querido país, por las lluvias y dado que son techumbres, es urgente reaccionar rápido",
   "actualizaciones": [
     {
@@ -427,10 +427,18 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHFLajVpUnVQQ2ZqMnJRV3Z1QUNzSWFUUC1xYkdtUERTZDhIalIwXzNSaDVrczZBYmdMY2VIX1kxYUtPTmFKMXFMSy1sendtdFBuRmViZU1uVmhSdEJ6ZHM0ZGZXbUlrZ0ExeVFyOVZzcjllMEZ0ajFHOENQanZrcXZldTlVTFBEQnl0VnN4M3pRdjJlQnBqYzVOVDNHWW5QaXFNeWstS2tKRjl1Ymc?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-24T10:41:00.000Z",
+      "texto": "Inician entrega de Tarjetas de Materiales por tornado en Puerto Montt",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9naHl1LUxTelN2WWRIT2pDcVNrTTJYWVdwZlNVamt4d2xhZ0QzeDBRdFd0N2ZkT2tiM01KTG9fUDFWNEp1Zi0tVGlIYmxCQzlfbjZ4dDV3aGNYeWNlR0NVY0xsNi12WThXdFhNU2RMS0thb3VFYkE?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-17T21:03:03.000Z",
-  "actualizado_en": "2026-12-23T22:32:26.000Z",
+  "actualizado_en": "2026-12-24T10:41:00.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-20T20:57:51.904Z"
 }

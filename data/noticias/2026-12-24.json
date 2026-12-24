@@ -1,0 +1,96 @@
+[
+  {
+    "id": "579b4d5a0f8e1b3d",
+    "titulo": "Inician entrega de Tarjetas de Materiales por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9naHl1LUxTelN2WWRIT2pDcVNrTTJYWVdwZlNVamt4d2xhZ0QzeDBRdFd0N2ZkT2tiM01KTG9fUDFWNEp1Zi0tVGlIYmxCQzlfbjZ4dDV3aGNYeWNlR0NVY0xsNi12WThXdFhNU2RMS0thb3VFYkE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T10:41:00.000Z",
+    "detectado_en": "2026-12-24T10:48:44.505Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e25caa49384e6caf",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "b435af03397363ca",
+    "titulo": "Contraloría declara que rechazo del Concejo Municipal de Puerto Varas a licitación del relleno sanitario no se ajusta a derecho",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORGJLWmJnN25fTEt6TU5VMUtkeXY2SlpxdWVNU0V6N0p6ZXBubjJzUklOVFdKZ2ZwdFJ0c0xialU2bHpsQjlQWWgtakhtQnAySmlDcWFIcWJkcURJOENkTW1WdkVXdzg1ZGtnYk1rNmZmVjl3QUw1RnlHank4SlJiYzdqRTQ4blcyMHNtSWpIbFNxU0NHTFVSTWxvYktOUE8wTFNTMVhsNF9uOWtKQVdxbVVwMEMtRUlWX3M1emJVcGpHdzYxN0U1YmVNM2I3NnVUelQtSnU3b05qMkhQM0VRbXpVcGRJVU9WNnU0WtIB8gFBVV95cUxNTDJacVk4bUtDZ1c5YWFON1lRWlpqbnh0RFh1cGx5Mk9QVnc5QUlQdG10X3dWR2FuVEt0aEpkNDZ4SmJoSzdQVnFEbWVFT2ZUQzlvQ0ZzRENNazlWNE1xenNrbzJ2RmJyWmxTV3hVNTFEdlJtTGh2UFhsZVZkaHRJR2wzN3Npa0taWXN1NU9QbmVKX0ozU1l4SW5aSlpYOXltZExJclJDcjM3QlZDcXp4bzhSbkdQN0hoNk9saFM2ek50TWdwekRIVE1NbVh1Q2hqVWdvb0g1QVhxcDdJcXhOelJVNTM2a3VaRC1KNkdKOFg4Zw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T09:30:00.000Z",
+    "detectado_en": "2026-12-24T10:48:44.505Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "a24d31364d972130"
+  },
+  {
+    "id": "eed77fc6fb3c85b6",
+    "titulo": "Prohíben el baño en Bahía San Pedro en Purranque por Fragata Portuguesa",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "purranque"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTlo2Nk9PY3FfQmRSRUtWLTN6SGNENHVpYUtrVENHZGJOV0VmZURLNXhHaXRMV095QkNQalBkdmlsRlY4dlJLRkRqcjYtZVV5bEVteWh0eTA5YmxUd2c2WS1DLXBKVHBWeWpqTFFuNEFvM1liZl9GQ2xmR1pVMkJ6UVBvUF83dDRDZ2ktZWxGWktxZHg3eTZyZV9GSHhIWWNQNENLSXJSanJXMWRBTEdFSXRtaU5QbHNDZGFSQm8yWThoWDdqWGlDOUdOVEhaTGpNZEhkMHZCNGQ1QQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T06:18:33.000Z",
+    "detectado_en": "2026-12-24T10:38:49.428Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4e401b7cf462fbe6",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  }
+]

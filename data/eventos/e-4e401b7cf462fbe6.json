@@ -2,7 +2,7 @@
   "id": "e-4e401b7cf462fbe6",
   "tipo": "alerta",
   "categoria": "emergencias",
-  "titulo": "Prohibición de baño en sectores costeros de la Región de Los Lagos por fragata portuguesa",
+  "titulo": "Prohibición de baño en sectores costeros de la Región de Los Lagos",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -14,12 +14,13 @@
   "comunas": [
     "maullin",
     "ancud",
-    "san-juan-de-la-costa"
+    "san-juan-de-la-costa",
+    "purranque"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La medida afecta a 15 sectores costeros de la región debido a la presencia del ejemplar. No se registran personas afectadas. La autoridad llama a evitar todo contacto o manipulación de ejemplares en la arena e informó la Seremi de Salud.",
+  "resumen_actual": "La Seremi de Salud mantiene la prohibición temporal de baño y actividades recreativas en 15 sectores costeros y en Bahía San Pedro en Purranque debido a la presencia de fragata portuguesa. La autoridad sanitaria indicó que no hay personas afectadas y llamó a evitar todo contacto o manipulación de ejemplares en la arena. Lo informó la Seremi de Salud y medios regionales.",
   "cita_oficial": "No tocar ni manipular ejemplares encontrados en la arena",
   "actualizaciones": [
     {
@@ -37,9 +38,17 @@
       "url": "https://clgmedios.cl/regional/autoridad-sanitaria-sostiene-restricciones-en-15-sectores-costeros-de-los-lagos/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-24T06:18:33.000Z",
+      "texto": "Prohíben el baño en Bahía San Pedro en Purranque por Fragata Portuguesa",
+      "fuente": "Soy de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTlo2Nk9PY3FfQmRSRUtWLTN6SGNENHVpYUtrVENHZGJOV0VmZURLNXhHaXRMV095QkNQalBkdmlsRlY4dlJLRkRqcjYtZVV5bEVteWh0eTA5YmxUd2c2WS1DLXBKVHBWeWpqTFFuNEFvM1liZl9GQ2xmR1pVMkJ6UVBvUF83dDRDZ2ktZWxGWktxZHg3eTZyZV9GSHhIWWNQNENLSXJSanJXMWRBTEdFSXRtaU5QbHNDZGFSQm8yWThoWDdqWGlDOUdOVEhaTGpNZEhkMHZCNGQ1QQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-23T14:53:28.000Z",
-  "actualizado_en": "2026-12-23T14:53:28.000Z",
+  "actualizado_en": "2026-12-24T06:18:33.000Z",
   "fijado": false
 }
