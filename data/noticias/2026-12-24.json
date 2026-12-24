@@ -891,5 +891,34 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "65c18a6fe76cf952",
+    "titulo": "Economía de la Región de Los Lagos crece 1,8% mientras el país retrocede 1,1%",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVi01MTM1MUNaTVk4RjVfekdnbzFWN18walV1MmtITExNUVJxejJsbmktV25LbHVlZTlydnhrellPSER2QUlNRV9UWGZ5QWRxY3JmRUtJX2o1Yi1DOXBkTk9EQ25HRzU1SlNWSWxyVGNuOEpqSnc2cV9ORDdUS3hBSTVHTkx0UEpYUGk5NFJwc3AweEc0UEVhYk9CZEg1OFBpNHVxQVc1VXg3dw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T08:00:00.000Z",
+    "detectado_en": "2026-12-24T19:09:47.935Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
