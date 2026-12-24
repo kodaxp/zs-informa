@@ -26,7 +26,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "nacional",
+        "nombre": "Teletrece",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFhuM3Jnak40Y1hMSzRpWmY1LVdqbGpRQ29aT3pIellWTW5uZUNicGFack9rWjN6enhHeURnMHZOQk1sR0tUT3dBTFB6VFV4UnV6R1FOa2JMYkRWTG9mSURVS2lrS0pvOVpwejdLTXlKTDM5S1ZXZGlnUmZPNlJ2d1ZjT2JUM2dQV25Gb0FnUFdHZVpFVVM2dGhXc3Q1MmNBRGJ3Z0ZuVVRVUHMxeUxHVWU2QVVaX2YxX2xvdQ?oc=5",
+        "titulo": "Reajuste del sector público incluye bonos y aguinaldos"
+      }
+    ]
   },
   {
     "id": "94b9013fa3f796ab",
@@ -1339,5 +1348,35 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "86431185e5bb9f3a",
+    "titulo": "Reajuste del sector público incluye bonos y aguinaldos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "nacional",
+    "fuente": {
+      "id": "nacional",
+      "nombre": "Teletrece",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFhuM3Jnak40Y1hMSzRpWmY1LVdqbGpRQ29aT3pIellWTW5uZUNicGFack9rWjN6enhHeURnMHZOQk1sR0tUT3dBTFB6VFV4UnV6R1FOa2JMYkRWTG9mSURVS2lrS0pvOVpwejdLTXlKTDM5S1ZXZGlnUmZPNlJ2d1ZjT2JUM2dQV25Gb0FnUFdHZVpFVVM2dGhXc3Q1MmNBRGJ3Z0ZuVVRVUHMxeUxHVWU2QVVaX2YxX2xvdQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-23T01:16:00.000Z",
+    "detectado_en": "2026-12-24T00:37:38.497Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    },
+    "duplicada_de": "15fca8b97187b4fe"
   }
 ]
