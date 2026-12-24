@@ -365,5 +365,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "f5d31d67c7fe61a8",
+    "titulo": "Inician controles de alcotest y narcotest por fin de año en la región de Los Lagos",
+    "resumen": "Autoridades regionales dieron inicio al despliegue preventivo de fin de año con fiscalizaciones en rutas interurbanas y accesos de la región de Los Lagos para prevenir siniestros viales. El operativo es coordinado por la Delegación Presidencial, SENDA y Carabineros.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/24/autoridades-dan-inicio-a-controles-de-alcotest-y-narcotest-por-fin-de-ano-en-la-region-de-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T13:23:50.000Z",
+    "detectado_en": "2026-12-24T13:29:04.169Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
