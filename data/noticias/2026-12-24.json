@@ -92,5 +92,66 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "6b734bf2286053f2",
+    "titulo": "Diecinueve estudiantes de la región de Los Lagos fueron habilitados con el Cupo Explora UNESCO",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario El Huemul",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOG1SM3VUZHotNUlsS2ZfOENuQTZrdUIwRzZfcFlWbUpuTVRoS0dlZU1sY25BcHRfUFAxb0Y3MF83RHlaNEtCRU5xeHFkNlFBbGhQQzdfb2VVZ0l1bmN6N3V2VERRUWhyWG04X01kRmFIb3VmVWZWRlgzNzdSczVxMWlvNHAta01NNHB1OElja0x3MG5WemxwWWVta3drOHlaVTNkUkRDNFRCdEMzVTluRXBlbzFlem5VNGhRaDlfeGkzQlRq?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T10:49:27.000Z",
+    "detectado_en": "2026-12-24T10:58:46.143Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "2314d2cf13d342f5",
+    "titulo": "Tren Llanquihue-Puerto Montt retoma recorridos los sábados con 16 viajes adicionales",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "llanquihue",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMnZkeGFfNjVmTGpaZUF4MXZuVUt5dXhJY2ZfR0VabzQxTy1LRkplOWNoS2dBNE9DcjJEeTRCQmF4V29zX1NELVhfTi04cGdkd29YWDlRSUhZRFM2TWJIWmlZV1VEU0stMVdwSHBjc0NnUEN2Z2ZRYllLVk5RTTdMMTRhWlhBNi1XYVFQSXRyNjVjanhIVkhpTXY2Tzl1bEZza21yUTlHWm1OSzZYMVhyc3lLbEJpMkJKOC15MzhhNk5zWXlVVFZWMDR30gHPAUFVX3lxTE1rNUdRNUFGU0pfekQ4OUNLamNQek5wc2h1MUJ3Tm5fbjQyb2tHOXJDdDBWV1FvR3JBMVBZalFmNC1OVDFyRW5tbG1jdHhKeU8xVUMwYU9WeHg4RktSLUlXOHJWTElqcXRRb3g1SW53N3BUM0FpSWtBeWdqSGhEZzJ2c0xBQkhWY3NfUDlWZngxaGliNkZ0ZGJqLVktQTNYS2pMNjRnOXpmUFJBeC1EdTFrNXJrVUlUcGZNblA0TEJ3Nm1ibEZSX0VKdnpjSkVJOA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T09:23:00.000Z",
+    "detectado_en": "2026-12-24T10:58:46.143Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
