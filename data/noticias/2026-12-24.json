@@ -152,7 +152,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hQ1dqZUpyaUpfNmwtTzQ0R05STmhGVHBwbVhSa2NoVkhuakZ0dEVMYV9jXy11N2R0eEZ3cGhRWUhBRGZyeEtiMURGSWlLQjluOGc?oc=5",
+        "titulo": "Una nueva alternativa de conectividad tendrán los habitantes y visitantes de la zona durante esta temporada estival. A partir de este sábado 26 de diciembre, el servicio ferroviario que conecta Llanquihue, Puerto Varas, Alerce y Puerto Montt retomará sus op"
+      }
+    ]
   },
   {
     "id": "2f8df3a9087044d2",
@@ -324,6 +333,37 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
+    }
+  },
+  {
+    "id": "35c9c26bebc548c1",
+    "titulo": "SISS mantiene abierta investigación por descarga de aguas servidas al río Rahue en Osorno",
+    "resumen": "La Superintendencia de Servicios Sanitarios mantiene la investigación y exige un informe técnico a Suralis tras el vertimiento de aguas servidas originado por la rotura de una tubería en la planta Pampa Alegre. La falla en el sistema obligó a utilizar el aliviadero de tormenta y el proceso busca determinar responsabilidades y posibles sanciones.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/siss-mantiene-abierta-investigacion-y-solicita-evaluar-efectos-en-el-rahue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T12:52:58.000Z",
+    "detectado_en": "2026-12-24T12:59:13.978Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-eede3ac8a1611f86",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
     }
   }
 ]

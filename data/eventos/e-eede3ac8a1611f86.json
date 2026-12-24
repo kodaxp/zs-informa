@@ -2,7 +2,7 @@
   "id": "e-eede3ac8a1611f86",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Descarga de aguas servidas al río Rahue en Osorno por rotura de tubería",
+  "titulo": "Investigación a Suralis por descarga de aguas servidas al río Rahue en Osorno",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Superintendencia de Servicios Sanitarios confirma que la rotura de una tubería de Suralis provocó la descarga de aguas servidas al río Rahue en Osorno. La situación fue informada por noticiaslosrios.cl.",
+  "resumen_actual": "La Superintendencia de Servicios Sanitarios exige un informe técnico a la empresa tras el vertimiento originado por la rotura de una tubería en la planta Pampa Alegre. El proceso busca determinar responsabilidades y posibles sanciones por el uso del aliviadero de tormenta. La información fue confirmada por CLG Medios y noticiaslosrios.cl.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVkltRXBIc1ZmdXBlSWtSY3Rld1pta2xqeWlqV0ZCdlZsdXpzRlpPR0tDbmlfNjUxOWcyMEI3YzNuUWZ0OVA1b0U4ZWVNZUt2NWZYUzJOeXNhZ3dldllEaFFSNXVOeGtlaWJSMkhHbkNTaU0tRi1JSGtjdHl5MElkY2lEY2diTjdYempWbHV2ODd3QmFHSllnR1p5Q2RSaTYzVjM2ZHlDbVJ2cXZHeHYzbkJCTGp2T3k1c20tZEtzNVhZOGlqYzdRV0ZLNFJmOXBUWHlNWnZsalQ0Q19jaFZVQg?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-24T12:52:58.000Z",
+      "texto": "La Superintendencia de Servicios Sanitarios mantiene la investigación y exige un informe técnico a Suralis tras el vertimiento de aguas servidas originado por la rotura de una tubería en la planta Pampa Alegre. La falla en el sistema obligó a utilizar el aliviadero de tormenta y el proceso busca determinar responsabilidades y posibles sanciones.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/siss-mantiene-abierta-investigacion-y-solicita-evaluar-efectos-en-el-rahue/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-23T19:15:31.000Z",
-  "actualizado_en": "2026-12-23T19:15:31.000Z",
+  "actualizado_en": "2026-12-24T12:52:58.000Z",
   "fijado": true
 }

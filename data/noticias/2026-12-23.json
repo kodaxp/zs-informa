@@ -1302,7 +1302,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "24horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbmNxUnNJMC1kcDd4ZWZTSHQzYXhLT2g5b3VJSmNJMDRwUEhUM1NHQllRbDJtT3FPT25EY1h5NGM4TFhwVmR0TzhvdURfSjBfdk9qNlEyRlE5U3BPQVJBbDVnX0RsMFptZmVJN18xVzJrNF9GbnFfaGhfTUFlUzByeTJSWkp3aFFDRURPdmgwMENtU05Kd1NSazdHTmZtUWdFSENqS9IBqgFBVV95cUxNZF94R0VYSVM2aTRZX1pNN19pTmJnTjFiM0tGTUZXX1RNUk5NbDR4MXZ1WTNtQ3kwc2Z1bWM0cW5KcEtDTXMxRHpRcFIyMXRMWkpPZ2ZGN2lBU29xOVhhYnhOVmVueWllMHhlYzJVbzJLa0ZxYy1ZZlhhLWFjblNLeGRpaGJXOXpKWWFrMXhxNDNDNHdnU0J2ZjFJN1labDZ5aTNQVklhUzUzQQ?oc=5",
+        "titulo": "Puerto Montt inicia entrega de tarjetas por tornado"
+      }
+    ]
   },
   {
     "id": "a69d44fa03afbc0c",
