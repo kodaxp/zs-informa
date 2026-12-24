@@ -214,6 +214,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVVCVHJCWlRpMFlZN0xpMnFmbjJ4UVlOalZpYXNVTHZlLUo1S0QxOWUzaGVWUjN3Q3VGaHRha2tWTjFnbWxvVWg5RWVoczhvVlhhcWJqZ1NiNHBRQldWS3JMWENIWV95R2M5U19WcC1SSjZZbXBwcjNLZWxTU3RGUWNn?oc=5",
         "titulo": "Encuentran ballena sei sin vida en Ancud"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Reporte Diario",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSFVpTnZFR2RkMkswenJIUV93NlAwbmR1VG5hSm42R05oYXJuclQzbDdKelBzYWd6MGFlZVJOWUlqSUF2LVBpdzdNRDBFUE5wQnFyZ2ZfM1ZXclhTY3ZkMHdVUzBOejB5eVR5elNBQ3FNMzBaQ1o4MUp4bXJ0X25pZlB5cl9kdWRrdmUwTkNYSG9tb3FGa0UtYzFnU2hIVG9FN2d3emVOT2FJTktBYjR1a0VpdTRkYVZ6RVU2YVZNTXpsOWxq?oc=5",
+        "titulo": "Ballena muere en Ancud tras nuevo varamiento en la región de Los Lagos"
       }
     ]
   },
@@ -1136,6 +1143,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcGt2ZzA4N3J1UVdzYm10cVRpcVpfRUNrbVFnREF3WXhhOGV2X1NTdmdvazRfRWkzWTJ6eWdGd1hsOVVqaWQ1d0Njb2J2WlRHZ0tQT2E0LUNITFRMM051RlRhNzF6Vnc3dlhqTjhvM00yRGh6SHU5OEhPcFJ1NXFpT09NTFpac05yZU5tSUxwVC1qSlB4SnoyOWZjZGlWS1dUNWxEZ1hsMGUxU2RZdVQ1aHg3aWV0WXlVWVU5MkVxcE9uQQ?oc=5",
         "titulo": "Contraloría determinó que rechazo del Concejo de Puerto Varas a licitación del Alvéolo 3 no se ajustó a derecho"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fTVRDYTZNeU1vdldQWHVNXzBSeWVLZUFwRmxEX3pNak1kbmpTZlE4Q3NJeWg1UGlySktpM3k0OHFURXE1aTFJQ1h0Z3EyM1VqZGc?oc=5",
+        "titulo": "La Contraloría Regional de Los Lagos concluyó que el rechazo del Concejo Municipal de Puerto Varas a la propuesta alcaldicia para adjudicar la licitación de la construcción del Alvéolo 3 y la operación integral del relleno sanitario no se ajustó a derecho. A t"
       }
     ]
   },
