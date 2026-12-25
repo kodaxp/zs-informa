@@ -131,5 +131,38 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "81c499dde195e3ad",
+    "titulo": "Pronóstico del tiempo para Osorno, Puerto Montt, Chiloé y Palena",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "puerto-montt",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNmRRZDRubnVWMXF0VzlHOG9vTldjWWFQRVd6UWFhRkVtWjFycl9RU0FtRFJzUW5LSEhFYXBQS1VuYkRpY19pb1BHRlV1bHpMc2FHZ3BNaWx0ZjItMHUzVzdsa1RhMzB6ckdMMnd0RFN2cDlRbndseXFxMHd0ZmVZR3liT0txNDA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T08:00:00.000Z",
+    "detectado_en": "2026-12-25T13:51:47.381Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
