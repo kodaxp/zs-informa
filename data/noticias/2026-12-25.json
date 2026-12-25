@@ -758,5 +758,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "9b28ee611e27f097",
+    "titulo": "El tiempo en Puerto Montt este viernes 25 de diciembre de 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNel9iVk9nSkFWZkVoS1NXU1RyUmVncFI5ZUNLdnNMQjZrUkthU2pIOTN5Y2dUSXpDV0ZzWlNITE82MjVVVk5MMkhiRk9WSmVfNXB4RDdRMFlXMDhOV05kaGZheVRnXzZOTDlSaU9tRElGTHlXTnZ4S2hkT0lsVk15VlVEU3V3MW9xTUY5ZHBLYi1LcGdRRGZaZUFWMzU2LWZRcmk3S3FpNzQtT2w2elVKZllOdEtFY3VQYWkzZHR2NkRQTkRIc1pLaTVrVEtnVnNyVWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T02:03:23.000Z",
+    "detectado_en": "2026-12-25T23:12:54.413Z",
+    "vigente_desde": "2026-12-25T03:00:00.000Z",
+    "vigente_hasta": "2026-12-26T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
