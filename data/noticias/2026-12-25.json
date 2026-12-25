@@ -351,8 +351,8 @@
   },
   {
     "id": "fa315b85ec3c9086",
-    "titulo": "Abren cotización para camiones aljibe en seis comunas de Osorno",
-    "resumen": "La Delegación Presidencial Provincial de Osorno abrió el proceso de cotización para contratar camiones aljibe que distribuirán agua potable durante el primer trimestre de 2027. La convocatoria abarca 17 líneas en San Juan de la Costa, Río Negro, San Pablo, Purranque, Puyehue y Osorno. Los interesados pueden revisar los antecedentes en el portal Mercado Público.",
+    "titulo": "Licitación de camiones aljibe en seis comunas de Osorno hasta el 28 de diciembre",
+    "resumen": "La medida afecta a San Juan de la Costa, Río Negro, San Pablo, Purranque, Puyehue y Osorno para el primer trimestre de 2027. Los interesados pueden enviar ofertas hasta el 28 de diciembre y revisar los antecedentes en el portal Mercado Público. La información fue comunicada por la Delegación Presidencial Provincial de Osorno.",
     "categoria": "servicios",
     "nivel": "medio",
     "comunas": [
@@ -383,7 +383,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/25/retrasos-en-pagos-y-falta-de-fiscalizacion-motivan-cambios-en-contratos-de-camiones-aljibe-en-osorno.shtml",
+        "titulo": "Modifican contratos de camiones aljibe en Osorno y reciben ofertas hasta el 28 de diciembre"
+      }
+    ]
   },
   {
     "id": "a3911578ffa6566e",
@@ -446,5 +455,42 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "673210157863a871",
+    "titulo": "Modifican contratos de camiones aljibe en Osorno y reciben ofertas hasta el 28 de diciembre",
+    "resumen": "La Delegación Presidencial de Osorno modificó los contratos de camiones aljibe tras detectar retrasos en los pagos a proveedores y problemas de fiscalización, incorporando nueva tecnología para el servicio que cubrirá seis comunas. La licitación contempla 17 líneas de operación y recibe ofertas hasta el 28 de diciembre.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "purranque"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/25/retrasos-en-pagos-y-falta-de-fiscalizacion-motivan-cambios-en-contratos-de-camiones-aljibe-en-osorno.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T19:26:59.000Z",
+    "detectado_en": "2026-12-25T19:32:31.645Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2026-12-29T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "fa315b85ec3c9086"
   }
 ]
