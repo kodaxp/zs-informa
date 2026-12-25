@@ -492,5 +492,98 @@
       "alcance": 4
     },
     "duplicada_de": "fa315b85ec3c9086"
+  },
+  {
+    "id": "3661ee000719c745",
+    "titulo": "Corte de agua potable afecta a unas 1.600 viviendas en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tercera",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObTdEWHM4VWtpTmw4SzRjNFZhSE9mM1NUb3JmeXphemlkQ3QtdnpTLTRCV0xVXy1oN01ZcDZTNXVjVzRoVGFRVUI2Slp5UTVreC01M3FqUlY2dkFsRDZ3dVJVdjRPZzJMVHhpNDlYcDVZQUhiQ1JaOFk2ZFNzckx3bmk3OFZZcDJudnlzNFhMT3VVZ21XVmpnN3JWWDZNRjdNdHlYX0NDYWVkbVYtQjNkaG5oejlEa0NVNTJ0SlRVY3lLcUZqdU5rellWZ2FzQnBXRm5jRHJxMzk2cWhNZGdXeW9wWjhzcW5MdVHSAYsCQVVfeXFMTzZMLXkyNDVlMEp0anRrMVNydndOT3ZUZ2JDQTJCWFZPcXhnWmYybTRLU3B3SWNPeGYtOFdNcF9Ocmt0WVA2MHVMdno2RzJHamt3VzlNRFZnMmpLSW1KN2x1TFhsempYVUNycUNwT2h0ellnRHFOQWJxenF3cW9ZNndnV3Y0T0IwN09xdXVGS1M1d1ozdUZkb3BEcmlHR3VpTXNjZ19tVk1WVWdBUFgweUZnYWZoRWNhdjJwY3VpeDNGM0dHa0JKNzgxSzVRd1lUM3REckZoYnhjTUQ0Zm9qazdqU2pWZXhYeEJCckpkcTBYbWVzZzZWdzN1NGg1N25rbjhIWXNTaHpob1dB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T19:31:34.000Z",
+    "detectado_en": "2026-12-25T19:42:28.482Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "b802259f6f718d60",
+    "titulo": "Manuel García cerrará el Festival Voces de la Fütawillimapu en Maicolpué",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOHBOZktmRWNjb1ZuMktYV0swUXNHNlc2YWtmTHVMc1RLX1h4ZVpBR2dXbVc3WGV6ekJmM2c1VnF2eUQxaklidlZyMFNLWGEwdXNRaGM0UUlxa1VLbngzUTIwOEVrTEZhbXA4RzBUWEh3dW52T0ZJNXc2czZjUDFkLUdJSU8yUFVSWlFDMUJta3pxM0hucm05ZDdkaHNjUkRoUHpMVDRB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T19:40:11.000Z",
+    "detectado_en": "2026-12-25T19:42:28.482Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "be7e94d0136a4fd4",
+    "titulo": "Adultos mayores de La Vara recibirán agua embotellada por corte en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzZOOVRQMFB6NVRYRjV1MGZoRG1UUVVQMDRSZmJESkI4bS13N3czUmpBbkRiRkhJZloxM0JHRENhOW9jNjI1RktleUpfYmRfOXpaZE5LTVByUmZqMFJneTZ3QV9TdGxLWWgzaG5PSENxWXFBTTd2WHJKcEF4T0Y1amZpSzAtTURScDNaWXNUNlVTYU5mNzdKVjI1ZVVSZ012cnRMblR3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T19:33:57.000Z",
+    "detectado_en": "2026-12-25T19:42:28.482Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

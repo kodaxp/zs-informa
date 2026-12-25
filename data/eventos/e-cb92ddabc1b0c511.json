@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción afecta a cerca de 10.000 personas por 12 días tras quemarse la bomba principal del APR. Como medida de emergencia se dispuso un camión aljibe y se coordinará la instalación de estanques en puntos de acopio con la Municipalidad y Suralis. Lo informó el Comité de Agua Potable Rural La Vara.",
+  "resumen_actual": "Adultos mayores de La Vara recibirán agua embotellada por corte en Puerto Montt",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -67,10 +67,26 @@
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnhkamhkWE1yN0d0aXBkSDlqUFFEZG4xa0NncWdRRW4xeGVYZ1RSdEZfYzFNVnd0WV84T2k5VEZxWEhFdkJTNHdESUlOMFBhaG5vb0FqYzlrMS1mNXB6TlNVYzNlNl9LdE1ubk9yamVuQWxNT2ZYYUs5RmFMTUVMYl9oNkZ2VTlyZXh0MTdwem1CN053c2lfd0dsU2hMZHI1WnNFLUY5M0RsLU1KRUlDZFFyZ3lXSHVQeDFPOWtvVFFuX0FkdlE?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-25T19:31:34.000Z",
+      "texto": "Corte de agua potable afecta a unas 1.600 viviendas en Puerto Montt",
+      "fuente": "La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObTdEWHM4VWtpTmw4SzRjNFZhSE9mM1NUb3JmeXphemlkQ3QtdnpTLTRCV0xVXy1oN01ZcDZTNXVjVzRoVGFRVUI2Slp5UTVreC01M3FqUlY2dkFsRDZ3dVJVdjRPZzJMVHhpNDlYcDVZQUhiQ1JaOFk2ZFNzckx3bmk3OFZZcDJudnlzNFhMT3VVZ21XVmpnN3JWWDZNRjdNdHlYX0NDYWVkbVYtQjNkaG5oejlEa0NVNTJ0SlRVY3lLcUZqdU5rellWZ2FzQnBXRm5jRHJxMzk2cWhNZGdXeW9wWjhzcW5MdVHSAYsCQVVfeXFMTzZMLXkyNDVlMEp0anRrMVNydndOT3ZUZ2JDQTJCWFZPcXhnWmYybTRLU3B3SWNPeGYtOFdNcF9Ocmt0WVA2MHVMdno2RzJHamt3VzlNRFZnMmpLSW1KN2x1TFhsempYVUNycUNwT2h0ellnRHFOQWJxenF3cW9ZNndnV3Y0T0IwN09xdXVGS1M1d1ozdUZkb3BEcmlHR3VpTXNjZ19tVk1WVWdBUFgweUZnYWZoRWNhdjJwY3VpeDNGM0dHa0JKNzgxSzVRd1lUM3REckZoYnhjTUQ0Zm9qazdqU2pWZXhYeEJCckpkcTBYbWVzZzZWdzN1NGg1N25rbjhIWXNTaHpob1dB?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-25T19:33:57.000Z",
+      "texto": "Adultos mayores de La Vara recibirán agua embotellada por corte en Puerto Montt",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzZOOVRQMFB6NVRYRjV1MGZoRG1UUVVQMDRSZmJESkI4bS13N3czUmpBbkRiRkhJZloxM0JHRENhOW9jNjI1RktleUpfYmRfOXpaZE5LTVByUmZqMFJneTZ3QV9TdGxLWWgzaG5PSENxWXFBTTd2WHJKcEF4T0Y1amZpSzAtTURScDNaWXNUNlVTYU5mNzdKVjI1ZVVSZ012cnRMblR3?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-25T10:53:37.000Z",
+  "actualizado_en": "2026-12-25T19:33:57.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }
