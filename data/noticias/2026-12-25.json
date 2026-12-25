@@ -348,5 +348,41 @@
         "titulo": "Una decena de lesionados tras colisión triple registrada en sector La Vara de Puerto Montt"
       }
     ]
+  },
+  {
+    "id": "fa315b85ec3c9086",
+    "titulo": "Abren cotización para camiones aljibe en seis comunas de Osorno",
+    "resumen": "La Delegación Presidencial Provincial de Osorno abrió el proceso de cotización para contratar camiones aljibe que distribuirán agua potable durante el primer trimestre de 2027. La convocatoria abarca 17 líneas en San Juan de la Costa, Río Negro, San Pablo, Purranque, Puyehue y Osorno. Los interesados pueden revisar los antecedentes en el portal Mercado Público.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa",
+      "puyehue",
+      "san-pablo",
+      "purranque",
+      "rio-negro",
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/abren-proceso-de-cotizacion-para-camiones-aljibe-en-seis-comunas-de-la-provincia-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T18:00:00.000Z",
+    "detectado_en": "2026-12-25T18:12:19.888Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
