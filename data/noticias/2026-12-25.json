@@ -39,5 +39,36 @@
       "alcance": 4
     },
     "duplicada_de": "d93852410250fa2c"
+  },
+  {
+    "id": "3731e31db6912c1b",
+    "titulo": "Crisis de agua potable en Puerto Montt amenaza con dejar a 6 mil personas sin suministro hasta Año Nuevo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Publimicro",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnhkamhkWE1yN0d0aXBkSDlqUFFEZG4xa0NncWdRRW4xeGVYZ1RSdEZfYzFNVnd0WV84T2k5VEZxWEhFdkJTNHdESUlOMFBhaG5vb0FqYzlrMS1mNXB6TlNVYzNlNl9LdE1ubk9yamVuQWxNT2ZYYUs5RmFMTUVMYl9oNkZ2VTlyZXh0MTdwem1CN053c2lfd0dsU2hMZHI1WnNFLUY5M0RsLU1KRUlDZFFyZ3lXSHVQeDFPOWtvVFFuX0FkdlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T10:53:37.000Z",
+    "detectado_en": "2026-12-25T11:11:33.178Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
   }
 ]

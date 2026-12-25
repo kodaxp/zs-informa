@@ -2,7 +2,7 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt, por 12 días",
+  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción del suministro afecta a cerca de 10.000 personas tras la quema de la bomba principal del APR. Como medida de emergencia se dispuso un camión aljibe y se coordinará la instalación de estanques en puntos de acopio con la Municipalidad y Suralis. Lo informó el Comité de Agua Potable Rural La Vara.",
+  "resumen_actual": "La interrupción afecta a cerca de 10.000 personas por 12 días tras quemarse la bomba principal del APR. Como medida de emergencia se dispuso un camión aljibe y se coordinará la instalación de estanques en puntos de acopio con la Municipalidad y Suralis. Lo informó el Comité de Agua Potable Rural La Vara.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -59,10 +59,18 @@
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQczJlZGpMTEstdGtLSTJaNHI2bVZtckRkRWhxMmtCMVYyZmNRdWRFbnhhaDl6c04wY0NVOUF2ZG5UdjdzYURsMkZZUVdlU3RoTWdWQlpDVUcwbmdqejdBak1TcWlVbmo3RGUxb3d0cXRoNWMyeVZDLXJjaTlRQzUtYldpaVNweTgxZGl6UEhaZFBiQWtTdmZTVEdOM1dLQzcyc2Z6ZTFFcXJwQ09YQzFFUVhSLUg2V3Fyc1BINkFxcmdNdFFwaWdIb09KeXhMaU91TDhldDRHZ3E5RmVBNzR6ekJMTmw2MU5nV181UXp5M3BFS2taX096bDBOZ25ueC1YNkFfN3NSSEVta2c?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-25T10:53:37.000Z",
+      "texto": "Crisis de agua potable en Puerto Montt amenaza con dejar a 6 mil personas sin suministro hasta Año Nuevo",
+      "fuente": "Publimicro",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnhkamhkWE1yN0d0aXBkSDlqUFFEZG4xa0NncWdRRW4xeGVYZ1RSdEZfYzFNVnd0WV84T2k5VEZxWEhFdkJTNHdESUlOMFBhaG5vb0FqYzlrMS1mNXB6TlNVYzNlNl9LdE1ubk9yamVuQWxNT2ZYYUs5RmFMTUVMYl9oNkZ2VTlyZXh0MTdwem1CN053c2lfd0dsU2hMZHI1WnNFLUY5M0RsLU1KRUlDZFFyZ3lXSHVQeDFPOWtvVFFuX0FkdlE?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-24T23:22:20.000Z",
+  "actualizado_en": "2026-12-25T10:53:37.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }
