@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Corte de luz en Puerto Montt, Puerto Varas y Frutillar el 28, 29 y 30 de diciembre",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -33,6 +33,7 @@
   ],
   "creado_en": "2026-12-24T17:08:57.000Z",
   "actualizado_en": "2026-12-24T17:08:57.000Z",
-  "fijado": true,
-  "hasta": "2026-12-31T02:59:00.000Z"
+  "fijado": false,
+  "hasta": "2026-12-31T02:59:00.000Z",
+  "finalizado_en": "2026-12-25T17:12:29.820Z"
 }

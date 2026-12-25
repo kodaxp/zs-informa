@@ -331,6 +331,22 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV0FQckk0M3BDa3drMzY0OHQ1X2lMNlZSWkN0N0ZFbWxxWnlWSE5DZGV3aDcxNzZjaEIzQjFVS0JnZjcwOWJ5OGJWNHRnOUM4Y2dqcndNdk1hSEhBS214bmFndHVaanp6YW11LUFCMVVjOHhvdC0yNy1lZzg5OWNqZ0JhOExnUi1XMms5aDVBY3FUTmdWZEFBZlpaVHhKUkJsZ1ZIZ3V6VGNTTEZIb21WdVlnck8zZFJVMFlrSVBvRWlhbXppRm9aTURJQjd3QQ?oc=5",
+        "titulo": "Choque de tres vehículos en La Vara, Puerto Montt, deja cerca de diez personas lesionadas"
+      },
+      {
+        "id": "biobio",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTUg1amhHMzRnVnpaSFMxdmEwaFBmYUJudENOb3hNNlVRNHhQT0Q4bDd3S2RvQ3VCM2ZCMTNSZ1gyU0I4UVJmWUlXM2otT2Z2SGxhdlRzNzYxcFltbW14MVQ1WW8ydUNoakg5ODNkaWFCV1VsMmNyajVWM2RqeGxTa2kzQWZ0d2tBMjEzWHZpVUhpd2xxTm1XMmc5NmlPbG44azRCUzd3NzhkRUJCVkdZa0F4TFQzUXBGb2VWcG5lc3l0QmN5SlZXdnpEa1ZnaW1ISUZldnFmM0RLdmtQOFlCXzN5RWZteFNMQzMtZzR0ejN2ZW1NckZoMEhDb2xkMGxDdVE?oc=5",
+        "titulo": "Una decena de lesionados tras colisión triple registrada en sector La Vara de Puerto Montt"
+      }
+    ]
   }
 ]
