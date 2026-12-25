@@ -70,5 +70,66 @@
       "urgencia": 5,
       "alcance": 3
     }
+  },
+  {
+    "id": "d937eb40a4a1dfa0",
+    "titulo": "CONAF suma 210 empleos de emergencia en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFJxQXB5bVctZzVHOVBEZGU4MnVPbWpEdXBtajYwTE1TcFQxUVZBXzBHeHZHd3lmMGFJY0RaVXE2ZTlwNWJwLXliMUF2VUdoMDNFSVk5bkQwUU4teHh5WWEtajVZUkJaYU1CWXFkeDJuMGxzWEREX2h2eUszT19fUHNqWFo?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T13:02:25.000Z",
+    "detectado_en": "2026-12-25T13:11:38.470Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "7bc4fe91b2f7ce92",
+    "titulo": "Puntos gratuitos para descarga de aguas grises en Chaitén y Futaleufú",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "chaiten",
+      "futaleufu"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Chiloé",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSHJ2b3Q0aHY3eU9xMWN0UERJM3RnWlBiZ1pnSFF5YUotSzJHbU9kd042ajlORGRhZzl2TW9Wa01iSlBLY2JmSzFad2hmVUJUU19NOVVkYmUxanJlNWFJbGQ3Qkk0WFlZWm1jWlBHSW9HcEFyWUdpS3RuYzBCMHMzclFvdlI0NHdCSjFNMUpLczJrUDFpVjRiT0pLb29wYldQNUZIRVZNTmRmRVZFUU51MUdJNTVmVnNsSFFvOTJacHM2VEJ5?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T13:00:01.000Z",
+    "detectado_en": "2026-12-25T13:11:38.470Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
