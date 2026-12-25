@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción afecta a 1.600 viviendas y se extenderá por varios días tras quemarse la bomba principal del APR. El municipio, Senapred y la Delegación instalaron estanques y camiones aljibe en la Ruta V-629, recomendando hervir el agua antes de beberla. Lo informó el Comité de Agua Potable Rural La Vara.",
+  "resumen_actual": "La interrupción afecta a 1.600 viviendas tras una falla en la bomba del APR. Se dispusieron camiones aljibe, estanques en la Ruta V-629 y entrega de agua embotellada a adultos mayores, la cual debe hervirse antes de beberla. Lo informó el Comité de Agua Potable Rural La Vara y el municipio.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -99,10 +99,18 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS0FwQjh4YTB4OWozSVRhN1o4cWRnUl83cnRQcGo4OUR4ZUE2Mjg1c3VVM1F4aGRRdnM0cWVXV0JpTjZEOFN1YlhrSzk5RTFjNzNnNlRpTUU0Tll4azg3TDNKcEcyZTFQUm40Ry1Lc1lYeHlZV0pkdDh4TVhtRDdjQnFWQV81bHFyVXMwTGxJUlhWVUJhTUM5S0ltTlRMNWdfd2xBb2JOQ0tSTTREQmstS2pFMGtBbjJPV2JwbXJKUk11RElJdzRaZkN3ejhrYmI3ZFpIV1Z3SWNleVlkRDFNTVlZR1nSAfgBQVVfeXFMTW1PUHhMVTMzdU1iZ29fS3h5QTl0S0V5dXVwNGJaZkhRQ2paTDBnOEJVT2JuMTBlRFh4NFlCZ0NZZGloYXU3SmZRc1RKWV9na0xDanNteUVNSTNPQXhKczlfaURnZFVPcFlxYTBtc29aSDBYSkh2VkRueGFsMFVndWlHc2dxMUVfTDNGdjk5RlNtWWd4MklfMHoyNHRkODhmM0Z2M0FObU1vb2Y5c2NETHY5Q2h1YWh4WDQ1c2p3QmktZ3hQU2lWZzF6VzJCRW9fMHNEbVI3YS1FOHc5ZGJyQkNBbUdIZlQyejdoTEswd2w5SGJjR1V1TGU?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-25T22:39:00.000Z",
+      "texto": "Corte de agua en Puerto Montt: Municipio despliega estanques y camiones",
+      "fuente": "24horas",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWhaZFhGM3pCaHBqLWg2QXJBUGZlaWNUX1g3M1BhQmVTZW9DQUw2SEFGWW5WM3BMQ2hiWlFPdURLYTdtc0N0cG1rdjlLUGdRVjEtejBsS1RydlFGcmtuM1daY0pxbUR5NGdGVy1ZQ2ZDM0NESkdubVdPNEdGeVBPUnRiUEhXNm0zU09CVXV3a3pEZ9IBlwFBVV95cUxQMUV5dHFpb0xyZ1NjXzBmUFV5U2hJN0ZoYkc0WGJocTdlcENQUnhVMHh3MkFDaVBsWTBCVThJMjQxcUdMWDlhNDFLY2xUblJueFBzTEE2TVRBRllRdHhHSUNqRE1zQjg0R2NRczE0NkJRVGE2VUE2dTdPaDlNLUZwck5ubTBDSGY4M2d6NUlfeFpKaUdhYS1R?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-25T21:11:56.000Z",
+  "actualizado_en": "2026-12-25T22:39:00.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }

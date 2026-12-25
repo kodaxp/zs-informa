@@ -727,5 +727,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "ba7dc1cc8f574cac",
+    "titulo": "Corte de agua en Puerto Montt: Municipio despliega estanques y camiones",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "24horas",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWhaZFhGM3pCaHBqLWg2QXJBUGZlaWNUX1g3M1BhQmVTZW9DQUw2SEFGWW5WM3BMQ2hiWlFPdURLYTdtc0N0cG1rdjlLUGdRVjEtejBsS1RydlFGcmtuM1daY0pxbUR5NGdGVy1ZQ2ZDM0NESkdubVdPNEdGeVBPUnRiUEhXNm0zU09CVXV3a3pEZ9IBlwFBVV95cUxQMUV5dHFpb0xyZ1NjXzBmUFV5U2hJN0ZoYkc0WGJocTdlcENQUnhVMHh3MkFDaVBsWTBCVThJMjQxcUdMWDlhNDFLY2xUblJueFBzTEE2TVRBRllRdHhHSUNqRE1zQjg0R2NRczE0NkJRVGE2VUE2dTdPaDlNLUZwck5ubTBDSGY4M2d6NUlfeFpKaUdhYS1R?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T22:39:00.000Z",
+    "detectado_en": "2026-12-25T22:52:48.658Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
