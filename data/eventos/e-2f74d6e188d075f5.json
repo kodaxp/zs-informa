@@ -2,7 +2,7 @@
   "id": "e-2f74d6e188d075f5",
   "tipo": "ruta",
   "categoria": "servicios",
-  "titulo": "Paso Cardenal Samoré habilitado para todo tipo de vehículos en Puyehue",
+  "titulo": "Tránsito restablecido en Paso Cardenal Samoré, Puyehue, hasta las 19:00",
   "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El tránsito opera en su horario habitual hasta las 19:00 horas tras una suspensión temporal por reparaciones eléctricas solicitadas por autoridades argentinas. La ruta se encuentra despejada. Informó la Delegación Presidencial Provincial de Osorno.",
+  "resumen_actual": "La ruta opera para todo tipo de vehículos tras una suspensión temporal por reparaciones eléctricas en el lado argentino. El complejo funciona en su horario habitual hasta las 19:00 horas. Informó la Delegación Presidencial Provincial de Osorno.",
   "cita_oficial": "Conducir con precaución, respetar las medidas de seguridad vigentes y planificar sus viajes con anticipación",
   "actualizaciones": [
     {
@@ -35,10 +35,18 @@
       "url": "https://www.radiosago.cl/paso-fronterizo-cardenal-samore-reabre-tras-suspension-temporal-de-sus-operaciones/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-25T16:00:01.000Z",
+      "texto": "Paso Cardenal Samoré restablece el tránsito tras suspensión temporal",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcURzNWt1MVJ0RnFaQl9wWXdBVjJHOVpNMVdPcXB1WWFFejhzVHJSS2lNWmVzWG82U0FHczYtVlhFVkdvU0laZ3R5TW9lSkpvVmQyWkpnVkoyTV9HVEFwZ2dYeWY1S3F2QVZmc2JIRUo1VlRvOFZwWHBIYjlmaW5ES0J1YVNuSlEydzlMVlpQTFJGMUM0UHdmb0FHNmxGMjROR1Nnb2ZlZEp0WnBDMUd5ZlI4TlJmdm9GSURKaDdTY3ppcGs?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-25T15:28:00.000Z",
-  "actualizado_en": "2026-12-25T15:43:03.000Z",
+  "actualizado_en": "2026-12-25T16:00:01.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-25T15:28:00.000Z"
 }
