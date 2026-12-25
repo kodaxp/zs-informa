@@ -3,7 +3,7 @@
   "tipo": "alerta",
   "categoria": "emergencias",
   "titulo": "Prohibición de baño y alerta preventiva en costas de la Región de Los Lagos",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -92,5 +92,6 @@
   ],
   "creado_en": "2026-12-23T14:53:28.000Z",
   "actualizado_en": "2026-12-24T16:53:12.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-25T17:02:11.082Z"
 }
