@@ -391,6 +391,13 @@
         "tipo": "medio",
         "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/25/retrasos-en-pagos-y-falta-de-fiscalizacion-motivan-cambios-en-contratos-de-camiones-aljibe-en-osorno.shtml",
         "titulo": "Modifican contratos de camiones aljibe en Osorno y reciben ofertas hasta el 28 de diciembre"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeTNxS2swcWs1QmRkTGltdVBJV0VoQXVYNXBqSmIzNUQ5aGFJbnAtS3dsVFlyOE9CWm1UY0VUYXlkUDVZM0p5d3AwSGpzSmk1aF9ReUgwcGJocVVHcGNValJXODJMS3NDWlRyWjR5UVhSOUdNeXpJWmJuNklzNHlsT0FyYWo0SEZaT2g1OGxZOXU0Z3RZeG9wTjJOLVphRVJZajEzV3NvdlJYSXdYa0tJd0Z0MEQyR3BEZHlfZExYR0JRMlhINWx3d1FoWl80MlBFbGN1czIwN0VmNlU?oc=5",
+        "titulo": "Osorno modifica contratos de camiones aljibe por retrasos y fiscalización"
       }
     ]
   },
@@ -585,5 +592,37 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "4a4a01d43648d8bf",
+    "titulo": "Osorno modifica contratos de camiones aljibe por retrasos y fiscalización",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Canal 9 Bío Bío Televisión",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeTNxS2swcWs1QmRkTGltdVBJV0VoQXVYNXBqSmIzNUQ5aGFJbnAtS3dsVFlyOE9CWm1UY0VUYXlkUDVZM0p5d3AwSGpzSmk1aF9ReUgwcGJocVVHcGNValJXODJMS3NDWlRyWjR5UVhSOUdNeXpJWmJuNklzNHlsT0FyYWo0SEZaT2g1OGxZOXU0Z3RZeG9wTjJOLVphRVJZajEzV3NvdlJYSXdYa0tJd0Z0MEQyR3BEZHlfZExYR0JRMlhINWx3d1FoWl80MlBFbGN1czIwN0VmNlU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T20:25:06.000Z",
+    "detectado_en": "2026-12-25T20:32:35.237Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "fa315b85ec3c9086"
   }
 ]
