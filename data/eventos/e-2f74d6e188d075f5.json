@@ -17,8 +17,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El paso fronterizo retoma su funcionamiento habitual tras la habilitación para todo tipo de vehículos. La información fue comunicada por Paislobo Prensa.",
-  "cita_oficial": null,
+  "resumen_actual": "El tránsito opera en su horario habitual hasta las 19:00 horas tras una suspensión temporal por reparaciones eléctricas solicitadas por autoridades argentinas. La ruta se encuentra despejada. Informó la Delegación Presidencial Provincial de Osorno.",
+  "cita_oficial": "Conducir con precaución, respetar las medidas de seguridad vigentes y planificar sus viajes con anticipación",
   "actualizaciones": [
     {
       "hora": "2026-12-25T15:28:00.000Z",
@@ -27,10 +27,18 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZW9YaUhCZnRRUDRPbWc0MzFIbWxVVXI0MXVpajdMX1BmTFVIX3hVTE5SUUZ4UjB5SFpUaW45Q3dzUEJXM3JnRFFId3g5QWFvME1nZ1lIaDBjODNYQlRzVlE2aUxPS25NQzRGam5weFBqdw?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-25T15:43:03.000Z",
+      "texto": "El Complejo Fronterizo Cardenal Samoré retomó el tránsito para todo tipo de vehículos tras una suspensión temporal solicitada por autoridades argentinas por reparaciones eléctricas. La ruta se encuentra despejada y opera en su horario habitual hasta las 19:00 horas. Informó la Delegación Presidencial Provincial de Osorno.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/paso-fronterizo-cardenal-samore-reabre-tras-suspension-temporal-de-sus-operaciones/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-25T15:28:00.000Z",
-  "actualizado_en": "2026-12-25T15:28:00.000Z",
+  "actualizado_en": "2026-12-25T15:43:03.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-25T15:28:00.000Z"
 }

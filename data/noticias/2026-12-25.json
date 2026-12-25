@@ -239,5 +239,36 @@
       "urgencia": 4,
       "alcance": 5
     }
+  },
+  {
+    "id": "a105d1be2b011935",
+    "titulo": "Paso Cardenal Samoré reabre tras suspensión temporal por obras eléctricas",
+    "resumen": "El Complejo Fronterizo Cardenal Samoré retomó el tránsito para todo tipo de vehículos tras una suspensión temporal solicitada por autoridades argentinas por reparaciones eléctricas. La ruta se encuentra despejada y opera en su horario habitual hasta las 19:00 horas. Informó la Delegación Presidencial Provincial de Osorno.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/paso-fronterizo-cardenal-samore-reabre-tras-suspension-temporal-de-sus-operaciones/"
+    },
+    "cita_oficial": "Conducir con precaución, respetar las medidas de seguridad vigentes y planificar sus viajes con anticipación",
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T15:43:03.000Z",
+    "detectado_en": "2026-12-25T15:52:03.954Z",
+    "vigente_desde": "2026-12-25T15:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-2f74d6e188d075f5",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 4
+    }
   }
 ]
