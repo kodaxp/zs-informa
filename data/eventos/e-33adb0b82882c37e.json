@@ -2,7 +2,7 @@
   "id": "e-33adb0b82882c37e",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Accidente múltiple en Senda Sur La Vara deja diez lesionados en Puerto Montt",
+  "titulo": "Accidente múltiple en Senda Sur La Vara, Puerto Montt",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Diez personas resultaron lesionadas tras una colisión múltiple ocurrida en el sector Senda Sur La Vara, en Puerto Montt. La información fue entregada por Paislobo Prensa.",
+  "resumen_actual": "Diez personas resultaron lesionadas en una colisión de tres vehículos menores. Bomberos liberó a una persona atrapada y cinco ambulancias del SAMU atendieron a los pacientes, mientras los ocupantes de un automóvil se retiraron del lugar, según CLG Medios.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWl0SHlFNUpmc2MtQk9hVmZhQzU1cjdiT0RURS14d3pldmNUQnk3ZDlBM2JQbEFydzU2ZFJEekFRRWFhejZQUXY0WTVuU01vV25pR09WeXZkUmsxZmNrOTlFSHpWUWlubzA5TjZjSm5Yc0d5blhzZmtoM0t6MUoxemN3?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-25T18:53:24.000Z",
+      "texto": "Diez personas resultaron involucradas en una colisión de tres vehículos menores en Senda Sur La Vara, en Puerto Montt, donde una persona quedó atrapada y fue liberada por Bomberos. Cinco ambulancias del SAMU acudieron al lugar para la atención prehospitalaria de los pacientes, mientras los ocupantes de uno de los automóviles se retiraron del lugar.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/bomberos-y-samu-desplegaron-equipos-tras-colision-en-la-vara/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-25T16:13:00.000Z",
-  "actualizado_en": "2026-12-25T16:13:00.000Z",
+  "actualizado_en": "2026-12-25T18:53:24.000Z",
   "fijado": false
 }

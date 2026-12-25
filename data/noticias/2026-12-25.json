@@ -415,5 +415,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "18eef7a3c6850256",
+    "titulo": "Diez lesionados tras colisión múltiple de vehículos en Senda Sur La Vara, Puerto Montt",
+    "resumen": "Diez personas resultaron involucradas en una colisión de tres vehículos menores en Senda Sur La Vara, en Puerto Montt, donde una persona quedó atrapada y fue liberada por Bomberos. Cinco ambulancias del SAMU acudieron al lugar para la atención prehospitalaria de los pacientes, mientras los ocupantes de uno de los automóviles se retiraron del lugar.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/bomberos-y-samu-desplegaron-equipos-tras-colision-en-la-vara/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T18:53:24.000Z",
+    "detectado_en": "2026-12-25T19:02:27.063Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-33adb0b82882c37e",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
