@@ -164,5 +164,49 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "237a6c9525412e35",
+    "titulo": "Estudiantes de Chiloé y Palena pueden postular a becas hasta el 29 de enero",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50cUxydVJvVHFoWnl6bVBFTXVxUWdMcWFXdlJMRklDcGpIb0xLYmxuVTd0R0JSaW9uQURsZXRQSnBjQXNCMkhGQWxYWk9NRFo2TVpHNTRGRU1LcG1oeHZpQWRmNGxuOG8wbmV1SzRqQzY1UQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T15:02:40.000Z",
+    "detectado_en": "2026-12-25T15:12:18.114Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2027-01-30T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
