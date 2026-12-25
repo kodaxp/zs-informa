@@ -1148,6 +1148,46 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "www.elrepuertero.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTE5sTHBDaDdqTEVmZHVES2pGeE1HeXZhcjlCYU5QRENsZElHbml2aldhLWdiR0NaaVV2MTU5UndqM2YzLTJMUWtsVXB3UV9uODRrWFNkRWtwdDhWVVBHT2gwYk9iMHdaU2RIX1lwNUduVE9BYUJLVUhTS1dwbFpILWRlOV9ZMHBTSWtlWFBndWJoeDZRcWt0QWREczFxTEVKeVJHeGd2ZEFsVmpWUTlMWVNPVnZUM2Nlb0RUY0tzM1hCT1Ezdktv?oc=5",
+        "titulo": "Corte de agua en Puerto Montt: 6 mil personas quedarían sin suministro al menos hasta Año Nuevo"
+      }
+    ]
+  },
+  {
+    "id": "1c69df093893d543",
+    "titulo": "Municipalidad publica ofertas de trabajo en Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXh2RmZYSU9Ga2ZiZGY2MVhjcmZJTDFSM1p0WGJNQ0g5YmlGcnRsZjhjUmhNeDNmdmFlZ09YTTVuTDdPd3l6Q1ljNXJhbm5xMUhZc043dThKbWl2VmdtV192ZUZBbXZqc1k2aGhlMlE2aEdjdEwzRUNKS2tpSTRNRTV5aFc4MVgyZ25JcTJ4OVBDYUtLcmdzd181cmJMMkx6QlM1cExobTJMcHFhSDVLaVZfc0lydlBaSDhtOEoxYl9nbHpi?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T01:03:59.000Z",
+    "detectado_en": "2026-12-25T01:10:20.721Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
     }
   }
 ]
