@@ -384,5 +384,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "a3911578ffa6566e",
+    "titulo": "Minvu entrega recursos para reparar viviendas dañadas por tornado en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZFNkV09yN1VBT0ZWRUhzYUZ3b1ZZSkctUmhGVTd6T3g0cDk2ZHdSZjZJbE9mTUdGeC1vYV9TamNxUDZZeGJjOG5mNldWN25fTUdrQXQzVHUwZlVaUU9NdzRNR0lIU0ZvS0NZS0RRYncwSlB2VUczVHpyUUdQWEJpZ2JuSlZSLUd6TFJpNzl2QkxjQ2M5aTh6akw2ZG9wY3VONU5tLXZSZUo?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T18:21:11.000Z",
+    "detectado_en": "2026-12-25T18:52:22.885Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
