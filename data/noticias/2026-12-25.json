@@ -1,0 +1,43 @@
+[
+  {
+    "id": "792ebc478e5f80c7",
+    "titulo": "Red asistencial de Chiloé refuerza atención para fiestas de fin de año",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWXgyNGVDRXFkblJxdUt6aGk2a2NOS0FUQTRmY01OZjZlWGxXVVIxYmVnRm9qdnBZNHd3ejVKQ3d6Z0ctNGN1dnRhOGVfcmJzSWhOY2FMODF0TEk5REtSLXo2RUtRX1J4aDYxZzU2QmNWeFp2aU5sLWtZNXBORHlVUEpGT2M2S2tUTmNROHpHaGpuVkM3X0NjeEdDRGxQZHhFRmVtZS05TUV3cVk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T10:02:41.000Z",
+    "detectado_en": "2026-12-25T10:11:23.363Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "d93852410250fa2c"
+  }
+]
