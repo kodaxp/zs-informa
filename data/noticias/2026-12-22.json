@@ -680,7 +680,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Financiero",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaTVlOGtiazZVWUIwT1JCdWx1ZFVOaTVyaVE5MmhLV0Q0UWp3anVZRnNYYjh4LVJtYUNjcGZucF9ISGZKMFJJVzFXMF9telJXSF8zWThBVDE4T1ZjU2dzazJjcENRNUludVFSdXNlVDdtcHRmNUVVbjVITFRoMjRiWk1uNEoteHhPNDdCMHlOcy1vYmcyNmd4YXgtazZIZDIzSHV6ZHNuU0tRcVp6bXBUZmE0cnB4Zi1hOVE?oc=5",
+        "titulo": "Multan a Movitex por extracción ilegal de áridos en área protegida de Ancud"
+      }
+    ]
   },
   {
     "id": "25a128890c3f316e",

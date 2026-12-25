@@ -1196,5 +1196,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "84f7a9772856e963",
+    "titulo": "Multan a Movitex por extracción ilegal de áridos en área protegida de Ancud",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Financiero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaTVlOGtiazZVWUIwT1JCdWx1ZFVOaTVyaVE5MmhLV0Q0UWp3anVZRnNYYjh4LVJtYUNjcGZucF9ISGZKMFJJVzFXMF9telJXSF8zWThBVDE4T1ZjU2dzazJjcENRNUludVFSdXNlVDdtcHRmNUVVbjVITFRoMjRiWk1uNEoteHhPNDdCMHlOcy1vYmcyNmd4YXgtazZIZDIzSHV6ZHNuU0tRcVp6bXBUZmE0cnB4Zi1hOVE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-24T15:55:00.000Z",
+    "detectado_en": "2026-12-25T02:20:29.844Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    },
+    "duplicada_de": "8d01b5b8c2dd9cfd"
   }
 ]
