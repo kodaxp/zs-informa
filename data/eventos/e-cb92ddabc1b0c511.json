@@ -2,7 +2,7 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt",
+  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt, por 12 días",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,8 +17,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Adultos mayores de La Vara recibirán agua embotellada por corte en Puerto Montt",
-  "cita_oficial": null,
+  "resumen_actual": "Cerca de 1.600 viviendas en Senda Norte, Senda Sur y La Vara siguen sin suministro tras una falla en la bomba del APR. El municipio, Senapred y la Delegación instalaron estanques y camiones aljibe en la Ruta V-629 y otros puntos, además de repartir agua embotellada a adultos mayores. El agua de estanques y camiones debe hervirse antes de beberla, según informó el Comité de Agua Potable Rural La Vara.",
+  "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
       "hora": "2026-12-24T15:18:36.000Z",
@@ -83,10 +83,18 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbzZOOVRQMFB6NVRYRjV1MGZoRG1UUVVQMDRSZmJESkI4bS13N3czUmpBbkRiRkhJZloxM0JHRENhOW9jNjI1RktleUpfYmRfOXpaZE5LTVByUmZqMFJneTZ3QV9TdGxLWWgzaG5PSENxWXFBTTd2WHJKcEF4T0Y1amZpSzAtTURScDNaWXNUNlVTYU5mNzdKVjI1ZVVSZ012cnRMblR3?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-25T20:52:59.000Z",
+      "texto": "Cerca de 1.600 viviendas en Senda Norte, Senda Sur y La Vara siguen sin suministro tras una falla en la bomba del APR. Municipio, Senapred y la Delegación instalaron estanques y camiones aljibe en la Ruta V-629 y otros puntos, además de repartir agua embotellada a adultos mayores. El agua de estanques y camiones debe hervirse antes de beberla.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/municipio-y-senapred-refuerzan-abastecimiento-ante-falla-de-agua-en-la-vara/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-25T19:33:57.000Z",
+  "actualizado_en": "2026-12-25T20:52:59.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }

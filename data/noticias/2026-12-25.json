@@ -560,7 +560,8 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "duplicada_de": "2a5eb93e0d95948e"
   },
   {
     "id": "be7e94d0136a4fd4",
@@ -624,5 +625,76 @@
       "alcance": 4
     },
     "duplicada_de": "fa315b85ec3c9086"
+  },
+  {
+    "id": "a356c1ae2f128e60",
+    "titulo": "Refuerzan abastecimiento de agua con estanques y camiones aljibe en La Vara, Puerto Montt",
+    "resumen": "Cerca de 1.600 viviendas en Senda Norte, Senda Sur y La Vara siguen sin suministro tras una falla en la bomba del APR. Municipio, Senapred y la Delegación instalaron estanques y camiones aljibe en la Ruta V-629 y otros puntos, además de repartir agua embotellada a adultos mayores. El agua de estanques y camiones debe hervirse antes de beberla.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/municipio-y-senapred-refuerzan-abastecimiento-ante-falla-de-agua-en-la-vara/"
+    },
+    "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T20:52:59.000Z",
+    "detectado_en": "2026-12-25T21:02:38.206Z",
+    "vigente_desde": "2026-12-23T18:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "2a5eb93e0d95948e",
+    "titulo": "Abren convocatoria para músicos en el Festival Voces de la Fütawillimapu en Maicolpué, San Juan de la Costa",
+    "resumen": "La Municipalidad de San Juan de la Costa convoca a músicos y agrupaciones que cultiven expresiones Mapuche Williche para el primer Festival Voces de la Fütawillimapu. El encuentro se realizará el 12 y 13 de febrero de 2027 en Maicolpué. Las bases y formularios están disponibles en el sitio web del municipio.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/san-juan-de-la-costa-convoca-a-musicos-para-festival-en-maicolpue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T20:53:16.000Z",
+    "detectado_en": "2026-12-25T21:02:38.206Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOHBOZktmRWNjb1ZuMktYV0swUXNHNlc2YWtmTHVMc1RLX1h4ZVpBR2dXbVc3WGV6ekJmM2c1VnF2eUQxaklidlZyMFNLWGEwdXNRaGM0UUlxa1VLbngzUTIwOEVrTEZhbXA4RzBUWEh3dW52T0ZJNXc2czZjUDFkLUdJSU8yUFVSWlFDMUJta3pxM0hucm05ZDdkaHNjUkRoUHpMVDRB?oc=5",
+        "titulo": "Manuel García cerrará el Festival Voces de la Fütawillimapu en Maicolpué"
+      }
+    ]
   }
 ]
