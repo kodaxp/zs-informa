@@ -1,0 +1,35 @@
+{
+  "id": "e-33adb0b82882c37e",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Accidente múltiple en Senda Sur La Vara deja diez lesionados en Puerto Montt",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-25T16:13:00.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Accidente múltiple en Senda Sur La Vara deja diez lesionados en Puerto Montt",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-25T16:13:00.000Z",
+      "texto": "Accidente múltiple en Senda Sur La Vara deja diez lesionados en Puerto Montt",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWl0SHlFNUpmc2MtQk9hVmZhQzU1cjdiT0RURS14d3pldmNUQnk3ZDlBM2JQbEFydzU2ZFJEekFRRWFhejZQUXY0WTVuU01vV25pR09WeXZkUmsxZmNrOTlFSHpWUWlubzA5TjZjSm5Yc0d5blhzZmtoM0t6MUoxemN3?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-25T16:13:00.000Z",
+  "actualizado_en": "2026-12-25T16:13:00.000Z",
+  "fijado": false
+}
