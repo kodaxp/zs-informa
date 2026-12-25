@@ -696,5 +696,36 @@
         "titulo": "Manuel García cerrará el Festival Voces de la Fütawillimapu en Maicolpué"
       }
     ]
+  },
+  {
+    "id": "90e284b99450ce58",
+    "titulo": "Corte de agua en Puerto Montt afecta a 1.600 viviendas y podría extenderse ocho días más",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "ADN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS0FwQjh4YTB4OWozSVRhN1o4cWRnUl83cnRQcGo4OUR4ZUE2Mjg1c3VVM1F4aGRRdnM0cWVXV0JpTjZEOFN1YlhrSzk5RTFjNzNnNlRpTUU0Tll4azg3TDNKcEcyZTFQUm40Ry1Lc1lYeHlZV0pkdDh4TVhtRDdjQnFWQV81bHFyVXMwTGxJUlhWVUJhTUM5S0ltTlRMNWdfd2xBb2JOQ0tSTTREQmstS2pFMGtBbjJPV2JwbXJKUk11RElJdzRaZkN3ejhrYmI3ZFpIV1Z3SWNleVlkRDFNTVlZR1nSAfgBQVVfeXFMTW1PUHhMVTMzdU1iZ29fS3h5QTl0S0V5dXVwNGJaZkhRQ2paTDBnOEJVT2JuMTBlRFh4NFlCZ0NZZGloYXU3SmZRc1RKWV9na0xDanNteUVNSTNPQXhKczlfaURnZFVPcFlxYTBtc29aSDBYSkh2VkRueGFsMFVndWlHc2dxMUVfTDNGdjk5RlNtWWd4MklfMHoyNHRkODhmM0Z2M0FObU1vb2Y5c2NETHY5Q2h1YWh4WDQ1c2p3QmktZ3hQU2lWZzF6VzJCRW9fMHNEbVI3YS1FOHc5ZGJyQkNBbUdIZlQyejdoTEswd2w5SGJjR1V1TGU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-25T21:11:56.000Z",
+    "detectado_en": "2026-12-25T21:22:45.454Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
