@@ -630,7 +630,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "La Tercera",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQUctMnJscVVqSjlaLU1xVnYtRV85bU9FMzNXMW9PNWdnNDBBWWRDMXRKcnZQcUtoR0pMZm56dlZ4SExUVENMR0plU1ptdmZBUXlIb18wd3ozc2J6N0Q4TDNYWXBkMk1VeW94cUhpX19pSnJsNHAtb0NHRURHOFdGZFV4TGtxUE5qbVRfNVNBVG1nZzU5V2k1MV84YndsSEgxOWtMVlBDOHY3ZnJtUTVPeEpmRm9KN3FBcFdFQzc4SWtxQjRHcjNhaS1pNWZUMnlrU21JREZhQ0RzWFFrQ0FiMtIBggJBVV95cUxPWlFuT05UM2EzSzlPX3lEb2pWYjZqZ3I1emY0RDdvNWIwc2xWMFMzTVFfVTlfYnNsZFJ0Zk9BaWNBcVVnWF9MeHdjY2VZbXBaekQ1cmFYcUY3NVlDY3UybzZKbjFKUWE5WGRCRkNQcVVIXzhUNlBrQ3RsRWNkMDNCSC1BNzlsOGlIaDY1bElQX1RyM1psa1Y5SnJYbXpwS2JzNDJ6WlZsOC1xVGhFMHB1RjZubGV0Nk55TGp6bG9pZzhOUmpHbEgxVkxTMXBxWEluc1FGX28za2V6ajBsQS1VMFE5UEZsQzh1bnZ6Q1k2Q3lPc3ZNbGlnUy1LUVUwenRfMVE?oc=5",
+        "titulo": "Declaran alerta amarilla en Puerto Montt por corte de agua potable que afecta a cerca de 1.600 viviendas"
+      }
+    ]
   },
   {
     "id": "c4bc5adf3afc6eb3",
