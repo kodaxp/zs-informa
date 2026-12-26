@@ -229,5 +229,49 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "dabbcb3bd61c1a98",
+    "titulo": "Proponen pasajes aéreos preferenciales para residentes de Chiloé y Palena",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2tRTmN4d1BLUW5rQ1FJamhJWTZPdXU2ajRyZ2hGRGZ2T0c3YXFQTVVJMkJfY0JqazROQ2tNTUY4UG5RMEtOc0ZoUGFlQ05JQXQ5WFp2NktOVFRQNWxoOHVZV3UtQzhJMFpMMWNXekw3al94UFViam5CanhlWksxMElyU3NoNlh1YXA5dkNJLUJJOWFXeUNPS0tYbnJKanZGLTlsTGNYdnJyQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T14:02:50.000Z",
+    "detectado_en": "2026-12-26T14:04:27.094Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
