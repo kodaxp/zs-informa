@@ -538,5 +538,36 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "63d5703be2793d8e",
+    "titulo": "Monitorean reparación en APR La Vara por corte de agua en Puerto Montt",
+    "resumen": "Autoridades realizan un despliegue en terreno para coordinar alternativas de apoyo y supervisar los trabajos de reparación del motor en la planta del APR La Vara. La medida busca restablecer el suministro esencial para los vecinos afectados por la interrupción.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/diputado-mauro-gonzalez-desplegado-en-terreno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T18:58:48.000Z",
+    "detectado_en": "2026-12-26T19:05:03.523Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

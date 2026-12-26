@@ -2,7 +2,7 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt",
+  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt, hasta Año Nuevo",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción afecta a unas 1.600 viviendas por una falla en el sistema de APR y se extendería hasta Año Nuevo. Hay estanques y camiones aljibe habilitados en la Ruta V-629, recomendando hervir el agua antes de su consumo, y se reparte agua embotellada a adultos mayores. Lo informó el Comité de Agua Potable Rural La Vara, el municipio y Senapred.",
+  "resumen_actual": "La interrupción afecta a 1.600 viviendas y unas 10.000 personas por una falla en el APR. Las autoridades instalaron estanques, camiones aljibe en la Ruta V-629 y entregan agua embotellada a adultos mayores, debiendo hervir el agua antes de beberla. Lo informó el Comité de Agua Potable Rural La Vara.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -115,10 +115,18 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd3g2ZzlMSFhza1JjZFdfXzZwN1N1Q0dfRnlqN0k5SlpOMjYtWTZGNkVVUVpJaGhxeWl5U25jVjJIUHM5UVJWb2oySG52LVdHRkpPd2ZVWVZ4eEpEZHBFWmJDNVhTY244WjJFUEFGYjB1dGx3OVpKc29CVWpSRmxhYU1rREdnRTFqYmNDUElIVDF4X3NGM1JWM1BxYV9EekJ1dFdfQjRsYVVyMHE0cmRFVGFDeWcySVdaY0o5M3J2aTVfV0tDVUZrYUR5Mmo3NnJUZlhGS3VGRllPbFNDend2V3FDd2bSAYwBQVVfeXFMTkdXbzVfbGp4cFgxam5rZUd0c3M4M1F3MG40ZXllNUxSenZqdjdHSUJHSHJoMVFqd3hCQWZLYlhsZmFwcVpfXzJQRkhfczFvenZkN04yYW9aMDBQOWFSZTBiQldsZTZzRVNMdTF0eEZVM2pmejNuZm5TYk5YOUVWS0pFVmx6bW9Ta1FabmM?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-26T18:58:48.000Z",
+      "texto": "Autoridades realizan un despliegue en terreno para coordinar alternativas de apoyo y supervisar los trabajos de reparación del motor en la planta del APR La Vara. La medida busca restablecer el suministro esencial para los vecinos afectados por la interrupción.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/diputado-mauro-gonzalez-desplegado-en-terreno/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-26T17:28:00.000Z",
+  "actualizado_en": "2026-12-26T18:58:48.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }
