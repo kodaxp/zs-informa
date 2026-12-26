@@ -2,7 +2,7 @@
   "id": "e-f5a82f85d2b1cdbe",
   "tipo": "alerta",
   "categoria": "emergencias",
-  "titulo": "Alerta amarilla en Puerto Montt por corte de agua",
+  "titulo": "Alerta Amarilla en Puerto Montt por corte de agua en La Vara y Senda Norte",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La medida afecta a La Vara, Senda Norte y Senda Sur debido a una bomba dañada que tardará unos 12 días en reemplazarse. Se dispuso reparto de agua en la Ruta V-629, calle González con Los Colonos, Las Vertientes, avenida Los Avellanos con Las Golondrinas y el comité de agua. La medida fue informada por Senapred tras un reporte de la Dirección de Obras Hidráulicas.",
+  "resumen_actual": "La medida afecta a más de 8.600 personas en La Vara, Senda Norte y Senda Sur debido a una falla en el sistema de Agua Potable Rural iniciada el 23 de diciembre, con un reemplazo de bomba que tardará unos 12 días. Se dispuso reparto de agua mediante camiones aljibes, estanques y puntos específicos en la Ruta V-629 y sectores aledaños. La información fue reportada por la Dirección de Obras Hidráulicas y Senapred.",
   "cita_oficial": "Debe hervirse antes de beberla y guardarse en recipientes limpios y con tapa",
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://clgmedios.cl/regional/senapred-activa-alerta-amarilla-mientras-puerto-montt-reemplaza-bomba-danada/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-26T21:15:54.000Z",
+      "texto": "La medida de Senapred afecta a más de 8.600 personas en los sectores de Senda Norte, Senda Sur y La Vara debido a una falla en el sistema de Agua Potable Rural iniciada el 23 de diciembre. Las autoridades coordinan la entrega de agua embotellada, camiones aljibes y estanques, mientras evalúan los tiempos de reparación del motor.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/declaran-alerta-amarilla-en-puerto-montt-por-corte-de-agua-que-afecta-a-mas-de-8-600-personas-en-sector-la-vara-y-sendas/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-26T19:18:33.000Z",
-  "actualizado_en": "2026-12-26T20:53:21.000Z",
+  "actualizado_en": "2026-12-26T21:15:54.000Z",
   "fijado": true
 }
