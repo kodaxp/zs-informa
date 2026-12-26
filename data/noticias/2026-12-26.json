@@ -1,0 +1,31 @@
+[
+  {
+    "id": "013e43648903d659",
+    "titulo": "Estudiantes de Los Lagos logran segundo y tercer lugar nacional en concurso Historias de Nuestra Tierra 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVDFVTnY5b3JKcmNwckhkVXRfZzNHV2lpT1pscWdPNTJ0UURjYlQxRmZ6MXVhdUl1N0c1aW8tNmhYYWxYMkVhSmJRMG1idVpEaXN2WnFWSXJGaUdwUEUtQURqWDRQNnE4QkoySXdWbFB0SzdsMGMwc2pYVkNTQlVLVjZHRVhsUG13d1BrbnFlak5PQmRTY2lKdXFkbXg5ZzJGMzBfUzV0bjZldU10NVdLVHdEZ3pDamJnd1pHYVlNTWdubk80QU9TeG9FSzRSN1JSLW16aVJOVzRIT3loNzVhbktBV2RNZmVDb05V0gHwAUFVX3lxTFBjNmlaWFpTVVJKUTRZbW5JaWdON0YxcXF5MUJuZDV6SVNKbU1iZHR0OTdNRnZ6UThSS3MtbWtwVEZLSFNkUlZrVUI3ZHk3SFhGNDhXQmtGNEdqWnRPaEJGanM1Qy02dGxTcGt6a2hUQmNFeTBBUWVmN0FLWlN1MWZtZWN4ZzM3dDdiVWxrbVF6TDlJR3IxaWF2TVZ6TVJBWG1kSVVQUHBlRzUtUmd1c1l1aDg3VmxxUjEybFNEU1M0M1BPUHRET3ZtZ3pRYU5CQnJNOVVLalNpR29fVkUzbHZNdVdLZ1ZRU1FfT1BNQlFwUg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T09:23:00.000Z",
+    "detectado_en": "2026-12-26T10:13:59.258Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  }
+]
