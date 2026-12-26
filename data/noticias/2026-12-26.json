@@ -475,5 +475,37 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "bf623d5c341fa023",
+    "titulo": "Delegación de Osorno abre cotizaciones para camiones aljibes",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYUhlUGo3XzlacG0xZVphR3loaEFQUDRmRDVGZGdLbnlVZjRuMS15azVSQUlWRGExNWlXcnlFZzEyQzNXLUxwcXdQUXVIbWJheVBJV1lVcElKY0RTX3B3dG9LWFBEUzljUjVraWJFUDRPTU90dXNTZ2JVbTJJQW4xRUpvTGxjRTc0d1AyOHIwTkhsRWE4cGdvcm1HRTd0Z2tRbGlxSUZURzMyTUN0WHNmTG1SSXFKQ1d3T1E2LXRnR1IwSGl5amhmdG92a0RDMlNMQUpqWjRidnBuakktcjM4?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T17:52:00.000Z",
+    "detectado_en": "2026-12-26T18:04:51.547Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "fa315b85ec3c9086"
   }
 ]
