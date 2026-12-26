@@ -886,5 +886,36 @@
       "urgencia": 5,
       "alcance": 3
     }
+  },
+  {
+    "id": "75895402c3e2d788",
+    "titulo": "Continúa la búsqueda de Cristóbal Arcos en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMlAxOThfM19vMk41WmdzQU9GWnJEQVIzNG9SS1lOTjd6VDVmQkRjT3dtTGl3M1hIUHl2YjZpTFZWYWhZbmh4UTQtLW4wd1FjR1dCSFUwUElVb29ZZGdVSTdxeGdHOVE3UXhsS0dDRTBZRGxnaXVnX0dpUnh3MzRLMFhTOGp1NEE3Nm5zay0tbVhuSGF2Y0JZLVpBNGNaRC1LbU5kYUFIUEM3UQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T22:48:00.000Z",
+    "detectado_en": "2026-12-26T23:15:21.582Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
