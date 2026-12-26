@@ -677,7 +677,7 @@
     "titulo": "Sector La Vara de Puerto Montt pasaría Año Nuevo sin agua potable tras fallo en bomba",
     "resumen": "Más de 6 mil habitantes del sector La Vara en Puerto Montt siguen sin suministro tras la quema de una bomba de agua y la reparación podría extenderse hasta enero de 2027. La comunidad depende de estanques de 500 litros mientras Senapred mantiene Alerta Amarilla y el municipio coordina puntos de abastecimiento y camiones aljibe. Lo informó BioBioChile.",
     "categoria": "servicios",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "puerto-montt"
     ],
@@ -697,8 +697,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-cb92ddabc1b0c511",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
