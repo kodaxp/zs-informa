@@ -507,5 +507,36 @@
       "alcance": 4
     },
     "duplicada_de": "fa315b85ec3c9086"
+  },
+  {
+    "id": "ca231fa3b9804211",
+    "titulo": "Corfo Los Lagos orienta a emprendedores para instrumentos de 2027",
+    "resumen": "Corfo Los Lagos entregará orientación a emprendedores de la región mediante redes sociales, oficinas y Microsoft Teams, tras financiar 45 de más de 500 postulaciones este año. La institución pondrá a disposición su parrilla de instrumentos para 2027 entre la primera y segunda quincena de febrero, incluyendo programas como Semilla Inicia. La información fue dada a conocer por el director regional, Víctor Sánchez Redlich.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "palena"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/corfo-los-lagos-orientara-a-emprendedores-y-prepara-instrumentos-para-2027/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T18:52:59.000Z",
+    "detectado_en": "2026-12-26T18:55:14.507Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
