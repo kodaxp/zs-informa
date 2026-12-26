@@ -1,0 +1,35 @@
+{
+  "id": "e-f5a82f85d2b1cdbe",
+  "tipo": "alerta",
+  "categoria": "emergencias",
+  "titulo": "Senapred declara alerta amarilla en Puerto Montt por corte de agua",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-26T19:18:33.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La medida afecta a los habitantes de la comuna. Senapred informó la decisión.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-26T19:18:33.000Z",
+      "texto": "Senapred declara Alerta Amarilla en Puerto Montt por corte de agua",
+      "fuente": "VLN Radio",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSWhLR3lxMGRoamJaM1JnbzNmQ1lmWnM5OFhFcmpDZmZsV3piVGZCYW15aUltV3FCd1lyRGhaU3JWdTBQeXNVVURTZDV4bkxmY0tNZUhuOGJEYkFjUE9JZldyTVkxRVduRXdWSWloUmRqMERieHlQbDhGRjI2ckhGZmVocDVmOUJ2Tm8zRHBhanVLSnZyRV9nOENCWFRqdEVZSGF0V3R4Q1J0bzdEbnVpcW5LbjljQ2VnWFFHZ28yS2dmUExCREJLdzVQSzFIZS0tWDNRWDdTY3NuRDNPbFFCNDhqblNrZDh6NGg1Qm9jRDVXUGV2VThyYTBSQzZJSnpVelJfOGQwSHNrLWZuUHJ3ZGgzVFpjT0xJ?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-26T19:18:33.000Z",
+  "actualizado_en": "2026-12-26T19:18:33.000Z",
+  "fijado": true
+}
