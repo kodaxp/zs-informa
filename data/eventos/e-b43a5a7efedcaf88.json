@@ -1,0 +1,35 @@
+{
+  "id": "e-b43a5a7efedcaf88",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Colisión de Bomberos en Rahue Bajo, Osorno",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-26T12:06:00.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Un carro de Bomberos protagoniza una colisión en el sector de Rahue Bajo en la comuna de Osorno. El hecho fue informado por Paislobo Prensa.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-26T12:06:00.000Z",
+      "texto": "Bomberos colisiona en Rahue Bajo, Osorno",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOazJfZkVDLU9BUjdvdk1vYTkyR0lHR2M3SENkSkhtMTR6U2VPOTdwY3ktN0JlLUMwdFJDQ1ppMkdBeVNhRDJhQUIyTG9UVHA4Nnh0RnMtVFllZWRKSFJhUC1Oc0d6X1RsZG50ZUxDX0tIRDk1c3hTSHlUaHhjZ0prRHRn?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-26T12:06:00.000Z",
+  "actualizado_en": "2026-12-26T12:06:00.000Z",
+  "fijado": false
+}
