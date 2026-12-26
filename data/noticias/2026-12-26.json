@@ -444,5 +444,36 @@
         "titulo": "Fiesta costumbrista Sabores y Tradiciones de Los Radales en Frutillar"
       }
     ]
+  },
+  {
+    "id": "708e678c783aeb10",
+    "titulo": "Instalan abastecimiento suplementario de agua potable en Puerto Montt tras falla",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd3g2ZzlMSFhza1JjZFdfXzZwN1N1Q0dfRnlqN0k5SlpOMjYtWTZGNkVVUVpJaGhxeWl5U25jVjJIUHM5UVJWb2oySG52LVdHRkpPd2ZVWVZ4eEpEZHBFWmJDNVhTY244WjJFUEFGYjB1dGx3OVpKc29CVWpSRmxhYU1rREdnRTFqYmNDUElIVDF4X3NGM1JWM1BxYV9EekJ1dFdfQjRsYVVyMHE0cmRFVGFDeWcySVdaY0o5M3J2aTVfV0tDVUZrYUR5Mmo3NnJUZlhGS3VGRllPbFNDend2V3FDd2bSAYwBQVVfeXFMTkdXbzVfbGp4cFgxam5rZUd0c3M4M1F3MG40ZXllNUxSenZqdjdHSUJHSHJoMVFqd3hCQWZLYlhsZmFwcVpfXzJQRkhfczFvenZkN04yYW9aMDBQOWFSZTBiQldsZTZzRVNMdTF0eEZVM2pmejNuZm5TYk5YOUVWS0pFVmx6bW9Ta1FabmM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T17:28:00.000Z",
+    "detectado_en": "2026-12-26T17:44:48.199Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
