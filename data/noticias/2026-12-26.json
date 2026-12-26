@@ -304,5 +304,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "768afc4da3098090",
+    "titulo": "Unidad de Bomberos sufre colisión de alta energía en Osorno",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcUw1aTFhRUxjQ2dXSDlkOU9DNHhBSVUzZm9RMUNTYmNGM0gwTmUxX1BXXzNNaE5iTGFJcjFrQVhkaGhkSmh4WG9La05DZC0xQ0NxRy1fM3FCNGQ3Mmtmb3lvVkRWZ0F4bjlCMDNRMUg0VjVTMHZ3RFl4SWtaSVAyNDYwZGV6LVRjZlpGcUwzVVVlVXZNS05uTVRwNEJWX2VHNlhtSUZtWXVpQTFycmRZMGJmeWh6Ui10QmhiZHR5NWlrSTUwcU42bDl3WDJxTWQwTlRkMV9LXzdhQTRy?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T13:30:00.000Z",
+    "detectado_en": "2026-12-26T15:04:32.290Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-b43a5a7efedcaf88",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]

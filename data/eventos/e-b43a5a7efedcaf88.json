@@ -2,7 +2,7 @@
   "id": "e-b43a5a7efedcaf88",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Colisión de unidad de Bomberos en Rahue Bajo, Osorno",
+  "titulo": "Colisión de Bomberos en Rahue Bajo, Osorno",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Una unidad de rescate colisionó en avenida República con calle Victoria mientras se dirigía a otra emergencia. No se registraron voluntarios lesionados ni ocupantes del vehículo particular afectados. El procedimiento fue adoptado por Carabineros según informó Soy de Osorno.",
+  "resumen_actual": "Una unidad de rescate colisionó en avenida República con calle Victoria mientras se dirigía a otro procedimiento. Ningún voluntario resultó lesionado y los ocupantes del vehículo particular rechazaron atención médica. El procedimiento fue adoptado por Carabineros.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -39,9 +39,17 @@
       "url": "https://soydeosorno.cl/2026/12/26/carro-de-bomberos-protagoniza-colision-mientras-acudia-a-una-emergencia-vehicular-en-osorno/",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-26T13:30:00.000Z",
+      "texto": "Unidad de Bomberos sufre colisión de alta energía en Osorno",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcUw1aTFhRUxjQ2dXSDlkOU9DNHhBSVUzZm9RMUNTYmNGM0gwTmUxX1BXXzNNaE5iTGFJcjFrQVhkaGhkSmh4WG9La05DZC0xQ0NxRy1fM3FCNGQ3Mmtmb3lvVkRWZ0F4bjlCMDNRMUg0VjVTMHZ3RFl4SWtaSVAyNDYwZGV6LVRjZlpGcUwzVVVlVXZNS05uTVRwNEJWX2VHNlhtSUZtWXVpQTFycmRZMGJmeWh6Ui10QmhiZHR5NWlrSTUwcU42bDl3WDJxTWQwTlRkMV9LXzdhQTRy?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-26T12:06:00.000Z",
-  "actualizado_en": "2026-12-26T12:57:14.000Z",
+  "actualizado_en": "2026-12-26T13:30:00.000Z",
   "fijado": true
 }
