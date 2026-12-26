@@ -90,5 +90,68 @@
       "alcance": 2
     },
     "duplicada_de": "2a5eb93e0d95948e"
+  },
+  {
+    "id": "a6270f381bf76542",
+    "titulo": "Carro de Bomberos choca en avenida República durante emergencia en Osorno",
+    "resumen": "Una unidad de rescate de Bomberos protagonizó una colisión de alta energía en avenida República con calle Victoria mientras se dirigía a un accidente previo en Osorno. Ningún voluntario resultó lesionado y los ocupantes del vehículo particular rechazaron atención médica. El procedimiento fue adoptado por Carabineros.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/26/carro-de-bomberos-protagoniza-colision-mientras-acudia-a-una-emergencia-vehicular-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T12:57:14.000Z",
+    "detectado_en": "2026-12-26T13:04:18.923Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-b43a5a7efedcaf88",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "2b078db011f6ee3f",
+    "titulo": "Modifican contratos de camiones aljibe en Osorno por deficiencias",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Publimicro",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNREJZdnUzcXdtSGNScWY3d3JwMHVoWHRUckFrc3hOcXZYWW5IU0dQaEhDLUpDZE53OGpJc29LRi1OWUUzYkpkUEVCd0gzMXIybWp4Z0h6RlAyNHpxbEk4OS1fU0c4OFpEVERWRDVZLTZLRzc0Z0t0MENTLVlYX1lLNWVmQmRvLVB2LV9XNllrMFdqN285aFllY005NXhwVE1aREZlbEtLbkkxSUQtMXlFMWZVRXd6TjFMZy0za0YxQ2NaOVctamxLTU5vZzlPUjNEdDdHQXRDLUI?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T12:52:53.000Z",
+    "detectado_en": "2026-12-26T13:04:18.923Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "fa315b85ec3c9086"
   }
 ]

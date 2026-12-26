@@ -2,13 +2,17 @@
   "id": "e-b43a5a7efedcaf88",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Colisión de Bomberos en Rahue Bajo, Osorno",
+  "titulo": "Colisión de unidad de Bomberos en Rahue Bajo, Osorno",
   "estado": "en_curso",
-  "nivel": "medio",
+  "nivel": "alto",
   "historial_nivel": [
     {
       "nivel": "medio",
       "desde": "2026-12-26T12:06:00.000Z"
+    },
+    {
+      "nivel": "alto",
+      "desde": "2026-12-26T12:57:14.000Z"
     }
   ],
   "comunas": [
@@ -17,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Un carro de Bomberos protagoniza una colisión en el sector de Rahue Bajo en la comuna de Osorno. El hecho fue informado por Paislobo Prensa.",
+  "resumen_actual": "Una unidad de rescate colisionó en avenida República con calle Victoria mientras se dirigía a otra emergencia. No se registraron voluntarios lesionados ni ocupantes del vehículo particular afectados. El procedimiento fue adoptado por Carabineros según informó Soy de Osorno.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +31,17 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOazJfZkVDLU9BUjdvdk1vYTkyR0lHR2M3SENkSkhtMTR6U2VPOTdwY3ktN0JlLUMwdFJDQ1ppMkdBeVNhRDJhQUIyTG9UVHA4Nnh0RnMtVFllZWRKSFJhUC1Oc0d6X1RsZG50ZUxDX0tIRDk1c3hTSHlUaHhjZ0prRHRn?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-26T12:57:14.000Z",
+      "texto": "Una unidad de rescate de Bomberos protagonizó una colisión de alta energía en avenida República con calle Victoria mientras se dirigía a un accidente previo en Osorno. Ningún voluntario resultó lesionado y los ocupantes del vehículo particular rechazaron atención médica. El procedimiento fue adoptado por Carabineros.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/26/carro-de-bomberos-protagoniza-colision-mientras-acudia-a-una-emergencia-vehicular-en-osorno/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-26T12:06:00.000Z",
-  "actualizado_en": "2026-12-26T12:06:00.000Z",
-  "fijado": false
+  "actualizado_en": "2026-12-26T12:57:14.000Z",
+  "fijado": true
 }
