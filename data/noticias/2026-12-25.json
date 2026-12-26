@@ -659,8 +659,8 @@
   },
   {
     "id": "2a5eb93e0d95948e",
-    "titulo": "Abren convocatoria para músicos en el Festival Voces de la Fütawillimapu en Maicolpué, San Juan de la Costa",
-    "resumen": "La Municipalidad de San Juan de la Costa convoca a músicos y agrupaciones que cultiven expresiones Mapuche Williche para el primer Festival Voces de la Fütawillimapu. El encuentro se realizará el 12 y 13 de febrero de 2027 en Maicolpué. Las bases y formularios están disponibles en el sitio web del municipio.",
+    "titulo": "Convocatoria para músicos en Maicolpué, San Juan de la Costa, hasta el 13 de febrero",
+    "resumen": "La convocatoria está dirigida a músicos y agrupaciones que cultiven expresiones Mapuche Williche para el primer Festival Voces de la Fütawillimapu. El evento se realizará el 12 y 13 de febrero de 2027 e incluirá competencias en música ancestral y fusión. Las bases y formularios están disponibles en el sitio web de la Municipalidad de San Juan de la Costa.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -694,6 +694,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOHBOZktmRWNjb1ZuMktYV0swUXNHNlc2YWtmTHVMc1RLX1h4ZVpBR2dXbVc3WGV6ekJmM2c1VnF2eUQxaklidlZyMFNLWGEwdXNRaGM0UUlxa1VLbngzUTIwOEVrTEZhbXA4RzBUWEh3dW52T0ZJNXc2czZjUDFkLUdJSU8yUFVSWlFDMUJta3pxM0hucm05ZDdkaHNjUkRoUHpMVDRB?oc=5",
         "titulo": "Manuel García cerrará el Festival Voces de la Fütawillimapu en Maicolpué"
+      },
+      {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/26/san-juan-de-la-costa-lanza-el-primer-festival-voces-de-la-futawillimapu-un-encuentro-para-poner-en-valor-la-musica-mapuche-williche/",
+        "titulo": "Lanzan el Primer Festival Voces de la Fütawillimapu en Maicolpué, San Juan de la Costa"
       }
     ]
   },

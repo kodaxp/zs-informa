@@ -58,5 +58,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "82ec7cfeca24773e",
+    "titulo": "Lanzan el Primer Festival Voces de la Fütawillimapu en Maicolpué, San Juan de la Costa",
+    "resumen": "El municipio de San Juan de la Costa realizó el lanzamiento oficial del Primer Festival Voces de la Fütawillimapu, que se realizará el viernes 12 y sábado 13 de febrero en Maicolpué. El certamen contará con competencias en música Mapuche Williche ancestral y fusión. Las bases y detalles de la convocatoria están disponibles en el sitio web oficial del municipio.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/26/san-juan-de-la-costa-lanza-el-primer-festival-voces-de-la-futawillimapu-un-encuentro-para-poner-en-valor-la-musica-mapuche-williche/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T12:54:22.000Z",
+    "detectado_en": "2026-12-26T12:54:28.710Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "2a5eb93e0d95948e"
   }
 ]
