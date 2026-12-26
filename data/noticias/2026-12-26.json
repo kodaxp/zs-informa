@@ -335,5 +335,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "8890de072fa34b8d",
+    "titulo": "Licitan construcción de patinódromo en Achao, Quinchao, por $336 millones",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT2pIUW13OXJOVHgtMlRfbFpoTTc0eFdxbkFwTlVCOHM2NUxUREUtQUNCeU1sN0N3bVNldWlOQUtxakFiVzdfd3JSRXhfWTE3YlRhZVg5dVhqa1pwMExrdVZlcnl6WjEtVjlWNTBINHRzV3pmejFEY2NwMWVaMnlPa1EyYWRyQ1NpQ3RlRWFJQWItdzIwejlsbDV3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T16:02:39.000Z",
+    "detectado_en": "2026-12-26T16:04:35.062Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
