@@ -855,5 +855,36 @@
       "urgencia": 5,
       "alcance": 3
     }
+  },
+  {
+    "id": "adf5382242adf847",
+    "titulo": "Puerto Montt: miles de vecinos permanecen sin agua potable",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "estapasando.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFYyaWNOZVYwcEpLQlliRHp3TF83bEg2NFlCd29kbXk2VTNVY3pjTnVqX3d0eGtSREh4b3A3NlVSaHVLVlVIVVEzUkp5bGFVWU5xeXROakpfbU1LNENhWVhDYTJXNEx2cklRZ3lvUjR3cXJhdlcxQlVCMW13SlowWUtEbmFjd1JlcENZMTdMZnNhdmFh?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T22:19:23.000Z",
+    "detectado_en": "2026-12-26T22:25:15.210Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
   }
 ]
