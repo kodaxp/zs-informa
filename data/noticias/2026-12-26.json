@@ -191,5 +191,43 @@
       "alcance": 4
     },
     "duplicada_de": "fa315b85ec3c9086"
+  },
+  {
+    "id": "26faa7c8b94e91eb",
+    "titulo": "CONAF suma 210 cupos de empleo en Los Lagos para prevenir incendios forestales",
+    "resumen": "CONAF incorporó 210 cupos de empleo en la Región de Los Lagos para ejecutar labores de prevención de incendios forestales, construcción de cortafuegos y reducción de material combustible. El programa prioriza ocho comunas, incluyendo Osorno, Puerto Montt, Puerto Varas, Calbuco, Ancud, Castro, Chonchi y Dalcahue.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "puerto-montt",
+      "puerto-varas",
+      "calbuco",
+      "ancud",
+      "castro",
+      "chonchi",
+      "dalcahue"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/26/conaf-suma-210-cupos-de-empleo-en-los-lagos-para-prevenir-incendios-forestales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T13:49:26.000Z",
+    "detectado_en": "2026-12-26T13:54:22.260Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
