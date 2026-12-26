@@ -69,7 +69,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Teletrece",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVHJpUy1SOTJkb2xJWjU0YURITm1yN0hwNU5SRW40UnhzU2loMHhndU9Fdm9CR0VUN3IwTEY0NkNvNmh4SHNpek8tdVN3WHVXUkROYzc4ZWtMLXBYbHE2RzFyNkVDWkRGczBEcU9FQVRZd1N4c1laaHV2RjBLOXVuaHZoT0VuYzlnN3ZKZmF6ODdYWldKcGlWUjdQRVJZMlNpQU51d29PbFl6V19WSFMwNG5oY2ZpM0ZUeGNMVTQ0TjR2SWhZ?oc=5",
+        "titulo": "Más de 8.600 personas llevan tres días sin agua potable en Puerto Montt: Corte podría extenderse hasta 12 días"
+      }
+    ]
   },
   {
     "id": "d937eb40a4a1dfa0",

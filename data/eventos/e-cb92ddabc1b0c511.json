@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción afecta a unas 1.600 viviendas y se extenderá por varios días tras una falla en la bomba del APR. Se instalaron estanques, camiones aljibe en la Ruta V-629 y se entrega agua embotellada a adultos mayores, debiendo hervir el recurso antes de beberlo. Así lo informaron el Comité de Agua Potable Rural La Vara, el municipio y Senapred.",
+  "resumen_actual": "Más de 6 mil habitantes del sector La Vara en Puerto Montt siguen sin suministro tras la quema de una bomba de agua y la reparación podría extenderse hasta enero de 2027. La comunidad depende de estanques de 500 litros mientras Senapred mantiene Alerta Amarilla y el municipio coordina puntos de abastecimiento y camiones aljibe. Lo informó BioBioChile.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -131,10 +131,18 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2Z4RUZ3SkFmNWo0MUFDcWZiRXlKWGJIV3NrZ2l5aFIxSFlCRVdwWjA1ZlRBMlltR2hWMzVnMFBMQ1JaenpOczJIemo2c2o0eERFWTJPb3JGRmc3Umx0UUxHZ1pLNFliMFotOGZuME9CNVpCeTc0RFVMVWRIUmIyRWtkUW9CSVV3Vl9rN19pUldCR2FOM05hTjZtTW94aXFTV01HaGdkY19Ld0cyMVdrVzZHRQ?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-26T20:04:18.000Z",
+      "texto": "Más de 6 mil habitantes del sector La Vara en Puerto Montt siguen sin suministro tras la quema de una bomba de agua y la reparación podría extenderse hasta enero de 2027. La comunidad depende de estanques de 500 litros mientras Senapred mantiene Alerta Amarilla y el municipio coordina puntos de abastecimiento y camiones aljibe. Lo informó BioBioChile.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/26/al-igual-que-en-navidad-sector-de-puerto-montt-pasaria-ano-nuevo-sin-agua-potable-tras-fallo-en-bomba.shtml",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-26T19:05:37.000Z",
+  "actualizado_en": "2026-12-26T20:04:18.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }
