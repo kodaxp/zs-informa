@@ -153,5 +153,43 @@
       "alcance": 4
     },
     "duplicada_de": "fa315b85ec3c9086"
+  },
+  {
+    "id": "87e1159e93dd89cf",
+    "titulo": "Nuevo proceso de licitación de camiones aljibe en la provincia de Osorno",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puyehue",
+      "rio-negro",
+      "san-pablo",
+      "san-juan-de-la-costa",
+      "purranque",
+      "puerto-octay"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbnBuLWhPU0VoVkNEZ2Zfb2YyMDhEdkswbFgwWDN3QkZqMWhBVVEwUnBpV09Gc1dVdUVweVc4ZHJPelhXUmFOeGZHRDZfZHNCSFVkZFYxdzRSODFDVHVHWVhpY0JTb0YzVXgtQWQzdTN6M0NtYzVGN2FJRHFPcHdPVGQ5S09kaGpUR1psakpWN0tEZHo1QUdmSnU5a2JnRGJRVnUxakt6ZjFxamFXQ1FJdUVjSnJpcGdpRXNOZ0h1eXRsYU91Zkszdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T13:36:47.000Z",
+    "detectado_en": "2026-12-26T13:44:25.421Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "fa315b85ec3c9086"
   }
 ]
