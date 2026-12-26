@@ -824,5 +824,36 @@
         "titulo": "Corte de agua en Puerto Montt afecta a más de 8.600 personas y podría extenderse por 12 días"
       }
     ]
+  },
+  {
+    "id": "93da5805df4ea1a6",
+    "titulo": "Alerta Amarilla en Puerto Montt por corte de agua que afecta a más de 8 mil personas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "ADN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVUJ0dVpRTVl2V2x3YzZjdmZHc25nd3BrR2pVLW96UlVaMHQxMzZnSjdMS2p4NTF4Wi0xUDFqWlVERXJDZGVqWTA3MmRNY2w3MVJ6ZnNITGc1cjRDR0NITjAyN2JsWGlpVmoyOWYxSXZudE1ZTEU1cTFIbWpGOEdfYUlXUmEteUViSTgtYnZMX0FBT3lMX1lhbGxTa2xJT1Fka1JIRVQtaVRyd29BUlJyeEdKRWxnZTRtbEZvNE9hU3RiSFAyU0lqWDVvOFHSAeABQVVfeXFMTTRFSmRXUlFYZ2lZUEV3VXJOSy1uWGVhVThFQTFCS1V3bDZJRW5ZRW40Ti1DNHAzM29lYkpZdGJ0UlJtSjAwam54MFpoUnJMdy1KeXd1b3l4b0phNFpGeFVQMDYyZ3RneDNENW5KLW1BUTNITXNhT1J3V2tHRVp6ZVQ0d0VNTmp4TTZTbExHQWFGVjBscXVfUTlKWUw1VXZVWG9UTEhTMHdyTHh5dkh0cmMzbGJfSjMxc0tVWTRKcXB6YXZfWGJ4UkFtMkllMGlzTmdoVEZiU2tmNVJKaU5SUHg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T21:37:24.000Z",
+    "detectado_en": "2026-12-26T21:45:06.913Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
   }
 ]

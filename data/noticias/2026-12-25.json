@@ -247,7 +247,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 5
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Notitdf",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNy05MUxXZGJhRUktN3VJUmJhT2N0MFlvMFpSWlUxV2h3dU1UUnJ6bGtnUDNVLWVmMEluTTk1aVVGSDJwdUtDT2FFQTUtNy00UXlsdElDVlFlMXhNWUc0dy1DbGFUOHI2VnRhd09GNmJXcGhZSXE3aWdPRjRKZjZaMDRzYUpfTk1SdjQ5Nk9uWWo2WXd5?oc=5",
+        "titulo": "Vialidad de Chile despejó lado argentino del Paso Cardenal Samoré"
+      }
+    ]
   },
   {
     "id": "a105d1be2b011935",
