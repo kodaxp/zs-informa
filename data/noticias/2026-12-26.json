@@ -303,7 +303,8 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "duplicada_de": "ce4f82869e84cce8"
   },
   {
     "id": "768afc4da3098090",
@@ -366,5 +367,82 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "75078346db9bd793",
+    "titulo": "Plazo hasta el 28 de diciembre para cotizar licitación de camiones aljibe en Osorno",
+    "resumen": "La Delegación Presidencial Provincial modificó las bases de contratación para camiones aljibe que operarán de enero a marzo de 2027 en seis comunas de la provincia. El nuevo esquema incorpora tecnología de control y abarca 17 líneas de operación. Las ofertas en Mercado Público vencen este lunes 28 de diciembre.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "san-juan-de-la-costa",
+      "rio-negro",
+      "san-pablo",
+      "purranque",
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/delegacion-ajusta-contratos-y-refuerza-controles-para-repartir-agua-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T16:52:58.000Z",
+    "detectado_en": "2026-12-26T16:54:43.743Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2026-12-29T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "fa315b85ec3c9086"
+  },
+  {
+    "id": "ce4f82869e84cce8",
+    "titulo": "Inauguran hoy fiesta costumbrista Sabores y Tradiciones de Los Radales en Frutillar",
+    "resumen": "La actividad se realizará los días 26 y 27 de diciembre en el sector Los Radales, en el kilómetro 4 de la ruta V-120. La inauguración oficial está programada para las 18:00 horas del sábado y la entrada es abierta para la comunidad.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/sabores-y-tradiciones-de-los-radales-abrira-el-circuito-de-fiestas-costumbristas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T16:54:32.000Z",
+    "detectado_en": "2026-12-26T16:54:43.743Z",
+    "vigente_desde": "2026-12-26T18:00:00.000Z",
+    "vigente_hasta": "2026-12-28T01:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBnLWxVc1dPY3lNWFUxempwR2xUN1lPUTFCbTlyNDlMMFkzSjF2TUhnNk1uTU00cWs5S0lPc3k2NnlBZi1nSGR5MmNwaVl3MUFyaXc?oc=5",
+        "titulo": "Fiesta costumbrista Sabores y Tradiciones de Los Radales en Frutillar"
+      }
+    ]
   }
 ]
