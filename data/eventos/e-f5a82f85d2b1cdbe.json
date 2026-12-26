@@ -2,7 +2,7 @@
   "id": "e-f5a82f85d2b1cdbe",
   "tipo": "alerta",
   "categoria": "emergencias",
-  "titulo": "Senapred declara alerta amarilla en Puerto Montt por corte de agua",
+  "titulo": "Alerta amarilla en Puerto Montt por corte de agua",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,8 +17,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La medida afecta a los habitantes de la comuna. Senapred informó la decisión.",
-  "cita_oficial": null,
+  "resumen_actual": "La medida afecta a La Vara, Senda Norte y Senda Sur debido a una bomba dañada que tardará unos 12 días en reemplazarse. Se dispuso reparto de agua en la Ruta V-629, calle González con Los Colonos, Las Vertientes, avenida Los Avellanos con Las Golondrinas y el comité de agua. La medida fue informada por Senapred tras un reporte de la Dirección de Obras Hidráulicas.",
+  "cita_oficial": "Debe hervirse antes de beberla y guardarse en recipientes limpios y con tapa",
   "actualizaciones": [
     {
       "hora": "2026-12-26T19:18:33.000Z",
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSWhLR3lxMGRoamJaM1JnbzNmQ1lmWnM5OFhFcmpDZmZsV3piVGZCYW15aUltV3FCd1lyRGhaU3JWdTBQeXNVVURTZDV4bkxmY0tNZUhuOGJEYkFjUE9JZldyTVkxRVduRXdWSWloUmRqMERieHlQbDhGRjI2ckhGZmVocDVmOUJ2Tm8zRHBhanVLSnZyRV9nOENCWFRqdEVZSGF0V3R4Q1J0bzdEbnVpcW5LbjljQ2VnWFFHZ28yS2dmUExCREJLdzVQSzFIZS0tWDNRWDdTY3NuRDNPbFFCNDhqblNrZDh6NGg1Qm9jRDVXUGV2VThyYTBSQzZJSnpVelJfOGQwSHNrLWZuUHJ3ZGgzVFpjT0xJ?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-26T20:53:21.000Z",
+      "texto": "Senapred declaró Alerta Amarilla en Puerto Montt por el corte de agua que afecta a La Vara, Senda Norte y Senda Sur debido a una bomba dañada que tardará unos 12 días en reemplazarse. Se dispuso reparto de agua en la Ruta V-629, calle González con Los Colonos, Las Vertientes, avenida Los Avellanos con Las Golondrinas y el comité de agua. La medida fue informada tras un reporte de la Dirección de Obras Hidráulicas.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/senapred-activa-alerta-amarilla-mientras-puerto-montt-reemplaza-bomba-danada/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-26T19:18:33.000Z",
-  "actualizado_en": "2026-12-26T19:18:33.000Z",
+  "actualizado_en": "2026-12-26T20:53:21.000Z",
   "fijado": true
 }

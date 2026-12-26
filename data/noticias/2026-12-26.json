@@ -272,7 +272,8 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "duplicada_de": "612d85f627bec099"
   },
   {
     "id": "dc728c7cc9188872",
@@ -702,5 +703,86 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "cb4f511e730c8bcd",
+    "titulo": "Alerta Amarilla en Puerto Montt por corte de agua en La Vara y Senda Sur",
+    "resumen": "Senapred declaró Alerta Amarilla en Puerto Montt por el corte de agua que afecta a La Vara, Senda Norte y Senda Sur debido a una bomba dañada que tardará unos 12 días en reemplazarse. Se dispuso reparto de agua en la Ruta V-629, calle González con Los Colonos, Las Vertientes, avenida Los Avellanos con Las Golondrinas y el comité de agua. La medida fue informada tras un reporte de la Dirección de Obras Hidráulicas.",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/senapred-activa-alerta-amarilla-mientras-puerto-montt-reemplaza-bomba-danada/"
+    },
+    "cita_oficial": "Debe hervirse antes de beberla y guardarse en recipientes limpios y con tapa",
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T20:53:21.000Z",
+    "detectado_en": "2026-12-26T20:55:11.182Z",
+    "vigente_desde": "2026-12-26T20:53:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-f5a82f85d2b1cdbe",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "612d85f627bec099",
+    "titulo": "Proyectos de ley proponen cupos y tarifas preferenciales en vuelos por salud y duelo",
+    "resumen": "Dos iniciativas ingresadas al Senado proponen cupos reservados y tarifas rebajadas en vuelos nacionales por motivos de salud y fallecimiento de familiares para residentes de Chiloé, Palena y otras zonas extremas. Las propuestas contemplan reservar el 10% de los asientos para traslados médicos con tarifa preferencial y al menos dos asientos con un 40% de descuento por duelo. Los proyectos se encuentran en su primer trámite constitucional y aún no están vigentes.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "palena",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/senado-recibe-iniciativas-para-reservar-vuelos-por-salud-y-duelo/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-26T20:52:59.000Z",
+    "detectado_en": "2026-12-26T20:55:11.182Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2tRTmN4d1BLUW5rQ1FJamhJWTZPdXU2ajRyZ2hGRGZ2T0c3YXFQTVVJMkJfY0JqazROQ2tNTUY4UG5RMEtOc0ZoUGFlQ05JQXQ5WFp2NktOVFRQNWxoOHVZV3UtQzhJMFpMMWNXekw3al94UFViam5CanhlWksxMElyU3NoNlh1YXA5dkNJLUJJOWFXeUNPS0tYbnJKanZGLTlsTGNYdnJyQQ?oc=5",
+        "titulo": "Proponen pasajes aéreos preferenciales para residentes de Chiloé y Palena"
+      }
+    ]
   }
 ]
