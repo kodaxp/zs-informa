@@ -854,7 +854,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Publimicro",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUFZ2b0VCZGQ1b09iM29vQnZCUk9CWE42Q0xCRF8zaE45aXljR21sNmdvOE9nRVJuZmNfZ0tYT3JfZ2hSdk8wcjZGZEFnRFdPRDBmTnBhTGg5VmRSYUhkTnI5bUJaWDdoelcwTzVaTEE4UUk5SVJTMGdwY08zZnJDWGlOSFg1aWo4UmV2WG9TaFl0WGlGb2xHd0Jkd0hIeGtlblZFUlFFaFhTVGFBQkhhTVpHajNUR2QtVVg5Ym1rU2hlR2s?oc=5",
+        "titulo": "Declaran Alerta Amarilla en Puerto Montt por crisis de agua potable que afecta a más de 8.600 personas"
+      }
+    ]
   },
   {
     "id": "adf5382242adf847",
