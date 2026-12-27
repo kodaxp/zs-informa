@@ -414,6 +414,15 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "noticiaslosrios.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQW5IMHZ1ZmJlR1ZHTy1NamxSSWpJLUlYdHhhdHIxbDBWMFFMQlktdTJKYlBhUkNJenpOWXlrMlMwZ3dCcXJIVl9pdXZLc1k0TDNybUE5bUdRVy1lOFFkVmZBQmtVRUZaYV82RkdobU9NZUZ6bmlzQ2ZoZnlYbzhPWERrSHNObWlFTWw0eHg3R0Y3U0UwbU9SbTFLbzNjZXA3VjU2SVRNS2tXR2t1bWpocG1FV1E3ZGZlby05VEZBSk1oYWJ2WTJPd2xRcklCUFF4ZFkzQlJ3?oc=5",
+        "titulo": "Con buzos especializados y robot submarino intensifican búsqueda de joven desaparecido en Osorno"
+      }
+    ]
   }
 ]
