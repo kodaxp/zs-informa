@@ -129,5 +129,45 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "57448073f1f2755f",
+    "titulo": "92 playas de Coquimbo a Chiloé con prohibición de baño por fragata portuguesa",
+    "resumen": "Son 92 las playas con prohibición de baño en el país por la presencia de fragatas portuguesas, organismo cuyos tentáculos liberan toxinas peligrosas incluso cuando están muertos. El Minsal recomienda salir del agua, no tocarla y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/92-playas-de-coquimbo-a-chiloe-con-prohibicion-de-bano-por-fragata-portuguesa-revisa-aqui-el-mapa.shtml"
+    },
+    "cita_oficial": "Salir del agua, no tocarla ni recogerla, mantener alejados a los niños y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777 de Salud Responde",
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T17:16:30.000Z",
+    "detectado_en": "2026-12-27T17:27:17.747Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-57448073f1f2755f",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
