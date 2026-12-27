@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Más de 6 mil habitantes continúan sin suministro tras la quema de una bomba de agua y la reparación podría extenderse hasta enero de 2027. La comunidad se abastece mediante estanques de 500 litros, camiones aljibe y agua embotellada para adultos mayores, debiendo hervir el agua antes de beberla. Senapred mantiene Alerta Amarilla y la municipalidad coordina el apoyo junto a Suralis y la Delegación Presidencial.",
+  "resumen_actual": "La interrupción afecta a más de 6 mil habitantes y se extenderá hasta Año Nuevo o enero de 2027 tras la quema de la bomba del APR. Se instalaron camiones aljibe, estanques en la Ruta V-629 y se reparte agua embotellada a adultos mayores, debiendo hervir el recurso antes de beberlo. Lo informó BioBioChile.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -155,10 +155,18 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFYyaWNOZVYwcEpLQlliRHp3TF83bEg2NFlCd29kbXk2VTNVY3pjTnVqX3d0eGtSREh4b3A3NlVSaHVLVlVIVVEzUkp5bGFVWU5xeXROakpfbU1LNENhWVhDYTJXNEx2cklRZ3lvUjR3cXJhdlcxQlVCMW13SlowWUtEbmFjd1JlcENZMTdMZnNhdmFh?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-27T06:44:32.000Z",
+      "texto": "Más de 6.600 personas permanecen sin agua potable en Puerto Montt",
+      "fuente": "La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUWt1VzE0VlMyOXRLbXVXcDkzNWZidXBQMjBsdVM0bnBQNXl5ZHpoU2Z4d2NMa3NsLUpQSXF2c3BfbmpsTmNlZW9DakQ1dWlOaWhmT01UdU0ySEtnQ3JNZ0d6VVRZVEc1MW9GNDN2MXdxLW5ac3l6emM4eXBPd2VJWWY0bHNKRTkyYnlFYkNVRGZ6ZDNmZmpQeXQyNlZvSWk1RzloU0xwdV9PeHhCem9JUFgyTXhpLTVxSGdhMmxabVdRODFxMURCTHJlZjM4RkdtZnl6RUVLMFAwczQxbUdKN25ibEdxaTJHaVZ6UXBjWWxVTVBDQVlz0gGYAkFVX3lxTE1SZGFLRVlFSkVUNk1aMlh0SF9EMkRKUVlKZU0xX1lJalZEeVNmM3UxcXRabnpZX3plb0MwTUd3OFVFQU9IcFB3blhTZnFOdTFqcFY5a0k3c2o1dVh4bGYyaWNnRTVQZTRza1dGUkRsSnFlR2lsbXdWQ2lTYXBkTE1TX3BfU1ZhbEcxVmtibVprM0c0d1l2eFhGb3JXczNFWHRDSnlvOWxMT216YWpKbFJHd1BoazZ4aExNeThvT3gwcUpUY05rdHdyYXY1QVJERkJRN1JkSzlTWWtJc2NpclU2VVVJMGQ1MHJ6dUtrRVl0aGRackYxWmlqMGFoU20yQVdpXzVmX1dpbW5zajNTQzVHTW5jZEZna0s?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-26T22:19:23.000Z",
+  "actualizado_en": "2026-12-27T06:44:32.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }

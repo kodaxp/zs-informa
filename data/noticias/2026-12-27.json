@@ -1,0 +1,33 @@
+[
+  {
+    "id": "b99628cca23a6480",
+    "titulo": "Más de 6.600 personas permanecen sin agua potable en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tercera",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUWt1VzE0VlMyOXRLbXVXcDkzNWZidXBQMjBsdVM0bnBQNXl5ZHpoU2Z4d2NMa3NsLUpQSXF2c3BfbmpsTmNlZW9DakQ1dWlOaWhmT01UdU0ySEtnQ3JNZ0d6VVRZVEc1MW9GNDN2MXdxLW5ac3l6emM4eXBPd2VJWWY0bHNKRTkyYnlFYkNVRGZ6ZDNmZmpQeXQyNlZvSWk1RzloU0xwdV9PeHhCem9JUFgyTXhpLTVxSGdhMmxabVdRODFxMURCTHJlZjM4RkdtZnl6RUVLMFAwczQxbUdKN25ibEdxaTJHaVZ6UXBjWWxVTVBDQVlz0gGYAkFVX3lxTE1SZGFLRVlFSkVUNk1aMlh0SF9EMkRKUVlKZU0xX1lJalZEeVNmM3UxcXRabnpZX3plb0MwTUd3OFVFQU9IcFB3blhTZnFOdTFqcFY5a0k3c2o1dVh4bGYyaWNnRTVQZTRza1dGUkRsSnFlR2lsbXdWQ2lTYXBkTE1TX3BfU1ZhbEcxVmtibVprM0c0d1l2eFhGb3JXczNFWHRDSnlvOWxMT216YWpKbFJHd1BoazZ4aExNeThvT3gwcUpUY05rdHdyYXY1QVJERkJRN1JkSzlTWWtJc2NpclU2VVVJMGQ1MHJ6dUtrRVl0aGRackYxWmlqMGFoU20yQVdpXzVmX1dpbW5zajNTQzVHTW5jZEZna0s?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T06:44:32.000Z",
+    "detectado_en": "2026-12-27T06:46:08.999Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
+  }
+]
