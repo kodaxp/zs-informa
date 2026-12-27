@@ -234,7 +234,7 @@
     "detectado_en": "2026-12-27T18:27:25.748Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-cc67e998aca6b23e",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 4,
@@ -297,7 +297,7 @@
     "detectado_en": "2026-12-27T18:47:29.337Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-cc67e998aca6b23e",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 4,
@@ -329,7 +329,7 @@
     "detectado_en": "2026-12-27T18:57:26.920Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-cc67e998aca6b23e",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
@@ -383,6 +383,37 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 4
+    }
+  },
+  {
+    "id": "cc67e998aca6b23e",
+    "titulo": "Robot subacuático y drones apoyan búsqueda de joven desaparecido en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkJMQlFLQ25Hbkt5WFNyMFJCRWYzLWQzd1FoanNGYWxPLXQ1NEVGaWMyQTUyemxxLW9vYWRPMDA5M2ZMSE1weU05enpxSW94d3o4ckF2bk5UaW1hQ1FHbzRXWUZZSFN0TVRob1NIMHQzQmYteF9LbGtaWXJOc1RFMkMtSC1lTDhXNFN6d2MyY1kyUW5EUm5TdW5hMDFFbGRiUnd0VFVjSVhhclpoYVVlXzU3bXZ1S2czN3VWTWtlN3ppSHRiMXEzeHdqUTk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T21:00:01.000Z",
+    "detectado_en": "2026-12-27T21:07:46.262Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cc67e998aca6b23e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
     }
   }
 ]

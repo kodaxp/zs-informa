@@ -920,7 +920,7 @@
     "detectado_en": "2026-12-26T23:15:21.582Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-cc67e998aca6b23e",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 4,

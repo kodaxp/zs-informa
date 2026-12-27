@@ -332,7 +332,7 @@
     "detectado_en": "2026-12-20T15:00:40.130Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-cc67e998aca6b23e",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
