@@ -2,7 +2,7 @@
   "id": "e-57448073f1f2755f",
   "tipo": "otro",
   "categoria": "servicios",
-  "titulo": "Prohibición de baño en 92 playas del país por fragatas portuguesas",
+  "titulo": "Prohibición de baño en 95 playas del país por fragata portuguesa",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -26,7 +26,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La medida afecta a quienes visitan las costas debido a la presencia de estos organismos cuyas toxinas son peligrosas incluso tras su muerte. Se recomienda salir del agua, no tocar los ejemplares y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777, según informó el Minsal.",
+  "resumen_actual": "Son 95 las playas con prohibición de baño por la presencia de fragatas portuguesas. Se recomienda salir del agua, evitar el contacto y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777 según informó el Minsal.",
   "cita_oficial": "Salir del agua, no tocarla ni recogerla, mantener alejados a los niños y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777 de Salud Responde",
   "actualizaciones": [
     {
@@ -36,9 +36,17 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/27/92-playas-de-coquimbo-a-chiloe-con-prohibicion-de-bano-por-fragata-portuguesa-revisa-aqui-el-mapa.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-27T20:42:57.000Z",
+      "texto": "Al menos 95 playas mantienen prohibición de baño por fragata portuguesa",
+      "fuente": "CNN Chile",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHd3TXljQkk2a0hwOHlmTU5ubnFMLXQyNmNTQzIzbUNfTTlVM0psQjFPdFpJaGQ5VHA5VEN5QmFWUjNfcXdoR1V2WG1GemRveVJTTW1ZN0xrTFNhd05LS3ZvZFJ0YklDb0hLNHNVbTNTNFNlS0l1ZEpXb3VadzRMa25QcVFSQzJIRDY5YTMwUEp6aGNlNzFXWlJJaDZsNFliV3I0Yk5nb3otZTJtcFhyZzhMZnFrMjdTVXZicE5iMA?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-27T17:16:30.000Z",
-  "actualizado_en": "2026-12-27T17:16:30.000Z",
+  "actualizado_en": "2026-12-27T20:42:57.000Z",
   "fijado": false
 }

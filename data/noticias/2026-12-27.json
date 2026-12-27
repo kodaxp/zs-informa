@@ -344,5 +344,45 @@
         "titulo": "Intensifican búsqueda de joven desaparecido en Osorno con robots subacuáticos"
       }
     ]
+  },
+  {
+    "id": "cb4deddc5fd50e69",
+    "titulo": "Al menos 95 playas mantienen prohibición de baño por fragata portuguesa",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "CNN Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHd3TXljQkk2a0hwOHlmTU5ubnFMLXQyNmNTQzIzbUNfTTlVM0psQjFPdFpJaGQ5VHA5VEN5QmFWUjNfcXdoR1V2WG1GemRveVJTTW1ZN0xrTFNhd05LS3ZvZFJ0YklDb0hLNHNVbTNTNFNlS0l1ZEpXb3VadzRMa25QcVFSQzJIRDY5YTMwUEp6aGNlNzFXWlJJaDZsNFliV3I0Yk5nb3otZTJtcFhyZzhMZnFrMjdTVXZicE5iMA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T20:42:57.000Z",
+    "detectado_en": "2026-12-27T20:57:43.764Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-57448073f1f2755f",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
