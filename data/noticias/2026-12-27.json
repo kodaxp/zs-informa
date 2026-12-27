@@ -455,5 +455,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "6e95a8f72c161568",
+    "titulo": "Accidente vehicular en Osorno moviliza a unidades de emergencia",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVliMWtUQl84bmRKTW9jRXZoVFBCUHlBdHYyOFk4X1Z0UUUtT3VFYV9NVHlra0tTX29zdHdwTXRoU2pnNTJXWmxoUVNwdkdIRjBGeFpfaU9XdHh3NmRzUUpmQ3FlbVVSRHZLTjBZbGNoOG8xYXhfLVdYal8yR0M1OXNkUjhZUkEtLVJ1NTQwbzdXOU95MWtOaUQ5WTZSME9rRXpwVVl5Q3pnS3ZMWlRaN0ZiUVdZbXQyWUVF?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T23:21:00.000Z",
+    "detectado_en": "2026-12-27T23:58:02.124Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
