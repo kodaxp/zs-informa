@@ -2,7 +2,7 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt, hasta enero",
+  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción afecta a más de 6 mil habitantes por una falla en la bomba del comité de agua potable rural y se extendería hasta Año Nuevo o inicios de enero. Autoridades dispusieron camiones aljibe, estanques de abasto y entrega de agua embotellada para adultos mayores en la Ruta V-629, mientras Senapred mantiene Alerta Amarilla. Lo informó Senapred y BioBioChile.",
+  "resumen_actual": "La interrupción afecta a más de 8.000 personas por una falla en la bomba del APR. Se dispuso el uso de camiones aljibe, estanques en la Ruta V-629 y entrega de agua embotellada a adultos mayores, la cual debe hervirse antes de beber. Senapred mantiene Alerta Amarilla mientras continúan los trabajos de reparación.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -190,10 +190,18 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2Q3dkN1cEdTUXNEM0U5aWUzTldkTkQ1RlQwR28wY0xweUtsUnF1N19Gbk9TRl9uVTVmNnhzeVhjczRvVlFVeVdIa2k1NFVqRzZVQ09oVzAxTnNGR1BvSzhNbDc3WF8wMEZWVGdlRXBrZ2Vmc19uYVNUU0R3MGc2Z0RjMG90X3QyTHgxZjM3STE5Y0JhSVFvU3FnY2FJS2hJeHBkbzEtX1Yyc3Q5OXBWM1FTT1NYMlBUSmpJ?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-27T18:18:00.000Z",
+      "texto": "Más de 8.000 personas siguen sin agua potable en Puerto Montt",
+      "fuente": "Cooperativa",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY0t6UFJ6aGhBNGNSeXU5WTFXUDBYVUlrMFRzN2VGWFJ4aXpVSDlIMmxiX1FLUThpREtDRWNTRzdOaU5oc2t1SXJ4RzZha1haYWNJa1lfY3JFODgxVXVZRGdqSW9xV2lDZ0ZZQ0o0SVpSZXg5TUcxaGloR2tZT0c5ck9VLUxteXVHLTZCV1VvdlZobGMwZ2NQRThJTjloWm4tSmZETnZvcDVnbGRpUlQ4UkxrUEpFYmd5c0h5aUkyRFlaWmJSNUFZZElzTUNwenVReDNlS0pSLWpTVGpqSXfSAYwBQVVfeXFMUFA2WGktazh6OGxDV05JaEk0bmttaC1YeXRSU0c0elEzYjdGVkNIREItN2tKeU9zRXdfWnEyUzRrWUk1RkI3OUktQ1VYM3NINzVHb3I1REJ2VW81VFhleXg2ZVI5YkF6Nlo5d3M3U1hCVnNrV3cxZF9kZkpsMHEzMzkza1pfaDZfTWhQc18?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-27T10:35:00.000Z",
+  "actualizado_en": "2026-12-27T18:18:00.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }

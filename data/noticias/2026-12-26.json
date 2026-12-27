@@ -925,7 +925,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0hNWHdMT2tDYjIxT21JVVJZb3hXRW9jTG9XWVlESDRmVm5ob0NUamstUFk5RjhBa192MUVuQTRoa1F6Mnl2UndVNUNhMVFVd3JxZTN5WjhlQUlCX3dpNTBHempJdFYtbHVMUjhwYW1jVHJsWXN4c1NpNkRYQUhkRWJYeTFKSGw4VHIxS09aSWNvVjdBTVNGVXFHbTZ3ZS1D?oc=5",
+        "titulo": "Buzos y robot submarino se suman a la búsqueda de Cristóbal Arcos en Osorno"
+      }
+    ]
   },
   {
     "id": "36aedf826aa4e14d",

@@ -178,5 +178,68 @@
         "titulo": "Prohíben el baño en 92 playas, desde Coquimbo hasta Chiloé, por presencia de fragata portuguesa; revisa el mapa"
       }
     ]
+  },
+  {
+    "id": "db40d27eeb6871f2",
+    "titulo": "Más de 8.000 personas siguen sin agua potable en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Cooperativa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY0t6UFJ6aGhBNGNSeXU5WTFXUDBYVUlrMFRzN2VGWFJ4aXpVSDlIMmxiX1FLUThpREtDRWNTRzdOaU5oc2t1SXJ4RzZha1haYWNJa1lfY3JFODgxVXVZRGdqSW9xV2lDZ0ZZQ0o0SVpSZXg5TUcxaGloR2tZT0c5ck9VLUxteXVHLTZCV1VvdlZobGMwZ2NQRThJTjloWm4tSmZETnZvcDVnbGRpUlQ4UkxrUEpFYmd5c0h5aUkyRFlaWmJSNUFZZElzTUNwenVReDNlS0pSLWpTVGpqSXfSAYwBQVVfeXFMUFA2WGktazh6OGxDV05JaEk0bmttaC1YeXRSU0c0elEzYjdGVkNIREItN2tKeU9zRXdfWnEyUzRrWUk1RkI3OUktQ1VYM3NINzVHb3I1REJ2VW81VFhleXg2ZVI5YkF6Nlo5d3M3U1hCVnNrV3cxZF9kZkpsMHEzMzkza1pfaDZfTWhQc18?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T18:18:00.000Z",
+    "detectado_en": "2026-12-27T18:27:25.748Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "fba3a6873d2e1a2a",
+    "titulo": "Buzos y robot submarino se suman a la búsqueda de Cristóbal Arcos en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd0hNWHdMT2tDYjIxT21JVVJZb3hXRW9jTG9XWVlESDRmVm5ob0NUamstUFk5RjhBa192MUVuQTRoa1F6Mnl2UndVNUNhMVFVd3JxZTN5WjhlQUlCX3dpNTBHempJdFYtbHVMUjhwYW1jVHJsWXN4c1NpNkRYQUhkRWJYeTFKSGw4VHIxS09aSWNvVjdBTVNGVXFHbTZ3ZS1D?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T18:18:18.000Z",
+    "detectado_en": "2026-12-27T18:27:25.748Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "duplicada_de": "75895402c3e2d788"
   }
 ]
