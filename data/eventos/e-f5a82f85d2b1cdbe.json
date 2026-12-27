@@ -3,7 +3,7 @@
   "tipo": "alerta",
   "categoria": "emergencias",
   "titulo": "Alerta Amarilla en Puerto Montt por corte de agua en La Vara y Senda Norte",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -47,5 +47,6 @@
   ],
   "creado_en": "2026-12-26T19:18:33.000Z",
   "actualizado_en": "2026-12-26T21:15:54.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-27T21:18:15.234Z"
 }
