@@ -241,5 +241,67 @@
       "alcance": 2
     },
     "duplicada_de": "75895402c3e2d788"
+  },
+  {
+    "id": "bbf04ab1cbb7e3ef",
+    "titulo": "Subsidio de Arriendo del Minvu en la Región de Los Lagos: requisitos y ahorro mínimo",
+    "resumen": "El Ministerio de Vivienda y Urbanismo ofrece el Subsidio de Arriendo, un aporte total de 170 UF que cubre parte del alquiler mensual en la Región de Los Lagos y Osorno. Los postulantes deben tener al menos 18 años, pertenecer al 70% más vulnerable del Registro Social de Hogares y contar con un ahorro mínimo de 4 UF.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/27/subsidio-de-arriendo-entrega-mas-de-7-millones-cuanto-dinero-necesitas-tener-ahorrado-para-postular/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T18:39:28.000Z",
+    "detectado_en": "2026-12-27T18:47:29.337Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "49297116a3b18adc",
+    "titulo": "Intensifican búsqueda de joven desaparecido en Osorno con robots subacuáticos",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Página 7",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNkRjdVBqemFIS3ZScE1xTFZ5bkt0S2luWWNOWW92azVzSFFLWHNxNUdBS0dqa0hCc3BjTURybmc0N0hmZFc3Um5ZRURrZHFlSUNwUHdHZnViT0JxdG1kVkZfWnIwbE9jaF80VE8xVGduZGROM0o0MU8zTmQweHVDZFB2TzZPNm5MNFgxZ09KRVM0alg1X1YwNWdGYVJuVFZMRHQzMlluNC1oMkVIWXdkNkVTQldVOXZvUk5KTW05b0d3N1h1SklpaWZpZEVSa3PSAdQBQVVfeXFMTkNPQVRJSERhWXItV28wX1dObm5lNWJwS0xERmg4ZVpKNDhPWUxJOHVpcWF4Z1NxalNtYmVINlRmc2UtN0x6OG9iQmVHRkhaRldlSGpYQ1gwSVNMalJHZ0VscV9nNThGWHc3WEhtQ2ZwM19IOG4tOGRYTWpOMUJJa2lKb0F0dlppMkFkc3EwWjRDMXBqMHRiWXFhcEJrekNoNm11TVJQVnU3dGhVSXVjZnVLZVluU1ZfTzVmZkZPZEFfOVhlb01nOEF1MnJZUW9rRXJ2Yk8?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T18:33:46.000Z",
+    "detectado_en": "2026-12-27T18:47:29.337Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
