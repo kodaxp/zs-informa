@@ -2,7 +2,7 @@
   "id": "e-cc67e998aca6b23e",
   "tipo": "otro",
   "categoria": "seguridad",
-  "titulo": "Búsqueda de Cristóbal Arcos en Osorno con buzos y robot submarino",
+  "titulo": "Continúa búsqueda de Cristóbal Arcos en Osorno con buzos y robot submarino",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "A 17 días de la desaparición, equipos de emergencia y la PDI amplían las labores en el río Damas y el sector Ovejería con apoyo de tecnología submarina y drones. Quienes tengan información pueden comunicarse con la PDI al teléfono 134. La información fue difundida por diversos medios y la familia exige reforzar las diligencias.",
+  "resumen_actual": "A 17 días de la desaparición, los equipos de emergencia amplían las labores en el río Damas y el sector Ovejería, desde Caipulli hasta el puente Chauracahuín. Participan la URAT, Drones UAV Chile y buzos con robot subacuático. La PDI solicita comunicar cualquier información al teléfono 134.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -67,9 +67,17 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkJMQlFLQ25Hbkt5WFNyMFJCRWYzLWQzd1FoanNGYWxPLXQ1NEVGaWMyQTUyemxxLW9vYWRPMDA5M2ZMSE1weU05enpxSW94d3o4ckF2bk5UaW1hQ1FHbzRXWUZZSFN0TVRob1NIMHQzQmYteF9LbGtaWXJOc1RFMkMtSC1lTDhXNFN6d2MyY1kyUW5EUm5TdW5hMDFFbGRiUnd0VFVjSVhhclpoYVVlXzU3bXZ1S2czN3VWTWtlN3ppSHRiMXEzeHdqUTk?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-27T23:40:00.000Z",
+      "texto": "A 17 días de la desaparición de Cristóbal Arcos Pacheco en Osorno, los equipos de rescate mantienen las labores de búsqueda entre Caipulli y el puente Chauracahuín. El operativo incluye la participación de la URAT, Drones UAV Chile y un equipo de buceo autónomo con un robot subacuático.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/a-17-dias-de-su-desaparicion-continua-intensa-busqueda-de-cristobal-arcos-en-osorno/",
+      "nivel": "informativo",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-20T13:34:58.000Z",
-  "actualizado_en": "2026-12-27T21:00:01.000Z",
+  "actualizado_en": "2026-12-27T23:40:00.000Z",
   "fijado": false
 }
