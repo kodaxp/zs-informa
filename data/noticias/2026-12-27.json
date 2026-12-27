@@ -29,5 +29,36 @@
       "urgencia": 5,
       "alcance": 3
     }
+  },
+  {
+    "id": "70572add44c8b871",
+    "titulo": "Corte de agua en Puerto Montt: qué cambió en la reparación y cómo solicitar ayuda a domicilio",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "DUPLOS.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2Q3dkN1cEdTUXNEM0U5aWUzTldkTkQ1RlQwR28wY0xweUtsUnF1N19Gbk9TRl9uVTVmNnhzeVhjczRvVlFVeVdIa2k1NFVqRzZVQ09oVzAxTnNGR1BvSzhNbDc3WF8wMEZWVGdlRXBrZ2Vmc19uYVNUU0R3MGc2Z0RjMG90X3QyTHgxZjM3STE5Y0JhSVFvU3FnY2FJS2hJeHBkbzEtX1Yyc3Q5OXBWM1FTT1NYMlBUSmpJ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T10:35:00.000Z",
+    "detectado_en": "2026-12-27T10:46:32.809Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

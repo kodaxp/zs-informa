@@ -769,7 +769,7 @@
     "detectado_en": "2026-12-26T20:55:11.182Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-cb92ddabc1b0c511",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 1,

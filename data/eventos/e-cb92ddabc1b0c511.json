@@ -2,7 +2,7 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt",
+  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt, hasta enero",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -12,12 +12,23 @@
     }
   ],
   "comunas": [
-    "puerto-montt"
+    "puerto-montt",
+    "palena",
+    "castro",
+    "ancud",
+    "chonchi",
+    "curaco-de-velez",
+    "dalcahue",
+    "puqueldon",
+    "queilen",
+    "quellon",
+    "quemchi",
+    "quinchao"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción afecta a más de 6 mil habitantes y se extenderá hasta Año Nuevo o enero de 2027 tras la quema de la bomba del APR. Se instalaron camiones aljibe, estanques en la Ruta V-629 y se reparte agua embotellada a adultos mayores, debiendo hervir el recurso antes de beberlo. Lo informó BioBioChile.",
+  "resumen_actual": "La interrupción afecta a más de 6 mil habitantes por una falla en la bomba del comité de agua potable rural y se extendería hasta Año Nuevo o inicios de enero. Autoridades dispusieron camiones aljibe, estanques de abasto y entrega de agua embotellada para adultos mayores en la Ruta V-629, mientras Senapred mantiene Alerta Amarilla. Lo informó Senapred y BioBioChile.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -141,6 +152,14 @@
       "oficial": false
     },
     {
+      "hora": "2026-12-26T20:52:59.000Z",
+      "texto": "Dos iniciativas ingresadas al Senado proponen cupos reservados y tarifas rebajadas en vuelos nacionales por motivos de salud y fallecimiento de familiares para residentes de Chiloé, Palena y otras zonas extremas. Las propuestas contemplan reservar el 10% de los asientos para traslados médicos con tarifa preferencial y al menos dos asientos con un 40% de descuento por duelo. Los proyectos se encuentran en su primer trámite constitucional y aún no están vigentes.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/senado-recibe-iniciativas-para-reservar-vuelos-por-salud-y-duelo/",
+      "nivel": "informativo",
+      "oficial": false
+    },
+    {
       "hora": "2026-12-26T21:37:24.000Z",
       "texto": "Alerta Amarilla en Puerto Montt por corte de agua que afecta a más de 8 mil personas",
       "fuente": "ADN Radio",
@@ -163,10 +182,18 @@
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUWt1VzE0VlMyOXRLbXVXcDkzNWZidXBQMjBsdVM0bnBQNXl5ZHpoU2Z4d2NMa3NsLUpQSXF2c3BfbmpsTmNlZW9DakQ1dWlOaWhmT01UdU0ySEtnQ3JNZ0d6VVRZVEc1MW9GNDN2MXdxLW5ac3l6emM4eXBPd2VJWWY0bHNKRTkyYnlFYkNVRGZ6ZDNmZmpQeXQyNlZvSWk1RzloU0xwdV9PeHhCem9JUFgyTXhpLTVxSGdhMmxabVdRODFxMURCTHJlZjM4RkdtZnl6RUVLMFAwczQxbUdKN25ibEdxaTJHaVZ6UXBjWWxVTVBDQVlz0gGYAkFVX3lxTE1SZGFLRVlFSkVUNk1aMlh0SF9EMkRKUVlKZU0xX1lJalZEeVNmM3UxcXRabnpZX3plb0MwTUd3OFVFQU9IcFB3blhTZnFOdTFqcFY5a0k3c2o1dVh4bGYyaWNnRTVQZTRza1dGUkRsSnFlR2lsbXdWQ2lTYXBkTE1TX3BfU1ZhbEcxVmtibVprM0c0d1l2eFhGb3JXczNFWHRDSnlvOWxMT216YWpKbFJHd1BoazZ4aExNeThvT3gwcUpUY05rdHdyYXY1QVJERkJRN1JkSzlTWWtJc2NpclU2VVVJMGQ1MHJ6dUtrRVl0aGRackYxWmlqMGFoU20yQVdpXzVmX1dpbW5zajNTQzVHTW5jZEZna0s?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-27T10:35:00.000Z",
+      "texto": "Corte de agua en Puerto Montt: qué cambió en la reparación y cómo solicitar ayuda a domicilio",
+      "fuente": "DUPLOS.CL",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2Q3dkN1cEdTUXNEM0U5aWUzTldkTkQ1RlQwR28wY0xweUtsUnF1N19Gbk9TRl9uVTVmNnhzeVhjczRvVlFVeVdIa2k1NFVqRzZVQ09oVzAxTnNGR1BvSzhNbDc3WF8wMEZWVGdlRXBrZ2Vmc19uYVNUU0R3MGc2Z0RjMG90X3QyTHgxZjM3STE5Y0JhSVFvU3FnY2FJS2hJeHBkbzEtX1Yyc3Q5OXBWM1FTT1NYMlBUSmpJ?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-27T06:44:32.000Z",
+  "actualizado_en": "2026-12-27T10:35:00.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }
