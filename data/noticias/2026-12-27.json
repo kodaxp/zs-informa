@@ -60,5 +60,34 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "6465f837dcc0bf51",
+    "titulo": "Chiloé prepara encuentros científicos y culturales para eclipse solar",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOanZFTEZqdFgxaEk0eWpHdDFjdTV0QTZRcnJzWnFDVXdyN2FZUnJ0Wk5fQ0VETzk5aDBGd0M4OFBPMlB5LUJ1RXdZaWZRSlczQkNvbEg2eGtLWjBWblg2RXhKQ3BkNDF2N3JIbGx6T3Y2VkRZYnVDNVpLMDZOSW9aRWxNUzVqQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T13:03:06.000Z",
+    "detectado_en": "2026-12-27T13:06:55.073Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
