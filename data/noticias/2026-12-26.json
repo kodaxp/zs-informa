@@ -917,5 +917,67 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "36aedf826aa4e14d",
+    "titulo": "Pronóstico en Puerto Varas: domingo 27 de diciembre de 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdmVjRm9tc2pEY01ndEJGa0dNTFBvalBYZWFIcUdyZEZDWkVrQS13WlNiWDl5cy02V2U5S2R4TW92azIyXzJNRXhWX0RfQ0dLNEMzQ05kV0lTOWx3Q2NPemlKQzdvSFpOMXhrRE1EVW9tNFZWem1kUGg1cXBBLWtpbmpnWm56TlNoWklzRmtJeVpfQUppS3Qwa01seHg5Zi1Oam44WThna2FnQVBEZnczZjJlVUo0QzVLMWk1dkFNaERmb2JZdC1hUWc4bEQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T02:03:30.000Z",
+    "detectado_en": "2026-12-27T02:25:34.942Z",
+    "vigente_desde": "2026-12-27T03:00:00.000Z",
+    "vigente_hasta": "2026-12-28T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "8c124ab8b1a6e7a6",
+    "titulo": "El tiempo en Puerto Montt este domingo 27 de diciembre de 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "VLN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZWdBeFcxMXRGYTdqTDFlS2xIay0zeGFib1A2V2VaTFkzcTB5R2hXNmFTUXNFMHJnTkFYNHJjcG54NWtYNl9zVkpBX2lBLU9HVFFGSVNkV3pFUWRHaEFOOTVjMFpBYThEeHVwckhoN0JYck1ackU2R0RJRWpmSXRES0hCU1l6LS1fT1dTUi1NVnJtR1BMNUtYNkFHemduekxyb0o1U2k2c1pKTm5TNzMteFVoQjczVHdzM1ZjVWlKR3dXSHBsRGJYLUtYVC1TWjNraXc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-27T02:03:09.000Z",
+    "detectado_en": "2026-12-27T02:35:42.145Z",
+    "vigente_desde": "2026-12-27T03:00:00.000Z",
+    "vigente_hasta": "2026-12-28T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

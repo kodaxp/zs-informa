@@ -904,7 +904,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "VLN Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMWg5amp6dEhjYnhoMUpsbXZ6VmxoSWFDUWs0OVVpRVRoUkR1d0tsSm1oYkJHeEhVS2I5SGw0OHVTQzQ4Si1hYlFTZEtITE9jdFBjWjBfRW9SR2VSNFVvYjNqVm10MURKdWtrNlpCMEEwdW84RjFocHJCWUlqNDBwZl9UcWVOQ0xCWDB4Mk9YUE91c205ZUxOYWNfLW9PR3l1ZUJwQ041bUJWTndFOUpiYVp2ZkNSUFo5ZE96TTgzaWF3ZTNKeG5zdmdKYmc2azMy?oc=5",
+        "titulo": "El tiempo en Puerto Montt este sábado 26 de diciembre de 2026"
+      }
+    ]
   },
   {
     "id": "e3a87c4c844e086a",
