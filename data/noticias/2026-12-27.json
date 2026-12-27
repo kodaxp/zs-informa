@@ -168,6 +168,15 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR3duQ0U5bWpHM1RnU2p5MmNLUnJxamZoeWFRMGpIVWd1RUs3MmozV1Z1SnVSMWxBSTZSZTlGVUdzbTNwM2VSc2FFQnl4Rk5xa2RzLWJmSVdxVDM5M2pBZmlBcXVVMWd0dFJ0SHprb3JybTc3cGR3aGZTdjIwOFFFRHlrSHRBSWpZT3U4Q0NQVV8zeTJzcVZPUnN5OTNxcm1lV3dOaElMMmYxZUVCd2RWdkpRX21XNWE4R0t0QXpCRWlpQWJLSnVnNkdUVWg1c0lmeThGLWpYTQ?oc=5",
+        "titulo": "Prohíben el baño en 92 playas, desde Coquimbo hasta Chiloé, por presencia de fragata portuguesa; revisa el mapa"
+      }
+    ]
   }
 ]
