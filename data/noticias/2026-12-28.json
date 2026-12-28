@@ -142,5 +142,67 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "fbad3dd318ca840f",
+    "titulo": "SIAT investiga causas de volcamiento fatal en sector Río Sur, Puerto Varas",
+    "resumen": "La SIAT de Carabineros quedó a cargo de las diligencias para esclarecer el volcamiento de un vehículo que cayó por un barranco en Río Sur, Puerto Varas. El accidente dejó tres fallecidos y un lesionado que fue trasladado al Hospital Regional de Puerto Montt. Las pericias fueron instruidas por el Ministerio Público.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/siat-indaga-las-causas-del-volcamiento-fatal-ocurrido-en-puerto-varas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T12:52:58.000Z",
+    "detectado_en": "2026-12-28T12:59:32.523Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-c3cacae21ec5f9e1",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "b0c60fba1f09bb3c",
+    "titulo": "Tribunal ordena a inmobiliaria restituir terrenos en Puerto Octay en diez días hábiles",
+    "resumen": "El 1.º Juzgado de Letras de Osorno ordenó a Sociedad Inmobiliaria Playa Brava Limitada restituir porciones de nueve lotes en Puerto Octay. La restitución debe concretarse dentro de diez días hábiles desde que la sentencia quede ejecutoriada, tras acoger la demanda reivindicatoria por una superficie aproximada de 3,13 hectáreas.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-octay"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/tribunal-fija-plazo-para-devolver-terrenos-ocupados-en-nueve-lotes-de-puerto-octay/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T12:53:26.000Z",
+    "detectado_en": "2026-12-28T12:59:32.523Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

@@ -2,13 +2,17 @@
   "id": "e-c3cacae21ec5f9e1",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Rescate finalizado tras caída de vehículo a barranco en Río Sur, Puerto Varas",
+  "titulo": "Vehículo cayó a barranco en Río Sur, Puerto Varas",
   "estado": "finalizado",
-  "nivel": "medio",
+  "nivel": "alto",
   "historial_nivel": [
     {
       "nivel": "medio",
       "desde": "2026-12-28T10:43:06.000Z"
+    },
+    {
+      "nivel": "alto",
+      "desde": "2026-12-28T12:52:58.000Z"
     }
   ],
   "comunas": [
@@ -17,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Un vehículo cayó por un barranco de 12 metros hacia el río en la Ruta V-613, sector Río Sur, la noche del domingo. El accidente dejó tres fallecidos y dos heridos graves que fueron trasladados al Hospital de Puerto Montt. La SIAT de Carabineros quedó a cargo de la investigación por instrucción del Ministerio Público.",
+  "resumen_actual": "El accidente dejó tres personas fallecidas y heridos graves trasladados al Hospital Regional de Puerto Montt. La SIAT de Carabineros quedó a cargo de la investigación por instrucción del Ministerio Público. Así lo informaron BioBioChile, Soy de Osorno y CLG Medios.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,10 +39,18 @@
       "url": "https://soydeosorno.cl/2026/12/28/tragedia-en-puerto-varas-tres-jovenes-fallecen-y-otros-dos-quedan-graves-tras-caer-vehiculo-desde-12-metros-de-altura/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-28T12:52:58.000Z",
+      "texto": "La SIAT de Carabineros quedó a cargo de las diligencias para esclarecer el volcamiento de un vehículo que cayó por un barranco en Río Sur, Puerto Varas. El accidente dejó tres fallecidos y un lesionado que fue trasladado al Hospital Regional de Puerto Montt. Las pericias fueron instruidas por el Ministerio Público.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/siat-indaga-las-causas-del-volcamiento-fatal-ocurrido-en-puerto-varas/",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-28T10:43:06.000Z",
-  "actualizado_en": "2026-12-28T12:31:46.000Z",
+  "actualizado_en": "2026-12-28T12:52:58.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-28T10:43:06.000Z"
 }
