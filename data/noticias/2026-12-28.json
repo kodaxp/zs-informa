@@ -1328,5 +1328,116 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "783e7c08188ff25f",
+    "titulo": "Aviso de marejadas desde Chiloé hasta Huasco para el 30 y 31 de diciembre",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Meteored Chile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbWo3ZFdYdDI1bURxUnJFLThNbXVQUF91LTdBM2xqT3g3STNvcTdXWFNpd2F0Tk8xNUUwdzc4VDlKajZvWjlMUFd4T3RXdl9GLTJNV1pUMm5mVWo3ZjZDTjBnN3VTQm1Fay01MExHalFLcjFTWWhuRWZHcWNCU2xkdkdlT2x3WF9xSEYwSjRwYWZDcmxGM3owR01GVlIzcUFORV9iU2FyWmpnSGhwSlQ1NC1HcWk0ekljOUhXVWpMNTMxQ0ZxR0VBTTVvWDBfMmk3YjR3dGpiM3FuNDBWclJEQ0taYUtuYUxFZUN4b0pyWQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T21:30:00.000Z",
+    "detectado_en": "2026-12-28T22:10:43.339Z",
+    "vigente_desde": "2026-12-30T03:00:00.000Z",
+    "vigente_hasta": "2027-01-01T02:59:00.000Z",
+    "evento_id": "e-783e7c08188ff25f",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "e950004fbbeb2432",
+    "titulo": "Bomberos de Osorno incorporará una de las escalas mecánicas más altas de Chile",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdElBOF9WOUdQTlpDYkJpZ3hTYnFDMGtiWnpMWFA3UDNBZk5acUtyVnpIS0dPTXVSeEM0bUxRTGxYb25CaFBHZk9GR3g3ZjZzcFA2SDNDRy1sZm80YWpORGVzQjFzUTlwcEh2Z3o1SXdKZ19zLWJDZmNjX2YxRC15Q0IzMFl6b1dHTFJiUlJsa3BfdHRtcklyQnFobXMyeVRGQzhNZ2VfTlVqQ1hWek1PSW5jQ2dzbDFZLVpjck9XMlZEN2JIR2hWdUNBRmRucE9C?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T22:00:01.000Z",
+    "detectado_en": "2026-12-28T22:10:43.339Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "b9426fba1c3c02c1",
+    "titulo": "Refuerzan fiscalizaciones a carnicerías y supermercados de Chiloé",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM3lySTRHZk42V3N3bTV5SkFkOGRseDk0T1V2eW1UZHZTS1ZkVkFJV0hORndINnFQODNRVzRKYUdlcGFmUkcwLVQyd3pfWnpiZW9MVFdBMW42U3JDYm0tUjJqUzhqV3FFeUR0Q1VnYjQ0cjNXMHVyRklPNFdxMnFtbVFrdEVvYU9lc3BrcGtySXpQWUxSRWRYVm52NlJSdlZPSW52WQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T21:58:20.000Z",
+    "detectado_en": "2026-12-28T22:10:43.339Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
