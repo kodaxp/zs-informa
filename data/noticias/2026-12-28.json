@@ -1525,5 +1525,67 @@
         "titulo": "Corfo impulsa turismo gastronómico en comunas de Llanquihue y Osorno"
       }
     ]
+  },
+  {
+    "id": "2417144ed6ce09ea",
+    "titulo": "Bomberos de Osorno busca meta histórica en su rifa anual en sus últimos días",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMnhwTDF5Y2RDVUVGTVhEVTY3SDgzcnV3TVZmc0pQYzMwdGl3X3FtVEFJN3g2YWhTQWY1RG5UbXM2WG9LYk1JdEl4MHdwY0JXMnI2c19Tcmt0N2UtOXU1em1zVjBOR3ZDeVlkSXlSN0lTS0Z6OEpfY0p3dlVLelU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T23:02:00.000Z",
+    "detectado_en": "2026-12-28T23:10:52.431Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "82cc044f6dc81f7d",
+    "titulo": "120 familias de Osorno recibieron las llaves de sus nuevas viviendas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX3dCWmc1QnFna0pyUmVzdmFXc3UzeUowdGYwc2M1dVlKVFltbmlZTGE5VTlWdGtVZl9KeHF6NjBCZ2NLVjBhUXVmRHpqRVRRU3VqYkg2c29udVR3ZUF4Nnp2Vy0tdGUxLUd2eGhnZEZUX2ptWXZteUNDWFdvNV80ZHJjMktxeEE5cmxHTFd0QzF4X01uY2x1QkNhaGFDNUhrT19LR3FhRVQybFF5UUNPVEJnQXFkZWhxX3dXZEdBaGgzMDg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T23:00:01.000Z",
+    "detectado_en": "2026-12-28T23:10:52.431Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
   }
 ]
