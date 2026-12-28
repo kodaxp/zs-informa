@@ -1221,5 +1221,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "d161e2258ec06e67",
+    "titulo": "Pronóstico en Puerto Montt para este martes 29 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUkJmQzNEMmV4cEs1eElKUER0bXZSZGpnc1M0bDNNUjRTU0cxRTExUTFJNHJNUnl1QWtFeFNod3JYT3dEdVV5aVBMZEF5V3pLSnI0WTg0M2dHWGxBREZ4XzgtOFJpVkdORW9kSnRRaVlEbmdOMG9VSENCV2E1eFYzVEh2QjRCWnV2a2gtVkZndEhQRzZUUHR5VFE5RWQ2dFRTVDhMRnNsODRBaGQ0YXpSY2ZnU0xDQmp1bWo4VlZoQVF3ZF9NV3JB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T20:45:00.000Z",
+    "detectado_en": "2026-12-28T20:50:36.212Z",
+    "vigente_desde": "2026-12-29T03:00:00.000Z",
+    "vigente_hasta": "2026-12-30T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
