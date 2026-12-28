@@ -603,6 +603,13 @@
         "tipo": "medio",
         "url": "https://soydeosorno.cl/2026/12/28/50-puestos-de-trabajo-disponibles-puerto-montt-tendra-nueva-jornada-de-reclutamiento-antes-de-finalizar-el-ano/",
         "titulo": "50 puestos de trabajo disponibles: Puerto Montt tendrá nueva jornada de reclutamiento antes de finalizar el año"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SENCE",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHV4YU1SQVQ5WkhaZUgzamoySkVnOUFFU252ck5oTXg1eVZSQzN0c005RGV1YkNzMEFLOUZzMlR2dG9ZSFpXQW9NZktPcmEwSmtvSDBDTVEySDd0b2VjUThkZ2xEak9NMnNxaFlubmJ3NDdISl9zamtNSnhYZi1vVzdyS2RDWWF3UlJ0dVJaZTB4ZVE4X3RSb09wdEV1ZDFLQXoxN0o5WmJ5SUY4c19fSA?oc=5",
+        "titulo": "Team Work ofrece 50 puestos de trabajo en Puerto Montt este 29 de diciembre"
       }
     ]
   },
@@ -770,5 +777,69 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "b39224c66eb8dd1e",
+    "titulo": "Ruta 5 Sur sube tarifas en 22 peajes desde el 1 de enero",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-montt"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "En Cancha",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVU1zOHhYV0Mxa1JtNTRxTkVpLWVSNzRNZVpZVmN5ZEVUUm5tdGNoc2dFc05tUTI4WTdrT0k2RWtUS29uTXhselQ5SWIzMXE2RnpJT0d1SUpodm9VZGN2bGIxSUtTN2NUV1d4TFVuQ2hJVW81N09ZRXJMZXJmaUE5MzM1UFZnSzZ0YTdWQmR1czRXRHUtUkZocXV3ZWdpaGp6Sk5jRjVCeG91SGFYTWRqTGswMjVDUElOUXRIM3NidTBwWjVqeFNBbXB5TFhVX3c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T17:03:09.000Z",
+    "detectado_en": "2026-12-28T17:10:02.383Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "4c2e7f5e4a316a29",
+    "titulo": "Team Work ofrece 50 puestos de trabajo en Puerto Montt este 29 de diciembre",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SENCE",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHV4YU1SQVQ5WkhaZUgzamoySkVnOUFFU252ck5oTXg1eVZSQzN0c005RGV1YkNzMEFLOUZzMlR2dG9ZSFpXQW9NZktPcmEwSmtvSDBDTVEySDd0b2VjUThkZ2xEak9NMnNxaFlubmJ3NDdISl9zamtNSnhYZi1vVzdyS2RDWWF3UlJ0dVJaZTB4ZVE4X3RSb09wdEV1ZDFLQXoxN0o5WmJ5SUY4c19fSA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T15:52:43.000Z",
+    "detectado_en": "2026-12-28T17:10:02.383Z",
+    "vigente_desde": "2026-12-29T03:00:00.000Z",
+    "vigente_hasta": "2026-12-30T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "duplicada_de": "fde98fba93597c49"
   }
 ]
