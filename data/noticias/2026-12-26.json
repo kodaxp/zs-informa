@@ -89,7 +89,16 @@
       "urgencia": 3,
       "alcance": 2
     },
-    "duplicada_de": "2a5eb93e0d95948e"
+    "duplicada_de": "2a5eb93e0d95948e",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSHVvVk5fajlMd1QtbUNhTDdIOTdsUEphZV9tZWtjbGphdjVtWGRfaFMxc1NWNkdfU1JjUzhnWlJzbGJZRjlMdDRoZVpLU3ZzVGpUUk9LSUZ5ZVZXVTZfLV9YeTc2RUo5UGJ3dUNCTUk0cW1jT1BsaTg4RmpILUFfRVB4ZDdpNTRKYkxObXZUbW11YUtfLVZOQ1FrQTZBQ2EtbzJFVTRJTEp2aEZWVThCUG40eVdlU2NuZVEzazlVX3I2TXhqTm9QUTJlZw?oc=5",
+        "titulo": "Maicolpué será sede del primer festival Voces de la Fütawillimapu"
+      }
+    ]
   },
   {
     "id": "a6270f381bf76542",

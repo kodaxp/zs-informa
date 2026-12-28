@@ -2,7 +2,7 @@
   "id": "e-57a861a54ff9ef52",
   "tipo": "corte_luz",
   "categoria": "servicios",
-  "titulo": "Cortes de luz en Llanquihue y Chiloé el martes 29 de diciembre",
+  "titulo": "Corte de luz en Llanquihue y Chiloé el martes 29 de diciembre",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -27,7 +27,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Cortes de luz en Llanquihue y Chiloé el martes 29 de diciembre",
+  "resumen_actual": "La interrupción del suministro eléctrico afectará a ambas zonas según lo programado. El hecho fue informado por www.elrepuertero.cl.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,7 +35,7 @@
       "texto": "Cortes de luz en Llanquihue y Chiloé el martes 29 de diciembre",
       "fuente": "www.elrepuertero.cl",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWJWOWFHaWJVQXlNQU52WWlxcDNUWjFXWUU0QU45SEVSUFZEd3ZVS3F0ZEdHUC1UOHIwa1Y2XzhGdHBmV2ZkVjJaYVFxS1RWNFVHdDJIZXp6cE5COVdQa05oelZURnJpdkdOcHNYTEFib0FfQjAxc2ZIRUJwRGlPcHl3WDdwdExtZEZ4S1pxeGE4bTc3MlhodlRlazZIZEtERV9VS1RJMHQxdDBSWXN3TUVxT29UVFQteXpRSkw4bHJQeE1lSE1r?oc=5",
-      "nivel": "medio",
+      "nivel": "alto",
       "oficial": false
     }
   ],
