@@ -951,5 +951,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "6ae97e6eb28ec17d",
+    "titulo": "Próxima reunión sobre parque eólico en Purranque se realizará el 14 de enero",
+    "resumen": "La Seremi de Energía reconoció falta de información oportuna a los residentes sobre el proyecto en Purranque. Las autoridades, la empresa y los vecinos acordaron una nueva mesa de trabajo para el 14 de enero de 2027 tras cuestionamientos vecinales.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "purranque"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/energia-admite-que-vecinos-de-purranque-no-recibieron-informacion-oportuna-por-parque-eolico/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T18:43:25.000Z",
+    "detectado_en": "2026-12-28T18:50:17.474Z",
+    "vigente_desde": "2027-01-14T03:00:00.000Z",
+    "vigente_hasta": "2027-01-15T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
