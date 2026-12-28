@@ -1252,5 +1252,74 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "5dd6684d96f19cd4",
+    "titulo": "Evalúan si agua del APR La Vara de Puerto Montt es apta para el consumo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVZURUM4SG9Qd0EySVhFVG1UNm9Zc19PLWt3WTljMVh2YkpoS0lZWWhOaHNkc3BaZXR2X2RSN29Mc0J3cGRlVk5tM2tzVFJpekcwNHV4d1pLTU15M3JOaEE3bnRrc3F3cVBreGNic2FJZ3dBbVlNekc3TnlXcUwweExuQWpXaFNVY2xzaFRRbzE3UnhnaGFqaDZ3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T21:03:20.000Z",
+    "detectado_en": "2026-12-28T21:10:41.426Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4ab046d042c1dc15",
+    "titulo": "Mantienen prohibición de baño en 23 playas y sectores costeros de la Región de Los Lagos por fragata portuguesa",
+    "resumen": "La autoridad sanitaria mantiene la prohibición de baño en 23 playas y sectores costeros de la Región de Los Lagos debido a la presencia de fragata portuguesa, sumando nuevos hallazgos reportados en Chonchi, Ancud, Quemchi, Quellón y Quinchao. Se recomienda no tocar ejemplares, evitar caminar descalzo en zonas con varamientos y respetar las restricciones. Los avistamientos deben informarse a la Armada al 137.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa",
+      "maullin",
+      "ancud",
+      "quemchi",
+      "calbuco",
+      "chonchi",
+      "quellon",
+      "quinchao"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/nacional/autoridades-mantienen-restricciones-de-bano-en-playas-de-dos-regiones/"
+    },
+    "cita_oficial": "No tocar ejemplares, incluso si están muertos, evitar caminar descalzo en zonas con varamientos y respetar las restricciones vigentes",
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T20:53:29.000Z",
+    "detectado_en": "2026-12-28T21:00:39.074Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-57448073f1f2755f",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]

@@ -2,7 +2,7 @@
   "id": "e-57448073f1f2755f",
   "tipo": "otro",
   "categoria": "servicios",
-  "titulo": "Prohibición de baño en playas de San Juan de la Costa, Maullín, Ancud y Quemchi por fragata portuguesa",
+  "titulo": "Prohibición de baño en 23 playas de la Región de Los Lagos por fragata portuguesa",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -23,13 +23,14 @@
     "quemchi",
     "quinchao",
     "san-juan-de-la-costa",
-    "maullin"
+    "maullin",
+    "calbuco"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Son 13 playas y sectores en la región que mantienen la restricción por la presencia del organismo, cuyos tentáculos liberan toxinas peligrosas incluso muertos. El Minsal recomienda salir del agua, no tocarla y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777, según informó la autoridad sanitaria.",
-  "cita_oficial": "Salir del agua, no tocarla ni recogerla, mantener alejados a los niños y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777 de Salud Responde",
+  "resumen_actual": "La autoridad sanitaria mantiene la restricción debido al hallazgo de ejemplares. Se recomienda no tocar los organismos, evitar caminar descalzo y dar aviso a la Armada al 137 ante avistamientos. La información fue reportada por diversos medios de comunicación.",
+  "cita_oficial": "No tocar ejemplares, incluso si están muertos, evitar caminar descalzo en zonas con varamientos y respetar las restricciones vigentes",
   "actualizaciones": [
     {
       "hora": "2026-12-27T17:16:30.000Z",
@@ -62,9 +63,17 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTXZ1c3oyeGZvRU5xQzlVdngxUXlYYjQydXg1WTFPM3ZCalpVY1puZmtKdGNwc0VQUFVZSmkzYU56VzVHRnJCa3d5Z3hfaERocDRrcjNrN0toZC1QWUhzNzc4cFF1VDVmelBxcXJrVDBNTWw3Z3NHd2MzdEZMcjdZWkQtN1o0a3Z2QVU5NkM3S2t1cVgxSXRoMjNEby0xUnFwVE1zQ0lZODYxV2JFWmx2b0g4Y2hQNDctMXZSYW5STWNXZC1HbEtkT0dabFRRUQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-28T20:53:29.000Z",
+      "texto": "La autoridad sanitaria mantiene la prohibición de baño en 23 playas y sectores costeros de la Región de Los Lagos debido a la presencia de fragata portuguesa, sumando nuevos hallazgos reportados en Chonchi, Ancud, Quemchi, Quellón y Quinchao. Se recomienda no tocar ejemplares, evitar caminar descalzo en zonas con varamientos y respetar las restricciones. Los avistamientos deben informarse a la Armada al 137.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/nacional/autoridades-mantienen-restricciones-de-bano-en-playas-de-dos-regiones/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-27T17:16:30.000Z",
-  "actualizado_en": "2026-12-28T16:30:01.000Z",
+  "actualizado_en": "2026-12-28T20:53:29.000Z",
   "fijado": false
 }
