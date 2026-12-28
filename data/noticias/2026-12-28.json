@@ -1587,5 +1587,36 @@
       "urgencia": 2,
       "alcance": 3
     }
+  },
+  {
+    "id": "cfa5de4b34a97e41",
+    "titulo": "Trágico accidente en Puerto Varas: Armada confirma muerte de funcionario",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "TVN",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTlh6TWlSeS1pRE1COWt5YmdqWndDNFkyN21JRE9jdzlOWnkxbTA2UzYzUkVfbDNnWkR1RnF0NWZWOGM3dkZqUFFJMExEU1FtX1JRV19ZdWdBa2NzS2lhQnJ6Y0dZUFRHZ0d5QTA5TmN2NXZ0d2xRUmlVR3drZDhFTURJWHBYREp3a191RFluVm5RZnFTRmc4bWFiT0lHckxm0gGmAUFVX3lxTE5wT2x0VUdFNV9GSHRuNk5IcVdoYnd0dGRRRlhHQ0NPbzJ0anBvcnIyQnhUV1g2TVQwakNzZUJrZUl1d2ZRRms2aUdZbG85QjlaZ3g4RmRfdC1uT2RUejRUVlRxMWxpOWM5YjlyYmR5WnBkYmhxdEhOamU3R0EzUmF3akZDcDJyQ3RxaHFkUFVZSk1ZZk4ybkUwS00zdDh0ekxuWE5CTlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T23:37:19.000Z",
+    "detectado_en": "2026-12-28T23:51:12.141Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-c3cacae21ec5f9e1",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
