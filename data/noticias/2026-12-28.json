@@ -1130,5 +1130,65 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "fe2b177abb471eec",
+    "titulo": "Autoridades refuerzan fiscalización de carnes en la Región de Los Lagos",
+    "resumen": "Autoridades regionales encabezaron fiscalizaciones en carnicerías y supermercados por las celebraciones de fin de año, detectando deficiencias sanitarias que derivaron en cinco sumarios y el decomiso de 250 kilos de productos. Las autoridades llamaron a comprar solo en comercios establecidos y denunciar irregularidades en la plataforma OIRS del Ministerio de Salud.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/28/autoridades-refuerzan-fiscalizacion-de-carnes-y-llaman-a-evitar-el-comercio-clandestino/"
+    },
+    "cita_oficial": "Comprar en lugares autorizados, las carnes deben tener una textura adecuada y estar siempre refrigeradas a temperaturas de 0 a 7° y lo principal es que, si se detecta que no tiene un color o textura adecuada, no se debe comprar y hacer las denuncias pertinentes a través de la página oirs.minsal.cl para que nosotros podamos fiscalizar",
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T19:54:14.000Z",
+    "detectado_en": "2026-12-28T20:00:27.557Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
