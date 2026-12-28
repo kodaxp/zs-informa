@@ -982,5 +982,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "affef6ac3617f3aa",
+    "titulo": "Reforzarán controles de Año Nuevo en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd2Rmbkwta2NucHdiY0FIOUFERFpjTTNBbDVoTlpqTlY0cUNTSFoyZFZYZGlLT1J4MU5YMkt0R0szTG5JVXJiemMwREpOZS0wb0NGczdBVjRmSTRRM2VBU3FsZnBPVjVaRHdlMWJCQmF2RUxNWEJoSEZfSTVoVEYzSXdDNFpkcGJJbUUzVmlVT2J0WHAtZXZTVjJBcGpCeUF4b0JWdg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T18:54:44.000Z",
+    "detectado_en": "2026-12-28T19:00:22.817Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
