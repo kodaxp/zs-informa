@@ -111,5 +111,36 @@
         "titulo": "Tres jóvenes murieron y dos quedaron lesionados en volcamiento de auto desde un puente en Puerto Varas"
       }
     ]
+  },
+  {
+    "id": "d655953e21d3e963",
+    "titulo": "Tres muertos y dos heridos graves tras caída de vehículo a barranco en Río Sur, Puerto Varas",
+    "resumen": "Un vehículo cayó por un barranco de 12 metros hacia el río en la Ruta V-613, sector Río Sur, la noche del domingo. El accidente dejó tres fallecidos y dos heridos graves que fueron trasladados al Hospital de Puerto Montt. La SIAT de Carabineros quedó a cargo de la investigación por instrucción del Ministerio Público.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/28/tragedia-en-puerto-varas-tres-jovenes-fallecen-y-otros-dos-quedan-graves-tras-caer-vehiculo-desde-12-metros-de-altura/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T12:31:46.000Z",
+    "detectado_en": "2026-12-28T12:39:36.111Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-c3cacae21ec5f9e1",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

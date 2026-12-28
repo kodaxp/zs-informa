@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El accidente vehicular dejó tres personas fallecidas y una lesionada de gravedad durante la madrugada de este lunes. El sobreviviente fue trasladado al Hospital Regional de Puerto Montt. Cinco carros de Bomberos trabajaron en las labores de rescate según BioBioChile.",
+  "resumen_actual": "Un vehículo cayó por un barranco de 12 metros hacia el río en la Ruta V-613, sector Río Sur, la noche del domingo. El accidente dejó tres fallecidos y dos heridos graves que fueron trasladados al Hospital de Puerto Montt. La SIAT de Carabineros quedó a cargo de la investigación por instrucción del Ministerio Público.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,10 +27,18 @@
       "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/28/tres-personas-muertas-deja-volcamiento-de-vehiculo-que-cayo-por-barranco-de-12-metros-en-puerto-varas.shtml",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-28T12:31:46.000Z",
+      "texto": "Un vehículo cayó por un barranco de 12 metros hacia el río en la Ruta V-613, sector Río Sur, la noche del domingo. El accidente dejó tres fallecidos y dos heridos graves que fueron trasladados al Hospital de Puerto Montt. La SIAT de Carabineros quedó a cargo de la investigación por instrucción del Ministerio Público.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/28/tragedia-en-puerto-varas-tres-jovenes-fallecen-y-otros-dos-quedan-graves-tras-caer-vehiculo-desde-12-metros-de-altura/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-28T10:43:06.000Z",
-  "actualizado_en": "2026-12-28T10:43:06.000Z",
+  "actualizado_en": "2026-12-28T12:31:46.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-28T10:43:06.000Z"
 }
