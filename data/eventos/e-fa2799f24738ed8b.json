@@ -1,0 +1,35 @@
+{
+  "id": "e-fa2799f24738ed8b",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio destruye tres casas y deja una persona fallecida en Castro",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-28T13:09:32.000Z"
+    }
+  ],
+  "comunas": [
+    "castro"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El siniestro afectó a tres viviendas y cobró la vida de una adulta mayor. La información fue difundida por el Periódico El Insular.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-28T13:09:32.000Z",
+      "texto": "Incendio cobró la vida de una adulta mayor y destruyó tres casas en Castro",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlJueTRlcy1SdkhNT2VxQnlnUjM5RGFaT082bnFzLUoyZmQtdFdDT2pyN1hZM2RQTTZ0OVh4UVBuRUZEQk1hR05yTnJUMTg2WWNNMEdjX290ZHlJVXpOUkk2aWRtU0lKanlHNThpaE9hdHNsMlRfY19sSFdPaDk3ZUlDdTA1Y1JraE9CdzZmTmJESXR2aFZ6ckVxemtZeXhzVFp4LTRWSnFvbzg?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-28T13:09:32.000Z",
+  "actualizado_en": "2026-12-28T13:09:32.000Z",
+  "fijado": true
+}

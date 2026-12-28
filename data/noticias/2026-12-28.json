@@ -204,5 +204,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "fa2799f24738ed8b",
+    "titulo": "Incendio cobró la vida de una adulta mayor y destruyó tres casas en Castro",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlJueTRlcy1SdkhNT2VxQnlnUjM5RGFaT082bnFzLUoyZmQtdFdDT2pyN1hZM2RQTTZ0OVh4UVBuRUZEQk1hR05yTnJUMTg2WWNNMEdjX290ZHlJVXpOUkk2aWRtU0lKanlHNThpaE9hdHNsMlRfY19sSFdPaDk3ZUlDdTA1Y1JraE9CdzZmTmJESXR2aFZ6ckVxemtZeXhzVFp4LTRWSnFvbzg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:09:32.000Z",
+    "detectado_en": "2026-12-28T13:19:39.900Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fa2799f24738ed8b",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4ab09fd0cd9dd3ff",
+    "titulo": "Cuatro lesionados causó colisión de minibús y camioneta en sector Metri, Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdkYyRERZdEZIbHdlaExrTmxfbm1WczdrNVRQVV9lZmJBLWVlZnJZV3hMNWxKYjdhMmxaVjdZTk9vLWp0dmNmUjZ6OW5iSzRyaEdHN1ZQLXNrb2tkNy1JeGNpQnpxTkFLVDdkcU9ocmJpLVh5NEtWemFXWHlBR1J1TWdBOGt3ck9VNE8tZGpaSHl5ZGtuMUtNYWNpa1hXcGk3M0lB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:18:29.000Z",
+    "detectado_en": "2026-12-28T13:19:39.900Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
