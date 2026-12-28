@@ -1190,5 +1190,36 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "d962323346c650a4",
+    "titulo": "Muere adulta mayor en incendio en Barrio Gamboa, Castro",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmlkXzdTM0pLZG0wYmxqU0o1MlJQUy11ajVvRGNmbXA0Z25QQnFlbmVmSFU2NGhMT2ZXVFNIZDUxbDF5VUJkRmdDQTV5SDFidVU0ME9HVXFxT21xZ1VjaW5nR3lFLXNsNVVuUEZWalZudlhBbWM4VWRuMFlLUjVoS3NNU2JVNDRaZEZTVm45WVpiUVZ2WVZFWFR0czNIQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T19:48:20.000Z",
+    "detectado_en": "2026-12-28T20:20:48.182Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-fa2799f24738ed8b",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
