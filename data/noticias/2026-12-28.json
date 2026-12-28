@@ -95,6 +95,20 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObGtKcjRHb1lKQmtSYm1rdFFIRV9rQmV6eEp5VVN4T2owUlQ1ajFNaTQxN0RvdkREcExjM0JMTGVYQUY5LVA5cmdDMDRPYWRkZDI1V2dKLWVlNlFyU08wVl9jRHctaWk4cmVxbkI0enNibnFySWJxYTB2WG1BNWhORXhXNENyeVhkVFBYNlRDWjRULXFU?oc=5",
         "titulo": "Tragedia en Puerto Varas: tres muertos deja volcamiento de vehículo"
+      },
+      {
+        "id": "google-news",
+        "nombre": "noticiaslosrios.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbFRnajBES0ZFcldXbnQwUnVzM1ktT3lodXZlUEd3NWxHUk1RZXp5WVB3RjY5bzJsU1g5dGs2aGRRbk51NnZ1dVlHQ3pILWtpUkIwZzFpZ05GNkNja3dlZjk0U1lsTE80dFhsdHhocWdPSWllcEVrQ2VnWGZFN1lrNWJFOHN6b3NtTWE1bzZXckVxcjA1b0FNS0JPclRWMW15ekhWU1FESkZKUlZ4RkJKZ3AtZE1FaERnZ0c0TjlRenpXLXB5?oc=5",
+        "titulo": "Tres fallecidos y dos lesionados deja desbarrancamiento de vehículo en Puerto Varas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVmh5aUNFRk9KMDJod1FibDFOSFktWlktX2x2TTd0N0NJc0xQNnF1ZndvNFl6RmxGMHlWdE1pNXlrMGZyVWRnUlNCTUotUExCR0NqU3dyM3E5aGFqeXg0bldoVjc0QkZXekdOaDBIVmlmSlExWUE4RG1JT3Q2b2JsOGJ1MmhGQ3g3c3Byb2ZUazc4YUw5dmhlbzZVLWpFdmFlWlZWeW1R?oc=5",
+        "titulo": "Tres jóvenes murieron y dos quedaron lesionados en volcamiento de auto desde un puente en Puerto Varas"
       }
     ]
   }
