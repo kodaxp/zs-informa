@@ -538,8 +538,8 @@
   },
   {
     "id": "fde98fba93597c49",
-    "titulo": "Puerto Montt realiza jornada de reclutamiento con 50 puestos de trabajo",
-    "resumen": "La empresa Team-Work y SENCE Los Lagos realizan este martes 29 de diciembre una jornada de entrevistas laborales para cubrir vacantes en áreas productivas y acuícolas. Las entrevistas se desarrollan entre las 09:00 y las 14:00 horas en Guillermo Gallardo N.º 142, Puerto Montt, y se requiere presentar currículum actualizado.",
+    "titulo": "Jornada de reclutamiento con 50 puestos de trabajo en Puerto Montt",
+    "resumen": "La oferta está dirigida a quienes buscan empleo en sectores productivos y acuícolas. Los interesados deben asistir este martes 29 de diciembre, entre las 09:00 y las 14:00 horas, a Guillermo Gallardo N.º 142, presentando su currículum actualizado. La información fue difundida por El Calbucano y Soy de Osorno en conjunto con SENCE Los Lagos.",
     "categoria": "comunidad",
     "nivel": "medio",
     "comunas": [
@@ -573,6 +573,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02ZGNRVU92TXd3MExuQzUxdG82V1lXUi15c0Vibm1YT2FjeUlVQTBHOEtuRW9JWnMwZGJ0X0pWc2NoS1dPZ1hKSFIzVHVlTnpUMVktMjQzMURtYm52YUE0X0xfbUNYVEZNMmtiQmFNLXlxVEZKMWx5T25jRQ?oc=5",
         "titulo": "Puerto Montt ofrece 50 puestos de trabajo disponibles antes de fin de año"
+      },
+      {
+        "id": "medios",
+        "nombre": "Soy de Osorno",
+        "tipo": "medio",
+        "url": "https://soydeosorno.cl/2026/12/28/50-puestos-de-trabajo-disponibles-puerto-montt-tendra-nueva-jornada-de-reclutamiento-antes-de-finalizar-el-ano/",
+        "titulo": "50 puestos de trabajo disponibles: Puerto Montt tendrá nueva jornada de reclutamiento antes de finalizar el año"
       }
     ]
   },
