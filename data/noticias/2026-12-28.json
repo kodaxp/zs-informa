@@ -371,5 +371,202 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "4f9486e2267cebc3",
+    "titulo": "Presentan poemario Estivando mi invierno en la Casa Pauly de Puerto Montt",
+    "resumen": "La escritora Ana María Sepúlveda Mora presenta su poemario este lunes 28 de diciembre a las 18:00 horas en el Centro de Interpretación Casa Pauly Oelckers. La actividad es organizada junto a la Corporación Cultural de Puerto Montt y aborda temas como el duelo y la memoria.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/presentaran-en-la-casa-pauly-un-poemario-que-explora-el-duelo-la-memoria-y-la-esperanza/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:57:58.000Z",
+    "detectado_en": "2026-12-28T13:59:48.056Z",
+    "vigente_desde": "2026-12-28T21:00:00.000Z",
+    "vigente_hasta": "2026-12-28T23:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "cdde50568aab8b0c",
+    "titulo": "Corte de luz en Osorno el martes 29 de diciembre por seis horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3FrUDJIbTIxUklSX2stck12aVRxMEU2ekhXdlRHb3lPbzRfTGtQNTJGN2I3dThNT0kyXzllcHBUNUhQckVtWG9uQ28zWkRncnNCOUhBalVZeVFlZF92Wm1sN2pTeUNnRllPc3pyT0x6M25PNXE3aG55SmRaZEFseW4zdE5UZjg3Q2haQUdaWnVCOWNUdGJjYkRZVFBtQ3pkMll1MWFmSWdRRDhMeFplQTVTSQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:53:20.000Z",
+    "detectado_en": "2026-12-28T13:59:48.056Z",
+    "vigente_desde": "2026-12-29T03:00:00.000Z",
+    "vigente_hasta": "2026-12-30T02:59:00.000Z",
+    "evento_id": "e-cdde50568aab8b0c",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "ae6c2638f4b46731",
+    "titulo": "Reponen agua en el APR La Vara de Puerto Montt tras corte de cuatro días",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2dyS3F1MlJvTDQ3OHl6R1RPYnpvRG43Nm1RSjFnWEY1VzF3c29MZUFQc0tYdUlGN0hxVndJX3F0SlQxTFBXVHpUQ3Z1MUZRa0pNYTNOMV8zY0JoNTJ3M1VYSDJISzdnMWNac1FOOWYzM0Q1QVdvdEJ0Vmh2SlI2M2VzcFlzMFpEZEFJdkdvZkhBRFByLTZra2xB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T14:02:58.000Z",
+    "detectado_en": "2026-12-28T14:09:38.504Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "f8e3159306d87ce0",
+    "titulo": "Academia Garzones de Chile anuncia capacitaciones en Osorno y Puerto Montt para enero",
+    "resumen": "La institución, que cumple diez años de trayectoria, prepara cursos intensivos de garzón, sommeliería, barismo y coctelería para el 30 y 31 de enero de 2027 en Osorno y Puerto Montt. Las capacitaciones buscan profesionalizar el servicio gastronómico ante el inicio de la temporada estival.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "puerto-montt"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/garzones-de-chile-impulsa-la-formacion-de-profesionales-del-servicio/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:55:13.000Z",
+    "detectado_en": "2026-12-28T13:59:48.056Z",
+    "vigente_desde": "2027-01-30T12:00:00.000Z",
+    "vigente_hasta": "2027-01-31T21:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "5081e71ee4013d6f",
+    "titulo": "Puerto Montt ofrece 50 puestos de trabajo disponibles antes de fin de año",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02ZGNRVU92TXd3MExuQzUxdG82V1lXUi15c0Vibm1YT2FjeUlVQTBHOEtuRW9JWnMwZGJ0X0pWc2NoS1dPZ1hKSFIzVHVlTnpUMVktMjQzMURtYm52YUE0X0xfbUNYVEZNMmtiQmFNLXlxVEZKMWx5T25jRQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:52:00.000Z",
+    "detectado_en": "2026-12-28T13:59:48.056Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "fde98fba93597c49"
+  },
+  {
+    "id": "fde98fba93597c49",
+    "titulo": "Puerto Montt realiza jornada de reclutamiento con 50 puestos de trabajo",
+    "resumen": "La empresa Team-Work y SENCE Los Lagos realizan este martes 29 de diciembre una jornada de entrevistas laborales para cubrir vacantes en áreas productivas y acuícolas. Las entrevistas se desarrollan entre las 09:00 y las 14:00 horas en Guillermo Gallardo N.º 142, Puerto Montt, y se requiere presentar currículum actualizado.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/50-puestos-de-trabajo-disponibles-puerto-montt-tendra-nueva-jornada-de-reclutamiento/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:50:37.000Z",
+    "detectado_en": "2026-12-28T13:59:48.056Z",
+    "vigente_desde": "2026-12-29T12:00:00.000Z",
+    "vigente_hasta": "2026-12-29T17:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02ZGNRVU92TXd3MExuQzUxdG82V1lXUi15c0Vibm1YT2FjeUlVQTBHOEtuRW9JWnMwZGJ0X0pWc2NoS1dPZ1hKSFIzVHVlTnpUMVktMjQzMURtYm52YUE0X0xfbUNYVEZNMmtiQmFNLXlxVEZKMWx5T25jRQ?oc=5",
+        "titulo": "Puerto Montt ofrece 50 puestos de trabajo disponibles antes de fin de año"
+      }
+    ]
   }
 ]

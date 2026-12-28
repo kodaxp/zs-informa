@@ -2,8 +2,8 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Corte de agua en Senda Norte, Senda Sur y La Vara, Puerto Montt",
-  "estado": "en_curso",
+  "titulo": "Agua repuesta en Senda Norte, Senda Sur y La Vara en Puerto Montt tras corte",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción afecta a más de 8.000 personas por una falla en la bomba del APR. Se dispuso el uso de camiones aljibe, estanques en la Ruta V-629 y entrega de agua embotellada a adultos mayores, la cual debe hervirse antes de beber. Senapred mantiene Alerta Amarilla mientras continúan los trabajos de reparación.",
+  "resumen_actual": "El suministro fue restablecido tras cuatro días de interrupción que afectó a miles de personas por una falla en la bomba principal. Durante la emergencia se desplegaron camiones aljibe, estanques y entrega de agua embotellada. Lo informó SoyChile.cl.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -198,10 +198,19 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY0t6UFJ6aGhBNGNSeXU5WTFXUDBYVUlrMFRzN2VGWFJ4aXpVSDlIMmxiX1FLUThpREtDRWNTRzdOaU5oc2t1SXJ4RzZha1haYWNJa1lfY3JFODgxVXVZRGdqSW9xV2lDZ0ZZQ0o0SVpSZXg5TUcxaGloR2tZT0c5ck9VLUxteXVHLTZCV1VvdlZobGMwZ2NQRThJTjloWm4tSmZETnZvcDVnbGRpUlQ4UkxrUEpFYmd5c0h5aUkyRFlaWmJSNUFZZElzTUNwenVReDNlS0pSLWpTVGpqSXfSAYwBQVVfeXFMUFA2WGktazh6OGxDV05JaEk0bmttaC1YeXRSU0c0elEzYjdGVkNIREItN2tKeU9zRXdfWnEyUzRrWUk1RkI3OUktQ1VYM3NINzVHb3I1REJ2VW81VFhleXg2ZVI5YkF6Nlo5d3M3U1hCVnNrV3cxZF9kZkpsMHEzMzkza1pfaDZfTWhQc18?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-28T14:02:58.000Z",
+      "texto": "Reponen agua en el APR La Vara de Puerto Montt tras corte de cuatro días",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2dyS3F1MlJvTDQ3OHl6R1RPYnpvRG43Nm1RSjFnWEY1VzF3c29MZUFQc0tYdUlGN0hxVndJX3F0SlQxTFBXVHpUQ3Z1MUZRa0pNYTNOMV8zY0JoNTJ3M1VYSDJISzdnMWNac1FOOWYzM0Q1QVdvdEJ0Vmh2SlI2M2VzcFlzMFpEZEFJdkdvZkhBRFByLTZra2xB?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-27T18:18:00.000Z",
-  "fijado": true,
-  "hasta": "2027-01-01T03:00:00.000Z"
+  "actualizado_en": "2026-12-28T14:02:58.000Z",
+  "fijado": false,
+  "hasta": "2027-01-01T03:00:00.000Z",
+  "finalizado_en": "2026-12-28T14:02:58.000Z"
 }
