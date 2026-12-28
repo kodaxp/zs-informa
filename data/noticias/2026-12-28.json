@@ -575,5 +575,47 @@
         "titulo": "Puerto Montt ofrece 50 puestos de trabajo disponibles antes de fin de año"
       }
     ]
+  },
+  {
+    "id": "57a861a54ff9ef52",
+    "titulo": "Cortes de luz en Llanquihue y Chiloé el martes 29 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "llanquihue",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdWJWOWFHaWJVQXlNQU52WWlxcDNUWjFXWUU0QU45SEVSUFZEd3ZVS3F0ZEdHUC1UOHIwa1Y2XzhGdHBmV2ZkVjJaYVFxS1RWNFVHdDJIZXp6cE5COVdQa05oelZURnJpdkdOcHNYTEFib0FfQjAxc2ZIRUJwRGlPcHl3WDdwdExtZEZ4S1pxeGE4bTc3MlhodlRlazZIZEtERV9VS1RJMHQxdDBSWXN3TUVxT29UVFQteXpRSkw4bHJQeE1lSE1r?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T14:18:05.000Z",
+    "detectado_en": "2026-12-28T14:29:43.959Z",
+    "vigente_desde": "2026-12-29T03:00:00.000Z",
+    "vigente_hasta": "2026-12-30T02:59:00.000Z",
+    "evento_id": "e-57a861a54ff9ef52",
+    "validacion": "sin_verificar",
+    "nivel_propuesto": "alto",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
   }
 ]
