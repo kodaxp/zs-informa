@@ -685,5 +685,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "e74868e44a4a71d5",
+    "titulo": "Corfo Los Lagos instala nuevo Centro Tecnológico de Economía Circular en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Teletrece",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZnUxSlluY2ZTUk9iczl1U1VPSnZfcmNFYzdsblBIYk5HVkE5YUdFVnNWVXMtWl9NZWxpTHk1d0R6T2RmYzRiNGw5LVRYRTRqVUcwTkZDWDRwa3FtRHE1UEluRUZBVWJTSDE4dUFMTlBma0E2UXROVDZBRm9TYkJ1SEkyQ0pIdHFEQmdsMGVPdm5KQzQ4SmQxdFp1YWFiUjdyaTFJME1qUWFKZ2I5ZDAzMnlpUTc5Y0VTUkowdU5SaEw5aWJnblE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T15:43:10.000Z",
+    "detectado_en": "2026-12-28T15:49:53.914Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
