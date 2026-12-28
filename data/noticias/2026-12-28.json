@@ -1439,5 +1439,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "04cbec74735a381d",
+    "titulo": "Tres fallecidos y dos lesionados dejó accidente en Puerto Varas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTnBfTC03eXphRDVTQnNJeHRpdzlNeTYzNlVucnBwSHJrV0wxV3Q0eFRIQXoxNGYta0lFUmI2eDVSNzJlVTRUbTVRX0JMbTNOaTdNRjBFVVFXdTBuTnpTOFQ2VGU2dHJmeUJ6M0RFNnJfYVhjMHlpeGxQR3lCd3lDYzZJRHZlblhOX1BIQzlpMlZveDVDQ3MwVU9FNm1GdVA3ZWxETFVJMnNOdWY1cHFIb19BbjhvUVdrbVhHSkVORGlIY1dIZGwzU0hQTWIzbXZlYmwzT1B2Y3lnYnpRblZSRdIB5gFBVV95cUxOWlhMdWRoUk53WXpoSl9BUDltcmtZQlgyYi1MZ3V0QS1OaHM1WEc5X1JiQ19fZklEV0s3Y2h3bDVhR3hUXzZab3hidHZxTFFSNXdJdXZwOTMyYVI0YThrX1VLbVc2U0lYVVZUSWlWbHdJU09sR2NCNHYtekc3aFhDLTBZd3NrWEJTNkxyUnNBdmR0cDVxcUVyRTkzd3ZxTlpURC14bUNxOVZMYkoxbW1xdFE5dmc0ZElCcWtFc09TVV9hOTI1Nl9SemRKT2h0NWIyeHlocGxrOWtGbm1kWmN4LVl1YklzQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T21:08:00.000Z",
+    "detectado_en": "2026-12-28T22:20:40.102Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-c3cacae21ec5f9e1",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
