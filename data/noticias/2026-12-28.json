@@ -28,7 +28,30 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Central Noticia",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFMxRjJpZm1aRWNvY3lUeFdaU2NYUlVtWThvS1ctbzdVV3RiT1BLb09PV3BaYWJVS2NXT0dLRTdmRWw4cXp0WE5zWTNGd0YxUmprQUZpRDFNeHJhSTlLUnFNRjZfcW9raHdYR2NDMW82Tzlzc01qRVhiRmRIRmhPd0NSRFdEWHRSQ0Zn?oc=5",
+        "titulo": "Accidente en Puerto Varas: auto cae desde un puente de 12 metros, mueren tres jóvenes y dos quedan graves"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Meganoticias",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUFob1JESDRZajJNaUxCcWFZNnA2VHhzaTYxZFRGQ0dSdjZqQmFnRHlOa2FzeVRrRU82Z2RRaFprN0U4V0xJTW9JOG5vemtpTGQzck9XSGdaSWI3cEdJU3B1RllXT2JnQkNYaS1oUVpHTWJ5WS1pRVhjdmg1Y2Zoak9WOHVLX0pLcXJQRVUtVFFTRy05bEFyaDNVWUpueXdmNkx4MEtEMG1xRGI4Uk1mOXJtX2LSAboBQVVfeXFMUF9DcHY1Nndqa0tTbUpHblJJbXlUMXVlcy1XNEgwc1hncU41VVlENDlZVXlCT2ktUWtxdlRDdnppeTJsSGpxbUZrR0xTTUx3WGozN083RGx5Ym9ZQUgwVVoxMEZsdUUteXhJNlNZSTdMNjZqcTRUcUQ3SFU4dW5RVFBwd2h5Y0JBWHE5VS03X1ZWZV9LVE1DT0lkdDV5LW5mLTFxVWJvNUN5UnJ4Mk9Ea01oODFDTDVWdUxn?oc=5",
+        "titulo": "Fatal accidente en Puerto Varas: Furgón cayó a un río y dejó tres muertos y dos personas en riesgo vital"
+      },
+      {
+        "id": "google-news",
+        "nombre": "ADN Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTXZGS245ZkN4VklzZ2stdURla1NHSW9GY1dlUTdlU3pkTm0wSFQ5QjBMTzNxVW9kS3NhNnFsMmpqSGF2RF9RbVVTSXhiUW00by00UFlwVWltby1COUpUTC1WSVAyS0tQZ0I3aEduZ2FFeG9fYWVmMW5fdXhQQWI5LWE0ZXFmWlBrcWc5TEpHaWE4YWxGUFZPbnA4S3Rqc3o0S05NRm9xd2ttaGpQaUdsaVA4ZWVmM0FhVVJoaGVfWXpMYi1WeG9JX2tNZnA5dlpKV0tj0gHnAUFVX3lxTE1yX2hnQVIwUjRzcnhUY1VXTHR4N2RpdTMzeHBEaEl3QWFQYUphRVhLSG1uQVF2aW1teThlVmszX2I2MEtLVDVtRy1XV3R5dEtxZTB4RFd2d016MFctR2R1bkhsMDhYdHJ2aVZ0bU43WXZDRW9jZkdKTjZVOVM2UnZmR3FYUHB1UXVBdXVHVmp0UWIyS2ZKaHpGYmhrUUpQU0MzQndzRTRENEtLNmxKS0VXNFVjaEd5MnoxcW82OHNnSkF4NFRQdklBMDFnTDdIZWc3RUc0dXZBZWgwT0VqbF9FN0hxVVdRTQ?oc=5",
+        "titulo": "Tragedia en Puerto Varas: tres jóvenes mueren tras caer en auto desde un puente de 12 metros de altura"
+      }
+    ]
   },
   {
     "id": "c3cacae21ec5f9e1",
