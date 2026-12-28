@@ -616,5 +616,68 @@
       "urgencia": 4,
       "alcance": 3
     }
+  },
+  {
+    "id": "6ea8b0ffdcbb6ff3",
+    "titulo": "Incendio destruye tres casas y deja una persona fallecida en Castro",
+    "resumen": "Una mujer de 70 años murió en un incendio que destruyó tres viviendas durante la madrugada de este lunes en el sector Gamboa de Castro. Labocar de Puerto Montt realiza peritajes para establecer el origen y la causa del siniestro por instrucción de la Fiscalía.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/28/adulta-mayor-muere-en-incendio-que-destruyo-tres-viviendas-en-castro.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T15:03:28.000Z",
+    "detectado_en": "2026-12-28T15:10:12.298Z",
+    "vigente_desde": "2026-12-28T03:00:00.000Z",
+    "vigente_hasta": "2026-12-29T02:59:00.000Z",
+    "evento_id": "e-fa2799f24738ed8b",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "1703e64955cad65c",
+    "titulo": "Choque frontal en Carretera Austral deja cuatro lesionados en Puerto Montt",
+    "resumen": "Un choque frontal entre dos vehículos, incluido un microbús, dejó cuatro lesionados en el kilómetro 31 de la Ruta 7, a la altura de Metri. Bomberos de Puerto Montt y de Carretera Austral, junto a Carabineros y personal de salud, acudieron a la emergencia para atender a los afectados.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/bomberos-despliega-cuatro-carros-tras-colision-en-la-carretera-austral/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T14:52:59.000Z",
+    "detectado_en": "2026-12-28T14:59:50.348Z",
+    "vigente_desde": "2026-12-28T03:00:00.000Z",
+    "vigente_hasta": "2026-12-29T02:59:00.000Z",
+    "evento_id": "e-984b48070852591e",
+    "validacion": "sin_verificar",
+    "nivel_propuesto": "alto",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

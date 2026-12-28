@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Cuatro personas resultan lesionadas tras un choque frontal en la Carretera Austral. La información fue reportada por MiradaSurTV.",
+  "resumen_actual": "Un choque frontal entre dos vehículos, incluido un microbús, dejó cuatro lesionados en el kilómetro 31 de la Ruta 7, a la altura de Metri. Bomberos de Puerto Montt y de Carretera Austral, junto a Carabineros y personal de salud, acudieron a la emergencia para atender a los afectados.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGNLNG5zZlFtZ2JVUk5hcVROemh6b3lLeXgzM0FRRG4tcFZKZGZFa2x1emkwQ1dRM2k0Vy1HQmR2UDRwSnFLWjZVdkx1LWthajhKcE5zaHd1SlZxRWJoN3JYQzBFUkstYTI5V3VBSnRCWmJjbi1mNm9YOEtIOE1tNGlvUEFLNTFDaDVGTzdmLWhzbktnSGdJc0g1YjZFUlM4QmRv?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-28T14:52:59.000Z",
+      "texto": "Un choque frontal entre dos vehículos, incluido un microbús, dejó cuatro lesionados en el kilómetro 31 de la Ruta 7, a la altura de Metri. Bomberos de Puerto Montt y de Carretera Austral, junto a Carabineros y personal de salud, acudieron a la emergencia para atender a los afectados.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/bomberos-despliega-cuatro-carros-tras-colision-en-la-carretera-austral/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-28T13:43:58.000Z",
-  "actualizado_en": "2026-12-28T13:43:58.000Z",
+  "actualizado_en": "2026-12-28T14:52:59.000Z",
   "fijado": true
 }
