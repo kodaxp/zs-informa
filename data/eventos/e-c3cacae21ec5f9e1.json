@@ -1,0 +1,36 @@
+{
+  "id": "e-c3cacae21ec5f9e1",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Rescate finalizado tras caída de vehículo a barranco en Río Sur, Puerto Varas",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-28T10:43:06.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-varas"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El accidente vehicular dejó tres personas fallecidas y una lesionada de gravedad durante la madrugada de este lunes. El sobreviviente fue trasladado al Hospital Regional de Puerto Montt. Cinco carros de Bomberos trabajaron en las labores de rescate según BioBioChile.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-28T10:43:06.000Z",
+      "texto": "Un vehículo cayó por un barranco de doce metros en el sector de Río Sur en Puerto Varas, dejando tres personas fallecidas y una lesionada de gravedad durante la madrugada de este lunes. El sobreviviente fue trasladado al Hospital Regional de Puerto Montt, mientras cinco carros de Bomberos trabajaron en el rescate de los ocupantes.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/28/tres-personas-muertas-deja-volcamiento-de-vehiculo-que-cayo-por-barranco-de-12-metros-en-puerto-varas.shtml",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-28T10:43:06.000Z",
+  "actualizado_en": "2026-12-28T10:43:06.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-28T10:43:06.000Z"
+}
