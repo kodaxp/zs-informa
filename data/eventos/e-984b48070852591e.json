@@ -1,0 +1,35 @@
+{
+  "id": "e-984b48070852591e",
+  "tipo": "ruta",
+  "categoria": "servicios",
+  "titulo": "Choque frontal en Carretera Austral deja cuatro lesionados en Puerto Montt",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-28T13:43:58.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Cuatro personas resultan lesionadas tras un choque frontal en la Carretera Austral. La información fue reportada por MiradaSurTV.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-28T13:43:58.000Z",
+      "texto": "Choque frontal en la Carretera Austral deja cuatro lesionados en Puerto Montt",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGNLNG5zZlFtZ2JVUk5hcVROemh6b3lLeXgzM0FRRG4tcFZKZGZFa2x1emkwQ1dRM2k0Vy1HQmR2UDRwSnFLWjZVdkx1LWthajhKcE5zaHd1SlZxRWJoN3JYQzBFUkstYTI5V3VBSnRCWmJjbi1mNm9YOEtIOE1tNGlvUEFLNTFDaDVGTzdmLWhzbktnSGdJc0g1YjZFUlM4QmRv?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-28T13:43:58.000Z",
+  "actualizado_en": "2026-12-28T13:43:58.000Z",
+  "fijado": true
+}

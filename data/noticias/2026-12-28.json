@@ -141,7 +141,16 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPY2JsSUM1YUFhWUdFNVBhQmVKRzcyT0xWek9Sb2pSUHNsUzhxV21faUlfd25meWlMYnVNOGRUWkxIV296WWJrNUNMQnh6RjY0OVlEN05WWTdtVXJ3em93S2ZMOEw3RGx3MWxmc3Q5OThpY3lfbEFUVXVDMGEtcGd0c0pSaEoxc1pyQ240RkpqczA2SFhNTHVOZ2p3enRFLUtZaXFxVTItZE01RXVsOFZ2NDlMNFVlNVBpejdWcXI1ZzYzR0J4MnFPc19GTmtzM2VHcDFXUUFwaTBaLURW?oc=5",
+        "titulo": "Tres fallecidos tras volcamiento de vehículo que cayó por un barranco de 12 metros en Puerto Varas"
+      }
+    ]
   },
   {
     "id": "fbad3dd318ca840f",
@@ -299,6 +308,68 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 4
+    }
+  },
+  {
+    "id": "b82ed2b56caf741c",
+    "titulo": "Licitan servicio de monitoreo del programa Lago Sin Huella en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vVVVnN3dEdTlyQXVidWlLcVVaZ2pTV2t6LV80dEN3MGhCR1ZCbmZjcDBNcFg4VmMxU0ViN0ZJSFktUFFBaFFQeGwySlFsY1JuYWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:46:02.000Z",
+    "detectado_en": "2026-12-28T13:49:53.075Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "984b48070852591e",
+    "titulo": "Choque frontal en la Carretera Austral deja cuatro lesionados en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUGNLNG5zZlFtZ2JVUk5hcVROemh6b3lLeXgzM0FRRG4tcFZKZGZFa2x1emkwQ1dRM2k0Vy1HQmR2UDRwSnFLWjZVdkx1LWthajhKcE5zaHd1SlZxRWJoN3JYQzBFUkstYTI5V3VBSnRCWmJjbi1mNm9YOEtIOE1tNGlvUEFLNTFDaDVGTzdmLWhzbktnSGdJc0g1YjZFUlM4QmRv?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:43:58.000Z",
+    "detectado_en": "2026-12-28T13:49:53.075Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-984b48070852591e",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
     }
   }
 ]
