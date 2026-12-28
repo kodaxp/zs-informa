@@ -266,5 +266,39 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "0b9236d0f85cfda1",
+    "titulo": "13 playas y sectores de Los Lagos mantienen prohibición de baño por fragata portuguesa",
+    "resumen": "Trece playas y sectores en San Juan de la Costa, Maullín, Ancud y Quemchi mantienen prohibición de baño debido a la presencia de fragata portuguesa. La autoridad sanitaria recuerda que el organismo mantiene su capacidad de provocar lesiones incluso cuando está muerto o varado.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa",
+      "maullin",
+      "ancud",
+      "quemchi"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/28/fragata-portuguesa-13-playas-y-sectores-de-los-lagos-mantienen-prohibicion-de-bano-incluyendo-maicolpue-y-pucatrihue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T13:38:12.000Z",
+    "detectado_en": "2026-12-28T13:39:53.342Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
