@@ -59,6 +59,15 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/tres-fallecidos-y-un-lesionado-grave-dejo-accidente-vehicular-en-puerto-varas/",
+        "titulo": "Tres fallecidos y un lesionado grave dejó accidente vehicular en Puerto Varas"
+      }
+    ]
   }
 ]
