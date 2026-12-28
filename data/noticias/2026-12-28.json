@@ -193,6 +193,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM1pSYkhmNnA2RU1wN1BRLXI2enNKc2tZTzRMa0lUTEk2RFI5TTRrN0Nzai1Pc0hCZ19yTHlic0J3MTFlSEFmTk9hNzlZdGRta2dwRHAtZnBnNWFrNXZIQWFzd295SzNsUVJ1bkV6N09qRjJhblRwc3JuTThaNk9maXV4eGlrUXRIYjRhX3czVE12RDNNZl9kVmxseWRBeXFRYTR5aW1fYzZySGRXQTRkWkpTTnUzdXFYWTZQNjJ5dDF0Q0YwdlBR?oc=5",
         "titulo": "¡Cayó por gigantesco barranco! Trágico accidente en Puerto Varas: Hay al menos 3 muertos y personas en riesgo vital | Video + Fotos"
+      },
+      {
+        "id": "google-news",
+        "nombre": "laregionhoy.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNmgxVGVSdGx3Wl9jNkUyX0d6TzRWcHMwQ0FfVXZCUnBxRFdTOVZDYmVNcFRfdWxUT3VqemYxMTdwZVVXU2daY21MS3Rza2FRWlJtMVkyaHlQWEZ1V2t5Y3daajJkcktBbHVUNG9GMjlMY041WmpJVjAydE5mVG91V2ZoYlVIOV8xTFQzalBmTWFfdzFUVHZsbkR0Mzk?oc=5",
+        "titulo": "Tres muertos deja grave accidente de tránsito en Puerto Varas"
       }
     ]
   },
@@ -912,6 +919,37 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 5
+    }
+  },
+  {
+    "id": "d2571755a31006e4",
+    "titulo": "Inician sumario sanitario a Carnes Kar en Puerto Montt por pérdida de cadena de frío",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2FIMjM2MlJidldyZk8xWHBSS2xLOW5LY1VranJZUndFX2pFdGFZS2hYYmdSeS0wcXFaampBMnBYQjNtRUxuNkpyMk82QWFnal93ako2YXhsUnB2VXo2Rm52QmF2Q2lXZ0dlbVgzWW5GSER4X3dkSDV0c3ZCeWVtNFk1UG1sbmpQYzdNWGxJRnFYXzVuN3dxdXZhVEhPdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T18:36:21.000Z",
+    "detectado_en": "2026-12-28T18:40:19.328Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
     }
   }
 ]
