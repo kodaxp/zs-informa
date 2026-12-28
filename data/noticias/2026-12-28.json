@@ -179,6 +179,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPXzVnWmhwaXNOM2ozTm9uRVVaYmtmZ3lmcl8tRHp1cWhWSlJWR3FMWURrVUJlaU82c2pQM3BmdkVIX0ZfVTZQNjgzeFJxUjRFX0hCczIwZmlJRXNweWhpa3NCT2hhc09yeDhWeHpZYzdhWG9GYm5QZWIxRFNiNEJJT21VYnlKQ3ppSEl5eGtzWTFvazFqYzZMSjJnRmZXdnY1US1lUnlrd0NuenpyTldIRUlHSWtGTi1TV0taNVJvNW55RG0zNE5YOHpwdTdhOXE4ZEkteU5QRkR6clpZR1A4WXBvZEpZZEVvbF9tX2d4dGQ3RzZ0?oc=5",
         "titulo": "Conmoción en Puerto Varas por fatal accidente en el sector Río Sur que cobró la vida de tres jóvenes"
+      },
+      {
+        "id": "google-news",
+        "nombre": "sabes.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOT3Z0NkVEdVBBaDk3WGhjN3Rjb1RFTkRkY1R0akE5RTNXWmFOeEZTV1NQaWRwMnJ4TnpFQnV2NFlMbTBHUzZjdTV6dkJ3bzhrYkFXVEJpTmRpQl8xbWdRQnBuTDJuM3VjajgyVHpib1BNbmRoOHRTRllWcEV6ZV9tN3pPUFVuaVp4VndNSmczczd2ajFHR291TlVMMWJ6TE5EcUM2YVFpbmVOLUpWTVE5dXZ0Rno1N3hM?oc=5",
+        "titulo": "Caída de auto al río dejó tres personas fallecidas y dos en riesgo vital en Puerto Varas"
       }
     ]
   },
@@ -841,5 +848,63 @@
       "alcance": 2
     },
     "duplicada_de": "fde98fba93597c49"
+  },
+  {
+    "id": "5c1cfebb73cd491a",
+    "titulo": "Fiscalizaciones sanitarias dejan cinco sumarios y decomiso de carnes en la región",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOel9oWC1uaTRTMjBNLS16aUd5MXpNbkZvQ2dxY2IzcHg3Z0ZESnA3djdnM0tBLTJ1SDNIT0dnS3dmczBtZG0zNkVQZFJLZC00VXRvRWthTkxGZGZIWVI3V0x0RmhPZTM3akVHOXZhakhvaU5FRkc3RTNHeXJ2WlV5b3liaUUwMGwzbS1QTnVUSVA5OEZ5YkV5WVc1T0pWd3o3WUFkbm00M05BcHZ5ekdHUDJFcGpIb01LTVE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T17:15:03.000Z",
+    "detectado_en": "2026-12-28T17:20:11.590Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "6c214b5fece9266f",
+    "titulo": "Feriado bancario: último día hábil para trámites presenciales será el miércoles 30",
+    "resumen": "Las sucursales bancarias no atenderán presencialmente el jueves 31 de diciembre debido al feriado bancario. La CMF recomienda realizar trámites y pagos críticos con anticipación, ya que el último día hábil será el miércoles 30 en horario habitual. Los canales digitales y cajeros automáticos funcionarán con normalidad.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "nacional",
+    "fuente": {
+      "id": "nacional",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/28/feriado-bancario-2026-cuando-es-el-ultimo-dia-habil-para-hacer-tramites-en-tu-sucursal.shtml"
+    },
+    "cita_oficial": "Realizar sus trámites presenciales con la debida anticipación",
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T16:44:37.000Z",
+    "detectado_en": "2026-12-28T17:20:11.590Z",
+    "vigente_desde": "2026-12-30T03:00:00.000Z",
+    "vigente_hasta": "2027-01-01T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
