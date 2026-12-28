@@ -88,6 +88,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOa1lqNVFBU25lWGtVUmpReThIU1FOSlZOdnZwU3lYNllQQTQzb2NybjR4WmJSQ1ZaaEVnemF6NGRjVm1UQ3AwUndCV1A5QjhqUU9PRy1hOG1oc19hVnRGOW1Uczd3Q19XSy1FcUNWZWU0T215LTJZR1ZNVUNRb2M1anVCZmY3VDh1cDgzQTFmOUVVellxM0wxTWhXUDQ5a0RmdU9hcHdURlBmNzM0bmJ6LVBuSFFlVy1vODVoeE9nSlljTHJvMi0tSUpZR1IzX1F1SEdneg?oc=5",
         "titulo": "Camioneta desbarranca y cae a río dejando tres fallecidos y un lesionado grave en Puerto Varas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObGtKcjRHb1lKQmtSYm1rdFFIRV9rQmV6eEp5VVN4T2owUlQ1ajFNaTQxN0RvdkREcExjM0JMTGVYQUY5LVA5cmdDMDRPYWRkZDI1V2dKLWVlNlFyU08wVl9jRHctaWk4cmVxbkI0enNibnFySWJxYTB2WG1BNWhORXhXNENyeVhkVFBYNlRDWjRULXFU?oc=5",
+        "titulo": "Tragedia en Puerto Varas: tres muertos deja volcamiento de vehículo"
       }
     ]
   }
