@@ -585,7 +585,16 @@
       "urgencia": 3,
       "alcance": 2
     },
-    "duplicada_de": "fde98fba93597c49"
+    "duplicada_de": "fde98fba93597c49",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/puerto-montt-tendra-nueva-jornada-de-reclutamiento-antes-de-finalizar-el-ano/",
+        "titulo": "Puerto Montt tendrá nueva jornada de reclutamiento antes de finalizar el año"
+      }
+    ]
   },
   {
     "id": "fde98fba93597c49",
@@ -1012,6 +1021,38 @@
     "ubicacion": null,
     "publicado_en": "2026-12-28T18:54:44.000Z",
     "detectado_en": "2026-12-28T19:00:22.817Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "83eb26367e85fef3",
+    "titulo": "Proponen rebajar peajes de la Ruta 5 en Los Lagos mediante extensión de concesión",
+    "resumen": "El consejero regional Rodrigo Arismendi solicitó gestionar ante el Ministerio de Obras Públicas una evaluación para extender por doce meses la actual concesión como mecanismo para reducir las tarifas del tramo Puerto Montt-Río Bueno, ante el incremento anunciado para el 1 de enero.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "puerto-montt"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/28/core-rodrigo-arismendi-propone-rebajar-peajes-de-la-ruta-5-mediante-extension-de-la-actual-concesion/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T19:33:29.000Z",
+    "detectado_en": "2026-12-28T19:40:28.389Z",
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": null,
