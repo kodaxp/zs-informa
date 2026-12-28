@@ -1,0 +1,33 @@
+[
+  {
+    "id": "565be828aac240e3",
+    "titulo": "Tres muertos y un lesionado deja volcamiento en Puerto Varas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mb1NFWnpEcGZ6QU1PVVRuY2NURjNadEljMVBvaFAyQi1SWFdpMUt3Ykl2TER2SkRRbXlxTEZEc3pqZVZEY2VMb3JrNEdVeVF1QW1qeE1EUjVVMWIzYlJSM0FZcFhYbkZuWFNONEhlME5yV0pOTFBzaw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T03:39:00.000Z",
+    "detectado_en": "2026-12-28T03:48:26.953Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  }
+]
