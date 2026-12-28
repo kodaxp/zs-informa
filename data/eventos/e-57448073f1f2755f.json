@@ -2,7 +2,7 @@
   "id": "e-57448073f1f2755f",
   "tipo": "otro",
   "categoria": "servicios",
-  "titulo": "Prohibición de baño en 95 playas del país por fragata portuguesa",
+  "titulo": "Prohibición de baño en playas de San Juan de la Costa, Maullín, Ancud y Quemchi por fragata portuguesa",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -21,12 +21,14 @@
     "queilen",
     "quellon",
     "quemchi",
-    "quinchao"
+    "quinchao",
+    "san-juan-de-la-costa",
+    "maullin"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Son 95 las playas con prohibición de baño por la presencia de fragatas portuguesas. Se recomienda salir del agua, evitar el contacto y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777 según informó el Minsal.",
+  "resumen_actual": "Son 13 playas y sectores en la región que mantienen la restricción por la presencia del organismo, cuyos tentáculos liberan toxinas peligrosas incluso muertos. El Minsal recomienda salir del agua, no tocarla y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777, según informó la autoridad sanitaria.",
   "cita_oficial": "Salir del agua, no tocarla ni recogerla, mantener alejados a los niños y dar aviso al 137 de Emergencias Marítimas o al 600 360 7777 de Salud Responde",
   "actualizaciones": [
     {
@@ -44,9 +46,25 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHd3TXljQkk2a0hwOHlmTU5ubnFMLXQyNmNTQzIzbUNfTTlVM0psQjFPdFpJaGQ5VHA5VEN5QmFWUjNfcXdoR1V2WG1GemRveVJTTW1ZN0xrTFNhd05LS3ZvZFJ0YklDb0hLNHNVbTNTNFNlS0l1ZEpXb3VadzRMa25QcVFSQzJIRDY5YTMwUEp6aGNlNzFXWlJJaDZsNFliV3I0Yk5nb3otZTJtcFhyZzhMZnFrMjdTVXZicE5iMA?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-28T13:38:12.000Z",
+      "texto": "Trece playas y sectores en San Juan de la Costa, Maullín, Ancud y Quemchi mantienen prohibición de baño debido a la presencia de fragata portuguesa. La autoridad sanitaria recuerda que el organismo mantiene su capacidad de provocar lesiones incluso cuando está muerto o varado.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/28/fragata-portuguesa-13-playas-y-sectores-de-los-lagos-mantienen-prohibicion-de-bano-incluyendo-maicolpue-y-pucatrihue/",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-28T16:30:01.000Z",
+      "texto": "Maicolpué y Pucatrihue siguen con prohibición de baño por fragata portuguesa",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTXZ1c3oyeGZvRU5xQzlVdngxUXlYYjQydXg1WTFPM3ZCalpVY1puZmtKdGNwc0VQUFVZSmkzYU56VzVHRnJCa3d5Z3hfaERocDRrcjNrN0toZC1QWUhzNzc4cFF1VDVmelBxcXJrVDBNTWw3Z3NHd2MzdEZMcjdZWkQtN1o0a3Z2QVU5NkM3S2t1cVgxSXRoMjNEby0xUnFwVE1zQ0lZODYxV2JFWmx2b0g4Y2hQNDctMXZSYW5STWNXZC1HbEtkT0dabFRRUQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-27T17:16:30.000Z",
-  "actualizado_en": "2026-12-27T20:42:57.000Z",
+  "actualizado_en": "2026-12-28T16:30:01.000Z",
   "fijado": false
 }
