@@ -1061,5 +1061,74 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "0776d94cea336ae0",
+    "titulo": "Corfo impulsa turismo gastronómico en comunas de Llanquihue y Osorno",
+    "resumen": "Corfo presentó un nuevo programa territorial integrado para potenciar la gastronomía y la agroindustria en Puerto Varas, Frutillar, Llanquihue, Fresia, Los Muermos, Puerto Octay y Purranque. La validación estratégica del proyecto comenzará el 4 de enero de 2027.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "llanquihue",
+      "osorno",
+      "puerto-varas",
+      "frutillar",
+      "fresia",
+      "los-muermos",
+      "puerto-octay",
+      "purranque"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/28/corfo-impulsa-nuevo-polo-de-turismo-gastronomico-que-integrara-a-siete-comunas-de-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T19:48:28.000Z",
+    "detectado_en": "2026-12-28T19:50:26.963Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "d9d389eb48e340eb",
+    "titulo": "Licitan ampliación de la cárcel de Puerto Montt en 694 plazas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WSFFFZ0MxREtLVXM2MzlXdWlUZDU3OWtLYXZBeENNMDRYTWlRN3lOWTR5blJaeWlNd0lnQTNZc3R2aXJ2dk9Vd1BvWXdmb1p2MzFIeUU5bTdOZmZveXlIVFBSS1FCc0daTHNKcGNuZnpMN0VET1FNSjNwVHUyUlU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T19:43:23.000Z",
+    "detectado_en": "2026-12-28T19:50:26.963Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
