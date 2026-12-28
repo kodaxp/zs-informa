@@ -673,8 +673,7 @@
     "vigente_desde": "2026-12-28T03:00:00.000Z",
     "vigente_hasta": "2026-12-29T02:59:00.000Z",
     "evento_id": "e-984b48070852591e",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "rebajada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
