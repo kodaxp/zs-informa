@@ -67,6 +67,13 @@
         "tipo": "medio",
         "url": "https://www.radiosago.cl/tres-fallecidos-y-un-lesionado-grave-dejo-accidente-vehicular-en-puerto-varas/",
         "titulo": "Tres fallecidos y un lesionado grave dejó accidente vehicular en Puerto Varas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Patagonia Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSWxuczZTRU1kSk9ScmRkOUpteVpzdjk0N1R4R0VJOGFqZ01PeVJ4VEZmVFRWaVVpTXM5WkdaTzFwU2VJY3JRS0huQWU1T2FPamRPVkxIWkMzdGU4a21EZ1A4MlFlSGlxeENSMEVqNDljTHJMVWdRM1pVY2p1UTR0eWpORERRNzEyb0RheVVucHgxcE15cHBfYVF2V0pKNmJ5ZDg0aHE1S0llUQ?oc=5",
+        "titulo": "Tragedia en Puerto Varas: tres fallecidos y dos lesionados tras caída de vehículo a un río"
       }
     ]
   }
