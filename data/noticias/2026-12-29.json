@@ -136,5 +136,36 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "64c18c238ae0ce3b",
+    "titulo": "Show gratuito de Año Nuevo en Puerto Varas con Mauro DJ y MC Visual",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLTl9Fa1ZCbEhNQU5UYWRjYmRrYnYxQWxJYXZaTVgwbHJLUmVZMmlmRXI4N1hWTGprVldFYXNSZjlteUJwbldTX0VtQnhPYzBaRFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T11:49:13.000Z",
+    "detectado_en": "2026-12-29T11:43:11.238Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
