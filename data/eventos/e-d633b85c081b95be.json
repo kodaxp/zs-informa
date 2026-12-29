@@ -1,0 +1,35 @@
+{
+  "id": "e-d633b85c081b95be",
+  "tipo": "otro",
+  "categoria": "emergencias",
+  "titulo": "Volcamiento de vehículo en Frutillar dejó una persona lesionada",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-29T12:49:03.000Z"
+    }
+  ],
+  "comunas": [
+    "frutillar"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Volcamiento de vehículo en Frutillar dejó una persona lesionada",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-29T12:49:03.000Z",
+      "texto": "Volcamiento de vehículo en Frutillar dejó una persona lesionada",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVM0ZFgyOTFtS2dSY2R6emZKbS1YNkh0RWxtNHhkOVdCUUF4MkRRZ2NJZ0pOZEYxMVdpYlp5eFM3cUJCYWNtdURPOTc1dXBrbjd4a3Iwb2ZfR2dsbTdzYUdXQ1lfSUYzZTZ6aDFvZ1VKTzdzNER6YTExbkZjMVNRY19mbUhKTWtWdVJwb1JvQXJhTTJnckFhYmpwRktpeVRY?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-29T12:49:03.000Z",
+  "actualizado_en": "2026-12-29T12:49:03.000Z",
+  "fijado": false
+}
