@@ -417,5 +417,162 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "9fa2db491daefb47",
+    "titulo": "Cortes de tránsito en el centro de Puerto Varas por celebración de Año Nuevo",
+    "resumen": "Puerto Varas realizará una celebración gratuita de Año Nuevo en el centro de la ciudad este jueves 31 de diciembre desde las 22:30 horas, con la presentación de DJ Mauro y MC Visual. Para facilitar el evento, habrá cortes de tránsito en las calles Santa Rosa, Del Salvador y San Pedro entre las 22:30 horas del miércoles 31 y las 01:30 horas del jueves 1 de enero. La actividad fue organizada por el municipio.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/puerto-varas-despedira-el-2026-con-una-celebracion-abierta-a-toda-la-comunidad/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T15:10:12.000Z",
+    "detectado_en": "2026-12-29T15:13:43.968Z",
+    "vigente_desde": "2027-01-01T01:30:00.000Z",
+    "vigente_hasta": "2027-01-01T04:30:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "eae68ab4e87a56bc",
+    "titulo": "Salud reabre Pucatrihue y otras cuatro playas tras retiro de fragata portuguesa",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbTdZVWxLb2ZtRmp5ZEllc2hZZ0g0bFJ2WVpUSElyOTBoSkFpTC02ZXJFRmdldWN5MFpOM0k0UTNwR21TV19LejgwOTc5YUdZSXVNeU5nelotVU1WZVRxWXl5ckZFWERmaDloVjhDOVZ3WlM5b0RjTWRqaGVyemVBeWJUeHhoNnlKVGk1bHkzc0RhVlQ3QlBraUpKSUxDOWpSZVo2QlRyTTZzQWpfeWEzeXM5WnNwUVR2ZnM3cDVCT3VfTXhWekxVdjdUWDEtbjE5TFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T15:45:01.000Z",
+    "detectado_en": "2026-12-29T15:53:45.053Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-eae68ab4e87a56bc",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "bf9c150b027eeda0",
+    "titulo": "SLEP Chiloé entrega primer cuadernillo de historia local a nueve comunidades educativas",
+    "resumen": "El Servicio Local de Educación Pública de Chiloé entregó el primer cuadernillo titulado “Historia Local desde la Escuela”, elaborado con la participación de nueve comunidades educativas de Ancud, Quemchi y Chonchi. La publicación recopila investigaciones y relatos sobre el patrimonio cultural y las tradiciones del territorio en el marco del Bicentenario de la Anexión de Chiloé.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "ancud",
+      "quemchi",
+      "chonchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/slep-chiloe-entrega-primer-cuadernillo-historia-local-desde-la-escuela/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T15:36:13.000Z",
+    "detectado_en": "2026-12-29T15:43:52.249Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "3d5b8a5487e6b8bd",
+    "titulo": "Panoramas gratis y previa de Año Nuevo 2027 en Osorno",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcWU4WlFKZ01lcG5EYkdxRGpLeHktazFZeVZnSXlpU2s0QmxIak9TWTBnYnBDaFRuVkVZTnE1eTgxSlRZa3MwZ1lBTndDQ2NfTm1VSHpNZ3h0azFtRThsQkFnZDZKd283UDNrajFDaGgxQUFpUUN2cjNoOFpaVUNVeWtXLTNGZ3pwZUREb2NsT3NHTEVkeWdCNEptM0V0dmJlSDNTNmdSR0pCdWgyVzd1UDMwV25Jam82WjJZMXpYTWJyWWtj?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T14:51:53.000Z",
+    "detectado_en": "2026-12-29T14:53:33.393Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "10942751858ca5c8",
+    "titulo": "Osorno recuerda restricción para camiones en el centro",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVEE5WERjR2V6WGE1SlVsWmlZbGY2bFFfVTA3V1ZFOFpPMHl1bXFScndxNW14dnVUSEppMWxzUlk4MUxlNHpQb2NsRmlMdzJpQ2RJRnpDUEZDWmt3NUtDWmJQWEVpQ0JiZW9PQmJzb2VDM1FraE9kWVRLM3YzbXBwX2w4OGJZOWFybFJuR3lQbnpLcGVXTXZtWmlCVmhidTRIUWJJWG9OY2QxM1BaMkhRZVhlZ2xvclFzelBLYk91dkE2U3V3MHdOaFRtNVFraWgtaGpvT3VjSQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T14:45:01.000Z",
+    "detectado_en": "2026-12-29T14:53:33.393Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

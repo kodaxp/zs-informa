@@ -1,0 +1,35 @@
+{
+  "id": "e-eae68ab4e87a56bc",
+  "tipo": "alerta",
+  "categoria": "servicios",
+  "titulo": "Reapertura de playas en Pucatrihue, Osorno",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-29T15:45:01.000Z"
+    }
+  ],
+  "comunas": [
+    "san-juan-de-la-costa"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Salud reabre Pucatrihue y otras cuatro playas tras retiro de fragata portuguesa. La medida fue informada por el Diario de Osorno.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-29T15:45:01.000Z",
+      "texto": "Salud reabre Pucatrihue y otras cuatro playas tras retiro de fragata portuguesa",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbTdZVWxLb2ZtRmp5ZEllc2hZZ0g0bFJ2WVpUSElyOTBoSkFpTC02ZXJFRmdldWN5MFpOM0k0UTNwR21TV19LejgwOTc5YUdZSXVNeU5nelotVU1WZVRxWXl5ckZFWERmaDloVjhDOVZ3WlM5b0RjTWRqaGVyemVBeWJUeHhoNnlKVGk1bHkzc0RhVlQ3QlBraUpKSUxDOWpSZVo2QlRyTTZzQWpfeWEzeXM5WnNwUVR2ZnM3cDVCT3VfTXhWekxVdjdUWDEtbjE5TFE?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-29T15:45:01.000Z",
+  "actualizado_en": "2026-12-29T15:45:01.000Z",
+  "fijado": false
+}
