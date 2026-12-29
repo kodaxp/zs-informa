@@ -167,5 +167,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "579c6ffab1e4684e",
+    "titulo": "Cortes de luz en Puerto Montt el miércoles 30 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemZJOUpLa3NoUHVLS0oyWElKSE5ubmxhemdCNzhQQTdUVl9ueEN1QXJFUzNQRjZZbV93b0ZWR3E4TUdCODA4RkVOdndqSjQ4aFRla3hIUlhHbjlpN18yazN1QmJvZTI2TVFweXByc0s0bDVVUFAzZXNBelBKTFE2TGxGVTQzQlJfYnJVa1NOM3l5eEE5dllPVUtQa0lWcGxfcnRVbWpWaXNjRXMxVVIwMDdFUDEtUENKS1FyUWU0Rl95a0NEbFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T12:16:21.000Z",
+    "detectado_en": "2026-12-29T12:23:19.700Z",
+    "vigente_desde": "2026-12-30T03:00:00.000Z",
+    "vigente_hasta": "2026-12-31T02:59:00.000Z",
+    "evento_id": "e-579c6ffab1e4684e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "00b3062e21dc4def",
+    "titulo": "Corte de luz de 6 horas en Osorno el miércoles 30 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Vacanudo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeG1aRFhyaTJRZTI4VlE3YUZlWmRJbUtxSE9CbEU1SC1PT2lpX1RYbERsSFFlalp4cFRBMzBKMDRSUE1MQnhEaVlmbFpmNExnVVVVTzZYbXVodUEzYk5wcmczaEZHbld1VmpUOElyNkVsN2JDM2t0TEFHQW90Mlh4NEg1ZjJaT3oxX21DeXhDcXNndXVKd3c1RWhkWG1nU1FYemt4SnJOd0lFTzh1NGV6QUhPTXB5eE8tSXlF?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T12:00:46.000Z",
+    "detectado_en": "2026-12-29T12:13:17.375Z",
+    "vigente_desde": "2026-12-30T03:00:00.000Z",
+    "vigente_hasta": "2026-12-31T02:59:00.000Z",
+    "evento_id": "e-cdde50568aab8b0c",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

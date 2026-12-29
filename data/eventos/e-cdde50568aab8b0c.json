@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La interrupción del suministro eléctrico se extenderá por seis horas durante la jornada del martes 29 de diciembre. Los detalles sobre los sectores específicos y puntos de afectación fueron informados por www.elvacanudo.cl.",
+  "resumen_actual": "Corte de luz de 6 horas en Osorno el miércoles 30 de diciembre",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -27,10 +27,18 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3FrUDJIbTIxUklSX2stck12aVRxMEU2ekhXdlRHb3lPbzRfTGtQNTJGN2I3dThNT0kyXzllcHBUNUhQckVtWG9uQ28zWkRncnNCOUhBalVZeVFlZF92Wm1sN2pTeUNnRllPc3pyT0x6M25PNXE3aG55SmRaZEFseW4zdE5UZjg3Q2haQUdaWnVCOWNUdGJjYkRZVFBtQ3pkMll1MWFmSWdRRDhMeFplQTVTSQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-29T12:00:46.000Z",
+      "texto": "Corte de luz de 6 horas en Osorno el miércoles 30 de diciembre",
+      "fuente": "El Vacanudo",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeG1aRFhyaTJRZTI4VlE3YUZlWmRJbUtxSE9CbEU1SC1PT2lpX1RYbERsSFFlalp4cFRBMzBKMDRSUE1MQnhEaVlmbFpmNExnVVVVTzZYbXVodUEzYk5wcmczaEZHbld1VmpUOElyNkVsN2JDM2t0TEFHQW90Mlh4NEg1ZjJaT3oxX21DeXhDcXNndXVKd3c1RWhkWG1nU1FYemt4SnJOd0lFTzh1NGV6QUhPTXB5eE8tSXlF?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-28T13:53:20.000Z",
-  "actualizado_en": "2026-12-28T13:53:20.000Z",
+  "actualizado_en": "2026-12-29T12:00:46.000Z",
   "fijado": true,
-  "hasta": "2026-12-30T02:59:00.000Z"
+  "hasta": "2026-12-31T02:59:00.000Z"
 }

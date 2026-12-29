@@ -1,0 +1,36 @@
+{
+  "id": "e-579c6ffab1e4684e",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Cortes de luz en Puerto Montt el miércoles 30 de diciembre",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-29T12:16:21.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Cortes de luz en Puerto Montt el miércoles 30 de diciembre",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-29T12:16:21.000Z",
+      "texto": "Cortes de luz en Puerto Montt el miércoles 30 de diciembre",
+      "fuente": "www.elrepuertero.cl",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNemZJOUpLa3NoUHVLS0oyWElKSE5ubmxhemdCNzhQQTdUVl9ueEN1QXJFUzNQRjZZbV93b0ZWR3E4TUdCODA4RkVOdndqSjQ4aFRla3hIUlhHbjlpN18yazN1QmJvZTI2TVFweXByc0s0bDVVUFAzZXNBelBKTFE2TGxGVTQzQlJfYnJVa1NOM3l5eEE5dllPVUtQa0lWcGxfcnRVbWpWaXNjRXMxVVIwMDdFUDEtUENKS1FyUWU0Rl95a0NEbFE?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-29T12:16:21.000Z",
+  "actualizado_en": "2026-12-29T12:16:21.000Z",
+  "fijado": true,
+  "hasta": "2026-12-31T02:59:00.000Z"
+}
