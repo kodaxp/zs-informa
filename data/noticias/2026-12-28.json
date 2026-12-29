@@ -1649,5 +1649,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "97a623562a57df13",
+    "titulo": "Más de 8.600 personas siguen afectadas tras emergencia por falla en agua potable en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tercera",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPek5FdVE5aW4xVUxiajlxb05hZHJmekJuSXJBb1dmdjY1Y05RTExlbWIzNVB0TTE0WFhoZ0xsQmkyNWZkaFFZSVlyRHdBMUR6c0lVeHgyNElVSXlUVFpkbEVKVklGU1doTVBnV3lmVWlYQXNCZ3dRTFFJYVVVTjRmeG9BR3E4UFAtSmNhaFhNZWVSR1pIRlZTNlg3aWF4WmVYZld2VWxUWlRONFJESmdtWkVNVjVaaTA5R24yVVFGX3hJdk0yZDZ5WWVFQzJZckVZMWp6cXM1OUZWZnp4YXBsVjI0TTjSAYYCQVVfeXFMTnA1N1FsNGV6QVJxM3p2QmpsUGVoYjY3Vi1RbDJDSGpJOHRlaUM3d0Exem1nNmtVdlA3TE96R3dSUk9qOVNkMEFNLV9UaFVPNDUtRjhvVU04QmZWYWt0dXlIZzNBaEhjdFk1U2dLLXZWM1h5TzhoZGxZZUhsQnNkRWpOdjZnYmxULVJ1YzM5SWlOQ28zOV9VX3ZoWmM3VDBJSnA1UjNFWXBRZDZ2a1czUUdLQXlYMkRoTmZUNE5wNjhJU2tZQnI1R0ktNVZXbDNFSjZZOHNtUk1PclR6THlkeDdHUTI0d25NVVE4SzJvdWZ3Vmc2WTlka3JGVVd0NndJTzFPNnIxZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T01:21:50.000Z",
+    "detectado_en": "2026-12-29T01:31:22.819Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
   }
 ]

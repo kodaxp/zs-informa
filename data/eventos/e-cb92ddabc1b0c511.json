@@ -2,7 +2,7 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Agua repuesta en Senda Norte, Senda Sur y La Vara en Puerto Montt tras corte",
+  "titulo": "Suministro de agua repuesto en Senda Norte, Senda Sur y La Vara, Puerto Montt",
   "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El suministro fue restablecido tras cuatro días de interrupción que afectó a miles de personas por una falla en la bomba principal. Durante la emergencia se desplegaron camiones aljibe, estanques y entrega de agua embotellada. Lo informó SoyChile.cl.",
+  "resumen_actual": "El servicio fue restablecido tras cuatro días de interrupción provocada por una falla y quema de bomba en el APR. Durante la emergencia se dispusieron camiones aljibe, estanques y entrega de agua embotellada para los afectados. El Comité de Agua Potable Rural La Vara informó la reposición.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -206,10 +206,18 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ2dyS3F1MlJvTDQ3OHl6R1RPYnpvRG43Nm1RSjFnWEY1VzF3c29MZUFQc0tYdUlGN0hxVndJX3F0SlQxTFBXVHpUQ3Z1MUZRa0pNYTNOMV8zY0JoNTJ3M1VYSDJISzdnMWNac1FOOWYzM0Q1QVdvdEJ0Vmh2SlI2M2VzcFlzMFpEZEFJdkdvZkhBRFByLTZra2xB?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-29T01:21:50.000Z",
+      "texto": "Más de 8.600 personas siguen afectadas tras emergencia por falla en agua potable en Puerto Montt",
+      "fuente": "La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPek5FdVE5aW4xVUxiajlxb05hZHJmekJuSXJBb1dmdjY1Y05RTExlbWIzNVB0TTE0WFhoZ0xsQmkyNWZkaFFZSVlyRHdBMUR6c0lVeHgyNElVSXlUVFpkbEVKVklGU1doTVBnV3lmVWlYQXNCZ3dRTFFJYVVVTjRmeG9BR3E4UFAtSmNhaFhNZWVSR1pIRlZTNlg3aWF4WmVYZld2VWxUWlRONFJESmdtWkVNVjVaaTA5R24yVVFGX3hJdk0yZDZ5WWVFQzJZckVZMWp6cXM1OUZWZnp4YXBsVjI0TTjSAYYCQVVfeXFMTnA1N1FsNGV6QVJxM3p2QmpsUGVoYjY3Vi1RbDJDSGpJOHRlaUM3d0Exem1nNmtVdlA3TE96R3dSUk9qOVNkMEFNLV9UaFVPNDUtRjhvVU04QmZWYWt0dXlIZzNBaEhjdFk1U2dLLXZWM1h5TzhoZGxZZUhsQnNkRWpOdjZnYmxULVJ1YzM5SWlOQ28zOV9VX3ZoWmM3VDBJSnA1UjNFWXBRZDZ2a1czUUdLQXlYMkRoTmZUNE5wNjhJU2tZQnI1R0ktNVZXbDNFSjZZOHNtUk1PclR6THlkeDdHUTI0d25NVVE4SzJvdWZ3Vmc2WTlka3JGVVd0NndJTzFPNnIxZw?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-28T14:02:58.000Z",
+  "actualizado_en": "2026-12-29T01:21:50.000Z",
   "fijado": false,
   "hasta": "2027-01-01T03:00:00.000Z",
   "finalizado_en": "2026-12-28T14:02:58.000Z"
