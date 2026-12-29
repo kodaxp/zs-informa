@@ -2,7 +2,7 @@
   "id": "e-57b19ee87baeb27b",
   "tipo": "ruta",
   "categoria": "servicios",
-  "titulo": "Cortes de tránsito en el centro de Puerto Varas por Año Nuevo",
+  "titulo": "Cortes de tránsito en centro de Puerto Varas hasta las 01:30",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Municipalidad de Puerto Varas aplicará cortes de tránsito en tres calles céntricas desde las 22:30 horas del 31 de diciembre hasta las 01:30 horas del 1 de enero por la celebración de Año Nuevo. Las vías afectadas son Santa Rosa, Del Salvador y San Pedro, habilitando rutas alternativas. La actividad gratuita se realizará en el centro de la ciudad.",
+  "resumen_actual": "Afecta a las calles Santa Rosa, Del Salvador y San Pedro entre las 22:30 del 31 de diciembre y las 01:30 horas del 1 de enero. Se habilitan rutas alternativas por motivo de una fiesta gratuita de Año Nuevo con Mauro DJ y MC Visual. Informa la Municipalidad de Puerto Varas.",
   "cita_oficial": "Planificar los viajes, respetar las indicaciones y priorizar los recorridos a pie durante la actividad gratuita",
   "actualizaciones": [
     {
@@ -25,6 +25,14 @@
       "texto": "Show gratuito de Año Nuevo en Puerto Varas con Mauro DJ y MC Visual",
       "fuente": "Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLTl9Fa1ZCbEhNQU5UYWRjYmRrYnYxQWxJYXZaTVgwbHJLUmVZMmlmRXI4N1hWTGprVldFYXNSZjlteUJwbldTX0VtQnhPYzBaRFE?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-29T14:53:00.000Z",
+      "texto": "Cortes de tránsito en Puerto Varas por fiesta gratuita de Año Nuevo",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0tOaWNDS1d3enBkaFo1cUlNdEYxbjVqcWNKMmNPUTlXSmRnYkthWnFIdXBEbzhIZkV6N0dKSmx2dG11MF95OVJadFB4QXlvZXJTQ2E5MFVsQWx5QlBDQlBLdXVkTXY0bXNFcDVXUzhLbldjYXBqSGlqaFlVNDg5aw?oc=5",
       "nivel": "medio",
       "oficial": false
     },

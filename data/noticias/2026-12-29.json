@@ -1126,5 +1126,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "8a919cbb9409ad21",
+    "titulo": "Cortes de tránsito en Puerto Varas por fiesta gratuita de Año Nuevo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd0tOaWNDS1d3enBkaFo1cUlNdEYxbjVqcWNKMmNPUTlXSmRnYkthWnFIdXBEbzhIZkV6N0dKSmx2dG11MF95OVJadFB4QXlvZXJTQ2E5MFVsQWx5QlBDQlBLdXVkTXY0bXNFcDVXUzhLbldjYXBqSGlqaFlVNDg5aw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T14:53:00.000Z",
+    "detectado_en": "2026-12-29T21:04:20.084Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-57b19ee87baeb27b",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
