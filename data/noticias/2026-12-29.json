@@ -574,5 +574,80 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "09e2fe4238bb33e8",
+    "titulo": "Primeros auxilios y errores a evitar ante picadura de fragata portuguesa en la región",
+    "resumen": "Ante la presencia de fragatas portuguesas en el litoral de la Región de Los Lagos, expertos entregan recomendaciones de primeros auxilios. Se aconseja lavar la zona afectada con vinagre blanco o agua de mar y acudir a un servicio de urgencia, evitando retrasar la atención médica.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa",
+      "puerto-octay",
+      "ancud",
+      "quellon",
+      "maullin"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/29/que-hacer-si-te-pica-una-fragata-portuguesa-conoce-los-primeros-auxilios-y-los-errores-que-debes-evitar/"
+    },
+    "cita_oficial": "Lavar la zona afectada",
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T16:10:46.000Z",
+    "detectado_en": "2026-12-29T16:13:46.524Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "8beb78c9307f403b",
+    "titulo": "Armada actualiza exigencias para la industria del chorito en Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORmdDSTNTSVlNQ1I2cFFfZWNmSDdYYWtnYlVXLTNIcjg3X05felczNUdyV1ZxLTQwakZLSFpNZXNTYlNkZ1ZxR3VybHk4Vlo1WFJvRW1XNHl5TW41bDZISnQ1WWNua0JiaUl3MGlMSG5RWDBTLW9UTExIUXhEVXFJNjNNaVpQREsxU0JZX2FxT2YzV0l1VHB3bXRIRWxyNDJFdnc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T16:03:26.000Z",
+    "detectado_en": "2026-12-29T16:13:46.524Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
