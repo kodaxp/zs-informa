@@ -973,5 +973,65 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "c7ced5b188b8b814",
+    "titulo": "Fuerte recorte de cuotas pesqueras alcanza a la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT2hsN3BEYW50LS1hYjhOWFpZQjlqWnlXZjBfb3BvanU4UGZuUmp0Mk9reko4N3NoRVBmcHZIRGhwYWRKQVZfNWxHMmR3MzN3bjZGUEZLc0YtckJKSm9vRzdvWmVFcUxuRzhqNTk2aWxoYm14UlE3RVRsSmc1X0RkU3h5Q0Znd0tOZVJTRg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T19:25:18.000Z",
+    "detectado_en": "2026-12-29T19:34:11.510Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "f5cfb51bd34cbaa6",
+    "titulo": "Celebración de Año Nuevo en Calle Techada Santa Rosa de Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EQzU2OElMUFdxbXN6dWczYXVCekw3OUdDc1kwQU1GNGpmUzJTcUpsRF9BMU56UTRFQWRXQVpsZHMzR0FEczRrTEFDZmVqWGdqT2c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T19:04:37.000Z",
+    "detectado_en": "2026-12-29T19:34:11.510Z",
+    "vigente_desde": "2027-01-01T01:30:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
