@@ -1375,7 +1375,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Enfoque Digital TV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXy1FeEU5ODViZkFJMTB2QkFneXFnWnR6VzAxTmhoY1Fuei1uRFhuYkhDdjA4cmtDUUxDZmJzT0x0ZFlPTVhHYkNUS25qZzdfZEFHU2JPQVNjVmM1NVB3bzhQUVZWWTBqeE9JRUlMSDFlaXhxOVBQWTF3dHM0bGZYeDBDQkEwcjhSU1U5NDBjRWlyUjRhZVVJN09aeFVPamwzZG5BNmNic0l2djhzZzE0bUNKM3NVeEhOUi1YbA?oc=5",
+        "titulo": "Aviso de marejadas anormales desde Chiloé a Huasco"
+      }
+    ]
   },
   {
     "id": "e950004fbbeb2432",
