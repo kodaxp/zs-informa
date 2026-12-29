@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Incendio destruye tres casas y deja una persona fallecida en Barrio Gamboa, Castro",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -47,5 +47,6 @@
   ],
   "creado_en": "2026-12-28T13:09:32.000Z",
   "actualizado_en": "2026-12-28T19:48:20.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-29T19:54:20.489Z"
 }
