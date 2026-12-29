@@ -2,7 +2,7 @@
   "id": "e-cc67e998aca6b23e",
   "tipo": "otro",
   "categoria": "seguridad",
-  "titulo": "Continúa búsqueda de Cristóbal Arcos en Osorno con buzos y robot submarino",
+  "titulo": "Búsqueda activa de Cristóbal Arcos en Osorno",
   "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
@@ -17,8 +17,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "A 17 días de la desaparición, los equipos de emergencia amplían las labores en el río Damas y el sector Ovejería, desde Caipulli hasta el puente Chauracahuín. Participan la URAT, Drones UAV Chile y buzos con robot subacuático. La PDI solicita comunicar cualquier información al teléfono 134.",
-  "cita_oficial": null,
+  "resumen_actual": "Los equipos de emergencia amplían las labores de búsqueda en el río Damas y el sector Ovejería tras 17 días de la desaparición de Cristóbal Arcos, de 22 años. El operativo incluye buzos, un robot submarino, drones y la participación de la PDI, URAT y Drones UAV Chile. Quienes tengan información pueden comunicarse con la PDI al teléfono 134, según informó la PDI y medios locales.",
+  "cita_oficial": "No bajemos los brazos",
   "actualizaciones": [
     {
       "hora": "2026-12-20T13:34:58.000Z",
@@ -53,6 +53,14 @@
       "oficial": false
     },
     {
+      "hora": "2026-12-27T18:39:28.000Z",
+      "texto": "El Ministerio de Vivienda y Urbanismo ofrece el Subsidio de Arriendo, un aporte total de 170 UF que cubre parte del alquiler mensual en la Región de Los Lagos y Osorno. Los postulantes deben tener al menos 18 años, pertenecer al 70% más vulnerable del Registro Social de Hogares y contar con un ahorro mínimo de 4 UF.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/27/subsidio-de-arriendo-entrega-mas-de-7-millones-cuanto-dinero-necesitas-tener-ahorrado-para-postular/",
+      "nivel": "informativo",
+      "oficial": false
+    },
+    {
       "hora": "2026-12-27T18:52:58.000Z",
       "texto": "A 17 días de la desaparición de Cristóbal Arcos, de 22 años, equipos de emergencia y la PDI amplían las labores de búsqueda en Osorno con buzos y un robot submarino en el río Damas y el sector Ovejería. Quienes tengan información o imágenes de la madrugada de su desaparición pueden comunicarse con la PDI al teléfono 134.",
       "fuente": "CLG Medios",
@@ -75,10 +83,18 @@
       "url": "https://www.radiosago.cl/a-17-dias-de-su-desaparicion-continua-intensa-busqueda-de-cristobal-arcos-en-osorno/",
       "nivel": "informativo",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-28T21:38:00.000Z",
+      "texto": "Llaman a continuar la búsqueda del joven Cristóbal Arcos en Osorno",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14NVhtYkVtRllEcjRfUHB0cUUwbV9iSWNBRHhidTJBSDljTkJZQ0k2Uk5EZ1IyUklOeE5Wak44TGNrVEZNU2RGcHo1bmhWMGh4WDM2b0tpVFQ2ZHNsRGdvbHE5eG9OSW5keWkwcWFfRjJIX3FyN3k4eF9ZUTV3QQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-20T13:34:58.000Z",
-  "actualizado_en": "2026-12-27T23:40:00.000Z",
+  "actualizado_en": "2026-12-28T21:38:00.000Z",
   "fijado": false,
   "finalizado_en": "2026-12-28T23:41:20.830Z"
 }

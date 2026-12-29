@@ -1,0 +1,33 @@
+[
+  {
+    "id": "3e68f8fe5746edd8",
+    "titulo": "Llaman a continuar la búsqueda del joven Cristóbal Arcos en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14NVhtYkVtRllEcjRfUHB0cUUwbV9iSWNBRHhidTJBSDljTkJZQ0k2Uk5EZ1IyUklOeE5Wak44TGNrVEZNU2RGcHo1bmhWMGh4WDM2b0tpVFQ2ZHNsRGdvbHE5eG9OSW5keWkwcWFfRjJIX3FyN3k4eF9ZUTV3QQ?oc=5"
+    },
+    "cita_oficial": "No bajemos los brazos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T21:38:00.000Z",
+    "detectado_en": "2026-12-29T03:51:22.979Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cc67e998aca6b23e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  }
+]
