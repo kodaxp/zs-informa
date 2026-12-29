@@ -292,5 +292,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "a32c0306e084f7a5",
+    "titulo": "Cinco playas de San Juan de la Costa quedan habilitadas tras alerta por fragata portuguesa",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2RsRHlWdFRJTGIyelN2eU1kODdEeXhwMnI3RVZoYkFkSHVxTXJiUjBYb2pwcnY5TVotVEthZ3o1Q1RQcXE0cnFZOElHTE1Ma0lpM2hrc0o2cUZWd3F4SFlObDNrYUd2ZjIxNzhJMXdVZTg5T01yZXlZbFpuV01xUmRqQ3JqT2xWSFhQRGdJekxOY3NtSWQtR1JZNHk3T01mVTFlSG5tNW45WlNTSjJpMVJlelM?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T12:35:23.000Z",
+    "detectado_en": "2026-12-29T12:43:16.996Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-57448073f1f2755f",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

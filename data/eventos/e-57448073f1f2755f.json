@@ -29,7 +29,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Seremi de Salud levanta prohibición de baño en cinco playas de San Juan de la Costa",
+  "resumen_actual": "Cinco playas de San Juan de la Costa quedan habilitadas tras alerta por fragata portuguesa",
   "cita_oficial": "No tocar ejemplares, incluso si están muertos, evitar caminar descalzo en zonas con varamientos y respetar las restricciones vigentes",
   "actualizaciones": [
     {
@@ -87,9 +87,17 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTGVQeDYzZGZkaGpWZTZIQkNoN0x3VlRfck1PWTZjbW5ZOFBjQzVvRkYxWU9uazFDa3dNVXZ4eFZudjR3OXJmQjBDSWZuRVZWNTg4Zk0xQmtuUFc3N1A4YmhmM0JMV281TlRobVN2MVBLNUN6QVlaRnNxei1TTXJkOQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-29T12:35:23.000Z",
+      "texto": "Cinco playas de San Juan de la Costa quedan habilitadas tras alerta por fragata portuguesa",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa2RsRHlWdFRJTGIyelN2eU1kODdEeXhwMnI3RVZoYkFkSHVxTXJiUjBYb2pwcnY5TVotVEthZ3o1Q1RQcXE0cnFZOElHTE1Ma0lpM2hrc0o2cUZWd3F4SFlObDNrYUd2ZjIxNzhJMXdVZTg5T01yZXlZbFpuV01xUmRqQ3JqT2xWSFhQRGdJekxOY3NtSWQtR1JZNHk3T01mVTFlSG5tNW45WlNTSjJpMVJlelM?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-27T17:16:30.000Z",
-  "actualizado_en": "2026-12-29T12:24:00.000Z",
+  "actualizado_en": "2026-12-29T12:35:23.000Z",
   "fijado": false
 }
