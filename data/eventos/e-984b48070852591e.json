@@ -3,7 +3,7 @@
   "tipo": "ruta",
   "categoria": "servicios",
   "titulo": "Choque frontal en Carretera Austral deja cuatro lesionados en Puerto Montt",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -39,5 +39,6 @@
   ],
   "creado_en": "2026-12-28T13:43:58.000Z",
   "actualizado_en": "2026-12-28T14:52:59.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2026-12-29T14:53:37.864Z"
 }
