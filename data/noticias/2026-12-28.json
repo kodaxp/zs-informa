@@ -1633,7 +1633,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "FM Plus",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXBEQk5Lc2NvbF9BS2RFMU44aTZvRXFlcHpPNDlpSTc5ZDVJM2dWRjZsUF80dWdXUjQwUVBkQnlfbjVXbHJtQzFPSkl2dzllbHpmNURScDAyWEs5Z29CXzR1eGV4WHNmRE50U2tQckExQUNnanZLNWwxYTVhYWdvMTJmSjNWVnRNWVlZcnN2NHJxVDNHdkRCZkJwZw?oc=5",
+        "titulo": "Armada confirma muerte de cabo tras accidente en Puerto Varas"
+      }
+    ]
   },
   {
     "id": "19fe6c5b582dc5f9",
