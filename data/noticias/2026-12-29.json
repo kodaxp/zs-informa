@@ -447,7 +447,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWk1UZ1lSd2NVQ3hJT0NLenRvbzlPc3FfcWtxV1JZVFBmVWZiX2l1cWdyWmVBNC1oWkQzRE1BQV91VW1GUFYwc2xsMkJ3SlY5SlRyUHNRWHpPaldfSldGeWlSSUllQ25Bd2poLTRvZVl5emgyTHRMb1B3eHlnR19kX19LcG9fVk1TQi1BYUNNLUs0MFpVN3VoZFZoQXBfcUU?oc=5",
+        "titulo": "Música y celebración gratuita marcarán la llegada del 2027 en Puerto Varas"
+      }
+    ]
   },
   {
     "id": "eae68ab4e87a56bc",
@@ -649,5 +658,37 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "21a2357eeba3dc7a",
+    "titulo": "Música y celebración gratuita marcarán la llegada del 2027 en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWk1UZ1lSd2NVQ3hJT0NLenRvbzlPc3FfcWtxV1JZVFBmVWZiX2l1cWdyWmVBNC1oWkQzRE1BQV91VW1GUFYwc2xsMkJ3SlY5SlRyUHNRWHpPaldfSldGeWlSSUllQ25Bd2poLTRvZVl5emgyTHRMb1B3eHlnR19kX19LcG9fVk1TQi1BYUNNLUs0MFpVN3VoZFZoQXBfcUU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T16:11:01.000Z",
+    "detectado_en": "2026-12-29T16:23:52.965Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "9fa2db491daefb47"
   }
 ]
