@@ -29,5 +29,45 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "a2d47903d7b7f25a",
+    "titulo": "Fragata portuguesa: aumentan a 12 los sectores con prohibición de baño en Chiloé",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeHR2WHpWLWpfVjg5Mkl0RDJmMDVKak1qUHZQQkR3VmxfT0ktVGdUMUROTjR0d2IySDNVVkxOZVE4WEtmUkI2bTY4ZDZVazUzSFVsNlNQTFBmWl9Vck5TM3VrVFRMMUlzaVlSaDhjbUo1UXZHZ3B5WkJja3l3ajNuSWthZDRZS0ctWmEzcENIVHg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T10:03:15.000Z",
+    "detectado_en": "2026-12-29T10:10:23.638Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-57448073f1f2755f",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]

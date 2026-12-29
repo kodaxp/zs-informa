@@ -2,7 +2,7 @@
   "id": "e-57448073f1f2755f",
   "tipo": "otro",
   "categoria": "servicios",
-  "titulo": "Prohibición de baño en 23 playas de la Región de Los Lagos por fragata portuguesa",
+  "titulo": "Prohibición de baño en playas de San Juan de la Costa y Chiloé por fragata portuguesa",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -29,7 +29,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La autoridad sanitaria mantiene la restricción debido al hallazgo de ejemplares. Se recomienda no tocar los organismos, evitar caminar descalzo y dar aviso a la Armada al 137 ante avistamientos. La información fue reportada por diversos medios de comunicación.",
+  "resumen_actual": "La autoridad sanitaria mantiene la prohibición de baño en 23 playas y sectores costeros de la Región de Los Lagos debido al hallazgo de fragata portuguesa. Se recomienda no tocar los ejemplares, evitar caminar descalzo y dar aviso a la Armada al 137 o a Salud Responde al 600 360 7777.",
   "cita_oficial": "No tocar ejemplares, incluso si están muertos, evitar caminar descalzo en zonas con varamientos y respetar las restricciones vigentes",
   "actualizaciones": [
     {
@@ -71,9 +71,17 @@
       "url": "https://clgmedios.cl/nacional/autoridades-mantienen-restricciones-de-bano-en-playas-de-dos-regiones/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-29T10:03:15.000Z",
+      "texto": "Fragata portuguesa: aumentan a 12 los sectores con prohibición de baño en Chiloé",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeHR2WHpWLWpfVjg5Mkl0RDJmMDVKak1qUHZQQkR3VmxfT0ktVGdUMUROTjR0d2IySDNVVkxOZVE4WEtmUkI2bTY4ZDZVazUzSFVsNlNQTFBmWl9Vck5TM3VrVFRMMUlzaVlSaDhjbUo1UXZHZ3B5WkJja3l3ajNuSWthZDRZS0ctWmEzcENIVHg?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-27T17:16:30.000Z",
-  "actualizado_en": "2026-12-28T20:53:29.000Z",
+  "actualizado_en": "2026-12-29T10:03:15.000Z",
   "fijado": false
 }
