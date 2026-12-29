@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El servicio fue restablecido tras cuatro días de interrupción provocada por una falla y quema de bomba en el APR. Durante la emergencia se dispusieron camiones aljibe, estanques y entrega de agua embotellada para los afectados. El Comité de Agua Potable Rural La Vara informó la reposición.",
+  "resumen_actual": "Emergencia por agua potable en Puerto Montt afecta a más de 8.600 personas",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -214,10 +214,18 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPek5FdVE5aW4xVUxiajlxb05hZHJmekJuSXJBb1dmdjY1Y05RTExlbWIzNVB0TTE0WFhoZ0xsQmkyNWZkaFFZSVlyRHdBMUR6c0lVeHgyNElVSXlUVFpkbEVKVklGU1doTVBnV3lmVWlYQXNCZ3dRTFFJYVVVTjRmeG9BR3E4UFAtSmNhaFhNZWVSR1pIRlZTNlg3aWF4WmVYZld2VWxUWlRONFJESmdtWkVNVjVaaTA5R24yVVFGX3hJdk0yZDZ5WWVFQzJZckVZMWp6cXM1OUZWZnp4YXBsVjI0TTjSAYYCQVVfeXFMTnA1N1FsNGV6QVJxM3p2QmpsUGVoYjY3Vi1RbDJDSGpJOHRlaUM3d0Exem1nNmtVdlA3TE96R3dSUk9qOVNkMEFNLV9UaFVPNDUtRjhvVU04QmZWYWt0dXlIZzNBaEhjdFk1U2dLLXZWM1h5TzhoZGxZZUhsQnNkRWpOdjZnYmxULVJ1YzM5SWlOQ28zOV9VX3ZoWmM3VDBJSnA1UjNFWXBRZDZ2a1czUUdLQXlYMkRoTmZUNE5wNjhJU2tZQnI1R0ktNVZXbDNFSjZZOHNtUk1PclR6THlkeDdHUTI0d25NVVE4SzJvdWZ3Vmc2WTlka3JGVVd0NndJTzFPNnIxZw?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-29T02:15:33.000Z",
+      "texto": "Emergencia por agua potable en Puerto Montt afecta a más de 8.600 personas",
+      "fuente": "ADN Radio",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOWZVNXU1SmlnZjBfWndNczZkcnFKeE8zSFBXVmtLOGM2bVFLM0c5bTRjanE2N3hpYkltdkJGd3U1eDdROVZVN3ZvWG9WMzNkdEdJSmZNdkt3Y20tVTdmWXJ5LUVWVUFfVENjcVIzSURNdTlZRmlpQW1lazBQZTlqVzhEc192eHBTR2RLSWdkdGNLTVliZVBOZUxDRmlhRTE0UGI5cjMtbU1vb0x2dUVfRUdNYVJsb2FIWUhPZVVZQ2tCbVV2NnJxemtQZl9XbERWVk9XVzF0ODBpVGxDbm1YZi1n0gH2AUFVX3lxTE5qSXFVRTMzSWdIXzVFYTU2eEl3d0tDS2V5S1Qwanh0aG5BeU1fX3RRVGFycFk1MTVZZjVZbWlCWHAzbjZ4WmJpNFExOWVUS1VZVnFzRk9hQ2p6MEd1U0UxTWpncnNtbk4xLW0wbFl1aUw4ZktpYWtsTVpveUNFT01peng1a3U5MHRZajgwMi12aThwLWJOTGJmbzYyMnBkU2lYYm5BOFZZb1RwaXk2QWdRTm96aEFfdy1hMzBnSUhIaXBRbGstdzRnM0FCVzN0Y2w2OVdzanloSk5wSmJYWFBwWG5zTjlSS1FwVEdRZVF5WDNGNzdOUQ?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-29T01:21:50.000Z",
+  "actualizado_en": "2026-12-29T02:15:33.000Z",
   "fijado": false,
   "hasta": "2027-01-01T03:00:00.000Z",
   "finalizado_en": "2026-12-28T14:02:58.000Z"

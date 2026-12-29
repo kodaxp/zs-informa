@@ -1680,5 +1680,36 @@
       "urgencia": 4,
       "alcance": 3
     }
+  },
+  {
+    "id": "23fb5c36040b8aba",
+    "titulo": "Emergencia por agua potable en Puerto Montt afecta a más de 8.600 personas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "ADN Radio",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOWZVNXU1SmlnZjBfWndNczZkcnFKeE8zSFBXVmtLOGM2bVFLM0c5bTRjanE2N3hpYkltdkJGd3U1eDdROVZVN3ZvWG9WMzNkdEdJSmZNdkt3Y20tVTdmWXJ5LUVWVUFfVENjcVIzSURNdTlZRmlpQW1lazBQZTlqVzhEc192eHBTR2RLSWdkdGNLTVliZVBOZUxDRmlhRTE0UGI5cjMtbU1vb0x2dUVfRUdNYVJsb2FIWUhPZVVZQ2tCbVV2NnJxemtQZl9XbERWVk9XVzF0ODBpVGxDbm1YZi1n0gH2AUFVX3lxTE5qSXFVRTMzSWdIXzVFYTU2eEl3d0tDS2V5S1Qwanh0aG5BeU1fX3RRVGFycFk1MTVZZjVZbWlCWHAzbjZ4WmJpNFExOWVUS1VZVnFzRk9hQ2p6MEd1U0UxTWpncnNtbk4xLW0wbFl1aUw4ZktpYWtsTVpveUNFT01peng1a3U5MHRZajgwMi12aThwLWJOTGJmbzYyMnBkU2lYYm5BOFZZb1RwaXk2QWdRTm96aEFfdy1hMzBnSUhIaXBRbGstdzRnM0FCVzN0Y2w2OVdzanloSk5wSmJYWFBwWG5zTjlSS1FwVEdRZVF5WDNGNzdOUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T02:15:33.000Z",
+    "detectado_en": "2026-12-29T02:31:18.211Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
