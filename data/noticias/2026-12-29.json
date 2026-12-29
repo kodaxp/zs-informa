@@ -769,5 +769,107 @@
       "alcance": 2
     },
     "duplicada_de": "9fa2db491daefb47"
+  },
+  {
+    "id": "96e70e8633ed0ef5",
+    "titulo": "San Juan de la Costa coordina plan por cortes de agua en Maicolpué",
+    "resumen": "La Municipalidad de San Juan de la Costa, vecinos y el Servicio Sanitario Rural coordinan un plan de contingencia ante reiterados cortes de agua potable en Maicolpué. Entre las medidas proyectadas están aumentar el almacenamiento de emergencia, instalar llaves de corte y adquirir un generador.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/san-juan-de-la-costa-coordina-medidas-ante-cortes-de-agua-en-maicolpue/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T16:52:59.000Z",
+    "detectado_en": "2026-12-29T16:53:52.442Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXY1MjVZR0MxcWdqVFJ6WW96MWxPUzRvbEJuSUFra0NWODVWRmtKQ1RRMFc5cEx4WGtEN0szTWU3aGxYWWFhMDRvR3Q4Q083UDRMa1llRm5nWkVnWmZ0UXJILWRaNWFMeWh2YWRaYzV2UjhiWHhsU2JGY2ZlbUxHMkFFZzhlZVpTMFpTWWJnRlptNk5nSk4wSU9QVXNVNmYzWHV6VHphUm96UzlvVEVacElUX1pZLUh3NGJONGNuM0xlQXZmZGFsSTVucmNlZw?oc=5",
+        "titulo": "Maicolpue se prepara para el verano: buscan frenar los cortes de agua potable"
+      }
+    ]
+  },
+  {
+    "id": "3cc19ff911ab1715",
+    "titulo": "Volcamiento de vehículo deja una persona lesionada en Frutillar",
+    "resumen": "Un vehículo menor volcó en el kilómetro 4 del camino que conecta Frutillar y Tegualda, dejando a una persona lesionada que fue trasladada por el SAMU. En la emergencia trabajaron Bomberos, equipos municipales y personal de salud.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/volcamiento-de-vehiculo-deja-una-persona-lesionada-en-frutillar/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T16:49:34.000Z",
+    "detectado_en": "2026-12-29T16:53:52.442Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-d633b85c081b95be",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "c0059efb02492b88",
+    "titulo": "Suralis inaugura estanque de 850 mil litros en Ancud",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zMHJMWWx3SGF1N0FXQ2ppX3hjMWhERHcxZG1KeUpJeUR1SlFENHd6VjR4UHhMeDBPVkFpOGVXMWtZZm04anAzYkhpZzhYYnB3X2xwb01uTXF5dHB2WDFKRGwwWkc5YU5tS21wMUNLNlV2UHd0NUxDUUptcGFLQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T16:00:00.000Z",
+    "detectado_en": "2026-12-29T16:53:52.442Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
