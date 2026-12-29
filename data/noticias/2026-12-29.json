@@ -544,6 +544,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFprOXU2VjBJd3BJbW1mU0drMFd3aTZiMDNSaTRMb2g3ZUdmdTlJVmp2UzcwNEVUcXd1VmFoYWdERE1BUTlXRGlTekJwczFTRVFVWlpGelRlTVFfZzBCdEliU1A2aTVSMjVRYWl0TElHRi1SaGdPQWJUMUdtWUtsdjNfY0YyN1lhR2FKYTlERkQtMGVubm4zRF93bHJhc0NJaGhB?oc=5",
         "titulo": "Slep Chiloé presenta primer cuadernillo de historia local elaborado por nueve comunidades educativas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario El Ranco",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXNzQ1gyU3ZNalVlYnRRLXVLSVdWTjJManpDOFJBdUNyRUhhdi1IVzVzNXBKeEZLcWxONU9yWHBlZ2RWN2NQcmVZU0ZlcktOdTFXS0VxYXAwdGVRVmVKRUJVdHlGYVZoMTlMeFV3TjVmWG1Jam9oblZpYk9RWnhSRGpkaWZFUmhoZzRGc21mWnZHaGYwYzZKUEhWNzJ1WGRvZjFlVmU4REl5VmtkaWFUVGdZRlk1bFh2aE1VSzAyYVNsdzJtVWpJb0NzRGtVVzNmUXUtV3B3?oc=5",
+        "titulo": "Comunidades de Chiloé piden al Tribunal Ambiental mantener el rechazo a línea de alta tensión"
       }
     ]
   },
@@ -1152,6 +1159,78 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-57b19ee87baeb27b",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "ac34201590d3fa11",
+    "titulo": "Comunidades de Chiloé piden al Tribunal Ambiental mantener el rechazo a línea de alta tensión",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario El Ranco",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXNzQ1gyU3ZNalVlYnRRLXVLSVdWTjJManpDOFJBdUNyRUhhdi1IVzVzNXBKeEZLcWxONU9yWHBlZ2RWN2NQcmVZU0ZlcktOdTFXS0VxYXAwdGVRVmVKRUJVdHlGYVZoMTlMeFV3TjVmWG1Jam9oblZpYk9RWnhSRGpkaWZFUmhoZzRGc21mWnZHaGYwYzZKUEhWNzJ1WGRvZjFlVmU4REl5VmtkaWFUVGdZRlk1bFh2aE1VSzAyYVNsdzJtVWpJb0NzRGtVVzNmUXUtV3B3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T21:50:41.000Z",
+    "detectado_en": "2026-12-29T21:54:29.938Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "bf9c150b027eeda0"
+  },
+  {
+    "id": "293e393de8b650eb",
+    "titulo": "Casino MDS Osorno prepara cuatro días de celebración para recibir el 2027",
+    "resumen": "El casino de Osorno programó actividades desde el miércoles 30 de diciembre hasta el sábado 2 de enero, incluyendo promociones gastronómicas, una fiesta de Año Nuevo con barra libre y la presentación musical de Los Toros del Ritmo.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/el-ano-cierra-en-grande-casino-mds-osorno-despide-el-2026/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T21:44:30.000Z",
+    "detectado_en": "2026-12-29T21:54:29.938Z",
+    "vigente_desde": "2026-12-30T22:30:00.000Z",
+    "vigente_hasta": "2027-01-03T02:59:00.000Z",
+    "evento_id": null,
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
