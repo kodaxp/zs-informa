@@ -385,5 +385,37 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "0d5061f8f07fda80",
+    "titulo": "Impulsan plan piloto de gestión de residuos en el Parque Costanera de Puerto Montt",
+    "resumen": "El Ministerio de Vivienda y Urbanismo y la Asociación de Municipalidades de la provincia de Llanquihue impulsan un plan piloto para la separación y valorización de residuos en el Parque Costanera. La iniciativa busca avanzar hacia un modelo de gestión sustentable en espacios públicos.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "llanquihue"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/29/impulsan-plan-piloto-para-gestionar-sustentablemente-los-residuos-de-los-parques-urbanos-de-los-lagos-3/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T14:03:41.000Z",
+    "detectado_en": "2026-12-29T14:13:35.558Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
