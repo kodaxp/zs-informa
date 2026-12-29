@@ -1236,5 +1236,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "ab6713be76c374d7",
+    "titulo": "Declaran no apta para consumo el agua de La Vara en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Nuevo Poder",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekVuRnBzSjRQTmJGNWxpSlozR0ZlejVMVVEyV00zZDlGZk1YM2VIam16LWNMOEVieEJNV3l0djNJWFBmVHczeTFqUHdnbkhuWUJ2bGVoVHhzUm5qZ1F3cXJReEZ6ejBycU5OMFgxMHJmTF8yVUQxaEFUN0lLb2tBWnJIeGc1cUV4OF9wSmo0LThPd0xPZnJIa2tGMld5UGtVbFF3ZE9XaE5OVUxpNDJDZ0d0NlozX1E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T20:20:00.000Z",
+    "detectado_en": "2026-12-29T22:14:30.190Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]

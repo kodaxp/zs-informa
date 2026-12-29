@@ -2,7 +2,7 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Agua repuesta en Senda Norte, Senda Sur y La Vara, Puerto Montt",
+  "titulo": "Suministro de agua repuesto en Senda Norte, Senda Sur y La Vara, Puerto Montt",
   "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El suministro fue repuesto tras cuatro días de corte por una falla en la bomba principal del APR. Durante la emergencia se dispusieron camiones aljibe, estanques y agua embotellada para adultos mayores en la Ruta V-629. El hecho fue informado por diversos medios de comunicación y autoridades.",
+  "resumen_actual": "El servicio de agua potable fue repuesto en el sector La Vara tras cuatro días de corte por una falla en la bomba del APR. El agua de los estanques y camiones instalados debe hervirse antes de beberla y fue declarada no apta para consumo en una de las actualizaciones. La emergencia afectó a miles de personas y movilizó a municipios, Senapred y Suralis.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -230,10 +230,18 @@
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUkd6ZzdsSl9xZExMcjFFcTQxMzRpOTRodWgtVjdmS0VVakxQVmxXeDZmT3gtaDlHSjZ6WFBZTGdVeVJ1dWZMR21NazZueWpKWmE3YmM0ZFJTaUp5MzNBckF6ZEhzcHJSRU94dWJsZmZlNzdYUFZ2c3FHa1g1M1B5VHBqenpYSG1yeU5Qc3kxUUR1RDNsN1lNZDQyUHpKNVpSYk45bXZHdUhZdGNpSjR6bzNEV2cyMVpyYmljSFRFRUZERTBfb3RIY1laRk9oMFhua3Mwa3hNUm9ZVkdxTUxocnJBdGc1aUJDTTdKVGNLZDFkUThOSV83SW90bw?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-29T20:20:00.000Z",
+      "texto": "Declaran no apta para consumo el agua de La Vara en Puerto Montt",
+      "fuente": "Nuevo Poder",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekVuRnBzSjRQTmJGNWxpSlozR0ZlejVMVVEyV00zZDlGZk1YM2VIam16LWNMOEVieEJNV3l0djNJWFBmVHczeTFqUHdnbkhuWUJ2bGVoVHhzUm5qZ1F3cXJReEZ6ejBycU5OMFgxMHJmTF8yVUQxaEFUN0lLb2tBWnJIeGc1cUV4OF9wSmo0LThPd0xPZnJIa2tGMld5UGtVbFF3ZE9XaE5OVUxpNDJDZ0d0NlozX1E?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-29T02:49:53.000Z",
+  "actualizado_en": "2026-12-29T20:20:00.000Z",
   "fijado": false,
   "hasta": "2027-01-01T03:00:00.000Z",
   "finalizado_en": "2026-12-28T14:02:58.000Z"
