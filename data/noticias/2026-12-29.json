@@ -354,5 +354,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "580e6ec314f02afc",
+    "titulo": "Contraloría ordena repetir votación para el relleno sanitario de Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdFh0Vy01V0R2YTdiUjZ4M2Nvb2VaMmpnWXNYbEVabXRkdWlXTFM5RUNZeGowbXFSc29yQU1jLWtJak1oemJYZWoxMDJ4WDVFc2tkWU1mOEZjZ1BRR2pDTXJZMHBLbnV5NlRoS1dtMVpydGxuaXJORTJDazVMZk4wbWo4X1FuZU5jNXlPeF9MNVZEcjFBRmU5TE1XRjJOY1FhcUNXLU9zcmowRnZOcXhaVXNTY0ZqRFA2dnZDcFo1ZVVCbjlKWnNNM29UUHl1NFNBdlZRcHhsUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T13:50:00.000Z",
+    "detectado_en": "2026-12-29T14:03:28.317Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
