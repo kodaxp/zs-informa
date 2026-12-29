@@ -1,0 +1,40 @@
+{
+  "id": "e-d192862dbec790b2",
+  "tipo": "alerta",
+  "categoria": "emergencias",
+  "titulo": "Presencia de fragata portuguesa en cinco comunas de Chiloé",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-29T11:21:31.000Z"
+    }
+  ],
+  "comunas": [
+    "castro",
+    "ancud",
+    "quemchi",
+    "quinchao",
+    "chonchi",
+    "quellon"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Autoridades realizaron un comité en Castro tras la aparición de diez ejemplares que fijan el criterio para decretar restricciones. Coordinaron el retiro de organismos y el refuerzo de la atención primaria. Informó la Delegación Provincial de Chiloé.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-29T11:21:31.000Z",
+      "texto": "Autoridades realizaron un Comité para la Gestión del Riesgo de Desastres en Castro tras la presencia de fragata portuguesa en cinco comunas de Chiloé. La instancia fijó en diez ejemplares el criterio para decretar restricciones y coordinó el retiro de organismos y el refuerzo de la atención primaria. La información fue entregada por la Delegación Provincial de Chiloé.",
+      "fuente": "BioBioChile",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/29/realizan-cogrid-en-castro-por-presencia-de-fragata-portuguesa-en-cinco-comunas-de-chiloe.shtml",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-29T11:21:31.000Z",
+  "actualizado_en": "2026-12-29T11:21:31.000Z",
+  "fijado": false
+}
