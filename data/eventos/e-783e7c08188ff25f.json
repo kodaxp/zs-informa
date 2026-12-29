@@ -3,7 +3,7 @@
   "tipo": "clima",
   "categoria": "clima",
   "titulo": "Aviso de marejadas en Chiloé hasta el 31 de diciembre",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -40,5 +40,6 @@
   ],
   "creado_en": "2026-12-28T21:30:00.000Z",
   "actualizado_en": "2026-12-28T21:30:00.000Z",
-  "fijado": false
+  "fijado": false,
+  "finalizado_en": "2026-12-29T21:34:26.831Z"
 }
