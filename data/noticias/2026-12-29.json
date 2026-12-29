@@ -1267,5 +1267,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "3c943821308d936a",
+    "titulo": "Panoramas gratis y fiestas de Año Nuevo 2027 en Frutillar",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOEp5YXZBNGFTYkpZQ0w0QTdXN3RneHpyS2FkRWVPNkpKd0pnLVBZTW1FY0s2Skl4bTEzbFFVQXp1TkN1NTNPMGFoYlcxXzBjQW9MNXpJeW8wbXZKdldIZkpJcWtkNXlSWEdHa1B4SXE4bWNfTjJ1ZEV4Vy12X2VneE0tLXVjbXRoT0l5OS1FNDVQV1QwcVNwNmNNcy1yRU9JSW1mVm5jYmozQkhNNlpzbE5pbElob0NQMVp1X2hmN3IzOWVVa3Aw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T23:44:51.000Z",
+    "detectado_en": "2026-12-29T23:54:47.924Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
