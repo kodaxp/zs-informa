@@ -1033,5 +1033,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "7ecc4a56dec30167",
+    "titulo": "Joven resulta lesionado tras lanzarse un piquero desde el muelle de Frutillar",
+    "resumen": "Un bañista resultó lesionado tras lanzarse un piquero desde el muelle de Frutillar hacia el lago Llanquihue. La emergencia movilizó a Bomberos y personal de salud, mientras la Municipalidad llamó a evitar conductas de riesgo en el sector.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/29/joven-resulto-lesionado-tras-lanzarse-un-piquero-desde-el-muelle-de-frutillar/"
+    },
+    "cita_oficial": "Hacemos un llamado a la comunidad a respetar las medidas necesarias y resguardos que se encuentran aquí en el sector del balneario, para evitar cualquier tipo de accidente en nuestra playa de Frutillar Bajo",
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T19:40:37.000Z",
+    "detectado_en": "2026-12-29T19:44:12.952Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-7ecc4a56dec30167",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
