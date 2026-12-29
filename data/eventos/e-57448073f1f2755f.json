@@ -3,7 +3,7 @@
   "tipo": "otro",
   "categoria": "servicios",
   "titulo": "Prohibición de baño en playas de San Juan de la Costa y Chiloé por fragata portuguesa",
-  "estado": "en_curso",
+  "estado": "seguimiento",
   "nivel": "medio",
   "historial_nivel": [
     {
@@ -29,7 +29,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La autoridad sanitaria mantiene la prohibición de baño en 23 playas y sectores costeros de la Región de Los Lagos debido al hallazgo de fragata portuguesa. Se recomienda no tocar los ejemplares, evitar caminar descalzo y dar aviso a la Armada al 137 o a Salud Responde al 600 360 7777.",
+  "resumen_actual": "Seremi de Salud levanta prohibición de baño en cinco playas de San Juan de la Costa",
   "cita_oficial": "No tocar ejemplares, incluso si están muertos, evitar caminar descalzo en zonas con varamientos y respetar las restricciones vigentes",
   "actualizaciones": [
     {
@@ -79,9 +79,17 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeHR2WHpWLWpfVjg5Mkl0RDJmMDVKak1qUHZQQkR3VmxfT0ktVGdUMUROTjR0d2IySDNVVkxOZVE4WEtmUkI2bTY4ZDZVazUzSFVsNlNQTFBmWl9Vck5TM3VrVFRMMUlzaVlSaDhjbUo1UXZHZ3B5WkJja3l3ajNuSWthZDRZS0ctWmEzcENIVHg?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-29T12:24:00.000Z",
+      "texto": "Seremi de Salud levanta prohibición de baño en cinco playas de San Juan de la Costa",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTGVQeDYzZGZkaGpWZTZIQkNoN0x3VlRfck1PWTZjbW5ZOFBjQzVvRkYxWU9uazFDa3dNVXZ4eFZudjR3OXJmQjBDSWZuRVZWNTg4Zk0xQmtuUFc3N1A4YmhmM0JMV281TlRobVN2MVBLNUN6QVlaRnNxei1TTXJkOQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-27T17:16:30.000Z",
-  "actualizado_en": "2026-12-29T10:03:15.000Z",
+  "actualizado_en": "2026-12-29T12:24:00.000Z",
   "fijado": false
 }
