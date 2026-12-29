@@ -69,5 +69,36 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "06baf81d0db4397e",
+    "titulo": "Quellón tiene hasta el 1 de febrero para responder a la SMA por su vertedero",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTFMR2JZMFZZcFR5aTI2TzZ6NTZES09hbHNBV3MwekVxdnJPbUEtbkwtcTNwUmZxdTE0SG05alh2akxqd0l4c2NzQTVfa2t5b2dNRjFnVUlWSS1peGFKaU9MM2dMNGhnX3JhOWFCSmVUQVdoazdUb1I0cDNjMFpIV3BpOFFma29INzNrbklpaTZQWS1HVXFhWHQ4ZGdPY0YtbzRoWGhiTVdRLWZUN0E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T11:03:20.000Z",
+    "detectado_en": "2026-12-29T11:10:31.717Z",
+    "vigente_desde": null,
+    "vigente_hasta": "2026-02-02T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
