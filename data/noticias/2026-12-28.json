@@ -1618,5 +1618,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "19fe6c5b582dc5f9",
+    "titulo": "Diputado Barría exige respuestas al MOP tras fatal accidente en Colonia Río Sur, Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc2xlSHBQNzhGMkhoeXRlSy1ZS3FJMjFWZnB3eVAwNlhQalBFaGZwZjNKcWNiVFBYbEpmM1RhU2d0Wlk1X2dMQzBQMVpSd3J4S0xZRkVfWV9vSERHOTZaQWp0dG9hblJhaG5ybnNUR0szM01meFVxY3ZhUFVHWWZ0Ym13?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-28T18:35:00.000Z",
+    "detectado_en": "2026-12-29T00:51:06.399Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-c3cacae21ec5f9e1",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

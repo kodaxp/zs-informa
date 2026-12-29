@@ -2,7 +2,7 @@
   "id": "e-c3cacae21ec5f9e1",
   "tipo": "otro",
   "categoria": "emergencias",
-  "titulo": "Accidente vehicular deja tres fallecidos en sector Río Sur, Puerto Varas",
+  "titulo": "Accidente vehicular deja tres fallecidos en Río Sur, Puerto Varas",
   "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
@@ -21,7 +21,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Trágico accidente en Puerto Varas: Armada confirma muerte de funcionario",
+  "resumen_actual": "El rescate vehicular finalizó tras la caída de un móvil por un barranco en la Ruta V-613. Los heridos fueron trasladados al Hospital Regional de Puerto Montt y la SIAT de Carabineros quedó a cargo de la investigación. Así lo informaron diversos medios de comunicación.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -46,6 +46,14 @@
       "fuente": "CLG Medios",
       "url": "https://clgmedios.cl/regional/siat-indaga-las-causas-del-volcamiento-fatal-ocurrido-en-puerto-varas/",
       "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-28T18:35:00.000Z",
+      "texto": "Diputado Barría exige respuestas al MOP tras fatal accidente en Colonia Río Sur, Puerto Varas",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPc2xlSHBQNzhGMkhoeXRlSy1ZS3FJMjFWZnB3eVAwNlhQalBFaGZwZjNKcWNiVFBYbEpmM1RhU2d0Wlk1X2dMQzBQMVpSd3J4S0xZRkVfWV9vSERHOTZaQWp0dG9hblJhaG5ybnNUR0szM01meFVxY3ZhUFVHWWZ0Ym13?oc=5",
+      "nivel": "informativo",
       "oficial": false
     },
     {
