@@ -291,7 +291,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Chiloé",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeTJoQUN4cjU0eEprcWltOUJsVEhXcWdWdF9VUHJ6NUh2U1VGX195Njk4N2VnOTVaSkJpRFI2cjI4dktTWnlUVjVuNHZkSXVlOVdoTzFRaVhmVE9sSVJybWVIQ3k3eW1aS1RVN2dMZExqY1ozUGFIQnBKZ2o4a1V3WXZ5NFFXR1ZTaVFSaENHQWZESThsTTZmUWFuQkQ5bUhmRlplb09WWDlKbTl3Y1pRekxFeFEwZDdCSUJfNm1PMEhWaGJkTnpva0dGQzEwbGxKM2hhWmV0VEZIaFo4OHhzMmlEakpPbG5PQkdEcDZ3cVI?oc=5",
+        "titulo": "Levantan prohibición de baño en cinco playas de San Juan de la Costa por presencia de fragata portuguesa"
+      }
+    ]
   },
   {
     "id": "a32c0306e084f7a5",
@@ -455,6 +464,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWk1UZ1lSd2NVQ3hJT0NLenRvbzlPc3FfcWtxV1JZVFBmVWZiX2l1cWdyWmVBNC1oWkQzRE1BQV91VW1GUFYwc2xsMkJ3SlY5SlRyUHNRWHpPaldfSldGeWlSSUllQ25Bd2poLTRvZVl5emgyTHRMb1B3eHlnR19kX19LcG9fVk1TQi1BYUNNLUs0MFpVN3VoZFZoQXBfcUU?oc=5",
         "titulo": "Música y celebración gratuita marcarán la llegada del 2027 en Puerto Varas"
+      },
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXdsV1JmbkwxamhWMG9PSFZpaU56TG9lSHphMnA3NUxsWXU5V0F0bkRscHZxR0o2Z0dOVExXM3R2OGtsTlI0NGU2VGQ3a1hORksxVVZzZW5YMWhjMFFRUWxGaklIVWtpaHJXY0xTMnpXT25NTVhDNDFjbGZQRGN6ZE42S2pnT3U5T0c1MDlWc3JOV0J3dGJqSGhfUHU?oc=5",
+        "titulo": "Puerto Varas despedirá 2026 con celebración abierta a la comunidad"
       }
     ]
   },
@@ -681,6 +697,69 @@
     "ubicacion": null,
     "publicado_en": "2026-12-29T16:11:01.000Z",
     "detectado_en": "2026-12-29T16:23:52.965Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "9fa2db491daefb47"
+  },
+  {
+    "id": "2e9c5aa7452565f7",
+    "titulo": "Actualizan Plan Comunal de Emergencias en Puerto Montt tras fenómenos recientes",
+    "resumen": "La Municipalidad de Puerto Montt finaliza la actualización de su Plan Comunal de Emergencias vigente desde 2019 para incorporar nuevos riesgos como tornados, incendios forestales e inundaciones. La propuesta fue entregada al Senapred en agosto y actualmente se ajusta tras recibir observaciones, según explicó el encargado de Prevención de Riesgos, Claudio Díaz.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/29/data-de-2019-en-su-parte-final-esta-actualizacion-del-plan-comunal-de-emergencias-de-puerto-montt.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T16:37:15.000Z",
+    "detectado_en": "2026-12-29T16:43:48.345Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "2645a4621c5b9355",
+    "titulo": "Puerto Varas despedirá 2026 con celebración abierta a la comunidad",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXdsV1JmbkwxamhWMG9PSFZpaU56TG9lSHphMnA3NUxsWXU5V0F0bkRscHZxR0o2Z0dOVExXM3R2OGtsTlI0NGU2VGQ3a1hORksxVVZzZW5YMWhjMFFRUWxGaklIVWtpaHJXY0xTMnpXT25NTVhDNDFjbGZQRGN6ZE42S2pnT3U5T0c1MDlWc3JOV0J3dGJqSGhfUHU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T16:31:40.000Z",
+    "detectado_en": "2026-12-29T16:33:57.924Z",
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": null,

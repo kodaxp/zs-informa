@@ -1602,7 +1602,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/120-familias-de-osorno-tienen-una-vivienda-en-condominio-lomas-de-ovejeria-i/",
+        "titulo": "120 familias de Osorno tienen una vivienda en Condominio Lomas de Ovejería I"
+      }
+    ]
   },
   {
     "id": "cfa5de4b34a97e41",
