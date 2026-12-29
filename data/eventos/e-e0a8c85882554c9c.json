@@ -1,0 +1,35 @@
+{
+  "id": "e-e0a8c85882554c9c",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Bombero resulta lesionado en incendio en población La Colina, Puerto Montt",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-29T20:24:02.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Bombero resulta lesionado en incendio en población La Colina, Puerto Montt",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-29T20:24:02.000Z",
+      "texto": "Bombero resulta lesionado en incendio en población La Colina, Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYk1HNGxhSHpxbWFaR2pjamVlSDAwbmR1cXZuWVJkMldBVXJXTkZKUFFsTnVLNjRBbWJPS2ZKUXRGNkVGVmFQcW9PeGEyeWppay1kX2dkRUJWV3FTbU9LdVZCME5uODVyOUM2WVROX21xVEh4Uy0zbzVMalFTUXNFalFRSlg3NDBhdS1YN1JpN1BoVnBXSjUwWlpvMjdfc0NsS2hQR3IzMnI?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-29T20:24:02.000Z",
+  "actualizado_en": "2026-12-29T20:24:02.000Z",
+  "fijado": true
+}

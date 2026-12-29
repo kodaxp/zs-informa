@@ -1617,6 +1617,13 @@
         "tipo": "medio",
         "url": "https://www.radiosago.cl/120-familias-de-osorno-tienen-una-vivienda-en-condominio-lomas-de-ovejeria-i/",
         "titulo": "120 familias de Osorno tienen una vivienda en Condominio Lomas de Ovejería I"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9obGlfYTNZZG14LUE5Q3Y1Z0ZUZTRvaEVTNGx2TWVlcHNhdnVLd2N3N3dVb1RETl8tQWZjYmdfeUlBdkdzZng4SFdBMGw0eVU1ei1zSVl3V1NvSGVPbkREUGRiTkliTExlNXhjZUphclI4dUtmX1d1Ti1zTktuUGc?oc=5",
+        "titulo": "120 familias de Osorno reciben llaves de Lomas de Ovejería I"
       }
     ]
   },

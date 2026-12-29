@@ -1064,5 +1064,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "e0a8c85882554c9c",
+    "titulo": "Bombero resulta lesionado en incendio en población La Colina, Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYk1HNGxhSHpxbWFaR2pjamVlSDAwbmR1cXZuWVJkMldBVXJXTkZKUFFsTnVLNjRBbWJPS2ZKUXRGNkVGVmFQcW9PeGEyeWppay1kX2dkRUJWV3FTbU9LdVZCME5uODVyOUM2WVROX21xVEh4Uy0zbzVMalFTUXNFalFRSlg3NDBhdS1YN1JpN1BoVnBXSjUwWlpvMjdfc0NsS2hQR3IzMnI?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T20:24:02.000Z",
+    "detectado_en": "2026-12-29T20:34:23.592Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-e0a8c85882554c9c",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4445fcb53e345825",
+    "titulo": "Dalcahue licita vigilancia las 24 horas para su Cesfam y urgencia",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQm82SmxuZXVhYUdDYnVOdVd4bzQya2kxSlRjVWtWVDYtLTEzNGRIS1djdWV0RWdWdWNoN2JuZkdYNHc0VlVGWmtWTWh1ZUVhY3JqR3JqWHZyLTFBajU1cFJ6Y3NOLXAzWWw2cWZEQmctQUNMM0poc1JUaXRDcWJSNUhrUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T20:10:32.000Z",
+    "detectado_en": "2026-12-29T20:14:24.965Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
