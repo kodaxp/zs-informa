@@ -820,7 +820,16 @@
     "puntajes": {
       "urgencia": 1,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zcXRqSjN4TER6Q09sUUVvVTZKakhNOEgzeUJTa1MzcmhSMktLTzVnV0h1ZlNLTnV4SGxoS0sxSjZkS0ZXYUtFUmlzMk5pbjNUSnF6MXF4RGxFZVBueGhjX3ZoT3N2dTl6MFJteG1nWVd0TG1HOWxSRktNeDlKUmM?oc=5",
+        "titulo": "Bienes Nacionales entrega 186 títulos en Llanquihue y Chiloé"
+      }
+    ]
   },
   {
     "id": "ad8d5960975594d1",
