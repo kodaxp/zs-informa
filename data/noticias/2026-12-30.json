@@ -495,5 +495,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "3565f8f546464fe4",
+    "titulo": "Aumentan fiscalizaciones al transporte público en Puerto Varas por fin de año",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPMXR3cGtZaVRpdVk4S21VdGJxcWtvUG9wOEw0WmNBS2l4dVNud3g0V3dGaXRBbHhNZUYzMW92TDhqNmtRWDllRUtUYkNvYzFNS2VMbXBB?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T14:54:39.000Z",
+    "detectado_en": "2026-12-30T15:06:38.634Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
