@@ -770,5 +770,109 @@
       "alcance": 3
     },
     "duplicada_de": "36da278b9010f7fe"
+  },
+  {
+    "id": "2ae11c98ab389645",
+    "titulo": "186 familias de Los Lagos reciben títulos de dominio en Puerto Montt y Castro",
+    "resumen": "Un total de 186 familias de la Región de Los Lagos recibieron sus títulos de dominio en ceremonias realizadas el 28 y 29 de diciembre en Puerto Montt y Castro. Los documentos acreditan legalmente la propiedad de sus terrenos y otorgan seguridad jurídica a los propietarios. La entrega benefició a habitantes de Calbuco, Puerto Montt, Maullín, Cochamó, Puerto Varas, Fresia, Los Muermos, Hualaihué, Quellón, Castro y Dalcahue.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "castro",
+      "calbuco",
+      "maullin",
+      "cochamo",
+      "puerto-varas",
+      "fresia",
+      "los-muermos",
+      "hualaihue",
+      "quellon",
+      "dalcahue",
+      "chonchi"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/familias-de-los-lagos-obtienen-certeza-legal-tras-recibir-titulos-de-dominio/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T16:53:36.000Z",
+    "detectado_en": "2026-12-30T16:56:50.413Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "ad8d5960975594d1",
+    "titulo": "Vialidad prepara trabajos en rutas de Pucatrihue y El Faro en San Juan de la Costa",
+    "resumen": "La Dirección de Vialidad prepara intervenciones con recapado y concreto asfáltico en el acceso a la playa de Pucatrihue para la primera quincena de enero de 2027. Además, las faenas en la ruta que conecta Bahía Mansa con El Faro y Maicolpué fueron retomadas y podrían concluir durante la segunda semana de enero.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/vialidad-prepara-intervenciones-en-rutas-de-pucatrihue-y-el-faro/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T16:53:06.000Z",
+    "detectado_en": "2026-12-30T16:56:50.413Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "76b776f53a446b51",
+    "titulo": "MINVU abre licitación para el Parque Metropolitano de Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PT0dnTnZFM19BWmdJQzlsT3gwZU5BTk9YZmJ5THFhYUVyMVFfdkpZTThXM3VTVDVicjFaekpmVDlhNzNyM2FQd1BhTHdDTzdZcHBnRUYwRlY3cXMwTXB0a180cEV6bFRSQXRoQ1VWUnFyemFHeUZ4d3M3QnRndw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T16:51:00.000Z",
+    "detectado_en": "2026-12-30T16:56:50.413Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]

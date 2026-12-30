@@ -68,7 +68,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "DUPLOS.CL",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeFdvRHhCeFNEbkgyOE5PMktRLXFyajlFcE5QQmRUc2lEZGIyT2gxQjFjZkduY2I1ZHlNcWN5NGlXV2dGc2JmWVgzM0h0bkREcFE1LWxBRWpiVWNfWEZDdTRzdGhfQ3BhWUJXcjVka04yVW9NUnBjTmRKZFhXWlFWcG5saGZZWXFmNExpR3FtYkU4ckhDUTZRTEVMaHJ4T3pYV2U3UWNDa0lMM21saTdVVEpsWURqUQ?oc=5",
+        "titulo": "Fragata portuguesa en Chiloé: revisa las 12 playas y sectores con prohibición de baño antes de Año Nuevo"
+      }
+    ]
   },
   {
     "id": "06baf81d0db4397e",
