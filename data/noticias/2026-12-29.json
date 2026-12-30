@@ -1298,5 +1298,37 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "845e77fadce7bae9",
+    "titulo": "Horarios y tarifas del Tren Llanquihue–Puerto Montt en verano 2027",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "llanquihue",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbFp1cDdkM1pzMm9Xd3ZNRnQ4a0hDQ2dzSnJIQUVYc08zNGY3MnBYblZmbkRKTGV2cUxBY0VXMDlVQVI2ZlVnX2Z3U2JDQjZvYUE0TnhoOWFqNlgyeTdTQ3gyLVRMNXBzRnNBektXT18wY1d4LVMxYkdRdGNYUm1xbDRQTjNUQU1COUtKV3NKT3ZQRlZ5WTNzbzgtSnU2WUZMQ1JJejZFZHk5dWfSAbABQVVfeXFMTzA2MlFjVnNucFVsa2xYNkNMZzF1VE5ocUFMZnBmdW56T0I1d0djOTRkazlUTV9jMncyYU40dGt2TkZCOTRpdzJMRWlxcEFyUTZrbkpMMG9mNW1nWEpyVTNlVGRCTGU4MjA0elkxOTlBenFQS01NU2l0NVlSYnNZUzZiUnFTUkxqX1BOVWRvRWFMMEVNV0JFTE5SdnFrR2JVZXZiZmtGYjlMOEFDWFBMbVE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T00:05:05.000Z",
+    "detectado_en": "2026-12-30T01:24:59.037Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
