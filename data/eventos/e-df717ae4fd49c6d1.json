@@ -1,0 +1,36 @@
+{
+  "id": "e-df717ae4fd49c6d1",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Corte de luz en Osorno el 5 de enero de 2027 por 6 horas",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-30T14:53:15.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La interrupción del suministro eléctrico afectará a los residentes de Osorno. El corte se programó por un periodo de 6 horas. La información fue difundida por www.elvacanudo.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-30T14:53:15.000Z",
+      "texto": "Corte de luz en Osorno el 5 de enero de 2027 por 6 horas",
+      "fuente": "www.elvacanudo.cl",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXJpdnBkdndMVFBHdDNZMGZGZEl0djRVc1EtN1lFMGFINWJ2c29uVEQ5R0ZvRDFPbGdranBjS2pxZUNReFJkd3NwOUMxRXZuOHNHNWNVU0lUbUFQWFU3bkRJRUZLOXdhc2FTYlZ2RkhhSnJsandWNmUtTUdYNFRqQ0VqemtTSkYzNGlrOEVMR016ZWZTUnk2bUpuQ0hUTlBvYnlJVTlLMkI0cDVaa1E?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-30T14:53:15.000Z",
+  "actualizado_en": "2026-12-30T14:53:15.000Z",
+  "fijado": true,
+  "hasta": "2027-01-06T02:59:00.000Z"
+}
