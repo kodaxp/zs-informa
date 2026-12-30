@@ -432,7 +432,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSGt4UTBfaUhNZURWbkFPUlZjTzlGYm10d0V6OTk4VHBuTW5GUjRRLUZHTVBTY0U4MmFiOFU1aTB1Z3g1WEFUZFJQdTczNzRlYWxiWDB1M2pzOEtHSmhWNnZIRzFlQl94NGFEelptaGVXczg0VkM3OHU5bzlfQjVSZWZ4elh0MGNvWmtER2dlNUs3aGRCTmF6cUJsNWFwZENfYkpTcWhlUnZxR0p2Z0oxZUlma2thUUtfRVYzNVFtR2tDNXk4VF9hNHUzcWkxamJhdU1iTHdhaURGR1k?oc=5",
+        "titulo": "Salud Municipal de Osorno informa horarios de urgencia para Año Nuevo"
+      }
+    ]
   },
   {
     "id": "6a644a05fb963e85",
@@ -463,7 +472,16 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmtnb2RKMU8xNDBhMjRBeDJNTjVVbDNOS3JGVVRDY3o2NzdwdnZPS0VwOUU0OWFXeGthTGJrOVYwMmFTaTlfeGpsd1Z4Yk91ZGx4blFpTnZRYmxCbkZIQi1aX001ZUtISEhKQUlZU041c19SenBCSzV4R2xuZmx2Rmh5cjBxUnNfY29jem1DZmV0SHJpeVh6bXFQb2pGTGw2UmxESzI1OUNPZw?oc=5",
+        "titulo": "Municipalidad de Osorno anuncia talleres deportivos gratuitos para verano"
+      }
+    ]
   },
   {
     "id": "df717ae4fd49c6d1",
@@ -524,6 +542,161 @@
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "2bfe3fe000f5048b",
+    "titulo": "Adulto mayor muere en incendio de vivienda en Hualaihué",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "hualaihue"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbzk1NjVoNm9BT0NVMlpIZXV0MnlQbHBLV2k4UE5UWTdXOGQ0T21IWDlZMnEzRzZTZW10VnUwSTR1R3RSZUFYUmhNbjQxMWY5V3pFOV9ZMmZkR3cxNUd5Z2ZvWWRTN3BSd29iZ0RPTmU4QnlfNHY0aVdPMElKRFdDQUxYYnA3ajlrb05SYUV5eERyc3JyT3VvQk1PcmxTMUJUVTcwR2djcGFYUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T15:34:05.000Z",
+    "detectado_en": "2026-12-30T15:36:42.295Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-2bfe3fe000f5048b",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "6b6513d1fbe03c77",
+    "titulo": "Municipalidad de Osorno anuncia talleres deportivos gratuitos para verano",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmtnb2RKMU8xNDBhMjRBeDJNTjVVbDNOS3JGVVRDY3o2NzdwdnZPS0VwOUU0OWFXeGthTGJrOVYwMmFTaTlfeGpsd1Z4Yk91ZGx4blFpTnZRYmxCbkZIQi1aX001ZUtISEhKQUlZU041c19SenBCSzV4R2xuZmx2Rmh5cjBxUnNfY29jem1DZmV0SHJpeVh6bXFQb2pGTGw2UmxESzI1OUNPZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T15:43:01.000Z",
+    "detectado_en": "2026-12-30T15:46:40.222Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    },
+    "duplicada_de": "6a644a05fb963e85"
+  },
+  {
+    "id": "1d6180d89f487672",
+    "titulo": "Bienes Nacionales entrega 186 títulos de dominio en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWNjWVdNY2laZmlSc3A4M3pNVEl6RWRPTll2WDdwNnFmM01YWnI1V3RwTjhyUTlWS25JQ1FubXUzU25SNEtwalJRbmIta2pmLXdzVWo4NnFUVVMxcXoyMnp0MHMzNmdpZkltWmJuSDk1VUdwUlFVZGR5TDV4RjRTUUlOMFRmODJ4c1dEc3pETjdKUU56bTFzSDhqT1NROHJyUExRcjRpTlN5MXNLeGc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T15:34:21.000Z",
+    "detectado_en": "2026-12-30T15:46:40.222Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "4655f76acd1bd813",
+    "titulo": "Salud Municipal de Osorno informa horarios de urgencia para Año Nuevo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSGt4UTBfaUhNZURWbkFPUlZjTzlGYm10d0V6OTk4VHBuTW5GUjRRLUZHTVBTY0U4MmFiOFU1aTB1Z3g1WEFUZFJQdTczNzRlYWxiWDB1M2pzOEtHSmhWNnZIRzFlQl94NGFEelptaGVXczg0VkM3OHU5bzlfQjVSZWZ4elh0MGNvWmtER2dlNUs3aGRCTmF6cUJsNWFwZENfYkpTcWhlUnZxR0p2Z0oxZUlma2thUUtfRVYzNVFtR2tDNXk4VF9hNHUzcWkxamJhdU1iTHdhaURGR1k?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T15:31:00.000Z",
+    "detectado_en": "2026-12-30T15:46:40.222Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    },
+    "duplicada_de": "36da278b9010f7fe"
+  },
+  {
+    "id": "bdbe9764ba5656bf",
+    "titulo": "Dalcahue realizará su tercera Expo Prodesal",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV2ZraktDUUJQMW1xa2hsd2UtbGxMYm9nRXNDMTNZVmttV0JEek1nNzlTTXQ4eW5Oa0ZocEQ2NTI3ZDZRM2M4LURyc00taTQ3RzdKckxKUUFMYXQ4NlF4dC1zUmZ5SkVlMldCRDhwX3ExeW4td1EzLTdXbVk1Rmc1VDdVRTNuY3pGVnM1VnppZmk3bjlQWlM3RXRwSElJS0RveFFLQ2J2YVg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T12:26:40.000Z",
+    "detectado_en": "2026-12-30T15:46:40.222Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
       "alcance": 2
     }
   }

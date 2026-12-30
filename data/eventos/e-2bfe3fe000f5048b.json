@@ -1,0 +1,35 @@
+{
+  "id": "e-2bfe3fe000f5048b",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Adulto mayor muere en incendio de vivienda en Hualaihué",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-30T15:34:05.000Z"
+    }
+  ],
+  "comunas": [
+    "hualaihue"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Adulto mayor muere en incendio de vivienda en Hualaihué",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-30T15:34:05.000Z",
+      "texto": "Adulto mayor muere en incendio de vivienda en Hualaihué",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbzk1NjVoNm9BT0NVMlpIZXV0MnlQbHBLV2k4UE5UWTdXOGQ0T21IWDlZMnEzRzZTZW10VnUwSTR1R3RSZUFYUmhNbjQxMWY5V3pFOV9ZMmZkR3cxNUd5Z2ZvWWRTN3BSd29iZ0RPTmU4QnlfNHY0aVdPMElKRFdDQUxYYnA3ajlrb05SYUV5eERyc3JyT3VvQk1PcmxTMUJUVTcwR2djcGFYUQ?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-30T15:34:05.000Z",
+  "actualizado_en": "2026-12-30T15:34:05.000Z",
+  "fijado": true
+}
