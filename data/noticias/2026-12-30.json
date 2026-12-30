@@ -124,5 +124,36 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "46c6f0a67c20e9d0",
+    "titulo": "Prohíben consumir agua potable en sector de Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Publimicro",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUWNKZzFtR29xX1NoSi1SSmVjelNsSUJ6cUFPTFROQmlMc0kwSXM1akZQUm5YQ19tMEhKSWVzVm1QODRuUWhIcWQxM2hoUHE2Z0ZyRDJrenVsbVRWN2d2Y3N5UnNjSEh3UDQzZlBkWVVXc2FtVzZzazJISjh5RU1BLWlaRl91TE91YlR4YjRjNkpGdkdVMXBvcWFoMnFyTzJyejdmSTFWdDNGUnpqQ3dMZUNWZDBkMGFuNXlITXhXQ0FmbmVZdks2OXpiNVJ5d2dsY1pNbWpMOGtoSVFYS0EwTkJwY2U5Zw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T11:11:11.000Z",
+    "detectado_en": "2026-12-30T11:36:18.877Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 3
+    }
   }
 ]
