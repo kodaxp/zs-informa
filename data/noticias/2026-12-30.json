@@ -248,5 +248,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "f51a8225544fb6d0",
+    "titulo": "Retiran puntos de abastecimiento de agua en La Vara, Puerto Montt",
+    "resumen": "La autoridad sanitaria confirmó que el agua en La Vara, Senda Sur y Senda Central es apta para el consumo humano y comenzará el retiro progresivo de camiones aljibe y estanques. Se recomienda abrir las llaves y dejar correr el agua durante algunos minutos, además de avisar al APR ante cualquier cambio de color u olor.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/autoridad-sanitaria-iniciara-retiro-gradual-de-puntos-de-abastecimiento-en-la-vara/"
+    },
+    "cita_oficial": "Abrir las llaves y dejar correr el agua durante algunos minutos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T12:53:00.000Z",
+    "detectado_en": "2026-12-30T12:56:22.622Z",
+    "vigente_desde": "2026-12-30T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

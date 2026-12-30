@@ -2,7 +2,7 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Prohibición de consumo de agua potable en Senda Norte, Senda Sur y La Vara, Puerto Montt",
+  "titulo": "Agua potable apta para consumo en La Vara, Senda Sur y Senda Central, Puerto Montt",
   "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
@@ -28,8 +28,8 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La medida afecta a miles de habitantes tras una falla y posterior reposición parcial con observaciones en la cloración del APR. Las autoridades mantienen operativos de abastecimiento mediante estanques y camiones aljibe mientras se confirma la potabilidad. Lo informaron diversos medios locales y de contingencia.",
-  "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
+  "resumen_actual": "La autoridad sanitaria confirmó que el suministro en los sectores afectados es apto para el consumo humano tras la emergencia por falla en la bomba. Comenzará el retiro progresivo de camiones aljibe y estanques, recomendando abrir las llaves y dejar correr el agua unos minutos. Lo informó la autoridad sanitaria.",
+  "cita_oficial": "Abrir las llaves y dejar correr el agua durante algunos minutos",
   "actualizaciones": [
     {
       "hora": "2026-12-24T15:18:36.000Z",
@@ -278,10 +278,18 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5WRWFlaDhRbmU2RWQ2QU44NmdYTHZrM0RBM0VFNFVMUXNtTlY4dUpldWRiWFdFV2lEVm0xQ0hJc0s5YXY3N05JV09oSXNSTHlZZmtKM3U1amxFcWhJX1pJMTdNdVlua2NlbEVyQkRDUlRzdUZENV9xNHJ0UlpJeDJGd0N6em5IMGRXX21RakZfTDRLaWc?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-30T12:53:00.000Z",
+      "texto": "La autoridad sanitaria confirmó que el agua en La Vara, Senda Sur y Senda Central es apta para el consumo humano y comenzará el retiro progresivo de camiones aljibe y estanques. Se recomienda abrir las llaves y dejar correr el agua durante algunos minutos, además de avisar al APR ante cualquier cambio de color u olor.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/autoridad-sanitaria-iniciara-retiro-gradual-de-puntos-de-abastecimiento-en-la-vara/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-30T11:45:45.000Z",
+  "actualizado_en": "2026-12-30T12:53:00.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }
