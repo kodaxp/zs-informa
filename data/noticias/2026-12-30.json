@@ -465,6 +465,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tSENWdl9hTll5WDF1Uk1pb2g1cFdYdmNGRWFYa0lHZUszcThOM1VXa09YOGFCbVhkN19kZmhJTlM2NTBUaTJNU2pJcWZkb0ZRQnRuNlJ4M0pXc3BaR09sUHZsczFITTlPQ1haSHEyTGRlblZNenZWOEV3?oc=5",
         "titulo": "Salud Municipal de Osorno informa horarios de urgencia por Año Nuevo"
+      },
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkw4TDl3UmRBSGtsZEJEa0hvVTF6WnRobzBLdHVHM254VTRRS2NTaElsbDRlOWVXUjVDSXVaRHJYeTVPV0pvcTdWY1NTVy1hdTFXaWdSUjlyODd2bUI3Y3l1QkVaN3ZvaEstV3Z6d3JjWXhJUTY5aFpRZU0zLXVYV0tmU0lsWFpXcTNjWVpwNHp4aUpJZHdsYnRQUGpKRFlmRmNnTTNlQTYwcGJlYXpQSnB3?oc=5",
+        "titulo": "Horarios especiales de atención de Salud Municipal en Osorno para este 31 de diciembre"
       }
     ]
   },
@@ -1792,5 +1799,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "8308123c2a80b3bf",
+    "titulo": "Horarios especiales de atención de Salud Municipal en Osorno para este 31 de diciembre",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkw4TDl3UmRBSGtsZEJEa0hvVTF6WnRobzBLdHVHM254VTRRS2NTaElsbDRlOWVXUjVDSXVaRHJYeTVPV0pvcTdWY1NTVy1hdTFXaWdSUjlyODd2bUI3Y3l1QkVaN3ZvaEstV3Z6d3JjWXhJUTY5aFpRZU0zLXVYV0tmU0lsWFpXcTNjWVpwNHp4aUpJZHdsYnRQUGpKRFlmRmNnTTNlQTYwcGJlYXpQSnB3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T17:31:28.000Z",
+    "detectado_en": "2026-12-30T23:37:34.157Z",
+    "vigente_desde": "2026-12-31T11:00:00.000Z",
+    "vigente_hasta": "2027-01-01T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    },
+    "duplicada_de": "36da278b9010f7fe"
   }
 ]
