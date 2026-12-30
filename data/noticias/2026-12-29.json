@@ -1213,7 +1213,16 @@
       "urgencia": 1,
       "alcance": 4
     },
-    "duplicada_de": "bf9c150b027eeda0"
+    "duplicada_de": "bf9c150b027eeda0",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario Sostenible",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMzFaQ01tSDh0cHhaV19nNzJYNGZhNUgtLUtxalZOaWN5VTRkR1hxSkdFZmpuRGlsM0QxNEtyaTRIc2J2aEp6Q1V2dmI0MFQyMlJpTWxlMjl3NzQ3T2NCXzI5NHh1cE10TmxKZ0g0VXZVRW16RzZ1TkJxbGdTdGJLNXBpemo5Q1NYUDJGSEFXZXFWZF9RQlJfbE1nYnduYjJYSGZPOU80V01wWnZRU1JCNjFnZXdWTThrTWRpQkM1Wl9Dbk03cHYwQlJHX09YREFZOVVCME1n?oc=5",
+        "titulo": "Comunidades piden al tribunal mantener rechazo a línea de alta tensión en Chiloé"
+      }
+    ]
   },
   {
     "id": "293e393de8b650eb",

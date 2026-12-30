@@ -279,5 +279,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "acfccf5cc49bd322",
+    "titulo": "Sence destaca colocación laboral de 10.755 personas en Los Lagos durante 2026",
+    "resumen": "Un total de 10.755 personas encontraron empleo en la Región de Los Lagos durante 2026 mediante el trabajo de las oficinas municipales de información laboral, la plataforma laboral de Sence y ferias de empleo en Puerto Montt y Osorno, según informó el servicio.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt",
+      "osorno"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/30/10-755-personas-encontraron-trabajo-en-los-lagos-durante-2026-y-sence-prepara-un-2027-mas-cerca-de-la-gente/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T13:15:56.000Z",
+    "detectado_en": "2026-12-30T13:16:16.603Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
   }
 ]
