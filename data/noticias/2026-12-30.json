@@ -1831,5 +1831,67 @@
       "alcance": 3
     },
     "duplicada_de": "36da278b9010f7fe"
+  },
+  {
+    "id": "bfd60153381cd182",
+    "titulo": "Año Nuevo 2027 en Puerto Montt: sin fuegos municipales y tres fiestas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "DUPLOS.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOVlpNm5kYmw5N0VLUGJSRXRyZ1oyalRFMkJmbWJFVHZhNEJNc01Ra3dHa0NOV1p5WTNXR2hzNDlZMFhfRUh3eXV0bTJ2aGxaenZXYjFQbm9RZXZpWnFibFVFbGpPUUVRREt1c1dDa2RhQzBYSy1vWDBvN0VJMlBFQzBIeUo4QzgwNDNUQ3RaTVdqR2tIZGUzSFVGNXp6M2kxa3RsUlJUUjktZnhNelYxODNfUE4xZ095cUUyTEhoTHE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T23:50:00.000Z",
+    "detectado_en": "2026-12-30T23:57:33.258Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "039d653ce544e410",
+    "titulo": "Autoridades y emergencias de Dalcahue refuerzan medidas de seguridad ante la temporada estival",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "dalcahue"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmt5ejFKbFpHZlUyQWhTOVppQS1pbm04M1VMTnVHNUF3aTBObnFZc1FQcXFlREhMQWoteDJQQUp5Z0NwODIxTzk1TEVxcFYzZ0tBM0NGb3dvQUpadkRTMG9KWmNCRXZLQ1FrU19rN2RNLW1qcUlGOVo4OUlmb0hzUkdkWFVHbTVERFgyMVNnNFhmSzBMR1k4N2dfNVNVb0xN?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T21:49:04.000Z",
+    "detectado_en": "2026-12-30T23:57:33.258Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
