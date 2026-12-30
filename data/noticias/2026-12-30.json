@@ -1613,5 +1613,36 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "fa9049cd7ca6c1b9",
+    "titulo": "Concierto Somos Beethoven en el Gimnasio del Liceo Eleuterio Ramírez de Osorno",
+    "resumen": "La Orquesta Filarmónica del Lago Llanquihue presenta el concierto Somos Beethoven con más de 100 artistas en escena. La actividad gratuita se realiza este miércoles a partir de las 20:00 horas en el Gimnasio del Liceo Eleuterio Ramírez.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/con-mas-de-100-artistas-se-realizara-esta-tarde-el-concierto-somos-beethoven-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T21:41:27.000Z",
+    "detectado_en": "2026-12-30T21:47:23.917Z",
+    "vigente_desde": "2026-12-30T23:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
