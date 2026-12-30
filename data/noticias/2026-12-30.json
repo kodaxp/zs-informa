@@ -29,5 +29,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "59912e59328c7227",
+    "titulo": "Agua APR La Vara, Puerto Montt, es apta para consumo humano",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORWNfTjBNcjVSdXpGZGVhbXFEeEc3S3F1SENtbEhxSW1lcU1hb08zbDE3blNQV0dxcFdEVF91b3RNYWEtTFllV2pBa0hLT1hSRGp5V05tbDBzVWQydC1kQkZuMkh4VWdxN3NMOEp5dGJFUWgyakM4QVZUcmw0bFpOZGxR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-29T23:38:00.000Z",
+    "detectado_en": "2026-12-30T05:45:20.036Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

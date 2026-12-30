@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Declaran agua no apta para consumo en Puerto Montt por baja cloración tras reposición parcial de suministro que afectó a más de 8.600 personas. Autoridades mantienen estanques y camiones aljibe para el abastecimiento de emergencia, mientras se supervisan los trabajos en la planta. La información fue reportada por diversos medios de comunicación.",
+  "resumen_actual": "La emergencia afecta a más de 8.000 personas por una falla en la bomba del APR. Se dispusieron camiones aljibe, estanques y reparto de agua embotellada, la cual fue declarada no apta para consumo por baja cloración. Lo informó la Seremi de Salud.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -208,6 +208,14 @@
       "oficial": false
     },
     {
+      "hora": "2026-12-28T21:03:20.000Z",
+      "texto": "Evalúan si agua del APR La Vara de Puerto Montt es apta para el consumo",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUVZURUM4SG9Qd0EySVhFVG1UNm9Zc19PLWt3WTljMVh2YkpoS0lZWWhOaHNkc3BaZXR2X2RSN29Mc0J3cGRlVk5tM2tzVFJpekcwNHV4d1pLTU15M3JOaEE3bnRrc3F3cVBreGNic2FJZ3dBbVlNekc3TnlXcUwweExuQWpXaFNVY2xzaFRRbzE3UnhnaGFqaDZ3?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
       "hora": "2026-12-29T01:21:50.000Z",
       "texto": "Más de 8.600 personas siguen afectadas tras emergencia por falla en agua potable en Puerto Montt",
       "fuente": "La Tercera",
@@ -237,6 +245,14 @@
       "fuente": "Nuevo Poder",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekVuRnBzSjRQTmJGNWxpSlozR0ZlejVMVVEyV00zZDlGZk1YM2VIam16LWNMOEVieEJNV3l0djNJWFBmVHczeTFqUHdnbkhuWUJ2bGVoVHhzUm5qZ1F3cXJReEZ6ejBycU5OMFgxMHJmTF8yVUQxaEFUN0lLb2tBWnJIeGc1cUV4OF9wSmo0LThPd0xPZnJIa2tGMld5UGtVbFF3ZE9XaE5OVUxpNDJDZ0d0NlozX1E?oc=5",
       "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-29T23:38:00.000Z",
+      "texto": "Agua APR La Vara, Puerto Montt, es apta para consumo humano",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORWNfTjBNcjVSdXpGZGVhbXFEeEc3S3F1SENtbEhxSW1lcU1hb08zbDE3blNQV0dxcFdEVF91b3RNYWEtTFllV2pBa0hLT1hSRGp5V05tbDBzVWQydC1kQkZuMkh4VWdxN3NMOEp5dGJFUWgyakM4QVZUcmw0bFpOZGxR?oc=5",
+      "nivel": "medio",
       "oficial": false
     },
     {
