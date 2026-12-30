@@ -440,6 +440,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSGt4UTBfaUhNZURWbkFPUlZjTzlGYm10d0V6OTk4VHBuTW5GUjRRLUZHTVBTY0U4MmFiOFU1aTB1Z3g1WEFUZFJQdTczNzRlYWxiWDB1M2pzOEtHSmhWNnZIRzFlQl94NGFEelptaGVXczg0VkM3OHU5bzlfQjVSZWZ4elh0MGNvWmtER2dlNUs3aGRCTmF6cUJsNWFwZENfYkpTcWhlUnZxR0p2Z0oxZUlma2thUUtfRVYzNVFtR2tDNXk4VF9hNHUzcWkxamJhdU1iTHdhaURGR1k?oc=5",
         "titulo": "Salud Municipal de Osorno informa horarios de urgencia para Año Nuevo"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tSENWdl9hTll5WDF1Uk1pb2g1cFdYdmNGRWFYa0lHZUszcThOM1VXa09YOGFCbVhkN19kZmhJTlM2NTBUaTJNU2pJcWZkb0ZRQnRuNlJ4M0pXc3BaR09sUHZsczFITTlPQ1haSHEyTGRlblZNenZWOEV3?oc=5",
+        "titulo": "Salud Municipal de Osorno informa horarios de urgencia por Año Nuevo"
       }
     ]
   },
@@ -731,5 +738,37 @@
       "urgencia": 4,
       "alcance": 3
     }
+  },
+  {
+    "id": "b6734e29963f1b48",
+    "titulo": "Salud Municipal de Osorno informa horarios de urgencia por Año Nuevo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tSENWdl9hTll5WDF1Uk1pb2g1cFdYdmNGRWFYa0lHZUszcThOM1VXa09YOGFCbVhkN19kZmhJTlM2NTBUaTJNU2pJcWZkb0ZRQnRuNlJ4M0pXc3BaR09sUHZsczFITTlPQ1haSHEyTGRlblZNenZWOEV3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T16:09:00.000Z",
+    "detectado_en": "2026-12-30T16:36:49.710Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    },
+    "duplicada_de": "36da278b9010f7fe"
   }
 ]
