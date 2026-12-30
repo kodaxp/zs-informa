@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Corte de luz en Osorno el martes 29 de diciembre por seis horas",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -39,6 +39,7 @@
   ],
   "creado_en": "2026-12-28T13:53:20.000Z",
   "actualizado_en": "2026-12-29T12:00:46.000Z",
-  "fijado": true,
-  "hasta": "2026-12-31T02:59:00.000Z"
+  "fijado": false,
+  "hasta": "2026-12-31T02:59:00.000Z",
+  "finalizado_en": "2026-12-30T12:06:17.621Z"
 }
