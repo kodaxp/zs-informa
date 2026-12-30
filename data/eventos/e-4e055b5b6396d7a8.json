@@ -1,0 +1,35 @@
+{
+  "id": "e-4e055b5b6396d7a8",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio consumió una mediagua en Ancud",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-30T20:33:52.000Z"
+    }
+  ],
+  "comunas": [
+    "ancud"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El fuego destruyó una vivienda de emergencia en la comuna. Bomberos trabajó en el lugar de la emergencia. La información fue difundida por Periódico El Insular.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-30T20:33:52.000Z",
+      "texto": "Incendio consumió una mediagua en Ancud",
+      "fuente": "Periódico El Insular",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUWlHME44eVltZ292TlY4d2kyajU4SWdnQ0hGQ3hMNm5VNzZXNEFPUTBDQTRNQ092WVFXZjd2Wk1oZ0cteFNQX3BMRS00ZUI3TzJMcDZhcjFPZjdQM05uZ1FvQ0xuUWNxcHh1cFRCNG9scU1ac2pvVWN1WTRIYjRnc3VYc0h4YUtIZ3hjVkVodmhmekRKU0ctM3dkYXh4QQ?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-30T20:33:52.000Z",
+  "actualizado_en": "2026-12-30T20:33:52.000Z",
+  "fijado": true
+}

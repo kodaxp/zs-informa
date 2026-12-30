@@ -1357,5 +1357,67 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "4e055b5b6396d7a8",
+    "titulo": "Incendio consumió una mediagua en Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUWlHME44eVltZ292TlY4d2kyajU4SWdnQ0hGQ3hMNm5VNzZXNEFPUTBDQTRNQ092WVFXZjd2Wk1oZ0cteFNQX3BMRS00ZUI3TzJMcDZhcjFPZjdQM05uZ1FvQ0xuUWNxcHh1cFRCNG9scU1ac2pvVWN1WTRIYjRnc3VYc0h4YUtIZ3hjVkVodmhmekRKU0ctM3dkYXh4QQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T20:33:52.000Z",
+    "detectado_en": "2026-12-30T20:37:19.736Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4e055b5b6396d7a8",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "4c64e371f80fd575",
+    "titulo": "Buscan a Benjamín Corvalán en Osorno tras publicación preocupante",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZjZpcU0wTDZZTzF0ZlFjWllXY3UybVFFc044UlE1cWdXQV81cDVDOC05VXZwMkJGc01zak82b2FES3pSTzdIMjdoOTBkUDN6VjduZkdLb2FKNmpkS3FoOFdfNlJJRTVUYXRnbVJIOTJpMnV6UEpONDZOdE0xQWlGTk1XamEwUlJnS0FYQW9YR1JyMTQwWnhxNmxjTmtwMTZCUnJfSWhmWW11eElfanFiaUFDOVYxTldiaVdueTRZZTZucEpNOUF4WVNNVnZKQnAzMm5tenVtRHlNbW8?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T20:21:00.000Z",
+    "detectado_en": "2026-12-30T20:37:19.736Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
