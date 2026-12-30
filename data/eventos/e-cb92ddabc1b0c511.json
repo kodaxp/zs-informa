@@ -2,8 +2,8 @@
   "id": "e-cb92ddabc1b0c511",
   "tipo": "corte_agua",
   "categoria": "servicios",
-  "titulo": "Agua potable apta para consumo en La Vara, Senda Sur y Senda Central, Puerto Montt",
-  "estado": "seguimiento",
+  "titulo": "Suministro de agua repuesto en Senda Norte, Senda Sur y La Vara, Puerto Montt",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La autoridad sanitaria confirmó que el suministro en los sectores afectados es apto para el consumo humano tras la emergencia por falla en la bomba. Comenzará el retiro progresivo de camiones aljibe y estanques, recomendando abrir las llaves y dejar correr el agua unos minutos. Lo informó la autoridad sanitaria.",
+  "resumen_actual": "El servicio de agua potable fue repuesto y la autoridad sanitaria confirmó que el recurso es apto para el consumo humano, levantándose la alerta amarilla. Los vecinos deben abrir las llaves y dejar correr el agua por unos minutos, reportando cualquier cambio al APR. La información fue confirmada por las autoridades.",
   "cita_oficial": "Abrir las llaves y dejar correr el agua durante algunos minutos",
   "actualizaciones": [
     {
@@ -286,10 +286,19 @@
       "url": "https://clgmedios.cl/regional/autoridad-sanitaria-iniciara-retiro-gradual-de-puntos-de-abastecimiento-en-la-vara/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-30T21:01:07.000Z",
+      "texto": "Autoridades determinan que agua del SSR La Vara en Puerto Montt es apta y levantan alerta amarilla",
+      "fuente": "La Tercera",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObThSRFozU19Cc1dkV01zeEp1Z2MtcnFCWG9TWlZXLVhwXzE1TlEyRkNZRk5KcDlhNkhfZ0UxQWgzZ0JXbTh4Mjc2UXdFbWJqel9iTzVGcTJxVmNvZlVuNTctMUxQbWVObzZiX09MdS11TUpCZF95ekJ5SmZENUEyLUV4Vkt5Y09BNmsxMHlNQ1FVYmVKQU1EZkVISXkydHF5VndvMnlmeEtXMGcySUFmQXlDMHE2V3cyZDc5cGJpTFJPYk85UVJ2ZF9VV3BRaE1WOHlIVW1oeF94bG1RWUFEaUNmdkxJN1NMeERhdXVtMVFObzhTWnfSAZcCQVVfeXFMUEd0QUU3bUY0ZU9qU1VYOWR5ZV9rOVRzalRPQW92ZTl3YUVYTWFlcUE0Q21URUs0X25YZ21tR2phc2d6bHhzQ3J5RC16NzV6a1JaN2t0WjhkVVp4bVBqdTRueTBIVkJmcFRVT3NVNlREMmpwLWczLS1jaGw1OGlROHlaNUxUQ25jM1c3bHo1TWt1MWlDcFkwVV9RbnF0T1JGRTEzc3prU0gxMmpKY0N4VUNudWpyR2hPV2NKSlV5RXl2eGc3VEo0VWp6a0FzR3JGdmxwdzR3eTlJTU5KNWlwRHlJaU9jcDhkREhGVUhtQllKSTlMVlBVRXp0ZmJvbVZ6S3I5bGhYT0Z3YkZnUXp5ekh6Y1RiVWF3?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-30T12:53:00.000Z",
-  "fijado": true,
-  "hasta": "2027-01-01T03:00:00.000Z"
+  "actualizado_en": "2026-12-30T21:01:07.000Z",
+  "fijado": false,
+  "hasta": "2027-01-01T03:00:00.000Z",
+  "finalizado_en": "2026-12-30T21:01:07.000Z"
 }

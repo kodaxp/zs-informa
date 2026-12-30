@@ -999,8 +999,8 @@
   },
   {
     "id": "28182295dcfeec17",
-    "titulo": "Carabineros lanza Plan Verano Seguro con 129 efectivos en la Región de Los Lagos",
-    "resumen": "La estrategia estival incorpora a 129 funcionarios distribuidos en las provincias de Osorno, Llanquihue y Chiloé, incluyendo dos cuarteles temporales en Maicolpué y Pucatrihue. Las autoridades llamaron a la ciudadanía a mantener el autocuidado, respetar los límites de velocidad y acatar las normas de seguridad en los balnearios.",
+    "titulo": "Plan Verano Seguro en Osorno, Llanquihue y Chiloé hasta la temporada estival",
+    "resumen": "La estrategia estival incorpora 129 efectivos en la región, con cuarteles temporales en Maicolpué y Pucatrihue, además del programa Veranea 2027 en Puerto Varas desde el 31 de diciembre. Se realizarán actividades deportivas y culturales en el radio urbano y sectores como Ensenada y Nueva Braunau. Las autoridades llamaron a mantener el autocuidado y respetar las normas de seguridad. La información fue comunicada por Carabineros y la Municipalidad de Puerto Varas.",
     "categoria": "seguridad",
     "nivel": "medio",
     "comunas": [
@@ -1036,6 +1036,13 @@
         "tipo": "medio",
         "url": "https://www.elcalbucano.cl/2026/12/carabineros-lanza-plan-verano-seguro-2026-2027/",
         "titulo": "Carabineros lanza Plan Verano Seguro con 129 efectivos en Los Lagos"
+      },
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/puerto-varas-lanza-veranea-2027-con-una-amplia-programacion-de-actividades/",
+        "titulo": "Puerto Varas lanza programa de verano y plan de seguridad"
       }
     ]
   },
@@ -1511,6 +1518,100 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
+    }
+  },
+  {
+    "id": "4a734ca5a76f55e5",
+    "titulo": "Autoridades determinan que agua del SSR La Vara en Puerto Montt es apta y levantan alerta amarilla",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "La Tercera",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObThSRFozU19Cc1dkV01zeEp1Z2MtcnFCWG9TWlZXLVhwXzE1TlEyRkNZRk5KcDlhNkhfZ0UxQWgzZ0JXbTh4Mjc2UXdFbWJqel9iTzVGcTJxVmNvZlVuNTctMUxQbWVObzZiX09MdS11TUpCZF95ekJ5SmZENUEyLUV4Vkt5Y09BNmsxMHlNQ1FVYmVKQU1EZkVISXkydHF5VndvMnlmeEtXMGcySUFmQXlDMHE2V3cyZDc5cGJpTFJPYk85UVJ2ZF9VV3BRaE1WOHlIVW1oeF94bG1RWUFEaUNmdkxJN1NMeERhdXVtMVFObzhTWnfSAZcCQVVfeXFMUEd0QUU3bUY0ZU9qU1VYOWR5ZV9rOVRzalRPQW92ZTl3YUVYTWFlcUE0Q21URUs0X25YZ21tR2phc2d6bHhzQ3J5RC16NzV6a1JaN2t0WjhkVVp4bVBqdTRueTBIVkJmcFRVT3NVNlREMmpwLWczLS1jaGw1OGlROHlaNUxUQ25jM1c3bHo1TWt1MWlDcFkwVV9RbnF0T1JGRTEzc3prU0gxMmpKY0N4VUNudWpyR2hPV2NKSlV5RXl2eGc3VEo0VWp6a0FzR3JGdmxwdzR3eTlJTU5KNWlwRHlJaU9jcDhkREhGVUhtQllKSTlMVlBVRXp0ZmJvbVZ6S3I5bGhYT0Z3YkZnUXp5ekh6Y1RiVWF3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T21:01:07.000Z",
+    "detectado_en": "2026-12-30T21:17:18.991Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "b67a22957d93987b",
+    "titulo": "Puerto Varas lanza programa de verano y plan de seguridad",
+    "resumen": "La Municipalidad de Puerto Varas inicia este 31 de diciembre la temporada estival Veranea 2027. La programación incluye actividades deportivas, culturales y recreativas en el radio urbano y sectores como Ensenada, Nueva Braunau, Ralún, Peulla y Rollizo, junto con un reforzado Plan Verano Seguro.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/puerto-varas-lanza-veranea-2027-con-una-amplia-programacion-de-actividades/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T21:16:55.000Z",
+    "detectado_en": "2026-12-30T21:17:18.991Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "28182295dcfeec17"
+  },
+  {
+    "id": "3602d9125addae69",
+    "titulo": "Municipalidad de Osorno informa sobre el retiro de basura para este 1 de enero",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWUhaSUpTeV9NSWZPb281bUhQZkR6UDV6RHRJV2pjbl9ORE9mWkQwQUpjeEpwbEMxamFibF84WVhrWmpBbm9pTWhLQWZFWWdwWTAyOWg5TmoxS2JhTzlmV3gxT1Y2d0lJLXpwazJCcnRyWExlWGZMUkttcXYzeENPd2tZTEdUamFONGw4ci1Wb3ExdjBMY3ZGc2doNlNQZzh5WHVDOHRqLVFMMVBxYTBINzZYTEJ2bWZiY0RsN1dIZ1kwQmJy?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T21:12:13.000Z",
+    "detectado_en": "2026-12-30T21:17:18.991Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
     }
   }
 ]
