@@ -699,5 +699,37 @@
       "urgencia": 2,
       "alcance": 2
     }
+  },
+  {
+    "id": "1445c7ce29247104",
+    "titulo": "Frutillar y Puerto Varas preparan celebraciones gratuitas de Año Nuevo",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar",
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRGt3NEhBR3J5bGUxY0JzSkN2WDVzUXg4T1RTazVZLVZMaXZnTzJaYXBxZTlxcVg2T0p4eFhRSEx5bjN5bl9fakhaYUMwekFaZEh3RVJFLU9DZGxQWFNpeUphRTZobldtbU54ZkczZk5xY2JIeDNJQzQzQlVmYXVVLUY4UWVEOUliak4wRWRNQ0ItSUU4YjNSRGRIQ1d6QnZzbmhmVTN3N1NaMWlZaGpTWUZpSkhLQVU0Ni0zVmFma0ZyNUJLcWVBdndJb0d3MEJXNFpZY0QtOUR3OEZTbG5qLU5HeDhLOTlqdnJqY1pJd1ZnTUFac0Y5VUhCOA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T15:44:00.000Z",
+    "detectado_en": "2026-12-30T15:56:44.783Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
+    }
   }
 ]
