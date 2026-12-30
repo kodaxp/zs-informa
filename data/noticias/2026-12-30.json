@@ -90,7 +90,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "www.elvacanudo.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVFhlTVpWakJaV0hHUTllaTAwN1h2YklWV29DNzZHc1Q0eHdtdlIxUEFENW9UYVNtdWV2S0xNTENQVGpSd1JBSnhkbVk5cmVKRmdKeWxFZFRJT1RGY1dfZnMtX19zd09FN2hRdWdFek13S2dxdnFFdG1lZFpNdHNLX3RBdWU1YlM1cE9wT29ZZ0Z1bkViVTdFNHBuMUFsa0xlYi1sTXpGcUlWMU4yZXMwYnZjN3J0eWxwN2pSc0R3TjYwR0p6?oc=5",
+        "titulo": "Fiesta gratuita de Año Nuevo en San Juan de la Costa con show de luces"
+      }
+    ]
   },
   {
     "id": "5d397f7da6106899",
@@ -1688,5 +1697,69 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "f677da5333a2a0bb",
+    "titulo": "Fiesta gratuita de Año Nuevo en San Juan de la Costa con show de luces",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVFhlTVpWakJaV0hHUTllaTAwN1h2YklWV29DNzZHc1Q0eHdtdlIxUEFENW9UYVNtdWV2S0xNTENQVGpSd1JBSnhkbVk5cmVKRmdKeWxFZFRJT1RGY1dfZnMtX19zd09FN2hRdWdFek13S2dxdnFFdG1lZFpNdHNLX3RBdWU1YlM1cE9wT29ZZ0Z1bkViVTdFNHBuMUFsa0xlYi1sTXpGcUlWMU4yZXMwYnZjN3J0eWxwN2pSc0R3TjYwR0p6?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T22:10:24.000Z",
+    "detectado_en": "2026-12-30T22:17:30.624Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "duplicada_de": "a7488ab7cc70562c"
+  },
+  {
+    "id": "6e8546621f06665f",
+    "titulo": "Maicolpué es escenario del lanzamiento del Plan Verano Seguro 2027",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmVYRV9ham8xRzREXzVWUFR1aHFhcEsxeC1MeXZIT1ZscWVSaHN4d3dQb3pRc2RjQ3BNUHhuZnlIX0NURWd1bXd3SXNwSnp4R3JOOGhnMGdUTVF4ZlVxbjVObVFzNGpQVDVhQkNVVlllaXdKSnBjNDFsdlFUeFk1TXB3Y25tanY1LU9KeEoxaTBYUHBBZENweHpnLVNVQ1hMXzc3blhyejlEcUxlLVVUUUs1ckIzdFFWbnl4SU9lak8?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T22:09:00.000Z",
+    "detectado_en": "2026-12-30T22:17:30.624Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "96e70e8633ed0ef5"
   }
 ]
