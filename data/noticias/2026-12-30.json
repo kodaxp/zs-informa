@@ -1644,5 +1644,49 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "085fc7c7037cb467",
+    "titulo": "Proponen tarifa reducida y cupos aéreos de emergencia para Chiloé y Palena",
+    "resumen": "Dos proyectos en el Senado proponen reservar al menos el 10% de los asientos en vuelos y aplicar un descuento del 40% por fallecimiento para residentes de Chiloé y Palena que deban viajar por motivos de salud o duelo. La iniciativa se encuentra en su primer trámite constitucional.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "palena",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "hualaihue"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/30/buscan-dar-tarifa-reducida-y-asegurar-cupos-para-quienes-viajen-desde-chiloe-y-palena-por-emergencias.shtml"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T21:56:21.000Z",
+    "detectado_en": "2026-12-30T22:07:27.439Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    }
   }
 ]
