@@ -60,5 +60,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "a7488ab7cc70562c",
+    "titulo": "Maicolpué prepara fiesta gratuita de Año Nuevo frente al mar con música y show de luces",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "DUPLOS.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUVTVVdCMV9nYzF5ME5XVWFTWGJrbTg1ZVktRXg4a25WTmJILWZhZEhnSDhwTUZaXzFxNGZGcEFKMDVsMTdvM3M3SUdqU0F5MTRGejRsd2ZZbmo4clVQbnRweDUya002dUlrV0VSeDNSbXFWVDhIMlRXd0txSHU5bmQxYUczNU5vVXhJTmtKTWhsd0NRd0JEaFNzOThTWTZHTnAweml0SmNpS193dm5rLTREaDczQ1lNczJF?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T08:35:00.000Z",
+    "detectado_en": "2026-12-30T08:45:46.197Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
