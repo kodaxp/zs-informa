@@ -3,7 +3,7 @@
   "tipo": "corte_agua",
   "categoria": "servicios",
   "titulo": "Prohibición de consumo de agua potable en Senda Norte, Senda Sur y La Vara, Puerto Montt",
-  "estado": "en_curso",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -28,7 +28,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El agua del APR La Vara fue declarada no apta para consumo por baja cloración tras la reposición del suministro. Las autoridades mantienen el abastecimiento alternativo mediante camiones aljibe y estanques para los vecinos afectados. La información fue reportada por distintos medios informativos.",
+  "resumen_actual": "La medida afecta a miles de habitantes tras una falla y posterior reposición parcial con observaciones en la cloración del APR. Las autoridades mantienen operativos de abastecimiento mediante estanques y camiones aljibe mientras se confirma la potabilidad. Lo informaron diversos medios locales y de contingencia.",
   "cita_oficial": "El agua de estanques y camiones debe hervirse antes de beberla",
   "actualizaciones": [
     {
@@ -270,10 +270,18 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUWNKZzFtR29xX1NoSi1SSmVjelNsSUJ6cUFPTFROQmlMc0kwSXM1akZQUm5YQ19tMEhKSWVzVm1QODRuUWhIcWQxM2hoUHE2Z0ZyRDJrenVsbVRWN2d2Y3N5UnNjSEh3UDQzZlBkWVVXc2FtVzZzazJISjh5RU1BLWlaRl91TE91YlR4YjRjNkpGdkdVMXBvcWFoMnFyTzJyejdmSTFWdDNGUnpqQ3dMZUNWZDBkMGFuNXlITXhXQ0FmbmVZdks2OXpiNVJ5d2dsY1pNbWpMOGtoSVFYS0EwTkJwY2U5Zw?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-30T11:45:45.000Z",
+      "texto": "Salud confirma potabilidad del agua del APR La Vara en Puerto Montt",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5WRWFlaDhRbmU2RWQ2QU44NmdYTHZrM0RBM0VFNFVMUXNtTlY4dUpldWRiWFdFV2lEVm0xQ0hJc0s5YXY3N05JV09oSXNSTHlZZmtKM3U1amxFcWhJX1pJMTdNdVlua2NlbEVyQkRDUlRzdUZENV9xNHJ0UlpJeDJGd0N6em5IMGRXX21RakZfTDRLaWc?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-24T15:18:36.000Z",
-  "actualizado_en": "2026-12-30T11:11:11.000Z",
+  "actualizado_en": "2026-12-30T11:45:45.000Z",
   "fijado": true,
   "hasta": "2027-01-01T03:00:00.000Z"
 }

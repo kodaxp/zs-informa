@@ -186,5 +186,67 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "e01d013347bff2da",
+    "titulo": "Fiesta de Año Nuevo en Puerto Varas para despedir el 2026",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uSFhvMFZPb0xTRmdIZlN3VmZjRzBBVlltUHRFbkw4Q1ZaLWllb254cnNFOVdGNjBoRXVhS3R5MHdHdnE3MjM3UzJKaV9vZmpmUUE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T11:45:50.000Z",
+    "detectado_en": "2026-12-30T11:56:07.507Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "dac11ed693bceff8",
+    "titulo": "Salud confirma potabilidad del agua del APR La Vara en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5WRWFlaDhRbmU2RWQ2QU44NmdYTHZrM0RBM0VFNFVMUXNtTlY4dUpldWRiWFdFV2lEVm0xQ0hJc0s5YXY3N05JV09oSXNSTHlZZmtKM3U1amxFcWhJX1pJMTdNdVlua2NlbEVyQkRDUlRzdUZENV9xNHJ0UlpJeDJGd0N6em5IMGRXX21RakZfTDRLaWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T11:45:45.000Z",
+    "detectado_en": "2026-12-30T11:56:07.507Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
