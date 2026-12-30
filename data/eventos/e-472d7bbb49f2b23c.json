@@ -1,0 +1,36 @@
+{
+  "id": "e-472d7bbb49f2b23c",
+  "tipo": "alerta",
+  "categoria": "servicios",
+  "titulo": "Alerta amarilla cancelada por agua apta en La Vara, Puerto Montt",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-30T22:42:35.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Senapred canceló la alerta amarilla tras confirmarse que el agua es apta en La Vara, Puerto Montt. La información fue emitida por Chilevisión.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-30T22:42:35.000Z",
+      "texto": "Senapred canceló alerta amarilla por agua apta en La Vara, Puerto Montt",
+      "fuente": "Chilevisión",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUVpNX2dJQUxabm1Fc2pXN2QzY3RvTktBWXppOWdkb3VNQ3NpMkkybkV4ZlZiVW96OFJoUVQxSkJld290TTh2SGxfQmVodlA4c0FLODRQcnFZY085RGc1eFU4c3lxdWhGTHVVdURMbURuX3NLUXNWQmVtX1VvUW9JdWdLejFJeVI2SUhzU0RHNmdRcmU2M3dadjhUWTB1bWU0Ynp6Tll0UjlPb3JwUjR4NGdTOHdXbWZjVEJtb01UR3ozNFZzT3I5QkNaaW5CQW54aHhBWko3NjM3cVNHMmhiMWVLOERlQWs3M2tzeVRRbVlwZw?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-30T22:42:35.000Z",
+  "actualizado_en": "2026-12-30T22:42:35.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-30T22:42:35.000Z"
+}
