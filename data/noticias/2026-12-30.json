@@ -91,5 +91,38 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "5d397f7da6106899",
+    "titulo": "Freude Filarmónica realiza Conciertos de Año Nuevo en Puerto Varas, Llanquihue y Purranque",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas",
+      "llanquihue",
+      "purranque"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUjNURDRxTzVPRXVFb3lZVWxmMGwxTkl2bXB3dmhpWmJBbU5JNUdGNVo2bXJPSGxJbkVCR2hjNGNJQWw4M3U3QVN3dF9wVVFILXFFMExqUEIzOUdsZTBScGVnMnBYOE9pTk9qSUVTXzl5Yy11czFmejRjb3ViRi1BWG50TXFZdW8zUjRoSWFra1VzVTFlNzBkd3BwU2xQQ1ZJUGNoZzdGSWNpTFhZTVVFWUlpbWFJN0VRaEVCSUFHbEhmbF9STXZVRjlNZlJoSEtHMjI5cNIB2gFBVV95cUxNUk1YTDZ5VWh4Skw3THlZNGtzcTFmM3F0OXV2X2JBNEdWOXZBM3BCZXVjeEdfVTl2UkQwNU1oMTdYQXBqMnpqY2NUTGo1elNqbHo0akVWX0F5eW9SaC1feGNXQWRfVzVLa0VmcldSTnRtQ1NiQ3h4MW9hZV96UWlkZDJEY21yRkM3UjFnXzdnb0x0ZTRBb0o3T3QxNUhrd3FkMllOX2t4Yk5sQUcyS0VyZW1UejV6dzR2R2F3d1hwYlV1dklTN1B2YTU1UDFxNEJSMzZSZUwyb3V3UQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T09:22:00.000Z",
+    "detectado_en": "2026-12-30T10:15:59.741Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]

@@ -221,6 +221,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbGpCWFhNNmdyb1RkMnBYZFFGNDNfNnJ5LUdKZmxKSURpb1hMT01jSWYwWWFtaEdlQmUzQUl4NE14MHVkSGtuUndERjFXV2dfTDhTcXJsRGJveXJfRzdkaEYyNFE4enBlZm5yb1JDMk5WU1hGV3czTkE3c3FveVl4Y1lDejhuR0Y3ZHFBbXBxbVRia3lmQ1VsVzFkTjFubnhGejcyS3plU24xZw?oc=5",
         "titulo": "Accidente en Puerto Varas: tres fallecidos y dos heridos graves"
+      },
+      {
+        "id": "google-news",
+        "nombre": "El Reporte Diario",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcndPZ0liYVZUcWp2ZmNHQlpldW1FUl81bHpNV3JGNEY5QkJZc19TMWdNa3p1TUREaGxkNlNzbnRsSnNiaTNtcHpxcWFsN25PYnIxaU5UWVZRTHJyOFo1TWJsYXNxQ0o5SnhhN1hzbE01WlJOUndTSEpOWmhMdUUyU04zV3FJVnlPem10OVZOSjhnaXZlWWJjaUp1aUg1MW5CVU11c3J0UndwMGY2SVUydXlCcVY3cTBRU0E?oc=5",
+        "titulo": "Puerto Varas: tres muertos deja volcamiento de auto en barranco"
       }
     ]
   },
