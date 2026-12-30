@@ -1,0 +1,36 @@
+{
+  "id": "e-fdbb0e776955c790",
+  "tipo": "corte_luz",
+  "categoria": "servicios",
+  "titulo": "Corte de luz en Puerto Montt el 4 de enero de 2027",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-30T14:11:27.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La interrupción del suministro eléctrico afectará a la comuna. La información fue difundida por el medio.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-30T14:11:27.000Z",
+      "texto": "Cortes de luz en Puerto Montt el 4 de enero de 2027",
+      "fuente": "www.elrepuertero.cl",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3YwQ0lXaFNKaFdwa2ljVENqWW9CRzc5ZGJYZ3V1RHFhWmp1RkZZOFhtZnVTeDRnLVAyb0V2em4xZUo5a2ZYTC1TVGJsam5xNzZOTi1VNjVlN21iRDZNOVJzTHZJYXJ6NU8zWG9lTUZsUlVtbUdjNXlfTWxteWJUUTJHeVp4ODNBaFpUSW1sODdBNm53Xy1YQWhjQ3VXYk5hMFFTZ0xZQy1leDBacDZqX181ckxUMllycFdNTDM3ZDhIQ01V?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-30T14:11:27.000Z",
+  "actualizado_en": "2026-12-30T14:11:27.000Z",
+  "fijado": true,
+  "hasta": "2027-01-05T02:59:00.000Z"
+}

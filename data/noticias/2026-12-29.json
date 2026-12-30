@@ -503,7 +503,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "SoyChile.cl",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWnZrTUc2blZLaFBnTVBnSjk2emlmX0EweWE5ZkthakRpNUwxUUhqalhXV3N4ZUREdXF5dXRzV1VMd0l3RTlybHNkX1VRV1FaUVdHZFF0dHM0Rjg2bC1WdlEtemdSRS1wWU5hT1VGT05ONjl3WG43NVhGeG96VnJfREVfUHdyRW1WNGNJQnl3VExQVHd3X2pZd2hzUQ?oc=5",
+        "titulo": "Seremi de Salud levantó prohibición de baño y recreación en cinco playas de San Juan de La Costa"
+      }
+    ]
   },
   {
     "id": "bf9c150b027eeda0",
@@ -1221,6 +1230,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMzFaQ01tSDh0cHhaV19nNzJYNGZhNUgtLUtxalZOaWN5VTRkR1hxSkdFZmpuRGlsM0QxNEtyaTRIc2J2aEp6Q1V2dmI0MFQyMlJpTWxlMjl3NzQ3T2NCXzI5NHh1cE10TmxKZ0g0VXZVRW16RzZ1TkJxbGdTdGJLNXBpemo5Q1NYUDJGSEFXZXFWZF9RQlJfbE1nYnduYjJYSGZPOU80V01wWnZRU1JCNjFnZXdWTThrTWRpQkM1Wl9Dbk03cHYwQlJHX09YREFZOVVCME1n?oc=5",
         "titulo": "Comunidades piden al tribunal mantener rechazo a línea de alta tensión en Chiloé"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Fundación Terram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWnNkZjFwbmE0TmdqcVlHeGQyMlViemxhWm52WWIzQ05hZXczc2FGaVZXUENoUDlMTHd6WVVVcDF6WjQ2TU5ZeVJhSnBPeFd4OEpaOUNXYURQUlRybGFpa21JUjFJNEpLMFZtOGJ1Y3BEYUpNOHctWmpYeWlaLVN5SmJPeUdMT2xhM05nU29kQi16RnFwYkxZQkc2YTZQN085UFZ6eTF1MFg2bU5QenFKNVFmZVVGRWpnVHBiOGZn?oc=5",
+        "titulo": "[Diario Sostenible] Comunidades piden al tribunal mantener rechazo a línea de alta tensión en Chiloé"
       }
     ]
   },

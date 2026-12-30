@@ -340,5 +340,129 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "2f7c64d7c8fbbe9b",
+    "titulo": "Puerto Montt contará con carro móvil 5G ante incendios forestales",
+    "resumen": "El Gobierno incorporó a Puerto Montt como una de las cinco bases nacionales con carros móviles de telecomunicaciones para asegurar la conectividad durante emergencias por incendios forestales. La medida, impulsada por Subtel y Senapred, incluye respaldo satelital y prioridad para llamadas, mensajes de texto y WhatsApp en zonas afectadas.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/30/puerto-montt-contara-con-carro-movil-5g-para-garantizar-las-comunicaciones-ante-incendios-forestales/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T14:15:34.000Z",
+    "detectado_en": "2026-12-30T14:16:33.960Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "fdbb0e776955c790",
+    "titulo": "Cortes de luz en Puerto Montt el 4 de enero de 2027",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elrepuertero.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3YwQ0lXaFNKaFdwa2ljVENqWW9CRzc5ZGJYZ3V1RHFhWmp1RkZZOFhtZnVTeDRnLVAyb0V2em4xZUo5a2ZYTC1TVGJsam5xNzZOTi1VNjVlN21iRDZNOVJzTHZJYXJ6NU8zWG9lTUZsUlVtbUdjNXlfTWxteWJUUTJHeVp4ODNBaFpUSW1sODdBNm53Xy1YQWhjQ3VXYk5hMFFTZ0xZQy1leDBacDZqX181ckxUMllycFdNTDM3ZDhIQ01V?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T14:11:27.000Z",
+    "detectado_en": "2026-12-30T14:16:33.960Z",
+    "vigente_desde": "2027-01-04T03:00:00.000Z",
+    "vigente_hasta": "2027-01-05T02:59:00.000Z",
+    "evento_id": "e-fdbb0e776955c790",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "36da278b9010f7fe",
+    "titulo": "Horarios de urgencia y salud municipal en Osorno para fin de año",
+    "resumen": "La Salud Municipal de Osorno informó que los Cesfam, postas rurales y el CRD finalizarán su atención al mediodía del 31 de diciembre. Los dispositivos SAPU mantendrán turnos de urgencia y se reforzarán las medidas preventivas ante la alta circulación de virus respiratorios en la comuna.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/30/salud-municipal-de-osorno-refuerza-atencion-de-urgencia-y-medidas-preventivas-ante-circulacion-viral-para-ano-nuevo/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T14:23:06.000Z",
+    "detectado_en": "2026-12-30T14:26:26.284Z",
+    "vigente_desde": "2026-12-31T03:00:00.000Z",
+    "vigente_hasta": "2027-01-02T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "6a644a05fb963e85",
+    "titulo": "Osorno iniciará los Talleres Deportivos Verano 2027 gratuitos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU3NTbnVVYW5hTU41SmZ5d1U3ay1jeEkzNmlSd0hIck9HUWRkZmdPWE9TLWNyd0d6X0NiQUd1RDJERFI0N192R0hqS1kwS0pXQzVRRkE0azQ5azVyc05lUF93VTZTdXlaSG4wX0dHSEtpRWxHbkV3ZDFYS2NmUDQ3bjBiZVpwS3dZcFhwMGt5SmsyU21SVFM4UGlBY3gybkY2UFlJNkN2Mi0ySDJacDBERTdfcGUwSmt6WGc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T13:53:00.000Z",
+    "detectado_en": "2026-12-30T14:16:33.960Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
   }
 ]
