@@ -1,0 +1,33 @@
+{
+  "id": "e-0302013c3978a8bb",
+  "tipo": "clima",
+  "categoria": "clima",
+  "titulo": "Temperaturas sobre 30 grados en la Región de Los Lagos para Año Nuevo 2027",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-30T13:28:01.000Z"
+    }
+  ],
+  "comunas": [],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La Región de Los Lagos registrará temperaturas sobre los 30 grados durante la llegada del año 2027. La información fue dada a conocer por SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-30T13:28:01.000Z",
+      "texto": "Nuevo año 2027 llegará con temperaturas sobre 30 grados a la Región de Los Lagos",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLThzeklUMGFuUlhlVVNMeG95dE0wdnFCR1F5M2d1UVZES1ZFN2wxRmJweWNfSGJvaTVvdFR4SngweGxpSmFlbkhJNzFlUjFNUmRfRGhUb1NuYkZwdUdFenltLXd6S3ZMWGF4RmFvOE16aWd5TExqS2IteWhWeVAyTC1XMjRmSmc2eWJKMGtYSDdtRHJnX3cyMGlDWlRtcDMz?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-30T13:28:01.000Z",
+  "actualizado_en": "2026-12-30T13:28:01.000Z",
+  "fijado": false
+}

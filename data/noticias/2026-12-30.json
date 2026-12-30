@@ -311,5 +311,34 @@
       "urgencia": 1,
       "alcance": 5
     }
+  },
+  {
+    "id": "0302013c3978a8bb",
+    "titulo": "Nuevo año 2027 llegará con temperaturas sobre 30 grados a la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLThzeklUMGFuUlhlVVNMeG95dE0wdnFCR1F5M2d1UVZES1ZFN2wxRmJweWNfSGJvaTVvdFR4SngweGxpSmFlbkhJNzFlUjFNUmRfRGhUb1NuYkZwdUdFenltLXd6S3ZMWGF4RmFvOE16aWd5TExqS2IteWhWeVAyTC1XMjRmSmc2eWJKMGtYSDdtRHJnX3cyMGlDWlRtcDMz?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T13:28:01.000Z",
+    "detectado_en": "2026-12-30T13:36:19.186Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-0302013c3978a8bb",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
