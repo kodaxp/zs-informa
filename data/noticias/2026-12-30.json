@@ -874,5 +874,39 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "f8744910dc2bfc63",
+    "titulo": "Carabineros lanza Plan Verano Seguro con 129 efectivos en Los Lagos",
+    "resumen": "Carabineros desplegó 129 efectivos en las provincias de Osorno, Llanquihue y Chiloé para resguardar la seguridad durante la temporada estival. La estrategia incluye la habilitación de dos cuarteles temporales en Maicolpué y Pucatrihue, comuna de San Juan de la Costa.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "osorno",
+      "llanquihue",
+      "san-juan-de-la-costa",
+      "puerto-varas"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/carabineros-lanza-plan-verano-seguro-2026-2027/"
+    },
+    "cita_oficial": "Adoptar medidas preventivas en sus desplazamientos y estadías, conducir respetando los límites de velocidad, mantenerse atentos a las condiciones del tránsito y los más importante respetar las normas de seguridad y sana convivencia en balnearios y centros turísticos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T17:18:06.000Z",
+    "detectado_en": "2026-12-30T17:26:57.305Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
