@@ -1,0 +1,33 @@
+[
+  {
+    "id": "8f25132f6532d7e8",
+    "titulo": "Declaran agua no apta para consumo en Puerto Montt por baja cloración",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "24Horas",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVFNDQlA1V2pZSXhVZ01oalNLWm96VVVBTVM5VHMxYmJqRHZRSWhfby1iOWtQZ0pwdWdmTXJ6NVd5MlZmN2JrWDduWE9NSHo2a1piZXhzV3hDRTJTYkZUQ1BwTTlDSlhCLVpUMEpjNTIwN0o0bU5zcnV3bVpkX1ZxS0h5Y2lqa05KQWNTenZMVW1fY1pocjlQNUFyZVo1VnpDbkHSAacBQVVfeXFMT0xobDl1aEVjRW16Wi1tcklMNXc2Ukg2cTVCT2t5cWJoeTRSTnRPUzdyOHBXTmtnX0N3Y2E3YlFwdndiNW5fbDA4WUl5cUhFNll3M3AtRDNvUWFKbW9qaTlKUVZUX2FwUmloRmRyMlFQUmlkOXdscVphblY0RjhWRzA4TXpnVEF2ZEdJUlJoV211X0QtVHJ4YlA3RXJBOFpIN3Jqc0JRU0E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T04:18:00.000Z",
+    "detectado_en": "2026-12-30T05:05:19.917Z",
+    "vigente_desde": "2026-12-30T04:18:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-cb92ddabc1b0c511",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  }
+]
