@@ -1273,7 +1273,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "VLN Radio",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0V0YWZqU29lMG5oazI0dzdfUExfVzM5WWF1Q2VaTDFPOTlXdGR1ZXFWY2dYVlBFdHQ1ZktBWXY0ajR4b1V3SG0xMXgzLUE3cUMyWndYeEFrcUFfQXRFNC1PWk9kZWpWSHJ4Q3I3Smk4djU2aFl5VVlQVjJiU0ZQMGxpUjYtVl9uX3Z6b2IyLUtXSzQwbHpDajZENWRiOGFNV29MZTNhSkI5T1d3cmxNbExobURIUTI1ejBCdThmckNZamwyZzg1SUYxdFFiekY2cWc?oc=5",
+        "titulo": "Tiempo hoy en Puerto Montt: jornada del 29 de diciembre de 2026"
+      }
+    ]
   },
   {
     "id": "5dd6684d96f19cd4",
