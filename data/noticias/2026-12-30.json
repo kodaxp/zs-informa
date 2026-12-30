@@ -155,5 +155,36 @@
       "urgencia": 5,
       "alcance": 3
     }
+  },
+  {
+    "id": "042423490ca0e31c",
+    "titulo": "MOP descarta riesgo de colapso en obras del Liceo Carmela Carvajal en Osorno",
+    "resumen": "El Ministerio de Obras Públicas descartó peligro de derrumbe en la ampliación del Liceo Carmela Carvajal de Osorno, pese a calificar de grave un informe técnico externo sobre insuficiencias estructurales. La autoridad aseguró que las faenas continúan con un 46% de avance y enviará especialistas para revisar los antecedentes.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/mop-descarta-colapso-en-liceo-carmela-carvajal-de-osorno-pero-cataloga-como-grave-informe-tecnico-elaborado-por-la-universidad-de-chile/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T11:36:03.000Z",
+    "detectado_en": "2026-12-30T11:46:14.629Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
