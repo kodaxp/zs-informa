@@ -782,8 +782,8 @@
   },
   {
     "id": "2ae11c98ab389645",
-    "titulo": "186 familias de Los Lagos reciben títulos de dominio en Puerto Montt y Castro",
-    "resumen": "Un total de 186 familias de la Región de Los Lagos recibieron sus títulos de dominio en ceremonias realizadas el 28 y 29 de diciembre en Puerto Montt y Castro. Los documentos acreditan legalmente la propiedad de sus terrenos y otorgan seguridad jurídica a los propietarios. La entrega benefició a habitantes de Calbuco, Puerto Montt, Maullín, Cochamó, Puerto Varas, Fresia, Los Muermos, Hualaihué, Quellón, Castro y Dalcahue.",
+    "titulo": "Entrega de 186 títulos de dominio en Puerto Montt y Castro",
+    "resumen": "Un total de 186 familias de Calbuco, Puerto Montt, Maullín, Cochamó, Puerto Varas, Fresia, Los Muermos, Hualaihué, Quellón, Castro y Dalcahue recibieron sus títulos de dominio en ceremonias realizadas el 28 y 29 de diciembre. Los documentos entregan certeza jurídica y acceso a subsidios y programas estatales. La entrega fue encabezada por el subsecretario de Bienes Nacionales y la Seremi de Bienes Nacionales.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -828,6 +828,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zcXRqSjN4TER6Q09sUUVvVTZKakhNOEgzeUJTa1MzcmhSMktLTzVnV0h1ZlNLTnV4SGxoS0sxSjZkS0ZXYUtFUmlzMk5pbjNUSnF6MXF4RGxFZVBueGhjX3ZoT3N2dTl6MFJteG1nWVd0TG1HOWxSRktNeDlKUmM?oc=5",
         "titulo": "Bienes Nacionales entrega 186 títulos en Llanquihue y Chiloé"
+      },
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/186-titulos-de-dominios-a-familias-de-la-provincia-de-llanquihue-y-chiloe/",
+        "titulo": "186 Títulos de dominios a Familias de la Provincia de Llanquihue y Chiloé"
       }
     ]
   },
@@ -1227,6 +1234,128 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
+    }
+  },
+  {
+    "id": "66a490b97133fd0d",
+    "titulo": "Queda desierta licitación de camiones aljibe en dos sectores rurales de Ancud",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb2JRM3AxMkNNQmRlOXlrRk4yNUh5VFRBYkhzX0xhcXlXNGthcHZ1bi1uUmxqeS13UlpfTG1paS1VeTZnSHZoeEV6T1MzdW44UGhXWm01UWpnZ0F5d1NhQ2d3WEFoZi04TkdobG11aTFSYXE1N2dPcDFraFlCMV9rSVAybXZnWU9wN0p2VzFFamxLUFJtWmo2cQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T20:08:36.000Z",
+    "detectado_en": "2026-12-30T20:17:14.269Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "b427d1030d989f7f",
+    "titulo": "Desempleo femenino sube al 9,3% en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbURWNUNOM0dZOW12dFJpVjJyczNqVjVkbnA1cUh2ZUN5OHhRRy1ucUxJa2ctVEs0QktMTlNFSFNCYm5ZSmRVZ1FRZ0UzSEs3YnRzdkh0RXpiWXpMclhlOGl3M2tXQlpVS09ObGQ2QzktdUZVY2hSTEVLVmUzVUo1ZTlpX3lzV3YtaDc4?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T19:58:41.000Z",
+    "detectado_en": "2026-12-30T20:07:12.563Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "892877beb915328c",
+    "titulo": "Servicio de Salud Chiloé avanza en la recepción de la cámara hiperbárica en Quellón",
+    "resumen": "El Servicio de Salud Chiloé firmó la resolución que reconoce equivalencias técnicas y funcionales para avanzar en la recepción provisoria de la cámara hiperbárica del Hospital de Quellón. La medida da cumplimiento a los compromisos establecidos con la pesca artesanal y gremios locales.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/servicio-de-salud-chiloe-firma-resolucion-que-permite-avanzar-en-la-recepcion-camara-hiperbarica/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T19:57:18.000Z",
+    "detectado_en": "2026-12-30T20:07:12.563Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "5c635ac340df71b6",
+    "titulo": "MOP abre licitación para ampliar a doble calzada la Ruta 226 en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUHdxVzF2MXI3YWdfVFAyQkFrWFdmWHIzS1dYT3pvTVlnODNUdTVPZ09vVGpyY1Z0OGtNcVNqSFRpMDV0ZWtRVXh6elZLVmJOcmRXdHJCSjU5WDZQVUM0UzhJclUzQm5fR0J0NGM4cU9KQUNEQkRjd0l6QWtrWEtLVXRrQnl0a01KS0duQnVYWG80RllXRDc2QV92T1N5NDZQTFE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T17:41:30.000Z",
+    "detectado_en": "2026-12-30T20:17:14.269Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
     }
   }
 ]
