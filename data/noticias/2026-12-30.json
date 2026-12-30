@@ -1085,5 +1085,67 @@
       "alcance": 3
     },
     "duplicada_de": "bf9c150b027eeda0"
+  },
+  {
+    "id": "957724960872f584",
+    "titulo": "Puqueldón vuelve a licitar reposición de estación médico rural de Puchilco",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puqueldon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1g0LVZoUC1MdzF4VnZCM3k5akFJajVNdW5iQXV4MW42LXlGZDNIVUZSYS1pVVAwME5QS19WZ3dLV2RabEJWZkM5VnRoUHJvQ1FRb1Q3Xy0wWVZIZmVsRWZscl9CQlItaG5sUFljRlRQZXlKMko1WktyQ19XLTNBbjJuTnNKOElsOGZnYjJ3SVdLMUVwb2xSdW1VcXd5WU5GV3pkMllnOV90T28?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T19:00:43.000Z",
+    "detectado_en": "2026-12-30T19:06:59.777Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "d57d2b18deddfe34",
+    "titulo": "Publicada la licitación para el mejoramiento de la ruta El Tepual en Puerto Montt",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjd2S2lyUHVWeTQ3MVRycmg2eGkycE92X0UzbnV2TW9YUzJYLUt1aGg1MHJhNE1vWXA4QkVMUDNxRS1vdFZlclRETklnWnBQbWtoV1hPWDdHVU5XNlZNa1Bjc1I5OXlzMHV2VHFyY0pveG1NUTRmMkRSQ1JfajJjQmwtdWVXUFRsR1NvVHN3ZklGVHBmYzktMWF4YU5nZzVQSjFXcjVibFpLeUhIYlFzbUR3THU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T18:59:20.000Z",
+    "detectado_en": "2026-12-30T19:06:59.777Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
