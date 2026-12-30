@@ -216,7 +216,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Repuertero",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNGsydHFnOHBjbnowUlZSUVN3T3JoSEpENFAwUzJtRHNzcHJnLU43Vkh5M1lXUkpZdXBQeVNPdk5IV051YWpMc1p5OFBCM0Z3MlFhMnpuOTRwaTN5YWdaU3dSRXJKVmdyd3pxcTFXdkxmS2VaSTcyWi1KSjhpTWotRTZ5NGgxdFNvSW4zS3VSOWtJN2hJVDROOFNSS2Y3MUpBSnRMUGtCWVgwcmZHWjZpNFhuWi12U0plX3NxSm5BTUpRVFRuTGp3?oc=5",
+        "titulo": "Fiesta de Año Nuevo 2027 en Puerto Varas"
+      }
+    ]
   },
   {
     "id": "dac11ed693bceff8",
@@ -1147,5 +1156,37 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "e9701448fea0a6cc",
+    "titulo": "Fiesta de Año Nuevo 2027 en Puerto Varas",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNGsydHFnOHBjbnowUlZSUVN3T3JoSEpENFAwUzJtRHNzcHJnLU43Vkh5M1lXUkpZdXBQeVNPdk5IV051YWpMc1p5OFBCM0Z3MlFhMnpuOTRwaTN5YWdaU3dSRXJKVmdyd3pxcTFXdkxmS2VaSTcyWi1KSjhpTWotRTZ5NGgxdFNvSW4zS3VSOWtJN2hJVDROOFNSS2Y3MUpBSnRMUGtCWVgwcmZHWjZpNFhuWi12U0plX3NxSm5BTUpRVFRuTGp3?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T19:21:59.000Z",
+    "detectado_en": "2026-12-30T19:27:10.832Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "duplicada_de": "e01d013347bff2da"
   }
 ]
