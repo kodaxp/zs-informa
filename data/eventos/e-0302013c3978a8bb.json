@@ -11,12 +11,14 @@
       "desde": "2026-12-30T13:28:01.000Z"
     }
   ],
-  "comunas": [],
+  "comunas": [
+    "frutillar"
+  ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Región de Los Lagos registrará temperaturas sobre los 30 grados durante la llegada del año 2027. La información fue dada a conocer por SoyChile.cl.",
-  "cita_oficial": null,
+  "resumen_actual": "La Municipalidad de Frutillar reforzó la coordinación ante las temperaturas de hasta 33 grados pronosticadas para el fin de semana, manteniendo salvavidas en las playas habilitadas de Frutillar Bajo y Playa Maqui de 12:00 a 20:00 horas. La información fue entregada por la Dirección de Seguridad Pública y Emergencias.",
+  "cita_oficial": "Respetar las indicaciones de los salvavidas en las playas habilitadas",
   "actualizaciones": [
     {
       "hora": "2026-12-30T13:28:01.000Z",
@@ -25,9 +27,17 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLThzeklUMGFuUlhlVVNMeG95dE0wdnFCR1F5M2d1UVZES1ZFN2wxRmJweWNfSGJvaTVvdFR4SngweGxpSmFlbkhJNzFlUjFNUmRfRGhUb1NuYkZwdUdFenltLXd6S3ZMWGF4RmFvOE16aWd5TExqS2IteWhWeVAyTC1XMjRmSmc2eWJKMGtYSDdtRHJnX3cyMGlDWlRtcDMz?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-30T19:49:52.000Z",
+      "texto": "La Municipalidad de Frutillar reforzó la coordinación ante las temperaturas de hasta 33 grados pronosticadas para el fin de semana, manteniendo salvavidas en las playas habilitadas de Frutillar Bajo y Playa Maqui de 12:00 a 20:00 horas. La información fue entregada por la Dirección de Seguridad Pública y Emergencias.",
+      "fuente": "El Calbucano",
+      "url": "https://www.elcalbucano.cl/2026/12/municipio-de-frutillar-refuerza-medidas-preventivas-ante-ola-de-calor/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-30T13:28:01.000Z",
-  "actualizado_en": "2026-12-30T13:28:01.000Z",
+  "actualizado_en": "2026-12-30T19:49:52.000Z",
   "fijado": false
 }

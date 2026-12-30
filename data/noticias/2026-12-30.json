@@ -1197,5 +1197,36 @@
       "alcance": 2
     },
     "duplicada_de": "e01d013347bff2da"
+  },
+  {
+    "id": "2145c012dee24eed",
+    "titulo": "Municipio de Frutillar refuerza medidas preventivas ante ola de calor",
+    "resumen": "La Municipalidad de Frutillar reforzó la coordinación ante las temperaturas de hasta 33 grados pronosticadas para el fin de semana, manteniendo salvavidas en las playas habilitadas de Frutillar Bajo y Playa Maqui de 12:00 a 20:00 horas. La información fue entregada por la Dirección de Seguridad Pública y Emergencias.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "frutillar"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/municipio-de-frutillar-refuerza-medidas-preventivas-ante-ola-de-calor/"
+    },
+    "cita_oficial": "Respetar las indicaciones de los salvavidas en las playas habilitadas",
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T19:49:52.000Z",
+    "detectado_en": "2026-12-30T19:57:10.923Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-0302013c3978a8bb",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
