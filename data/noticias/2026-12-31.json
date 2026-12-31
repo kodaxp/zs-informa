@@ -670,5 +670,36 @@
       "alcance": 5
     },
     "duplicada_de": "bf9c150b027eeda0"
+  },
+  {
+    "id": "9be569c83c586909",
+    "titulo": "Corte declara admisible recurso contra APR La Vara en Puerto Montt",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd09ma3E0VDRfa1FZQXlzb3RvVTVyYkU0MGoxMmdRdUNlT0tBSEJGTmc3Y3JmNGZ6NkdTVW5SNUx1Wk5NSjJISmdXR3BOY2xsRnQxMEtKbjh4SS1Nenlma2RkU3ViX0tIcmZmZ0xhbllBdUdaaWdac1JIanB3YzZhZkpCbjgyOWp4TTRKa3oyOExsdHcxSTVaeDliSQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T15:43:50.000Z",
+    "detectado_en": "2026-12-31T15:49:22.403Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
