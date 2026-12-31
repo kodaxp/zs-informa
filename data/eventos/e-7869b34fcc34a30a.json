@@ -1,0 +1,35 @@
+{
+  "id": "e-7869b34fcc34a30a",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio en centro de Osorno obliga a evacuar edificio",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2026-12-31T20:04:28.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El siniestro afecta a un inmueble en el sector céntrico de la comuna y genera la evacuación de las personas presentes en el lugar. Bomberos trabaja en la emergencia según lo informado por SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2026-12-31T20:04:28.000Z",
+      "texto": "Incendio en centro de Osorno obliga a evacuar edificio",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1BKUzFFOUFtUHU2TmNWUlp4c1Y1ZE5Fcm1Ja2FfY1hneU5zb1hyN2pKVU9JeG5ES2lQM1hMQzF3SXZ5WFp2OTBlRFd0QUFWVUY4VlQ0YnNHZzRBR2pLNm9uOUV1OFk4ZWo0TkJqVW9OTWZlU2k2c3AwYzI2U1NPd3VRUnZEODdKRThuNWtTTHI2QWoxRjQ4MQ?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-31T20:04:28.000Z",
+  "actualizado_en": "2026-12-31T20:04:28.000Z",
+  "fijado": true
+}

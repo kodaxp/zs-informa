@@ -1162,5 +1162,67 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "7869b34fcc34a30a",
+    "titulo": "Incendio en centro de Osorno obliga a evacuar edificio",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1BKUzFFOUFtUHU2TmNWUlp4c1Y1ZE5Fcm1Ja2FfY1hneU5zb1hyN2pKVU9JeG5ES2lQM1hMQzF3SXZ5WFp2OTBlRFd0QUFWVUY4VlQ0YnNHZzRBR2pLNm9uOUV1OFk4ZWo0TkJqVW9OTWZlU2k2c3AwYzI2U1NPd3VRUnZEODdKRThuNWtTTHI2QWoxRjQ4MQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T20:04:28.000Z",
+    "detectado_en": "2026-12-31T20:09:56.687Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-7869b34fcc34a30a",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "26bf72e3effe4ce8",
+    "titulo": "Temperaturas en Osorno llegarían hasta los 34 grados este fin de semana",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Reporte Diario",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNldydVVibFAzSVctWDhXTTZsMlJRYnlXeHFzbnR2cVR0MUVOdVFrQm5Ua3ZTMGVOeW84MHFGZWZaa2hqQlFSZUEwdnRIUHFGZEQyLV90Y2dmVHRPc1NkbkNvd0wyVlR4ZENUbnFDNkRBMXl0WUVsVU1YZlgtc2FacWl2R1hUbW43VHpnMV93V0pXa3lCS3pMUm9WUVJfV2NlREpjb1BobThBVWRwMEJsZXQ2MGN4YVVWdGhTSzNqdnAxaWdZUXc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T20:00:29.000Z",
+    "detectado_en": "2026-12-31T20:09:56.687Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
