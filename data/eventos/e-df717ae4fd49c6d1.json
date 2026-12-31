@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Corte de luz en Osorno el 5 de enero de 2027 por 6 horas",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,6 +31,7 @@
   ],
   "creado_en": "2026-12-30T14:53:15.000Z",
   "actualizado_en": "2026-12-30T14:53:15.000Z",
-  "fijado": true,
-  "hasta": "2027-01-06T02:59:00.000Z"
+  "fijado": false,
+  "hasta": "2027-01-06T02:59:00.000Z",
+  "finalizado_en": "2026-12-31T14:59:14.724Z"
 }

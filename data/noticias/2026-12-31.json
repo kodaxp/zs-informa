@@ -247,7 +247,8 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "duplicada_de": "03fa989ef2e2e31b"
   },
   {
     "id": "a2f23327d2de9977",
@@ -556,5 +557,45 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "03fa989ef2e2e31b",
+    "titulo": "Puyehue suma cuatro carabineros al despliegue preventivo de verano",
+    "resumen": "Cuatro carabineros adicionales y un nuevo vehículo municipal se incorporan a la seguridad estival en Puyehue mediante el Plan Verano Seguro. La medida busca reforzar los turnos y patrullajes en la comuna durante la temporada de mayor afluencia de visitantes.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/puyehue-suma-cuatro-carabineros-al-despliegue-preventivo-de-verano/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:53:24.000Z",
+    "detectado_en": "2026-12-31T14:59:10.283Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXlSOVZ0a0VZU2Z1RnoyNS16WkpnSnRBY1dTSkg3emtfSWt2VmU0bWt0d2czNm5mZ0RLc1ZqSXc4YzUyeko2eW51OExCLUhJQUgtbDYxcnNTWERnMnBKaDFjTTZ1LUM3SDNIYUhfQi02SWxOVnNpU2o3aFN1YkgyQUxEZFNYOHpTVER1MlhLTk9lam9WTmtjQTNuSDJnNlNkSDhhSUl1d2twTlhKazRmZ1FmbzlZUlBpTXZRaWZFN1ZheFk?oc=5",
+        "titulo": "Puyehue lanza Plan Verano Seguro 2027 con refuerzo de Carabineros"
+      }
+    ]
   }
 ]
