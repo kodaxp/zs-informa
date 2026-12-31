@@ -1131,5 +1131,36 @@
       "urgencia": 2,
       "alcance": 3
     }
+  },
+  {
+    "id": "fffb767296b8ff20",
+    "titulo": "Temperaturas en la provincia de Osorno llegarían hasta los 34 grados este fin de semana",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcGxma2NPenB5TVFENzRjbWpKSG1DcTJfZnNMUGVicG14bjJpYWU1azZ0WEh1eWQ3UFpsampPMFFnd0toV2N2clRiVm1xNFExZWZmVWFIcHFnbEVjeXBRb0V2RkhnQ3JiRkU4WlBOVTlDaUMydnRoTWE4OE1PeWw3cHo3WUJCcXROSzl3b1dmUVFKUWpORlRtaFpiQzRRaV9Gam5rR21zTEwzVDV2YUxsSmhqdGE1R1RHcjV1QnMwSmluMnRnSk5GTHN0VUlmZWIyYzM1MXdnaVBKb2JmaElWbE51UUdYcWtUQk9WMVVqQWswU3dCeVV6UE9MQVpjZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T19:52:42.000Z",
+    "detectado_en": "2026-12-31T20:00:08.821Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-aaf25714c66f9f1e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]

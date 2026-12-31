@@ -2,7 +2,7 @@
   "id": "e-aaf25714c66f9f1e",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "COGRID provincial de Osorno coordina medidas ante temperaturas de hasta 34°C",
+  "titulo": "Altas temperaturas de hasta 34°C en Osorno hasta el 3 de enero de 2027",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -23,7 +23,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Delegación Presidencial Provincial de Osorno y Senapred coordinaron medidas preventivas ante temperaturas de hasta 34°C previstas entre el 1 y el 3 de enero de 2027. Las autoridades llaman a la población a la hidratación, el uso de bloqueador solar y a extremar el cuidado frente al riesgo de incendios forestales y en zonas de baño.",
+  "resumen_actual": "La Delegación Presidencial Provincial y Senapred coordinaron medidas preventivas. Las autoridades llaman a la población a la hidratación, uso de bloqueador solar y a extremar el cuidado frente al riesgo de incendios forestales y en zonas de baño, según informaron los medios.",
   "cita_oficial": "Evitar arrojar colillas en carreteras y caminos",
   "actualizaciones": [
     {
@@ -41,9 +41,17 @@
       "url": "https://clgmedios.cl/regional/delegacion-de-osorno-coordina-medidas-ante-el-calor-de-ano-nuevo/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-31T19:52:42.000Z",
+      "texto": "Temperaturas en la provincia de Osorno llegarían hasta los 34 grados este fin de semana",
+      "fuente": "BioBioChile",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcGxma2NPenB5TVFENzRjbWpKSG1DcTJfZnNMUGVicG14bjJpYWU1azZ0WEh1eWQ3UFpsampPMFFnd0toV2N2clRiVm1xNFExZWZmVWFIcHFnbEVjeXBRb0V2RkhnQ3JiRkU4WlBOVTlDaUMydnRoTWE4OE1PeWw3cHo3WUJCcXROSzl3b1dmUVFKUWpORlRtaFpiQzRRaV9Gam5rR21zTEwzVDV2YUxsSmhqdGE1R1RHcjV1QnMwSmluMnRnSk5GTHN0VUlmZWIyYzM1MXdnaVBKb2JmaElWbE51UUdYcWtUQk9WMVVqQWswU3dCeVV6UE9MQVpjZw?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-31T14:17:12.000Z",
-  "actualizado_en": "2026-12-31T16:53:10.000Z",
+  "actualizado_en": "2026-12-31T19:52:42.000Z",
   "fijado": false
 }
