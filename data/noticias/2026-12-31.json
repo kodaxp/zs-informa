@@ -30,5 +30,37 @@
       "alcance": 4
     },
     "duplicada_de": "dc5d81f711838266"
+  },
+  {
+    "id": "afc61c49ed2cee61",
+    "titulo": "Carabineros lanza Plan Verano Seguro con 129 efectivos en Los Lagos",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPU21HNHUzcHJPN3I5VVhDX3ZZSWJmZFVWNUdFR0pIQXA3SGU1UWRVTnI1Z2VXbm9pU01rT1RvZHVJeHhVZ0J2bFRudjNsRTRXSWEzeGdKQXVJOXRpVmp4OEdlV0JsT3RxbDJXZ09VTlhsTUVkSk9nTU5vZlJnNVZmU2FST0thTVlQMUZFb3IzdGtwUkRWbDNQSkRYb0QxMDNReHFpMlVyYll6d01JQWFrN3hFYUt6VVcxTEZnaWlZZGI1RFBsdUpfMVNueV91cDlkSFZPY1hUdG96VlF1ejRVNTFpVEUtZ9IB6wFBVV95cUxPRU5Pc3ZPd3I4UTdHeWtSbVQzOWpDZFVibmx4TzRkMUh3OU5YRGM1QWpHLVpiZWpzc1Z0eDJfS1JMQUFpT09ZdFpNcGhWTFd4WFA2dURKTGJxSkFPWG1aZXNXSWxRUy0tNXFUUUMxWG1CM1IzOTFjYi1wMmdhM0FjT21JV1djaU9DVVNManpoOUpUVzJsXzFGQ0l5ZGhMVmN0Q2ZSZGI1MnZuV3EyTWtOdjF1dEhhbVJSMWllSERwUjZaMGxTakhWcXU4U29xV2ZRM01NSEh5cWFkRkVVVE1NRVZXR2JVci1KWTE4?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T09:30:00.000Z",
+    "detectado_en": "2026-12-31T10:08:42.792Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    },
+    "duplicada_de": "28182295dcfeec17"
   }
 ]
