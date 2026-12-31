@@ -2,7 +2,7 @@
   "id": "e-0302013c3978a8bb",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Temperaturas sobre 30 grados en la Región de Los Lagos para Año Nuevo 2027",
+  "titulo": "Temperaturas de hasta 37 grados en Puerto Montt y la Región de Los Lagos",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -12,12 +12,13 @@
     }
   ],
   "comunas": [
-    "frutillar"
+    "frutillar",
+    "puerto-montt"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Municipalidad de Frutillar reforzó la coordinación ante las temperaturas de hasta 33 grados pronosticadas para el fin de semana, manteniendo salvavidas en las playas habilitadas de Frutillar Bajo y Playa Maqui de 12:00 a 20:00 horas. La información fue entregada por la Dirección de Seguridad Pública y Emergencias.",
+  "resumen_actual": "Afecta a la comunidad por altas temperaturas sobre los 30 grados para el fin de año y inicio de 2027. La Municipalidad de Frutillar mantiene salvavidas en playas habilitadas de Frutillar Bajo y Playa Maqui de 12:00 a 20:00 horas. La información fue entregada por la Dirección de Seguridad Pública y Emergencias, SoyChile.cl y Megatiempo.",
   "cita_oficial": "Respetar las indicaciones de los salvavidas en las playas habilitadas",
   "actualizaciones": [
     {
@@ -35,9 +36,17 @@
       "url": "https://www.elcalbucano.cl/2026/12/municipio-de-frutillar-refuerza-medidas-preventivas-ante-ola-de-calor/",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-31T14:21:00.000Z",
+      "texto": "Sol y temperaturas de hasta 37°C en Puerto Montt para este 1 de enero",
+      "fuente": "Megatiempo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa01ET1ZiLXBfYVpoNzhReTVWd19kV0g1NjV1am1KU1FMd3hwaW56d1dRdTUya21PREVtMFdwRnJDRldjY2F3ZUpnRkp2VmlvVXVLTThsbW9EQ0xqWVp1UWxZYjFiZTE1ekpUZThfaGVpcDBEenpzRW1MYTFkMjVkZmJkcjd3WlFTUC16Z016eDQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-30T13:28:01.000Z",
-  "actualizado_en": "2026-12-30T19:49:52.000Z",
+  "actualizado_en": "2026-12-31T14:21:00.000Z",
   "fijado": false
 }

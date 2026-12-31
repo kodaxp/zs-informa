@@ -781,5 +781,36 @@
         "titulo": "MINVU abre licitación para el Parque Metropolitano de Puerto Montt"
       }
     ]
+  },
+  {
+    "id": "a610ad069992674b",
+    "titulo": "Sol y temperaturas de hasta 37°C en Puerto Montt para este 1 de enero",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Megatiempo",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa01ET1ZiLXBfYVpoNzhReTVWd19kV0g1NjV1am1KU1FMd3hwaW56d1dRdTUya21PREVtMFdwRnJDRldjY2F3ZUpnRkp2VmlvVXVLTThsbW9EQ0xqWVp1UWxZYjFiZTE1ekpUZThfaGVpcDBEenpzRW1MYTFkMjVkZmJkcjd3WlFTUC16Z016eDQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:21:00.000Z",
+    "detectado_en": "2026-12-31T16:39:33.882Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": "2027-01-02T02:59:00.000Z",
+    "evento_id": "e-0302013c3978a8bb",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
