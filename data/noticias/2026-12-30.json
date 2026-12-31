@@ -762,7 +762,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Instagram",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43dFhseGo2d0NBYU5hZEY4MlFwcXJPVzBIU2Q5bi1qeGpRa0lvZXBYMDNYb1Vqd3ljNXp6bE9FUDJzZ1hmeXB1Q0pjOFN0VEJETlE?oc=5",
+        "titulo": "Municipalidad de Puerto Varas inicia su temporada de verano y celebraciones de Año Nuevo"
+      }
+    ]
   },
   {
     "id": "b6734e29963f1b48",

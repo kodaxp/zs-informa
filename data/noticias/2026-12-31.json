@@ -154,5 +154,37 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "6bbab609ecff2572",
+    "titulo": "Municipalidad de Puerto Varas inicia su temporada de verano y celebraciones de Año Nuevo",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43dFhseGo2d0NBYU5hZEY4MlFwcXJPVzBIU2Q5bi1qeGpRa0lvZXBYMDNYb1Vqd3ljNXp6bE9FUDJzZ1hmeXB1Q0pjOFN0VEJETlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T11:31:15.000Z",
+    "detectado_en": "2026-12-31T11:38:59.232Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "duplicada_de": "1445c7ce29247104"
   }
 ]
