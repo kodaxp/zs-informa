@@ -1,0 +1,49 @@
+{
+  "id": "e-aaf25714c66f9f1e",
+  "tipo": "clima",
+  "categoria": "clima",
+  "titulo": "COGRID provincial de Osorno coordina medidas ante temperaturas de hasta 34°C",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-31T16:53:10.000Z"
+    }
+  ],
+  "comunas": [
+    "osorno",
+    "puyehue",
+    "purranque",
+    "puerto-octay",
+    "rio-negro",
+    "san-juan-de-la-costa",
+    "san-pablo"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La Delegación Presidencial Provincial de Osorno y Senapred coordinaron medidas preventivas ante temperaturas de hasta 34°C previstas entre el 1 y el 3 de enero de 2027. Las autoridades llaman a la población a la hidratación, el uso de bloqueador solar y a extremar el cuidado frente al riesgo de incendios forestales y en zonas de baño.",
+  "cita_oficial": "Evitar arrojar colillas en carreteras y caminos",
+  "actualizaciones": [
+    {
+      "hora": "2026-12-31T14:17:12.000Z",
+      "texto": "Pronostican temperaturas de hasta 34°C en Osorno",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXFMZjZhV3hvZ1RmVmxSRUtJTTZPTEhkODdPRHhWOG50NEwtT2hMTklVZ3JWMlZ2RFdxMTF2c0tTSGhKMUtFMVE1Z01jQnp0N1h1dXBsNElUdW4zUjRiOVNmX3diN09tQ00tb2JDVTVLajVUVlpObVIwUUI4ZGlEa3c4X0hpOGJHdFJBTUVBUnZld3lLTzQxeDRBSnlsejhZVUNQdmNuLVZ4SFBXVmp6QzlTLWNKN3o0cHlv?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-31T16:53:10.000Z",
+      "texto": "La Delegación Presidencial Provincial de Osorno y Senapred coordinaron medidas preventivas ante temperaturas de hasta 34°C previstas entre el 1 y el 3 de enero de 2027. Las autoridades llaman a la población a la hidratación, el uso de bloqueador solar y a extremar el cuidado frente al riesgo de incendios forestales y en zonas de baño.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/delegacion-de-osorno-coordina-medidas-ante-el-calor-de-ano-nuevo/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-31T14:17:12.000Z",
+  "actualizado_en": "2026-12-31T16:53:10.000Z",
+  "fijado": false
+}

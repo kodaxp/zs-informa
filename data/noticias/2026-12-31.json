@@ -400,7 +400,7 @@
     "detectado_en": "2026-12-31T14:29:09.582Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-aaf25714c66f9f1e",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 4,
@@ -848,6 +848,83 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
+    }
+  },
+  {
+    "id": "aaf25714c66f9f1e",
+    "titulo": "COGRID provincial de Osorno coordina medidas ante temperaturas de hasta 34°C",
+    "resumen": "La Delegación Presidencial Provincial de Osorno y Senapred coordinaron medidas preventivas ante temperaturas de hasta 34°C previstas entre el 1 y el 3 de enero de 2027. Las autoridades llaman a la población a la hidratación, el uso de bloqueador solar y a extremar el cuidado frente al riesgo de incendios forestales y en zonas de baño.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puyehue",
+      "purranque",
+      "puerto-octay",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/delegacion-de-osorno-coordina-medidas-ante-el-calor-de-ano-nuevo/"
+    },
+    "cita_oficial": "Evitar arrojar colillas en carreteras y caminos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T16:53:10.000Z",
+    "detectado_en": "2026-12-31T16:59:33.066Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": "2027-01-04T02:59:00.000Z",
+    "evento_id": "e-aaf25714c66f9f1e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "a7b92ae2b8944c47",
+    "titulo": "Aumentan a 15 los sectores con prohibición de baño por fragata portuguesa en Chiloé",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS254a2JyZ2NPQ0tXUk43VW94S2taNGFhdVpGZTdyTThiQ3pRRENJRDVRUU1nUFpTQUo0cVpYSXVjZmhUT3pCNnVGbzV3YmxxbXBNdnJSRlAwRHByTjRZUWdyRDFuSFVOai1tVHNmeVRYcExCejZxelZHczEwS1lOVEJaS2tRZ1JTQ18tZkYzM0M?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T16:58:35.000Z",
+    "detectado_en": "2026-12-31T16:59:33.066Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 3
     }
   }
 ]
