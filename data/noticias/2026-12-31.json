@@ -186,5 +186,36 @@
       "alcance": 2
     },
     "duplicada_de": "1445c7ce29247104"
+  },
+  {
+    "id": "3eb734eb9f122eda",
+    "titulo": "18 agentes ecológicos limpian playas de San Juan de la Costa hasta marzo",
+    "resumen": "Dieciocho agentes ecológicos realizan la limpieza diaria y recolección de residuos en nueve sectores del borde costero de San Juan de la Costa hasta el 7 de marzo de 2027. La medida busca proteger el patrimonio natural y fomentar el turismo durante la temporada estival. Lo informó la Municipalidad de San Juan de la Costa.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/31/18-agentes-ecologicos-estaran-a-cargo-de-mantener-limpias-las-playas-de-san-juan-de-la-costa-durante-el-verano/"
+    },
+    "cita_oficial": "Mantener las playas limpias es una responsabilidad de todos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T13:07:03.000Z",
+    "detectado_en": "2026-12-31T13:09:03.026Z",
+    "vigente_desde": "2026-12-21T03:00:00.000Z",
+    "vigente_hasta": "2027-03-08T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
