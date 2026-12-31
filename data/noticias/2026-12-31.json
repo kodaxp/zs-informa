@@ -1438,5 +1438,36 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "5105334f1f8a1208",
+    "titulo": "Fiscalía pide sumar al Ejército en búsqueda de joven en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Paislobo Prensa",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JOHhSYW42TzRidDM1WGxSZFZ1QWZOS0JCdl93WGQ3ZWFKRFQ0cC1Wel9KYVFlSlFxc1Vld3dLLTI2YjhqTG8xTkZSalBoTlRhdVZNVnZSYU83dTZWcjNGd0ZxVzFBVnRYZlgzeEZ2NDFFRWhpbVdQTWx2MA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T22:03:00.000Z",
+    "detectado_en": "2026-12-31T22:10:11.331Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
