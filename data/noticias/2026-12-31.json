@@ -926,5 +926,37 @@
       "urgencia": 4,
       "alcance": 3
     }
+  },
+  {
+    "id": "374557cd752c83cf",
+    "titulo": "Ancud y Quellón tendrán menos cuota de sardina austral en 2027",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "ancud",
+      "quellon"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdVE4bGczSnJOcW5fekdveUhTV0RyN2hGZlBrVWdEZ1JseGcxME5KV2NzcXNQY3lseGJ6d2R4dWZfdmdBZklmR2xoSE1aWmJBWnFxRDY4TDI0S1NVbGZqQmR0S05HN3g5U0RYYXpyTmdFSVNHeXdzeThVZDFLajA0LWRRWEltODlDZ0h3WUxGaXJFdG9zUHFhMUZ4QQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T17:02:25.000Z",
+    "detectado_en": "2026-12-31T17:09:25.177Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 3
+    }
   }
 ]
