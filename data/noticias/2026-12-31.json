@@ -217,5 +217,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "3edafe34949c79c2",
+    "titulo": "Puyehue lanza Plan Verano Seguro 2027 con refuerzo de Carabineros",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puyehue"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRXlSOVZ0a0VZU2Z1RnoyNS16WkpnSnRBY1dTSkg3emtfSWt2VmU0bWt0d2czNm5mZ0RLc1ZqSXc4YzUyeko2eW51OExCLUhJQUgtbDYxcnNTWERnMnBKaDFjTTZ1LUM3SDNIYUhfQi02SWxOVnNpU2o3aFN1YkgyQUxEZFNYOHpTVER1MlhLTk9lam9WTmtjQTNuSDJnNlNkSDhhSUl1d2twTlhKazRmZ1FmbzlZUlBpTXZRaWZFN1ZheFk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:03:17.000Z",
+    "detectado_en": "2026-12-31T14:09:06.659Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
