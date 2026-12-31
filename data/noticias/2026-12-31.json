@@ -1316,5 +1316,67 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "bb193fbc7a5041ee",
+    "titulo": "Gala lírica en Puerto Octay el 2 de enero de 2027 para restaurar capilla en Las Cascadas",
+    "resumen": "La agrupación Salvemos Capilla Santa Mariana realiza una campaña para recaudar fondos y restaurar el templo en Las Cascadas. La soprano Camila Romero presentará una gala lírica el sábado 2 de enero de 2027, a las 20:00 horas, en la iglesia San Agustín de Puerto Octay. La entrada es con aporte voluntario para financiar los arreglos.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-octay"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/vecinos-impulsan-campana-para-recuperar-la-capilla-santa-mariana-en-las-cascadas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T20:52:59.000Z",
+    "detectado_en": "2026-12-31T20:59:59.153Z",
+    "vigente_desde": "2027-01-02T23:00:00.000Z",
+    "vigente_hasta": "2027-01-03T01:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "826b34792b96590b",
+    "titulo": "Fiesta de Año Nuevo en Cancha Larga, Osorno, este 1 de enero de 2027",
+    "resumen": "El sector de Cancha Larga, en el kilómetro 25 de la Ruta U-220, realiza una celebración familiar este viernes 1 de enero de 2027 desde las 14:00 horas. El evento incluye música en vivo, gastronomía, un bingo con premios en dinero y torneo de palín. La entrada es liberada hasta las 16:00 horas y luego cuenta con valores diferenciados.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/31/cancha-larga-recibira-el-2027-con-una-gran-fiesta-familiar/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T20:52:12.000Z",
+    "detectado_en": "2026-12-31T20:59:59.153Z",
+    "vigente_desde": "2027-01-01T17:00:00.000Z",
+    "vigente_hasta": "2027-01-02T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
