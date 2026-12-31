@@ -525,8 +525,8 @@
   },
   {
     "id": "bf9c150b027eeda0",
-    "titulo": "SLEP Chiloé entrega primer cuadernillo de historia local a nueve comunidades educativas",
-    "resumen": "El Servicio Local de Educación Pública de Chiloé entregó el primer cuadernillo titulado “Historia Local desde la Escuela”, elaborado con la participación de nueve comunidades educativas de Ancud, Quemchi y Chonchi. La publicación recopila investigaciones y relatos sobre el patrimonio cultural y las tradiciones del territorio en el marco del Bicentenario de la Anexión de Chiloé.",
+    "titulo": "Entrega de cuadernillo de historia local y preparativos para eclipse en Chiloé",
+    "resumen": "El Servicio Local de Educación Pública entregó el primer cuadernillo elaborado con nueve comunidades educativas de Ancud, Quemchi y Chonchi. Además, la región se prepara para el eclipse solar del 6 de febrero con la distribución de lentes certificados y charlas educativas. Siete comisiones coordinan la seguridad, el transporte y el turismo según informó la Seremi de Ciencias.",
     "categoria": "comunidad",
     "nivel": "informativo",
     "comunas": [
@@ -583,6 +583,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVDV1dDZBbFl0S3o2aG5lSXRQd1I1bE5BZ2JpcnM5OEU5U1VRUFF4eGhwVm9nM0M5T0hUVjdMNFdYellaVG50WHlVYUlTOTVtb0J6OHlYMlhGbEhneWtpZ05RcnpSV2xpY2ExUkQyTHFNT2I0SlRNT2dhNUlscFRucy00ZkgySWJxYjNneFU5TktyQVdQX3RXTVkzYU1zTGVJVU9KQ1haRGdyNFpIZVJiZ0VJeTAxblcy?oc=5",
         "titulo": "Nueve escuelas rurales de Chiloé rescatan la historia local en publicación educativa"
+      },
+      {
+        "id": "google-news",
+        "nombre": "BioBioChile",
+        "tipo": "medio",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/12/31/chiloe-se-alista-para-el-eclipse-solar-del-proximo-ano-repartiran-lentes-y-esperan-ola-de-visitantes.shtml",
+        "titulo": "Chiloé se prepara para el eclipse solar del 6 de febrero con entrega de lentes"
       }
     ]
   },
