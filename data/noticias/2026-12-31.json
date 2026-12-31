@@ -958,5 +958,36 @@
       "urgencia": 1,
       "alcance": 3
     }
+  },
+  {
+    "id": "21b8576d8e1a51a4",
+    "titulo": "Sorteo anual de Bomberos de Osorno se realiza hoy a las 18:00 frente al municipio",
+    "resumen": "El Cuerpo de Bomberos de Osorno efectúa su tradicional sorteo anual este jueves 31 de diciembre a partir de las 18:00 horas en el frontis de la municipalidad. Entre los premios destacan dos automóviles, consolas de videojuegos, drones y electrodomésticos. Los últimos números se pueden adquirir por un valor de mil pesos para colaborar con la institución.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/dos-autos-destacan-entre-los-premios-esta-tarde-se-realiza-el-gran-sorteo-anual-de-bomberos-de-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T17:12:59.000Z",
+    "detectado_en": "2026-12-31T17:19:28.486Z",
+    "vigente_desde": "2026-12-31T21:00:00.000Z",
+    "vigente_hasta": "2027-01-01T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
