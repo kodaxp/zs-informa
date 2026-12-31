@@ -1934,5 +1934,36 @@
       "alcance": 4
     },
     "duplicada_de": "dc5d81f711838266"
+  },
+  {
+    "id": "ee7a39b30192127f",
+    "titulo": "Incendio cobró la vida de una persona en Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVXh4TW1XeFFsaEZaLTBva19lSk5CR3FzOTJKOFRwNHo4MUlmTU9pMkdDV3J3R1BKNjRNRXQ5ZWNtSUtSZ1BXYmNvLXJQN1dXUkRhS3FUMnVwcUlmelpwSGZQajM3bkNfS09aR3Y2QzdyVjNUejBRQU5ldWJ1MEUzVnhNRkJIUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T01:08:09.000Z",
+    "detectado_en": "2026-12-31T01:18:06.717Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4e055b5b6396d7a8",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
