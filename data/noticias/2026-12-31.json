@@ -988,7 +988,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUw3V3FoNGxjeno2LTRJcnRRWmVKYnB1MXkzSlUxS3ZiUktDdzQ3Rlp4SEdGNHJnNzJyeHF4TEZwQ0NJeFZ6Q25qbmFsSnhaMzJrQkhJMm1Ca0Z3WXA5SDFhYi1WSkFaXy15ckRmbXpjSlFvaEktX2tWQjZUR0E2NFdOWTBveHZWZGkzX2ZFYmY3T0M5R3lodlBiOFFxV1J1cFhnM3VtNnJyc3p6ZjNHZ0htS1UxN3BFSWhHWEw1OS1RM3VNc3pudEtJTU1UM0k?oc=5",
+        "titulo": "Bomberos de Osorno realizará su tradicional sorteo anual este 31 de diciembre"
+      }
+    ]
   },
   {
     "id": "367c8c4aad53b8a3",
@@ -1081,6 +1090,37 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
+    }
+  },
+  {
+    "id": "eba5d7e43c03199b",
+    "titulo": "Vecinos buscan mantener rechazo ambiental a línea Gamboa-Chonchi en Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "chonchi"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "24Horas",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wOG9jTXplTGx2ZDdTcmdmLUczVm84UXE2VDV0RjFnTlNfVEVkMFpPWEZjVTc5SEY2S3EzQ1RlUjhEblpBNkEwNW1LWUxmb2NWR1NGUdIBWkFVX3lxTE9aUkd2cHNfeGZCUkgyeUh3QWw0dll0S0lNZ1Qtb1VrdngxSXU4QWpLbjdINExZZGpXUktaYnltYThXbV9hYUEtVUpNV3d2WV8wWmdrZmxrUk1hUQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T19:11:00.000Z",
+    "detectado_en": "2026-12-31T19:29:45.387Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
     }
   }
 ]
