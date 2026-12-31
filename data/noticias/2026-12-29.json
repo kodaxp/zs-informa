@@ -972,7 +972,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Diario de Osorno",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWo3bGlnSTQxaVJUdUNMUzdtczhCRkNpcGo1X3JHS1VkblYwMTQtZXZRQ2ZTNVlBSlp6UXlOZWlLUmNOdWlURTdhZTdUUHIxY1laY1cyYm9sQjdOa21uRi1PWnhCd2VpenhvOE1CZFlXWVd1TWtNVDZVeHFCUEtZTkZoZjNqNWozWW5rZlRXelF5c0RRalVIYm0tM1dPNXlQa05UYnN0SlNDN2dMdDJjUHNoMEtrbWlE?oc=5",
+        "titulo": "Cementerio Municipal de Rahue Alto anuncia horario extendido en Osorno"
+      }
+    ]
   },
   {
     "id": "57b19ee87baeb27b",
@@ -1094,7 +1103,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "DUPLOS.CL",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMXdrdGFzLWJyUmgtaXFrX1QzSVQzMG1fa1MzQ0pveFNGYkxNTzR0bWtlWDE4eTc2SkgtbUhYSzVQMW50NVJfUGpKSllXdUdmajJ0R292YUpxWmpQM1k5WEVta2FPV2cxU1IySER0WERZMFY5QkV0Q1BhMHBtcG92bjJuajB4ZzUzNW5kbjVjVVZVaFZnT045RUxJdEFWV3ROb2xSTFZqVzdIQ3Z4dWJKUDZJT0xPWXNlZlhZT05n?oc=5",
+        "titulo": "Cortes de tránsito en Puerto Varas por celebración de Año Nuevo"
+      }
+    ]
   },
   {
     "id": "7ecc4a56dec30167",

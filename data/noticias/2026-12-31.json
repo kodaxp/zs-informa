@@ -248,5 +248,131 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "a2f23327d2de9977",
+    "titulo": "Caso Kimün: condenan a cuatro personas por corrupción y fraude al Fisco",
+    "resumen": "El Tribunal de Puerto Montt dictó un veredicto condenatorio contra cuatro acusados por delitos vinculados a la obtención ilícita de 1.200 millones de pesos del Gobierno Regional. La Fiscalía solicita penas que superan los 32 años de cárcel en total y el tribunal acogió la demanda civil del Consejo de Defensa del Estado.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/31/caso-kimun-condenan-a-cuatro-personas-por-delitos-vinculados-al-traspaso-de-1-200-millones-del-gobierno-regional-de-los-lagos/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:19:00.000Z",
+    "detectado_en": "2026-12-31T14:19:17.986Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "08803ee663cdb9e5",
+    "titulo": "Colisión frontal en recta Butalcura deja cuatro lesionados en Dalcahue",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "dalcahue"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVllNT0w1dDNVSnJuOG81Tl9ZNnR2RHFOcGxJUFhUWjRvdmpXRTVTUmlVSld2dmllMFRfVEw2dm9jRmd4YkZ0Zi1uMDVsM2ZJQU5hd1hocDJvUmFRbVZRSTN5QjZFSlVqcHM5VHRXdjRBTDVTY1ByMHZhWE9VSnV6S1dWM09zRG9uN1pIT1JQaDM2OTJESUlHUnZ3T1BoTlpNdlEw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:14:04.000Z",
+    "detectado_en": "2026-12-31T14:19:17.986Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "2dbd85924d60b8f6",
+    "titulo": "Cementerio Municipal de Rahue Alto anuncia horario extendido en Osorno",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLWo3bGlnSTQxaVJUdUNMUzdtczhCRkNpcGo1X3JHS1VkblYwMTQtZXZRQ2ZTNVlBSlp6UXlOZWlLUmNOdWlURTdhZTdUUHIxY1laY1cyYm9sQjdOa21uRi1PWnhCd2VpenhvOE1CZFlXWVd1TWtNVDZVeHFCUEtZTkZoZjNqNWozWW5rZlRXelF5c0RRalVIYm0tM1dPNXlQa05UYnN0SlNDN2dMdDJjUHNoMEtrbWlE?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:00:01.000Z",
+    "detectado_en": "2026-12-31T14:19:17.986Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "duplicada_de": "8c9582eb30867af9"
+  },
+  {
+    "id": "f19675b36bfcd202",
+    "titulo": "Cortes de tránsito en Puerto Varas por celebración de Año Nuevo",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "DUPLOS.CL",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMXdrdGFzLWJyUmgtaXFrX1QzSVQzMG1fa1MzQ0pveFNGYkxNTzR0bWtlWDE4eTc2SkgtbUhYSzVQMW50NVJfUGpKSllXdUdmajJ0R292YUpxWmpQM1k5WEVta2FPV2cxU1IySER0WERZMFY5QkV0Q1BhMHBtcG92bjJuajB4ZzUzNW5kbjVjVVZVaFZnT045RUxJdEFWV3ROb2xSTFZqVzdIQ3Z4dWJKUDZJT0xPWXNlZlhZT05n?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T13:50:00.000Z",
+    "detectado_en": "2026-12-31T14:19:17.986Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    },
+    "duplicada_de": "f5cfb51bd34cbaa6"
   }
 ]
