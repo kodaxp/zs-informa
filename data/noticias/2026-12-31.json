@@ -812,5 +812,42 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "c1983f223cc9d5ed",
+    "titulo": "Bus de la Justicia recorrerá siete comunas de la región desde el 5 de enero",
+    "resumen": "La oficina móvil del Poder Judicial atenderá del 5 al 14 de enero en Calbuco, Cochamó, Hualaihué, Llanquihue, Puqueldón, Queilen y Quemchi. Entregará orientación gratuita sobre trámites, causas y consultas legales en terreno.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "calbuco",
+      "cochamo",
+      "hualaihue",
+      "llanquihue",
+      "puqueldon",
+      "queilen",
+      "quemchi"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/bus-de-la-justicia-recorrera-en-enero-siete-comunas/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T16:40:04.000Z",
+    "detectado_en": "2026-12-31T16:49:29.784Z",
+    "vigente_desde": "2027-01-05T13:00:00.000Z",
+    "vigente_hasta": "2027-01-15T02:59:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
   }
 ]
