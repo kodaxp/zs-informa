@@ -597,5 +597,37 @@
         "titulo": "Puyehue lanza Plan Verano Seguro 2027 con refuerzo de Carabineros"
       }
     ]
+  },
+  {
+    "id": "d53f3f2783d42ee0",
+    "titulo": "Encuentran en Puerto Montt a joven que era buscado en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt",
+      "osorno"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Futrono",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTXdUazNVVlJZbFdzWVZTNngwbHE5SW1uVGFPalJ6YlY3U1d5eWtLR2dBbkxuMno3T1k4UzJwSWFXV01oYmJMVGRQYWJhRUR5UHVhbEhnYk1FV0kwVDNJRTViamsxeVBfY21SNkdadmxjbzYyakRWU3NBREEtOGIzTG5mUVJXRU90ak9samVidXpmSmJWbi1LWUdtQ1dDLTlfWS0xNzduRWRva3dUTUt4RVBLRGZ2eFB5a3c5YnRkOElPOTlFc0ExT010YTZmQ1BDTVpjcXpR?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T15:00:01.000Z",
+    "detectado_en": "2026-12-31T15:09:18.916Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
