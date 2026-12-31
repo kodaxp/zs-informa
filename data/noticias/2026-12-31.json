@@ -1378,5 +1378,65 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "4b2b962ebd39e9d9",
+    "titulo": "Senapred actualiza alerta por temperaturas de hasta 37 °C en Los Lagos",
+    "resumen": "Senapred actualizó la alerta por altas temperaturas extremas que alcanzarán entre 34 y 37 °C en la Región de Los Lagos durante el inicio de 2027. Las autoridades reforzaron el llamado a prevenir incendios forestales evitando el uso irresponsable del fuego y conductas de riesgo.",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno",
+      "puerto-octay",
+      "purranque",
+      "puyehue",
+      "rio-negro",
+      "san-juan-de-la-costa",
+      "san-pablo",
+      "puerto-montt",
+      "calbuco",
+      "cochamo",
+      "fresia",
+      "frutillar",
+      "los-muermos",
+      "llanquihue",
+      "maullin",
+      "puerto-varas",
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao",
+      "chaiten",
+      "futaleufu",
+      "hualaihue",
+      "palena"
+    ],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/31/calor-extremo-marcara-el-inicio-de-2027-senapred-actualiza-alerta-que-incluye-a-la-region-de-los-lagos/"
+    },
+    "cita_oficial": "Evitar conductas de riesgo durante las celebraciones de fin de año, especialmente el uso irresponsable del fuego, las fogatas mal apagadas",
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T21:28:14.000Z",
+    "detectado_en": "2026-12-31T21:29:59.556Z",
+    "vigente_desde": "2026-12-31T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-0302013c3978a8bb",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]

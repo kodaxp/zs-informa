@@ -2,7 +2,7 @@
   "id": "e-0302013c3978a8bb",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Temperaturas de hasta 37 grados en Puerto Montt y la Región de Los Lagos",
+  "titulo": "Alerta por altas temperaturas de hasta 37 grados en la Región de Los Lagos",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -13,13 +13,41 @@
   ],
   "comunas": [
     "frutillar",
-    "puerto-montt"
+    "puerto-montt",
+    "osorno",
+    "puerto-octay",
+    "purranque",
+    "puyehue",
+    "rio-negro",
+    "san-juan-de-la-costa",
+    "san-pablo",
+    "calbuco",
+    "cochamo",
+    "fresia",
+    "los-muermos",
+    "llanquihue",
+    "maullin",
+    "puerto-varas",
+    "castro",
+    "ancud",
+    "chonchi",
+    "curaco-de-velez",
+    "dalcahue",
+    "puqueldon",
+    "queilen",
+    "quellon",
+    "quemchi",
+    "quinchao",
+    "chaiten",
+    "futaleufu",
+    "hualaihue",
+    "palena"
   ],
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Afecta a la comunidad por altas temperaturas sobre los 30 grados para el fin de año y inicio de 2027. La Municipalidad de Frutillar mantiene salvavidas en playas habilitadas de Frutillar Bajo y Playa Maqui de 12:00 a 20:00 horas. La información fue entregada por la Dirección de Seguridad Pública y Emergencias, SoyChile.cl y Megatiempo.",
-  "cita_oficial": "Respetar las indicaciones de los salvavidas en las playas habilitadas",
+  "resumen_actual": "Senapred actualizó la alerta por temperaturas entre 34 y 37 grados en la región para el inicio de 2027. La Municipalidad de Frutillar mantiene salvavidas en playas habilitadas de 12:00 a 20:00 horas y las autoridades llaman a prevenir incendios forestales. La información fue entregada por Senapred y la Dirección de Seguridad Pública y Emergencias.",
+  "cita_oficial": "Evitar conductas de riesgo durante las celebraciones de fin de año, especialmente el uso irresponsable del fuego, las fogatas mal apagadas",
   "actualizaciones": [
     {
       "hora": "2026-12-30T13:28:01.000Z",
@@ -44,9 +72,17 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa01ET1ZiLXBfYVpoNzhReTVWd19kV0g1NjV1am1KU1FMd3hwaW56d1dRdTUya21PREVtMFdwRnJDRldjY2F3ZUpnRkp2VmlvVXVLTThsbW9EQ0xqWVp1UWxZYjFiZTE1ekpUZThfaGVpcDBEenpzRW1MYTFkMjVkZmJkcjd3WlFTUC16Z016eDQ?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-31T21:28:14.000Z",
+      "texto": "Senapred actualizó la alerta por altas temperaturas extremas que alcanzarán entre 34 y 37 °C en la Región de Los Lagos durante el inicio de 2027. Las autoridades reforzaron el llamado a prevenir incendios forestales evitando el uso irresponsable del fuego y conductas de riesgo.",
+      "fuente": "Soy de Osorno",
+      "url": "https://soydeosorno.cl/2026/12/31/calor-extremo-marcara-el-inicio-de-2027-senapred-actualiza-alerta-que-incluye-a-la-region-de-los-lagos/",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-30T13:28:01.000Z",
-  "actualizado_en": "2026-12-31T14:21:00.000Z",
+  "actualizado_en": "2026-12-31T21:28:14.000Z",
   "fijado": false
 }
