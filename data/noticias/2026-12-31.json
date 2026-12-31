@@ -62,5 +62,68 @@
       "alcance": 5
     },
     "duplicada_de": "28182295dcfeec17"
+  },
+  {
+    "id": "62074deb04858184",
+    "titulo": "Coaniquem llama a evitar uso de fuegos artificiales en Osorno y la región por Año Nuevo",
+    "resumen": "Coaniquem refuerza su campaña para prevenir el uso de fuegos artificiales en Osorno y toda la Región de Los Lagos durante las celebraciones de Año Nuevo, recordando que su comercialización y uso doméstico están prohibidos por ley. Autoridades destacan que en 2025 no se registraron menores de 15 años lesionados por estos artefactos.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/osorno-busca-mantener-a-la-region-de-los-lagos-sin-ninos-lesionados-por-fuegos-artificiales-durante-ano-nuevo/"
+    },
+    "cita_oficial": "NO MÁS FUEGOS ARTIFICIALES",
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T10:58:28.000Z",
+    "detectado_en": "2026-12-31T11:08:50.968Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    }
+  },
+  {
+    "id": "f9ff503d1c272e52",
+    "titulo": "Puerto Varas lanza programa de verano y plan de seguridad",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdm1mOXp4TWZoczZwdENVZldTOGdlR0xzeUptNU9uY0E5QTVVbjdmZ0g2di1VRzhXSC1RSkVSVnFHV1NHWlZ3NjJIYTFuTHgycVJCNXVvTnlablVpb2tVMXJKbDR4aE5PZmtxRXViUUZQTHEzVTBzU0REWWxPNEhoUVlVN2t1SHFFbTN2eFNtd3BNeXgzWnFFWFNacVRyMHl1UzBBNzg0ZDFmRW9tM0V4dktWc09YM2_SAbwBQVVfeXFMTzM0MS1leXhyal8ya0FDeVpqV2dGWmp0VkM3WjlqTWxpYmJISGlrUkx6RFhMZ2lEczRIXzJja1lSYmR3Y2hxT2Fyc0hMWjFRaGJJR3Jfa3JvVm1IXzVxRFpVMU4zTGZFUEx3U1BpcGRKTWh4TUN1czUxdXRBVV9FbXFrVnlXcnVqTm5WVlFhUllOTWJEbk5LX0drNndlOVlrU3dQcEgySVNkcFh1andNMzMxbXBnQTRpLUZfNEc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T09:30:00.000Z",
+    "detectado_en": "2026-12-31T11:08:50.968Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "28182295dcfeec17"
   }
 ]
