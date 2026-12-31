@@ -1091,7 +1091,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "G5noticias",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTTdPdXMzQ3MxOHZNUS1COHBKMjVZSmc0ZXFVcUhmSXNpLXF6S2o3cDRMRkoybVRKczdHT2R5U3YxZG9WbEFXX21oTDhta0M4bzdxcC1naEVtOGhXeW5mWjVXZTJRSkNlUERRQk1Tb2VPVkltdVJQdTBNUUJWSFR2S1NSdk51Z094Q2tjNGdvdERwMDdNMFdXSGNNOTNvZ2hSaFBvUkxBN0MyeGU0WkN5akIyTnZaa2s2U2dJaG9fd2tST1p0M2pTczBmVWFXNmw5bWc?oc=5",
+        "titulo": "Caso Kimün: Tribunal de Puerto Montt dicta veredicto condenatorio"
+      }
+    ]
   },
   {
     "id": "e9c57785d29f171a",
@@ -1893,5 +1902,37 @@
       "urgencia": 2,
       "alcance": 4
     }
+  },
+  {
+    "id": "5be83a8d60f39b47",
+    "titulo": "Caso Kimün: Tribunal de Puerto Montt dicta veredicto condenatorio",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "G5noticias",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTTdPdXMzQ3MxOHZNUS1COHBKMjVZSmc0ZXFVcUhmSXNpLXF6S2o3cDRMRkoybVRKczdHT2R5U3YxZG9WbEFXX21oTDhta0M4bzdxcC1naEVtOGhXeW5mWjVXZTJRSkNlUERRQk1Tb2VPVkltdVJQdTBNUUJWSFR2S1NSdk51Z094Q2tjNGdvdERwMDdNMFdXSGNNOTNvZ2hSaFBvUkxBN0MyeGU0WkN5akIyTnZaa2s2U2dJaG9fd2tST1p0M2pTczBmVWFXNmw5bWc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T00:38:31.000Z",
+    "detectado_en": "2026-12-31T00:47:42.123Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "dc5d81f711838266"
   }
 ]
