@@ -1224,5 +1224,37 @@
       "urgencia": 3,
       "alcance": 4
     }
+  },
+  {
+    "id": "0654c9a13fa68902",
+    "titulo": "Talleres de verano 2027 en Osorno con diversas actividades",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOXJORHVxTllYcWNfMHpZMWN3YS1IT2ZpMU1nMkxhN0ZqeExhWGpQelJZV1RaRzRZenhqNGRXV0w2N21tOUpMSC1GZjRKOXA5WUNxcy1tT2Joc0kxc0UwVC1oS3ZHMFpUa0pKOFdTaWZiOHZIQlJHWE1lSXJwT2ZDNEFuYlpuR0RES3RJSDdjTTRoU0wxX0d2VWFzeUVZbUQ1MVVuV3dRZC1uRk0tcEpiVU1wQlJ6RHYtVTROT0IwbW1ZVngt?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T20:15:14.000Z",
+    "detectado_en": "2026-12-31T20:19:51.157Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 4
+    },
+    "duplicada_de": "6a644a05fb963e85"
   }
 ]
