@@ -2,7 +2,7 @@
   "id": "e-aaf25714c66f9f1e",
   "tipo": "clima",
   "categoria": "clima",
-  "titulo": "Altas temperaturas de hasta 34°C en Osorno hasta el 3 de enero de 2027",
+  "titulo": "Altas temperaturas de hasta 34°C en Osorno del 1 al 3 de enero de 2027",
   "estado": "en_curso",
   "nivel": "medio",
   "historial_nivel": [
@@ -23,7 +23,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "La Delegación Presidencial Provincial y Senapred coordinaron medidas preventivas. Las autoridades llaman a la población a la hidratación, uso de bloqueador solar y a extremar el cuidado frente al riesgo de incendios forestales y en zonas de baño, según informaron los medios.",
+  "resumen_actual": "La Delegación Presidencial Provincial de Osorno y Senapred coordinaron medidas preventivas ante el pronóstico de calor extremo. Las autoridades llaman a la población a la hidratación, el uso de bloqueador solar y a extremar el cuidado frente al riesgo de incendios forestales y en zonas de baño. La información fue coordinada por la Delegación Presidencial Provincial y Senapred.",
   "cita_oficial": "Evitar arrojar colillas en carreteras y caminos",
   "actualizaciones": [
     {
@@ -49,9 +49,25 @@
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcGxma2NPenB5TVFENzRjbWpKSG1DcTJfZnNMUGVicG14bjJpYWU1azZ0WEh1eWQ3UFpsampPMFFnd0toV2N2clRiVm1xNFExZWZmVWFIcHFnbEVjeXBRb0V2RkhnQ3JiRkU4WlBOVTlDaUMydnRoTWE4OE1PeWw3cHo3WUJCcXROSzl3b1dmUVFKUWpORlRtaFpiQzRRaV9Gam5rR21zTEwzVDV2YUxsSmhqdGE1R1RHcjV1QnMwSmluMnRnSk5GTHN0VUlmZWIyYzM1MXdnaVBKb2JmaElWbE51UUdYcWtUQk9WMVVqQWswU3dCeVV6UE9MQVpjZw?oc=5",
       "nivel": "medio",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-31T20:00:29.000Z",
+      "texto": "Temperaturas en Osorno llegarían hasta los 34 grados este fin de semana",
+      "fuente": "El Reporte Diario",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNldydVVibFAzSVctWDhXTTZsMlJRYnlXeHFzbnR2cVR0MUVOdVFrQm5Ua3ZTMGVOeW84MHFGZWZaa2hqQlFSZUEwdnRIUHFGZEQyLV90Y2dmVHRPc1NkbkNvd0wyVlR4ZENUbnFDNkRBMXl0WUVsVU1YZlgtc2FacWl2R1hUbW43VHpnMV93V0pXa3lCS3pMUm9WUVJfV2NlREpjb1BobThBVWRwMEJsZXQ2MGN4YVVWdGhTSzNqdnAxaWdZUXc?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
+      "hora": "2026-12-31T20:15:02.000Z",
+      "texto": "Región de Los Lagos recibirá el 2027 con temperaturas de hasta 34 °C",
+      "fuente": "Diario de Osorno",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV2ZhSjEzdFoyOVRwNE1EdFQ4ajhVWGVuWHpnUFJvdzZUQllQVEFiVVFRUXhocHJXa0Z6aDVMeDVxa0htU0s1TnYyay10S3BmM3lzenhUdVBLOV96RUFYQTdscGN1NWlFS3p4Smp2dlBocnJrcUZHMmRndl9Xa3pINWNyZUx4a0VJVjR5d1FCOWZSZFEzY0JlZDNITWRtMGU5bFJiRmh2X2VQbW9NaWlHN2xtTm1OWlNpVFpUMzBHX0lCQQ?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-31T14:17:12.000Z",
-  "actualizado_en": "2026-12-31T19:52:42.000Z",
+  "actualizado_en": "2026-12-31T20:15:02.000Z",
   "fijado": false
 }

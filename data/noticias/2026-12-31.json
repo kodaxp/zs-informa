@@ -1218,7 +1218,7 @@
     "detectado_en": "2026-12-31T20:09:56.687Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-aaf25714c66f9f1e",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
@@ -1256,5 +1256,34 @@
       "alcance": 4
     },
     "duplicada_de": "6a644a05fb963e85"
+  },
+  {
+    "id": "0927211c6b1f2e9d",
+    "titulo": "Región de Los Lagos recibirá el 2027 con temperaturas de hasta 34 °C",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV2ZhSjEzdFoyOVRwNE1EdFQ4ajhVWGVuWHpnUFJvdzZUQllQVEFiVVFRUXhocHJXa0Z6aDVMeDVxa0htU0s1TnYyay10S3BmM3lzenhUdVBLOV96RUFYQTdscGN1NWlFS3p4Smp2dlBocnJrcUZHMmRndl9Xa3pINWNyZUx4a0VJVjR5d1FCOWZSZFEzY0JlZDNITWRtMGU5bFJiRmh2X2VQbW9NaWlHN2xtTm1OWlNpVFpUMzBHX0lCQQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T20:15:02.000Z",
+    "detectado_en": "2026-12-31T20:30:02.133Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-aaf25714c66f9f1e",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 5
+    }
   }
 ]
