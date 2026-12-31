@@ -405,5 +405,36 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "75dfda157a05e934",
+    "titulo": "Hombre de 62 años muere en incendio en Ancud",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlptQWNyUXVBWmhqWnEwbTJQY19nZk1CZG0xbEMxM0RRSjRMZ2V2VzRzdVBodFpPNWV4UGpvUHpQY1lkbFFHVFE4SVZEZXZ3MnJpekpNcWo4WE9kY0lvVHJJUmo2VTNxSFctUWNzU215M2xKVHZiRVk1YXNoR2M4UzhLSFNndFU1RXhob3pEUnpPWDhFNkxVeERRT0s5aUdPLVFBNQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:31:48.000Z",
+    "detectado_en": "2026-12-31T14:39:16.042Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-4e055b5b6396d7a8",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 1
+    }
   }
 ]

@@ -2,7 +2,7 @@
   "id": "e-4e055b5b6396d7a8",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio consumió una mediagua y cobró la vida de una persona en Ancud",
+  "titulo": "Incendio consumió mediagua y dejó un fallecido en Ancud",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El siniestro afectó a una vivienda de emergencia. El hecho dejó un fallecido. La información fue difundida por el Periódico El Insular.",
+  "resumen_actual": "Una persona de 62 años murió tras el fuego que destruyó una vivienda de emergencia. Personal bomberil y policial trabajó en el lugar de la emergencia. El hecho fue informado por medios locales y digitales.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVXh4TW1XeFFsaEZaLTBva19lSk5CR3FzOTJKOFRwNHo4MUlmTU9pMkdDV3J3R1BKNjRNRXQ5ZWNtSUtSZ1BXYmNvLXJQN1dXUkRhS3FUMnVwcUlmelpwSGZQajM3bkNfS09aR3Y2QzdyVjNUejBRQU5ldWJ1MEUzVnhNRkJIUQ?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2026-12-31T14:31:48.000Z",
+      "texto": "Hombre de 62 años muere en incendio en Ancud",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdlptQWNyUXVBWmhqWnEwbTJQY19nZk1CZG0xbEMxM0RRSjRMZ2V2VzRzdVBodFpPNWV4UGpvUHpQY1lkbFFHVFE4SVZEZXZ3MnJpekpNcWo4WE9kY0lvVHJJUmo2VTNxSFctUWNzU215M2xKVHZiRVk1YXNoR2M4UzhLSFNndFU1RXhob3pEUnpPWDhFNkxVeERRT0s5aUdPLVFBNQ?oc=5",
+      "nivel": "alto",
+      "oficial": false
     }
   ],
   "creado_en": "2026-12-30T20:33:52.000Z",
-  "actualizado_en": "2026-12-31T01:08:09.000Z",
+  "actualizado_en": "2026-12-31T14:31:48.000Z",
   "fijado": true
 }
