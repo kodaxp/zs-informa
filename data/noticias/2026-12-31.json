@@ -374,5 +374,36 @@
       "alcance": 2
     },
     "duplicada_de": "f5cfb51bd34cbaa6"
+  },
+  {
+    "id": "92d17d5ad5b8180e",
+    "titulo": "Pronostican temperaturas de hasta 34°C en Osorno",
+    "resumen": "",
+    "categoria": "clima",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRXFMZjZhV3hvZ1RmVmxSRUtJTTZPTEhkODdPRHhWOG50NEwtT2hMTklVZ3JWMlZ2RFdxMTF2c0tTSGhKMUtFMVE1Z01jQnp0N1h1dXBsNElUdW4zUjRiOVNmX3diN09tQ00tb2JDVTVLajVUVlpObVIwUUI4ZGlEa3c4X0hpOGJHdFJBTUVBUnZld3lLTzQxeDRBSnlsejhZVUNQdmNuLVZ4SFBXVmp6QzlTLWNKN3o0cHlv?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:17:12.000Z",
+    "detectado_en": "2026-12-31T14:29:09.582Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 4
+    }
   }
 ]
