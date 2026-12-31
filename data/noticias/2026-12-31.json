@@ -125,5 +125,34 @@
       "alcance": 2
     },
     "duplicada_de": "28182295dcfeec17"
+  },
+  {
+    "id": "3c8d0e51cfb2aae4",
+    "titulo": "Aprueban aumento del subsidio eléctrico en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVFhZaDI4UVNDVVJWbjZqd0FkaXIxRTVmZDVkbEJYOE1HVjdfZE81MUFTOUhYVFVvQVBTa2NKOXJfaFo1cVFTa0FfY003YmhqbzlCamd5aV9rYWpiTjlxMEd2NkFqZDk1NnBtS2p6RUNuZjhNeVdKWFFmcXEwV2o3bklRUW1DNVNQQUdUS0ZVYU5lN1k5R0o3c1YzbURnX19GX3A1NzdLaEE3Uy1QSThLcWg4b2k3UGtWWXhQT3ZXQzJxM3d5?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T10:58:24.000Z",
+    "detectado_en": "2026-12-31T11:28:53.368Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
