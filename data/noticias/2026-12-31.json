@@ -701,5 +701,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "e59f4aeb1fbf5176",
+    "titulo": "MOP licita reparación de rampa Punta Coronel en el canal de Chacao",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcTBVUko4TGYtaUhhWWtSWk9jYk5UWXYxeEhrOUExT2hZYTF5VS1PMmJsaWN6SDdUOWlFVkc1QWQ0aGFUaWp2WU4wRC1ncHFmOU1HZWJIdnpSdDZjV3RCMXlNQzE2QzlYeFRZc3RoTHJ1UzlkZkJLblRSWmMwRmxsTnVyTTJBLUE5VkdIQlZDcEJfZFNta3RDaF9tNWlQTm96?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T10:01:59.000Z",
+    "detectado_en": "2026-12-31T16:09:22.973Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
