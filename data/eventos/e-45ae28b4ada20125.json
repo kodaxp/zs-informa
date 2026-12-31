@@ -1,0 +1,36 @@
+{
+  "id": "e-45ae28b4ada20125",
+  "tipo": "alerta",
+  "categoria": "servicios",
+  "titulo": "Fin de prohibición de baño en playas Maicolpué Central y Maicolpué Río Sur, San Juan de la Costa",
+  "estado": "finalizado",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2026-12-31T14:42:02.000Z"
+    }
+  ],
+  "comunas": [
+    "san-juan-de-la-costa"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "La Seremi de Salud levantó las medidas sanitarias tras confirmar la ausencia de fragata portuguesa. Las autoridades piden mantener precauciones y evitar contacto con ejemplares en la arena o el mar. La información fue comunicada por Radio Sago.",
+  "cita_oficial": "Evitar el contacto directo con ejemplares de Fragata Portuguesa que eventualmente puedan encontrarse en la arena o el mar, incluso si están muertos",
+  "actualizaciones": [
+    {
+      "hora": "2026-12-31T14:42:02.000Z",
+      "texto": "La Seremi de Salud levantó las medidas sanitarias que prohibían el baño y las actividades recreativas en las playas Maicolpué Central y Maicolpué Río Sur tras confirmar la ausencia de fragata portuguesa. Las autoridades piden mantener precauciones y evitar contacto con ejemplares que puedan encontrarse en la arena o el mar.",
+      "fuente": "Radio Sago",
+      "url": "https://www.radiosago.cl/se-levanta-prohibicion-de-bano-y-actividades-recreativas-en-playas-maicolpue-central-y-rio-sur/",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2026-12-31T14:42:02.000Z",
+  "actualizado_en": "2026-12-31T14:42:02.000Z",
+  "fijado": false,
+  "finalizado_en": "2026-12-31T14:42:02.000Z"
+}

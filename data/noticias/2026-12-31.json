@@ -436,5 +436,125 @@
       "urgencia": 5,
       "alcance": 1
     }
+  },
+  {
+    "id": "7c1883e70e6222da",
+    "titulo": "Provincia de Palena despliega recursos ante eventuales incendios forestales",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "palena"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTnVkUVJubjhoeTdoazBHSXV1YVB3OC1hQi1paXFycUNOLWpFbWZwQmozV1cxM2hrLWJIS0xEYk5nQzE0ZF91WmVmcFNlaVk1Y0VQTHNScks3WjU3d2dUMEFLQU9yelRPWGkya0lmeGRTVnl5ZWZwUk5xRmM5NUJEbTJxZDBlX2NBZzkwNUxUMUpYdFREYXRpYmtVUlM4LVJfUmwtODJkSQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:39:04.000Z",
+    "detectado_en": "2026-12-31T14:49:15.715Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    }
+  },
+  {
+    "id": "45ae28b4ada20125",
+    "titulo": "Levantan prohibición de baño en playas Maicolpué Central y Río Sur",
+    "resumen": "La Seremi de Salud levantó las medidas sanitarias que prohibían el baño y las actividades recreativas en las playas Maicolpué Central y Maicolpué Río Sur tras confirmar la ausencia de fragata portuguesa. Las autoridades piden mantener precauciones y evitar contacto con ejemplares que puedan encontrarse en la arena o el mar.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "san-juan-de-la-costa"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/se-levanta-prohibicion-de-bano-y-actividades-recreativas-en-playas-maicolpue-central-y-rio-sur/"
+    },
+    "cita_oficial": "Evitar el contacto directo con ejemplares de Fragata Portuguesa que eventualmente puedan encontrarse en la arena o el mar, incluso si están muertos",
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:42:02.000Z",
+    "detectado_en": "2026-12-31T14:49:15.715Z",
+    "vigente_desde": "2026-12-30T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-45ae28b4ada20125",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "04ae21c7eca801d1",
+    "titulo": "Conoce los puntos de pago de la Tarjeta Fiso en la Región de Los Lagos",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario De Puerto Montt",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHRocDR5Z1ZaWU05N2ZaOVdwenU5djBQNU5GUjBZT1dkMzBLdVlnZXRvTVRmSlI3V0ZuVjY5ZnVQZURTWE1zTUszOHBXT01Oc2hrdnAwYWpzUTVXTnZtM19SODlubUJvNFpLLUdfd0VVQjV5eDNXaDlleU4wanlDekhjNmF6OHc1WUxhclpEU3JZSVlFelRTUk1yMWc3aVAyQ0M3R3daM3lxOEEyQ2s2N1pjcnQ5V09jNHBzX09FQ0xxY1BfQjhpdXljTEU?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:42:00.000Z",
+    "detectado_en": "2026-12-31T14:49:15.715Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "6d0e6feb15c59163",
+    "titulo": "Organizaciones de Chiloé impugnan en Valdivia proyecto eléctrico de Saesa",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUDZIbHZ5LWYxQTg2eTBRVmxfNm1UaTVwQnRRcWcwbVpiWWdLTWM2b2tHdFNjYk4tRjlUVGtXbkt2MnJ2S2pSU0NEeUItNnFKUk9hM1RmMFQ3TVpmNFA0ZlZfTlVha3BQUmtHeGdiZVRJcVhLUlEyeG12U0JlWEROUGJicE9ZLVV6R0NfZ3BqVWxFWDkta3VVV0V5NUZXUGM4b2xCRmlNZ3doUUpNZ0tZUGMyVEthZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T14:36:15.000Z",
+    "detectado_en": "2026-12-31T14:49:15.715Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 4
+    }
   }
 ]
