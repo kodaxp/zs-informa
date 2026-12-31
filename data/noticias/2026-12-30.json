@@ -1965,5 +1965,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "a100624f513f0936",
+    "titulo": "Óptica Popular de Castro comienza a fabricar lentes",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "castro"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVZyb3FXM3pfSU9kOWRjcDE1MXFld3Y1SHdNX0dZV2lxS2x4Z2xtaWdLTTZOaXJZYmdod1ZDbTg3UUc1bXZlNE5sNURCQ1FteTJMX0tJNXJhWVFEVEMyNTlPMkhHdGk3bndDMFg5amwwaHhEVUFUZVU5dlRPLUNfMGFOTjRhd0QwM05idUgxM0VmRmVIUXFvNFJzWUpXNkNwWkRzSg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-30T18:59:04.000Z",
+    "detectado_en": "2026-12-31T02:27:54.141Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
