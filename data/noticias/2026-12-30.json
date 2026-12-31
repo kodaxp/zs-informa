@@ -1963,7 +1963,16 @@
       "urgencia": 1,
       "alcance": 4
     },
-    "duplicada_de": "dc5d81f711838266"
+    "duplicada_de": "dc5d81f711838266",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Publimicro",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVEw2RVNRaWl4SWxzV1BpUE14QVZyWUhWeDA1VW5WaE4tZVFia2ZLZlV1N3dXMk84S09lRllRSER6YjFVNXVhcU1zTUZEcTZ1WVo4Z1RDbFM3RF9hdVdPbnkyUUF5OXJmOExqdV9odF9nR25EcFowOG9WZE1fX2VLTGh3dmZKUnk2VVBpcXBON2pRbk9EVzBra2NZeV9NVVpCSWl6TFY5UVV2NnR4UnJvS18zTkZZUQ?oc=5",
+        "titulo": "Caso Convenios: tribunal declara culpables a cuatro acusados por arista Kimün en Puerto Montt"
+      }
+    ]
   },
   {
     "id": "ee7a39b30192127f",
