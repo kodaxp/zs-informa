@@ -1051,5 +1051,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "23fcf919345256aa",
+    "titulo": "Adulto y dos menores a la deriva en playa Venado, Puerto Varas",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-varas"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHBxQ2t2blRvNmJ6dFhyRkpGbWNmMEJMdC1xUUZQbnZQYzFMZDhLUDdHbFp2LU1NQjQ1VFFMeTk2eWwyTjE1akxKSlJQYm1DdnNvdmZlMDRyV1RtbVRWbm9kc2tORHJrNlR3ek81S2Uya2lLVHgzMDBNR2RxYWwyUTlyWVVMS0pLUGktMl9OR2pOYWI3cFkwRlF5WWZZSUp6ZGc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T18:29:02.000Z",
+    "detectado_en": "2026-12-31T18:39:36.909Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
