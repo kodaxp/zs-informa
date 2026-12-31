@@ -1285,5 +1285,36 @@
       "urgencia": 4,
       "alcance": 5
     }
+  },
+  {
+    "id": "9827b63e910681a8",
+    "titulo": "Expo Jardín y Campo 2027 se realizará en el Parque Chuyaca de Osorno del 7 al 10 de enero",
+    "resumen": "La feria gratuita reunirá viveristas, artesanos y emprendedores en el Parque Chuyaca de Osorno del 7 al 10 de enero. El público podrá visitar los stands de 09:00 a 20:00 horas, disfrutando de muestras de aves, juegos infantiles, patio de comidas y demostraciones en vivo. La actividad cuenta con el auspicio de la Municipalidad de Osorno.",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2026/12/31/expo-jardin-y-campo-2027-se-realizara-en-el-parque-chuyaca-de-osorno-con-entrada-gratuita/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T20:39:44.000Z",
+    "detectado_en": "2026-12-31T20:39:51.646Z",
+    "vigente_desde": "2027-01-07T12:00:00.000Z",
+    "vigente_hasta": "2027-01-10T23:00:00.000Z",
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 3
+    }
   }
 ]
