@@ -989,5 +989,36 @@
       "urgencia": 4,
       "alcance": 4
     }
+  },
+  {
+    "id": "367c8c4aad53b8a3",
+    "titulo": "Cortes de luz en Puerto Montt los días 4, 5 y 6 de enero de 2027",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Repuertero",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdkt0Nkg5a1lMalB4b2tpcjg5UVprLS1yQnNtMXFBSEZEazZPNFdfbWZMZS1vdHU0b08tel9UYjNyWVpGNWg4VjM2dzhDSjl4ZDJMelhSU3BjdWlsOXZlZnF3TFZGSm9naWQyYzBsblZ0VXRWcFdkMU5PbjF3WFBfckFYeVRlSUtOaUJDN1RXQUFVcFpDWDdENUMxM1l4OVIxQnJ5dmx1enZoUWZCNEJSQWNQX2x5NVJhVGZVTVJjLUppREpy?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T17:19:59.000Z",
+    "detectado_en": "2026-12-31T17:29:30.562Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-367c8c4aad53b8a3",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
