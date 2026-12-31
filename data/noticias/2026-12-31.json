@@ -1020,5 +1020,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "09087e8ccb5ceea4",
+    "titulo": "Corte de luz en Osorno el 6 de enero de 2027 por 6 horas",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.elvacanudo.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNmcxN25YanNicV94dGd3ZUhMMmxqb1p3T0ZaaEVxcFZWZkwwejYwa3lVLWhjRW81RkRIekctZGFFaFdfenhUMlFuMnNDZU9NcFdlRlJJTThYT2RGdjE2NWNxejA0Z2FXLThaYndhX2sxTVAwWExGM0tzN19OU19lOVJob01BNU8zRktPYTkxMXVzNTdvN1dseXVNLXhxV0xDNWJvcnhpTWoyVUV4X1E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T17:44:32.000Z",
+    "detectado_en": "2026-12-31T17:49:35.365Z",
+    "vigente_desde": "2027-01-06T03:00:00.000Z",
+    "vigente_hasta": "2027-01-07T02:59:00.000Z",
+    "evento_id": "e-09087e8ccb5ceea4",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
