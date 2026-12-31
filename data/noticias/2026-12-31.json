@@ -925,7 +925,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "24Horas",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMWRQLUNkOTdxaHJUekNJemNhZ0hpajVYYXZFLWRoX210SkZmbGtoNWFoSzV6UDRxODV1b1VPdWZ4NVFGR3lMYzk1TWtfbjBtc2dSOXdWVE5zUDltSW9OSmlEUDQyRW1DcTZZYmhrVkQ4dEppZ281X1J1MkhSUWhhWHNxOVVFWkZiblB0LVNCekc5UG1KNUgzNk9VbnZjNndNR01Cd0ZvMNIBrAFBVV95cUxNQlpJWlk2eVNDMUtlT28xWldEZGRrRUFoc05hcElrN2dUejNpazZQenhybmdKSmI3R2g3WU5tTllmelZsYXVUcnc1VGhIUXdSQ01hWHdMeVUwX2dlRE40ZTBMZ2NMUGRZN09LNnhBSURQMEtsazhxMTBZQ0M5R1BIbUVjWTl5OWVyVWhCQ3lRd05jVEFhbmVzQmI0RUVlRUZ1Qy1ISkxGVG4tMTJv?oc=5",
+        "titulo": "Suben a 15 los sectores con prohibición de baño por fragata portuguesa en Chiloé"
+      }
+    ]
   },
   {
     "id": "374557cd752c83cf",
