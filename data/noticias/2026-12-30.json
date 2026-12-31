@@ -59,7 +59,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2026/12/autoridad-sanitaria-confirma-que-agua-de-apr-la-vara-esta-apta-para-el-consumo-humano/",
+        "titulo": "Autoridad Sanitaria confirma que agua de APR La Vara está apta para el consumo humano"
+      }
+    ]
   },
   {
     "id": "a7488ab7cc70562c",
@@ -923,7 +932,8 @@
     "puntajes": {
       "urgencia": 2,
       "alcance": 4
-    }
+    },
+    "duplicada_de": "b8548b867da0fcce"
   },
   {
     "id": "f8744910dc2bfc63",

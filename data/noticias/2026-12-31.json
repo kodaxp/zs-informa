@@ -669,7 +669,16 @@
       "urgencia": 3,
       "alcance": 5
     },
-    "duplicada_de": "bf9c150b027eeda0"
+    "duplicada_de": "bf9c150b027eeda0",
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal 9 Bío Bío Televisión",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNX3dnUkZXazR1bVotMlJNXzBiT3dVRDJUX0dNOHktOWNEdm1NVU1BM183cUhDN1RROWcwM3llZ1pCdThGTTdrTGRkakhtSVNaVkJrU0xqS1FnYkpMLWJLbWNSRkFycmRDUXpRdnB4LXpsaTdDVFNOOHNoYUY2enhvMF9wcmNVSjdTNlVRbGN3aFpYMTl2MW8yN18xbERiWHpWY3NIVkxQR1kwQ0JVZG5Ba2RsZXdib1dNWEtnRnpwYUxtMkY3LVcxWWZOZzNxaklsMUxzTFF1Z2VIcWs?oc=5",
+        "titulo": "Chiloé se prepara para el eclipse solar del próximo año con entrega de lentes y llegada de turistas"
+      }
+    ]
   },
   {
     "id": "9be569c83c586909",
@@ -732,5 +741,45 @@
       "urgencia": 3,
       "alcance": 3
     }
+  },
+  {
+    "id": "b8548b867da0fcce",
+    "titulo": "Inician licitación para la construcción del Parque Metropolitano en Puerto Montt",
+    "resumen": "Inicia el proceso de licitación para la construcción del Parque Metropolitano Sebastián Piñera en Puerto Montt. El proyecto urbano considera una inversión superior a los 20 mil millones de pesos financiados por el Minvu y el Gobierno Regional de Los Lagos. Lo informó la Municipalidad de Puerto Montt.",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2026/12/municipalidad-celebra-inicio-de-licitacion-del-parque-metropolitano-sebastian-pinera/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2026-12-31T16:20:29.000Z",
+    "detectado_en": "2026-12-31T16:29:28.761Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Paislobo Prensa",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PT0dnTnZFM19BWmdJQzlsT3gwZU5BTk9YZmJ5THFhYUVyMVFfdkpZTThXM3VTVDVicjFaekpmVDlhNzNyM2FQd1BhTHdDTzdZcHBnRUYwRlY3cXMwTXB0a180cEV6bFRSQXRoQ1VWUnFyemFHeUZ4d3M3QnRndw?oc=5",
+        "titulo": "MINVU abre licitación para el Parque Metropolitano de Puerto Montt"
+      }
+    ]
   }
 ]
