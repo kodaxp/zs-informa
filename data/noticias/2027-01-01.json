@@ -163,5 +163,36 @@
       "alcance": 4
     },
     "duplicada_de": "b8548b867da0fcce"
+  },
+  {
+    "id": "ddcfa4eedeb60820",
+    "titulo": "Continúa la búsqueda de Cristóbal Alexis Arcos Pacheco en el río Rahue, Osorno",
+    "resumen": "La Fiscalía y la PDI mantienen el operativo de rastreo de Cristóbal Alexis Arcos Pacheco, de 22 años, desaparecido desde el 10 de diciembre de 2026. Las labores se concentran en el río Rahue y sus riberas, a la espera de autorización para sumar al Ejército. Se solicita entregar antecedentes a la PDI al 134 o a Carabineros al 133.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/operativo-en-osorno-mantiene-rastreo-y-espera-autorizacion-para-sumar-al-ejercito/"
+    },
+    "cita_oficial": "Entregar antecedentes a la PDI, al 134, o a Carabineros, al 133",
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T16:52:59.000Z",
+    "detectado_en": "2027-01-01T17:00:58.272Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
