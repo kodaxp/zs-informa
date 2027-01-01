@@ -2,7 +2,7 @@
   "id": "e-cc8069e63a0437a1",
   "tipo": "incendio",
   "categoria": "emergencias",
-  "titulo": "Incendio consume cuatro casas en Villa Esperanza en Puerto Montt",
+  "titulo": "Incendio consume cuatro casas en Villa Esperanza, Puerto Montt",
   "estado": "en_curso",
   "nivel": "alto",
   "historial_nivel": [
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Incendio consume cuatro casas en Villa Esperanza en Puerto Montt",
+  "resumen_actual": "El siniestro afecta a cuatro viviendas en el sector de Villa Esperanza en Puerto Montt. Personal de bomberos trabaja en el lugar para controlar las llamas. La información fue difundida por medios locales.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -25,7 +25,7 @@
       "texto": "Incendio afecta tres inmuebles en Puerto Montt",
       "fuente": "Paislobo Prensa",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90a1A2M2JlSkdHNm1jSk1FdkNUUHgtSGdva2E1V3hMRHktYk1UMDBuZnpwVWo3VFdOTndtMmFBbnJ6NEpiR3lTbDIxNkdnNERhZUwyUkpVczc3VFNLN2s4NmhUNDU4UU52T0NlRVRQa2tuV1J1MmdJbFpB?oc=5",
-      "nivel": "medio",
+      "nivel": "alto",
       "oficial": false
     },
     {

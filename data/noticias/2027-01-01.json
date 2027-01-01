@@ -511,7 +511,7 @@
     "titulo": "Incendio afecta tres inmuebles en Puerto Montt",
     "resumen": "",
     "categoria": "emergencias",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "puerto-montt"
     ],
@@ -531,8 +531,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-cc8069e63a0437a1",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
