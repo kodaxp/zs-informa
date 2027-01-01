@@ -412,5 +412,67 @@
       "alcance": 2
     },
     "duplicada_de": "5105334f1f8a1208"
+  },
+  {
+    "id": "cc8069e63a0437a1",
+    "titulo": "Incendio consume cuatro casas en Villa Esperanza en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbklFQTh4VUlQZkVkYTVyY0ctVkhKT1M3YndfYWVUVzJobFZQOWZpYTB4WkJleEU5M0JYYlNpU0MyOUhhdHcxMGlHUkM0ZE9RRDVXeTQ5MkVyQnB1ekx1clVaSEVFNE1pMXVWLWFqcjI3Vy1rLU1FT0ItZU4xdmF4NzVuT25aTjdFbzBsT0pyQXpCamdlVXJnTm5iamlWSmktWjJFNg?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T20:39:24.000Z",
+    "detectado_en": "2027-01-01T20:46:26.943Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cc8069e63a0437a1",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "13b8b253717f0583",
+    "titulo": "Bomberos de Río Negro suspende llenado de piscinas y transporte de agua",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "rio-negro"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZHVHbjhKSFd3S2tiMGVpem5MQ05OV05hR3lRN0k5ZGZPSGU4VEZINXZIQkwxVm1FLTJpQmpwZmdBMF9KQm91WXdrNk5nUm9aZzliQVBPNFZkT1BWUzVndndWZ1cwamU1V01uNnc1UnVPTDFNcGV2UFJMNG9OSllKWTFZNDV5cm1lYnc?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T20:44:04.000Z",
+    "detectado_en": "2027-01-01T20:46:26.943Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]

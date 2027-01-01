@@ -1,0 +1,35 @@
+{
+  "id": "e-cc8069e63a0437a1",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio consume cuatro casas en Villa Esperanza en Puerto Montt",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2027-01-01T20:39:24.000Z"
+    }
+  ],
+  "comunas": [
+    "puerto-montt"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Incendio consume cuatro casas en Villa Esperanza en Puerto Montt",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2027-01-01T20:39:24.000Z",
+      "texto": "Incendio consume cuatro casas en Villa Esperanza en Puerto Montt",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbklFQTh4VUlQZkVkYTVyY0ctVkhKT1M3YndfYWVUVzJobFZQOWZpYTB4WkJleEU5M0JYYlNpU0MyOUhhdHcxMGlHUkM0ZE9RRDVXeTQ5MkVyQnB1ekx1clVaSEVFNE1pMXVWLWFqcjI3Vy1rLU1FT0ItZU4xdmF4NzVuT25aTjdFbzBsT0pyQXpCamdlVXJnTm5iamlWSmktWjJFNg?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2027-01-01T20:39:24.000Z",
+  "actualizado_en": "2027-01-01T20:39:24.000Z",
+  "fijado": true
+}
