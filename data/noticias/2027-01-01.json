@@ -474,5 +474,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "bce595116c0f238a",
+    "titulo": "Bomberos llamó al autocuidado tras muerte de turista en Cochamó",
+    "resumen": "Un turista falleció tras sufrir una inmersión en el sector del puente Río Grande en el río Puelo, Cochamó. El Cuerpo de Bomberos llamó a la responsabilidad y al autocuidado debido a la profundidad y las corrientes de los ríos de la zona. El procedimiento quedó a cargo de la Armada a la espera de instrucciones de la Fiscalía.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "cochamo"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/bomberos-llamo-al-autocuidado-tras-muerte-de-turista-en-cochamo/"
+    },
+    "cita_oficial": "La responsabilidad y al autocuidado de quienes visitan la comuna",
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T20:53:23.000Z",
+    "detectado_en": "2027-01-01T20:56:31.935Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-bce595116c0f238a",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
