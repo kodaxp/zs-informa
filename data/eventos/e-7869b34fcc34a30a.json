@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Incendio en centro de Osorno obliga a evacuar edificio",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-31T20:04:28.000Z",
   "actualizado_en": "2026-12-31T20:04:28.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2027-01-01T20:06:57.026Z"
 }

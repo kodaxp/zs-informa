@@ -1,0 +1,35 @@
+{
+  "id": "e-02e3194a489fe7fd",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio en Dalcahue por bengala",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2027-01-01T19:49:21.000Z"
+    }
+  ],
+  "comunas": [
+    "dalcahue"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El fuego en la comuna se habría originado por el uso de este elemento pirotécnico. La información fue difundida por SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2027-01-01T19:49:21.000Z",
+      "texto": "Incendio en Dalcahue habría sido originado por una bengala",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQTI0Y29kTGJQdDNWRUZPX0xkMDlYZmNhb0Z3aWU3YVBVR0xDOF9aOGIxOUNRczk1T2NCQ0l4aXlUMXJUb0IwaHNDZFZSSzVMclRvS0t0ekVkMVNIa3ZsQlp4bXRlTldGTkFPYlFzcVVkMENjNG90OTE4S0VmckpHX0NyU0NuQzJweUVNeFp2dTRpUQ?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2027-01-01T19:49:21.000Z",
+  "actualizado_en": "2027-01-01T19:49:21.000Z",
+  "fijado": true
+}
