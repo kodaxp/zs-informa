@@ -779,6 +779,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PT0dnTnZFM19BWmdJQzlsT3gwZU5BTk9YZmJ5THFhYUVyMVFfdkpZTThXM3VTVDVicjFaekpmVDlhNzNyM2FQd1BhTHdDTzdZcHBnRUYwRlY3cXMwTXB0a180cEV6bFRSQXRoQ1VWUnFyemFHeUZ4d3M3QnRndw?oc=5",
         "titulo": "MINVU abre licitación para el Parque Metropolitano de Puerto Montt"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkFIZ3JlQzliUkQtYTdISHlJOUk2QzY4M0lJaTBIcl9yRlhKUExLTXA2RmRRS0VVVHAyVGUtdzVnalE2VC1YLTcyTUhYazE4cXJZc1RwVDNQbGNBNFlRVUs2MmVzajNkRjM2Y0k0NU53ZTVvOHVLRkNJMFZfV1VfNkc2c1RCckE0SGhpYXRheVVraTNnUTdYV3R4SzlJS1NzcmtIZDZrNA?oc=5",
+        "titulo": "Licitan Parque Metropolitano de Puerto Montt por más de $20 mil millones"
       }
     ]
   },

@@ -131,5 +131,37 @@
       "alcance": 2
     },
     "duplicada_de": "5105334f1f8a1208"
+  },
+  {
+    "id": "a242598e495251b5",
+    "titulo": "Licitan Parque Metropolitano de Puerto Montt por más de $20 mil millones",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQkFIZ3JlQzliUkQtYTdISHlJOUk2QzY4M0lJaTBIcl9yRlhKUExLTXA2RmRRS0VVVHAyVGUtdzVnalE2VC1YLTcyTUhYazE4cXJZc1RwVDNQbGNBNFlRVUs2MmVzajNkRjM2Y0k0NU53ZTVvOHVLRkNJMFZfV1VfNkc2c1RCckE0SGhpYXRheVVraTNnUTdYV3R4SzlJS1NzcmtIZDZrNA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T16:03:15.000Z",
+    "detectado_en": "2027-01-01T16:20:57.646Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 4
+    },
+    "duplicada_de": "b8548b867da0fcce"
   }
 ]
