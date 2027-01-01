@@ -1,0 +1,31 @@
+[
+  {
+    "id": "b5ed3779408b9620",
+    "titulo": "Autoridades inician controles de alcotest y narcotest por fin de año en Los Lagos",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "El Heraldo Austral",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQREsyZkItQ2Q0MVlTeUNrMml3OUJMelNTYlg2ei11VGhiZ1ppaVBmZzE5bklQMVo3Rm5EVlRJS1A3SWNhZEh2Zi1FWlh4U1J3UnZldjl1cGlxWGttcWNGT2VDSnJRVzd6TnNpeHdjbHRvNzRFaU5NWE1uNkdZYnNrd2hKQS1SOEhrN0lsN0FFS3FsMUpBU2Vrd3NVMUFjNFlGMHRuYWh3QThURV91NzhoMXZOaU5KellCN0p6TDVSdW9hUzhhdXJTbG9qZlPSAcwBQVVfeXFMUERLMmZCLUNkNDFZU3lDazJpdzlCTHpTU2JYNnotdVRoYmdaaWlQZmcxOW5JUDFaN0ZuRFZUSUtQN0ljYWRIdmYtRVpYeFNSd1J2ZXY5dXBpcVhrbXFjRk9lQ0pyUVc3ek5zaXh3Y2x0bzc0RWlOTVhNbjZHWWJza3doSkEtUjhIazdJbDdBRUtxbDFKQVNla3dzVTFBYzRZRjB0bmFod0E4VEVfdTc4aDF2TmlOSnpZQjdKekw1UnVvYVM4YXVyU2xvamZT?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T01:33:53.000Z",
+    "detectado_en": "2027-01-01T02:59:26.007Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 5
+    }
+  }
+]
