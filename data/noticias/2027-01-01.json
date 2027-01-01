@@ -318,5 +318,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "996b2f51b97e2fa1",
+    "titulo": "Una casa destruida y otra con daños dejó incendio en Hualaihué",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "hualaihue"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "www.soy-chile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVGhrX2xHck14a0pfV3lNbUpUTTRyU1BGTENsVG9ZU1JNSjgweEpoMFJWMm0zTG5HejJleFNRc3prNk44RFh0OExEd0E2SW5MZ0VBeGRhdlV3enRXd1BQbkZLenRsUG80VExnWnZ2VHNyZWpqNGhwZ1RLdlBOSGU3clQzN0hTLThoQ2szZG1HNnlIeXAtZEdwUmx0NUdBQnZFM2RwdkVrdw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T18:48:34.000Z",
+    "detectado_en": "2027-01-01T19:26:11.809Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-b26b60bbcccf4381",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
