@@ -74,7 +74,7 @@
     "titulo": "Bengala habría provocado incendio de matorrales en Maullín",
     "resumen": "",
     "categoria": "emergencias",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "maullin"
     ],
@@ -94,11 +94,42 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-e5c0d3d6d3678aa5",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "229ed6f8248eed92",
+    "titulo": "Fiscalía espera sumar al Ejército al rastreo de Cristóbal Arcos en Osorno",
+    "resumen": "",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYkdvUThkOUtNODlZRHpYdDRDTi1KMGRhVDdfa3poSDctWGdDSjNjNnpsVDdoUTRxSlhIWUFuVlFfc3RzUXR0cUZEdEs3TE9nbUlJd2U3aGU3UVM2Yk85aC1QSlotSVlpa2ZvcTZtd3BNZDA4aTFFZUE4UU10aXpBRWxTYUtieDI1YU14bDFZaXV3SmVtOXVpWm9kcjV4Zw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T14:53:13.000Z",
+    "detectado_en": "2027-01-01T15:01:08.746Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "5105334f1f8a1208"
   }
 ]

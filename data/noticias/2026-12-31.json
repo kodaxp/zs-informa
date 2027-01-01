@@ -1468,7 +1468,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "MiradaSurTV",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYkdvUThkOUtNODlZRHpYdDRDTi1KMGRhVDdfa3poSDctWGdDSjNjNnpsVDdoUTRxSlhIWUFuVlFfc3RzUXR0cUZEdEs3TE9nbUlJd2U3aGU3UVM2Yk85aC1QSlotSVlpa2ZvcTZtd3BNZDA4aTFFZUE4UU10aXpBRWxTYUtieDI1YU14bDFZaXV3SmVtOXVpWm9kcjV4Zw?oc=5",
+        "titulo": "Fiscalía espera sumar al Ejército al rastreo de Cristóbal Arcos en Osorno"
+      }
+    ]
   },
   {
     "id": "65c99f0f47b90d5c",
