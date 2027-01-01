@@ -3,7 +3,7 @@
   "tipo": "corte_luz",
   "categoria": "servicios",
   "titulo": "Corte de luz en Puerto Montt los días 4, 5 y 6 de enero de 2027",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -31,5 +31,6 @@
   ],
   "creado_en": "2026-12-31T17:19:59.000Z",
   "actualizado_en": "2026-12-31T17:19:59.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2027-01-01T17:21:23.358Z"
 }

@@ -483,7 +483,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Canal ViaX",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVVGZVdTcmVuclFtSlhyX2Y2T2Q4OEw2SURGNWFNNUI0d2wwRXhlSmRWdnJmdGJPeF9PeTV4b0NSMzk5MGRxNUhsWmo3SGZEY21ZU1pKZjlscTJnYVJYOVpfLS1taGg2d0JLQTUzT2hNQnNtZTYtU1QwODdCbzdjXzdVLVZPSDJIaE41MHYwdkFSTzlfS2xkRm1GMFg1RzZtWnJwc2Fkb3Utd1ZqOGhjcVpiRFRRTkdBa2c1bnFtWFkxMWs5dTVVYjZCWlNjNTQ?oc=5",
+        "titulo": "Tornado en Puerto Montt: el Ejército se suma a la reparación y el balance sube a 81 viviendas afectadas"
+      }
+    ]
   },
   {
     "id": "18eef7a3c6850256",
