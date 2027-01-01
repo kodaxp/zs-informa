@@ -1,0 +1,35 @@
+{
+  "id": "e-b26b60bbcccf4381",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Incendio en Hornopirén, Hualaihué",
+  "estado": "en_curso",
+  "nivel": "alto",
+  "historial_nivel": [
+    {
+      "nivel": "alto",
+      "desde": "2027-01-01T18:23:18.000Z"
+    }
+  ],
+  "comunas": [
+    "hualaihue"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "El siniestro deja una casa destruida y otra con daños en la zona. La emergencia fue informada por SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2027-01-01T18:23:18.000Z",
+      "texto": "Incendio deja una casa destruida y otra con daños en Hornopirén, Hualaihué",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXRKQTRNZ1RHR2w3bUE2RE1xaXYyamNoc1ZfU3hicW9WM0R6TEY3OHZDRU45NmJFenRObE9McmVycEJBVUcyMVRlb0lJNWVwcXQ4cWhSV1JWd0FvbUtGVEQyYzVITHdteFNaXzBtNGpZSlJJdVl5dXZkVEtqdzJUX2Y4SEJPMjdqRER0WDdha1hsRUhLUlFzV2JtNDNKNmVmX3pOQjJn?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2027-01-01T18:23:18.000Z",
+  "actualizado_en": "2027-01-01T18:23:18.000Z",
+  "fijado": true
+}

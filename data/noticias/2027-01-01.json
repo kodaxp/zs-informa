@@ -225,5 +225,36 @@
       "urgencia": 4,
       "alcance": 2
     }
+  },
+  {
+    "id": "b26b60bbcccf4381",
+    "titulo": "Incendio deja una casa destruida y otra con daños en Hornopirén, Hualaihué",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "hualaihue"
+    ],
+    "provincia": "palena",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXRKQTRNZ1RHR2w3bUE2RE1xaXYyamNoc1ZfU3hicW9WM0R6TEY3OHZDRU45NmJFenRObE9McmVycEJBVUcyMVRlb0lJNWVwcXQ4cWhSV1JWd0FvbUtGVEQyYzVITHdteFNaXzBtNGpZSlJJdVl5dXZkVEtqdzJUX2Y4SEJPMjdqRER0WDdha1hsRUhLUlFzV2JtNDNKNmVmX3pOQjJn?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T18:23:18.000Z",
+    "detectado_en": "2027-01-01T18:26:10.593Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-b26b60bbcccf4381",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
