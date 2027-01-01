@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Incendio consumió mediagua y dejó un fallecido en Ancud",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -47,5 +47,6 @@
   ],
   "creado_en": "2026-12-30T20:33:52.000Z",
   "actualizado_en": "2026-12-31T14:31:48.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2027-01-01T14:40:56.020Z"
 }
