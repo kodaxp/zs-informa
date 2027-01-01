@@ -380,5 +380,37 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "0e68ebbd10c89b0b",
+    "titulo": "Evalúan sumar al Ejército en búsqueda de Cristóbal Arcos en Osorno",
+    "resumen": "A 22 días de la desaparición de Cristóbal Alexis Arcos Pacheco en Osorno, autoridades evalúan la incorporación de personal del Ejército a los rastreos. Las labores se concentran en el río Rahue con participación de equipos especializados, drones y buzos. Lo informó Radio Sago.",
+    "categoria": "seguridad",
+    "nivel": "medio",
+    "comunas": [
+      "osorno"
+    ],
+    "provincia": "osorno",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Radio Sago",
+      "tipo": "medio",
+      "url": "https://www.radiosago.cl/a-22-dias-de-su-desaparicion-ejercito-podria-sumarse-a-busqueda-de-cristobal-arcos-en-osorno/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T20:15:00.000Z",
+    "detectado_en": "2027-01-01T20:26:25.765Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "duplicada_de": "5105334f1f8a1208"
   }
 ]

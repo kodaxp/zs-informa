@@ -1457,8 +1457,8 @@
   },
   {
     "id": "5105334f1f8a1208",
-    "titulo": "Fiscalía pide sumar al Ejército en búsqueda de joven en Osorno",
-    "resumen": "",
+    "titulo": "Fiscalía pide sumar al Ejército en búsqueda en Osorno",
+    "resumen": "A 22 días de la desaparición de Cristóbal Alexis Arcos Pacheco en Osorno, autoridades evalúan la incorporación de personal militar. Las labores de rastreo se concentran en el río Rahue con equipos especializados, drones y buzos. Lo informó Radio Sago.",
     "categoria": "seguridad",
     "nivel": "medio",
     "comunas": [
@@ -1492,6 +1492,13 @@
         "tipo": "medio",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYkdvUThkOUtNODlZRHpYdDRDTi1KMGRhVDdfa3poSDctWGdDSjNjNnpsVDdoUTRxSlhIWUFuVlFfc3RzUXR0cUZEdEs3TE9nbUlJd2U3aGU3UVM2Yk85aC1QSlotSVlpa2ZvcTZtd3BNZDA4aTFFZUE4UU10aXpBRWxTYUtieDI1YU14bDFZaXV3SmVtOXVpWm9kcjV4Zw?oc=5",
         "titulo": "Fiscalía espera sumar al Ejército al rastreo de Cristóbal Arcos en Osorno"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/a-22-dias-de-su-desaparicion-ejercito-podria-sumarse-a-busqueda-de-cristobal-arcos-en-osorno/",
+        "titulo": "Evalúan sumar al Ejército en búsqueda de Cristóbal Arcos en Osorno"
       }
     ]
   },
