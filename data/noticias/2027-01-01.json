@@ -194,5 +194,36 @@
       "urgencia": 3,
       "alcance": 2
     }
+  },
+  {
+    "id": "be2c77a61a01363c",
+    "titulo": "Colisión entre dos vehículos en la Carretera Austral en Puerto Montt",
+    "resumen": "Una colisión entre dos vehículos menores en el kilómetro 27 de la Carretera Austral, sector Metri en Puerto Montt, dejó dos personas lesionadas durante la mañana de este viernes 1 de enero de 2027. Una de las personas fue trasladada al Hospital Regional de Puerto Montt tras recibir atención de equipos de Bomberos.",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "El Calbucano",
+      "tipo": "medio",
+      "url": "https://www.elcalbucano.cl/2027/01/colision-entre-dos-vehiculos-en-la-carretera-austral/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T18:07:24.000Z",
+    "detectado_en": "2027-01-01T18:16:09.169Z",
+    "vigente_desde": "2027-01-01T11:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": "e-be2c77a61a01363c",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 4,
+      "alcance": 2
+    }
   }
 ]
