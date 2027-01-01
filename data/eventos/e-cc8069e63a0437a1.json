@@ -21,6 +21,14 @@
   "cita_oficial": null,
   "actualizaciones": [
     {
+      "hora": "2027-01-01T20:15:00.000Z",
+      "texto": "Incendio afecta tres inmuebles en Puerto Montt",
+      "fuente": "Paislobo Prensa",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90a1A2M2JlSkdHNm1jSk1FdkNUUHgtSGdva2E1V3hMRHktYk1UMDBuZnpwVWo3VFdOTndtMmFBbnJ6NEpiR3lTbDIxNkdnNERhZUwyUkpVczc3VFNLN2s4NmhUNDU4UU52T0NlRVRQa2tuV1J1MmdJbFpB?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    },
+    {
       "hora": "2027-01-01T20:39:24.000Z",
       "texto": "Incendio consume cuatro casas en Villa Esperanza en Puerto Montt",
       "fuente": "SoyChile.cl",
