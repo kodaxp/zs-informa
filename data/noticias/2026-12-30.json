@@ -1344,7 +1344,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Periódico El Insular",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNldRajMwVnZUZ2NtYWZkRDhSWGdnaEt1alR4bk9FMklBMldCR1lxWVRjNDRLTUtGbHhqbGQxMW1PTWdwNUxKZXNNallGb3VpS3JVVzlyYnByNTNxYnk4WVh5b3lpQ1ZKbUphNnVjaWllZGN0NlhNVmR1RlF0SExpSWFXRmFPMkhsbEtVbWdScGF2c1lFY3Eta254TjZlOERxWUpVN1NYZw?oc=5",
+        "titulo": "Adjudican solo dos de los ocho camiones aljibe pendientes en Chiloé"
+      }
+    ]
   },
   {
     "id": "b427d1030d989f7f",

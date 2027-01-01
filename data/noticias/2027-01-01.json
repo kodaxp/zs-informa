@@ -27,5 +27,46 @@
       "urgencia": 4,
       "alcance": 5
     }
+  },
+  {
+    "id": "c9d3c0f38e07ef5b",
+    "titulo": "Adjudican solo dos de los ocho camiones aljibe pendientes en Chiloé",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "informativo",
+    "comunas": [
+      "castro",
+      "ancud",
+      "chonchi",
+      "curaco-de-velez",
+      "dalcahue",
+      "puqueldon",
+      "queilen",
+      "quellon",
+      "quemchi",
+      "quinchao"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Periódico El Insular",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNldRajMwVnZUZ2NtYWZkRDhSWGdnaEt1alR4bk9FMklBMldCR1lxWVRjNDRLTUtGbHhqbGQxMW1PTWdwNUxKZXNNallGb3VpS3JVVzlyYnByNTNxYnk4WVh5b3lpQ1ZKbUphNnVjaWllZGN0NlhNVmR1RlF0SExpSWFXRmFPMkhsbEtVbWdScGF2c1lFY3Eta254TjZlOERxWUpVN1NYZw?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T13:03:20.000Z",
+    "detectado_en": "2027-01-01T13:10:39.106Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 2,
+      "alcance": 3
+    },
+    "duplicada_de": "66a490b97133fd0d"
   }
 ]
