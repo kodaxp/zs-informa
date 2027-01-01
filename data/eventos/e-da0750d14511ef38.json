@@ -1,0 +1,35 @@
+{
+  "id": "e-da0750d14511ef38",
+  "tipo": "alerta",
+  "categoria": "servicios",
+  "titulo": "Reabren 12 playas en Ancud tras presencia de fragata portuguesa",
+  "estado": "seguimiento",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2027-01-01T18:54:24.000Z"
+    }
+  ],
+  "comunas": [
+    "ancud"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Doce playas de Ancud fueron reabiertas al público luego de la presencia de ejemplares de fragata portuguesa. La información fue difundida por SoyChile.cl.",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2027-01-01T18:54:24.000Z",
+      "texto": "Reabrieron 12 playas de Ancud tras presencia de fragata portuguesa",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPREF4UkxQbkIxVGJmaUxWazBsbUFEd2kwQ29VWHpnckhscWd2Z1B5WVJUM2ppRHBvdmFyZnMzbTBYTDhqckczVXhCN2VkTjh2bktDcFVPcE43WnVJOWZQU1pWR3NqeUFVejBXdWV5eDd6cXJHSnRMVWtyZ1JHVEdtT25KWHpvSzlORlNsYnV5TElMcGhuWTdiSFhfU3J0djFLUWhEWnRsYUo?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2027-01-01T18:54:24.000Z",
+  "actualizado_en": "2027-01-01T18:54:24.000Z",
+  "fijado": false
+}

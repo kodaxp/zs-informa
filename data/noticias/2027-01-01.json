@@ -256,5 +256,67 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "df32388630d1eadc",
+    "titulo": "Persona fallece tras emergencia por inmersión en el río Puelo",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "cochamo"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Diario Digital El Calbucano",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2hXdWt5eFZQaFJ0engtcDMyWTltRGprWklCT1hLSy1McGdKRVpLd29pME9iN2V3cTJPZ3l3Tk5FUXdxdmk2MnVhZzBWbTh0TnFhZU1UYWxsZ3M4VC1SN3JRY0JKNEFWM1hqSzNzSWFKTzBDTXdrMVplT3pvcWVUY2I1NVpUQ0JQUDFJSU9LNmhHejdBd1M2Sm1KSl83UQ?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T18:51:09.000Z",
+    "detectado_en": "2027-01-01T18:56:27.882Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "rebajada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "da0750d14511ef38",
+    "titulo": "Reabrieron 12 playas de Ancud tras presencia de fragata portuguesa",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [
+      "ancud"
+    ],
+    "provincia": "chiloe",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPREF4UkxQbkIxVGJmaUxWazBsbUFEd2kwQ29VWHpnckhscWd2Z1B5WVJUM2ppRHBvdmFyZnMzbTBYTDhqckczVXhCN2VkTjh2bktDcFVPcE43WnVJOWZQU1pWR3NqeUFVejBXdWV5eDd6cXJHSnRMVWtyZ1JHVEdtT25KWHpvSzlORlNsYnV5TElMcGhuWTdiSFhfU3J0djFLUWhEWnRsYUo?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-01T18:54:24.000Z",
+    "detectado_en": "2027-01-01T18:56:27.882Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-da0750d14511ef38",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    }
   }
 ]
