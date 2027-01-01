@@ -892,7 +892,16 @@
     "puntajes": {
       "urgencia": 4,
       "alcance": 4
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Radio Sago",
+        "tipo": "medio",
+        "url": "https://www.radiosago.cl/temperaturas-de-hasta-34c-marcaran-el-primer-fin-de-semana-del-ano-en-la-provincia-de-osorno/",
+        "titulo": "Temperaturas de hasta 34°C marcarán el primer fin de semana del año en la provincia de Osorno"
+      }
+    ]
   },
   {
     "id": "a7b92ae2b8944c47",
