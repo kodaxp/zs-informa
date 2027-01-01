@@ -1,0 +1,35 @@
+{
+  "id": "e-e5c0d3d6d3678aa5",
+  "tipo": "incendio",
+  "categoria": "emergencias",
+  "titulo": "Bengala habría provocado incendio de matorrales en Maullín",
+  "estado": "en_curso",
+  "nivel": "medio",
+  "historial_nivel": [
+    {
+      "nivel": "medio",
+      "desde": "2027-01-01T14:44:28.000Z"
+    }
+  ],
+  "comunas": [
+    "maullin"
+  ],
+  "region": "los-lagos",
+  "alcance": "regional",
+  "ubicacion": null,
+  "resumen_actual": "Bengala habría provocado incendio de matorrales en Maullín",
+  "cita_oficial": null,
+  "actualizaciones": [
+    {
+      "hora": "2027-01-01T14:44:28.000Z",
+      "texto": "Bengala habría provocado incendio de matorrales en Maullín",
+      "fuente": "SoyChile.cl",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTnNHNl9BOWFFR2RFVUlsR1Yya3dNcFZ1RlVXakhTMXpMMDFTZzZqbk5BWnhIM2V1WnBleXpFVW9UWWJUWjVPNi1ONnMzLTdsejh3U0ZrUzJaMzVsOFczZy1yM1JUdm5lWl9ZMzFBQWthRkd4dHc3RUNTb3hmTFRHenhKZ0QzbGlPU2pvcEI3b0dzcUttWnJiazA4M3lMSTN5YlV6TUpJOA?oc=5",
+      "nivel": "medio",
+      "oficial": false
+    }
+  ],
+  "creado_en": "2027-01-01T14:44:28.000Z",
+  "actualizado_en": "2027-01-01T14:44:28.000Z",
+  "fijado": false
+}
