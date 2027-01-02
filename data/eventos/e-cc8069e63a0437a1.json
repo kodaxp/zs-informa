@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Incendio consume cuatro casas en Villa Esperanza, Puerto Montt",
-  "estado": "en_curso",
+  "estado": "seguimiento",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "Incendio deja al menos doce damnificados en Mirasol, Puerto Montt",
+  "resumen_actual": "El Departamento de Investigación de Incendios trabaja para esclarecer el origen del fuego que afectó a tres inmuebles en el sector Mirasol de Puerto Montt y dejó al menos 12 damnificados. La emergencia ocurrió la tarde del viernes 1 de enero y no dejó personas lesionadas. La estrechez de las calles dificultó el acceso de los carros de Bomberos.",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -41,11 +41,19 @@
       "texto": "Incendio deja al menos doce damnificados en Mirasol, Puerto Montt",
       "fuente": "MiradaSurTV",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM21KNExES3lDU2MxN0ZQN3lMWmJiZ1p4czgtRE9vUWV4aDRUb0tSUG9UUkZqaUFrdzJYdkxEMGRHd0hVOGNWZGdESFJXWUMtNXp1Z0pKRHlyWC1LMzZBNEpXbzZsZ1NUYjgwX3FyYnJZVzFDNUk2NFNLc0Fzckp0TVdWOVBjVGxzdXZ6N2Y1Z1dBVXVqaGV0TUp2WG15TmFZd0xz?oc=5",
+      "nivel": "alto",
+      "oficial": false
+    },
+    {
+      "hora": "2027-01-02T12:53:00.000Z",
+      "texto": "El Departamento de Investigación de Incendios trabaja para esclarecer el origen del fuego que afectó a tres inmuebles en el sector Mirasol de Puerto Montt y dejó al menos 12 damnificados. La emergencia ocurrió la tarde del viernes 1 de enero y no dejó personas lesionadas. La estrechez de las calles dificultó el acceso de los carros de Bomberos.",
+      "fuente": "CLG Medios",
+      "url": "https://clgmedios.cl/regional/investigacion-busca-establecer-origen-de-incendio-que-afecto-tres-viviendas/",
       "nivel": "medio",
       "oficial": false
     }
   ],
   "creado_en": "2027-01-01T20:39:24.000Z",
-  "actualizado_en": "2027-01-02T12:28:29.000Z",
+  "actualizado_en": "2027-01-02T12:53:00.000Z",
   "fijado": true
 }
