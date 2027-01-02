@@ -46,5 +46,34 @@
         "titulo": "Persona fallece tras emergencia por inmersión en el río Puelo"
       }
     ]
+  },
+  {
+    "id": "7234e44ad3f07710",
+    "titulo": "Cuentas de la luz suben un 6,8% en la Región de Los Lagos desde enero de 2027",
+    "resumen": "Las cuentas de electricidad en la Región de Los Lagos experimentarán un alza promedio del 6,8% a partir del 1 de enero de 2027, según confirmó el Ministerio de Energía tras la incorporación de los costos de transmisión eléctrica. La variación efectiva dependerá del consumo y la tarifa de cada hogar.",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "Soy de Osorno",
+      "tipo": "medio",
+      "url": "https://soydeosorno.cl/2027/01/02/cuentas-de-la-luz-subiran-un-68-en-la-region-de-los-lagos-mientras-bajan-en-otras-13-regiones-del-pais/"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-02T11:59:43.000Z",
+    "detectado_en": "2027-01-02T12:08:07.813Z",
+    "vigente_desde": "2027-01-01T03:00:00.000Z",
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
   }
 ]
