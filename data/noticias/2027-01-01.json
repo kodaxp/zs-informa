@@ -504,7 +504,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "Epicentro Chile",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdC1RdlZhOHpfOWNnTE1TMDNvQS1OSFBDbVo3YXMxUXprMm9yZ25RdTQ3clg5cUpJMnpKN29lSUduTFNqMG85WGt3QTI0NzZkaXJBcjFOYmVXTmRCbWlLS3RidWN2c3VNc1pGRm9DU1VyeGw1LW1TcklJa01FNVdJb29kREdTdnJ2VFlZdFlkd1Z0MDA3MlJ3WERESXNZVkJGclhOTmQtUFlXdF91dWlsa1Bia09uRnc?oc=5",
+        "titulo": "Tragedia Cochamó: encuentran sin vida a turista en el sector del río Puelo"
+      }
+    ]
   },
   {
     "id": "1072bbae243b45c6",
