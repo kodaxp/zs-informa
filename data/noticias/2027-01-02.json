@@ -1,0 +1,50 @@
+[
+  {
+    "id": "4151553b4ac12d03",
+    "titulo": "Llaman a la precaución en el río Puelo en Cochamó tras trágicos accidentes",
+    "resumen": "",
+    "categoria": "comunidad",
+    "nivel": "medio",
+    "comunas": [
+      "cochamo",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "Instagram",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MS2gta0VncmIzN1NOeER2TG95MGhYRGplaTZKSXhkX2NUVUJVV0tDcnNmeVlJaXk3T2N1elMzdzZEdUk2NWlmZ1R5czdKV2FFN2c?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-02T10:03:01.000Z",
+    "detectado_en": "2027-01-02T10:08:05.255Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 2
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Heraldo Austral",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRENwNHdLYndSak9qWThvX2VpcFVtWkVVOFVuNWg2YlBVQzZnMktGU0F5d1BYZHctUmNCdm1LaVNMLXFzRV9tOHZ2OFJXeDhlcHdQVk1DMWJZWUVrSTVYcnMwWGR5MFhUZE1iajRoRWtJb0RRblhrUkZfR0ZDaWc1eVpQM3Y5TXd3X1VOY3Vtd2VaNm1pTVFWbDMxeV8yVnJDRzNfLTZHQUFaY2liVkdiZ0dFdWxYa2M0UDFTZk1Wd2VXZVEzdkd1UHFPUWR6WkV4Y0p2NFUzOWlRQdIB3wFBVV95cUxNSWhRNlY0VTFDcEEzTmlrTjd2X3hMS3lUQ0RheDdyTk1LQjEtblgzWDgwQ1BEOHRXQ1lyNkZSbmpXX09KUEplVTZHaHF4RnhadG5QTE11SFdVNzUwdEt1cGIwUEFuZ3FPWEhka0VNZ0JNSnQyWmdjVGNpRUVtYWcxZnN6S0hLWTdKM3FtWGcwd3dRWV94dUlVajUtWkNCd3JFQ1ptMjFBMEE3bVE5b1J2c0FJT0Jvb0JtTm9VTWJxOEtLVjlUVVZqY2szRXBiel9kbnVMQ2hDQnJqTnl1eFYw?oc=5",
+        "titulo": "Ante muerte de dos personas en el río Puelo, refuerzan llamado al autocuidado durante la temporada estival"
+      },
+      {
+        "id": "google-news",
+        "nombre": "Diario Digital El Calbucano",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2hXdWt5eFZQaFJ0engtcDMyWTltRGprWklCT1hLSy1McGdKRVpLd29pME9iN2V3cTJPZ3l3Tk5FUXdxdmk2MnVhZzBWbTh0TnFhZU1UYWxsZ3M4VC1SN3JRY0JKNEFWM1hqSzNzSWFKTzBDTXdrMVplT3pvcWVUY2I1NVpUQ0JQUDFJSU9LNmhHejdBd1M2Sm1KSl83UQ?oc=5",
+        "titulo": "Persona fallece tras emergencia por inmersión en el río Puelo"
+      }
+    ]
+  }
+]
