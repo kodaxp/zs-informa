@@ -1444,7 +1444,16 @@
     "puntajes": {
       "urgencia": 3,
       "alcance": 3
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "medios",
+        "nombre": "El Calbucano",
+        "tipo": "medio",
+        "url": "https://www.elcalbucano.cl/2027/01/mop-cumple-compromiso-y-publica-licitacion-para-iniciar-mejoramiento-de-la-ruta-226/",
+        "titulo": "MOP cumple compromiso y publica licitación para iniciar mejoramiento de la Ruta 226"
+      }
+    ]
   },
   {
     "id": "4e055b5b6396d7a8",
