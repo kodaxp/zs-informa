@@ -575,6 +575,15 @@
     "puntajes": {
       "urgencia": 5,
       "alcance": 2
-    }
+    },
+    "otras_fuentes": [
+      {
+        "id": "google-news",
+        "nombre": "El Reporte Diario",
+        "tipo": "medio",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFRYbHZqVW5VUXllbWRIS3NIOVYxZHhTNHBvNE1TQUNod2xmN2lsSFBtY250d1FiQk9VbnIzdmJzRHY3TDRsblNwZ1BsRU9kUHYyQXJqVElVcFpqdGRlR1RBMEdoVnROZUtlcXFYYzZnaTd1dm9EQ1loUmx5a1pjNHpHeE1WVGMzQ3dBYzhRUl91UWVZXzZpTTdpa0ExVF95dGFLeVU0TlRhaWRWTUVpNmlPSWZXVkJ5RDlBd21QVnlLZw?oc=5",
+        "titulo": "Ciudadano alemán de 55 años muere en accidente en kayak en río Puelo"
+      }
+    ]
   }
 ]
