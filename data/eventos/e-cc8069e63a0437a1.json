@@ -17,7 +17,7 @@
   "region": "los-lagos",
   "alcance": "regional",
   "ubicacion": null,
-  "resumen_actual": "El siniestro afecta a cuatro viviendas en el sector de Villa Esperanza en Puerto Montt. Personal de bomberos trabaja en el lugar para controlar las llamas. La información fue difundida por medios locales.",
+  "resumen_actual": "Incendio deja al menos doce damnificados en Mirasol, Puerto Montt",
   "cita_oficial": null,
   "actualizaciones": [
     {
@@ -35,9 +35,17 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbklFQTh4VUlQZkVkYTVyY0ctVkhKT1M3YndfYWVUVzJobFZQOWZpYTB4WkJleEU5M0JYYlNpU0MyOUhhdHcxMGlHUkM0ZE9RRDVXeTQ5MkVyQnB1ekx1clVaSEVFNE1pMXVWLWFqcjI3Vy1rLU1FT0ItZU4xdmF4NzVuT25aTjdFbzBsT0pyQXpCamdlVXJnTm5iamlWSmktWjJFNg?oc=5",
       "nivel": "alto",
       "oficial": false
+    },
+    {
+      "hora": "2027-01-02T12:28:29.000Z",
+      "texto": "Incendio deja al menos doce damnificados en Mirasol, Puerto Montt",
+      "fuente": "MiradaSurTV",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM21KNExES3lDU2MxN0ZQN3lMWmJiZ1p4czgtRE9vUWV4aDRUb0tSUG9UUkZqaUFrdzJYdkxEMGRHd0hVOGNWZGdESFJXWUMtNXp1Z0pKRHlyWC1LMzZBNEpXbzZsZ1NUYjgwX3FyYnJZVzFDNUk2NFNLc0Fzckp0TVdWOVBjVGxzdXZ6N2Y1Z1dBVXVqaGV0TUp2WG15TmFZd0xz?oc=5",
+      "nivel": "medio",
+      "oficial": false
     }
   ],
   "creado_en": "2027-01-01T20:39:24.000Z",
-  "actualizado_en": "2027-01-01T20:39:24.000Z",
+  "actualizado_en": "2027-01-02T12:28:29.000Z",
   "fijado": true
 }

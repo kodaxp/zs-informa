@@ -75,5 +75,37 @@
       "urgencia": 3,
       "alcance": 5
     }
+  },
+  {
+    "id": "7ba7efc146c9fa16",
+    "titulo": "Incendio deja al menos doce damnificados en Mirasol, Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "MiradaSurTV",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM21KNExES3lDU2MxN0ZQN3lMWmJiZ1p4czgtRE9vUWV4aDRUb0tSUG9UUkZqaUFrdzJYdkxEMGRHd0hVOGNWZGdESFJXWUMtNXp1Z0pKRHlyWC1LMzZBNEpXbzZsZ1NUYjgwX3FyYnJZVzFDNUk2NFNLc0Fzckp0TVdWOVBjVGxzdXZ6N2Y1Z1dBVXVqaGV0TUp2WG15TmFZd0xz?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-02T12:28:29.000Z",
+    "detectado_en": "2027-01-02T12:38:32.630Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cc8069e63a0437a1",
+    "validacion": "sin_verificar",
+    "nivel_propuesto": "alto",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
