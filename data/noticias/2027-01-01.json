@@ -545,5 +545,36 @@
       "urgencia": 5,
       "alcance": 2
     }
+  },
+  {
+    "id": "0a221634a60e2a43",
+    "titulo": "Ciudadano alemán muere tras accidente en kayak en el río Puelo en Cochamó",
+    "resumen": "Un ciudadano alemán de 55 años falleció tras un accidente en kayak en el sector de Primer Corral en el río Puelo, en Cochamó. El operativo de rescate movilizó a Carabineros, personal de salud y vecinos. Las autoridades hicieron un llamado al autocuidado y a evitar acciones temerarias en el cauce.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "cochamo"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "BioBioChile",
+      "tipo": "medio",
+      "url": "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2027/01/01/segunda-victima-en-24-horas-ciudadano-aleman-muere-tras-accidente-en-kayak-en-rio-puelo-en-cochamo.shtml"
+    },
+    "cita_oficial": "Un llamado al autocuidado, a evitar acciones temerarias",
+    "ubicacion": null,
+    "publicado_en": "2027-01-02T01:24:47.000Z",
+    "detectado_en": "2027-01-02T01:26:56.392Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-bce595116c0f238a",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
   }
 ]
