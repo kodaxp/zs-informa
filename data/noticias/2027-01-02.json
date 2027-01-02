@@ -112,7 +112,7 @@
     "titulo": "Investigan origen de incendio que destruyó tres casas en Villa Esperanza, Puerto Montt",
     "resumen": "El Departamento de Investigación de Incendios trabaja para esclarecer el origen del fuego que afectó a tres inmuebles en el sector Mirasol de Puerto Montt y dejó al menos 12 damnificados. La emergencia ocurrió la tarde del viernes 1 de enero y no dejó personas lesionadas. La estrechez de las calles dificultó el acceso de los carros de Bomberos.",
     "categoria": "emergencias",
-    "nivel": "medio",
+    "nivel": "alto",
     "comunas": [
       "puerto-montt"
     ],
@@ -132,8 +132,7 @@
     "vigente_desde": null,
     "vigente_hasta": null,
     "evento_id": "e-cc8069e63a0437a1",
-    "validacion": "sin_verificar",
-    "nivel_propuesto": "alto",
+    "validacion": "aprobada",
     "puntajes": {
       "urgencia": 3,
       "alcance": 2
