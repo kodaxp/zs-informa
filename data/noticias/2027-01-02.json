@@ -210,5 +210,37 @@
       "urgencia": 1,
       "alcance": 4
     }
+  },
+  {
+    "id": "2642e48f48e20776",
+    "titulo": "Rescate tras accidente fatal de turista en kayak en el río Puelo, Cochamó",
+    "resumen": "Personal de Salud, Carabineros y vecinos rescataron el cuerpo de un turista alemán tras un accidente en kayak en el sector Primer Corral del río Puelo. Las autoridades llamaron a los visitantes a extremar las precauciones ante emergencias en la zona.",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "cochamo",
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "medios",
+      "nombre": "CLG Medios",
+      "tipo": "medio",
+      "url": "https://clgmedios.cl/regional/autoridades-y-vecinos-participaron-en-rescate-tras-accidente-fatal-en-rio-puelo/"
+    },
+    "cita_oficial": "Extremar las precauciones y evitar acciones temerarias",
+    "ubicacion": null,
+    "publicado_en": "2027-01-02T14:52:59.000Z",
+    "detectado_en": "2027-01-02T14:58:21.698Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-bce595116c0f238a",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 1,
+      "alcance": 2
+    }
   }
 ]
