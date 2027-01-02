@@ -24,7 +24,7 @@
     "detectado_en": "2027-01-02T10:08:05.255Z",
     "vigente_desde": null,
     "vigente_hasta": null,
-    "evento_id": null,
+    "evento_id": "e-bce595116c0f238a",
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 3,
@@ -240,6 +240,97 @@
     "validacion": "no_aplica",
     "puntajes": {
       "urgencia": 1,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "95c99e2c155d0579",
+    "titulo": "Incendio afectó a cuatro viviendas en Puerto Montt",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "alto",
+    "comunas": [
+      "puerto-montt"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "noticiaslosrios.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeXVwM3JwSzBUZTBpeFY2bUNkNC1LQVpsQVMwMWxBU0hlcWtFMnVwN1R3d1RaQ0hienR2a2FCZ2Q4YUFMSElreGs1a2pfZ29CZTAzNVZGTlRiaDBRSmtqUVlxNW5jX2h5ZTV5d2haVmxHWGZ4SVpHSDV3YlpHZ1Z1TzlkRnBzZVgtZTI3c3dFeFc2M24xb3BGWk1raENzaWZxNFFjR0FXR2RGVGxiYWMwYmp1ZUxEd0JQNXdEVVh6cGlQTkk?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-02T16:29:03.000Z",
+    "detectado_en": "2027-01-02T16:38:35.802Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-cc8069e63a0437a1",
+    "validacion": "aprobada",
+    "puntajes": {
+      "urgencia": 5,
+      "alcance": 2
+    }
+  },
+  {
+    "id": "69800f518bef0487",
+    "titulo": "Concesionarias de la Región de Los Lagos aumentaron las tarifas de peajes",
+    "resumen": "",
+    "categoria": "servicios",
+    "nivel": "medio",
+    "comunas": [],
+    "provincia": null,
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "SoyChile.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMjJreVlrT1pJNzJabDdKcm5wNm05RE9kb18tWDAtWU5fb3ZjajNza0FqbVMwak5LWVdsRWdDbVNVSDY1U09lZTNacnBjeTJVOXIzblY2UHR3eUd3c0dtQTJYM2ZaU2RYTkVVeG1taHZGVHJ4aXNzbTEwTTJwUVpJQ053REhVRVNXMzUtREE4UXRENGFBUGliUHBHekRLdXlQYXpNQS15Z3hZVThhYW50RA?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-02T16:49:04.000Z",
+    "detectado_en": "2027-01-02T16:58:42.788Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": null,
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
+      "alcance": 5
+    }
+  },
+  {
+    "id": "6d0f142f41ce6f42",
+    "titulo": "Trágico inicio de año en Cochamó por dos fallecidos en el río Puelo",
+    "resumen": "",
+    "categoria": "emergencias",
+    "nivel": "medio",
+    "comunas": [
+      "cochamo"
+    ],
+    "provincia": "llanquihue",
+    "region": "los-lagos",
+    "alcance": "regional",
+    "fuente": {
+      "id": "google-news",
+      "nombre": "noticiaslosrios.cl",
+      "tipo": "medio",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMGxjMUlvazlzYkZRak43UXY2UlFCdGp5RVo2Q3Q0RWpRSEdzQkgwVVFfUkxIN25fQnV6WmM4dW1tVmhIY05iWnA2Snk1d0UtX3VCRVlQWEFIdERYUWlDcVV3cTdublpRUkdONndzalNZYWk2ZWhQQTFMNk1zOXdVSXV5bXJZV0VmcXVHLU1FbXk2NkE4RHJxdUw0MW55Sm1DNWtGX2ozQXhJMWY3NWpyT0xVNGN0UFBQcmNOUTBqOWxEWVhpR1E?oc=5"
+    },
+    "cita_oficial": null,
+    "ubicacion": null,
+    "publicado_en": "2027-01-02T16:46:46.000Z",
+    "detectado_en": "2027-01-02T16:58:42.788Z",
+    "vigente_desde": null,
+    "vigente_hasta": null,
+    "evento_id": "e-bce595116c0f238a",
+    "validacion": "no_aplica",
+    "puntajes": {
+      "urgencia": 3,
       "alcance": 2
     }
   }
