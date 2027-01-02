@@ -3,7 +3,7 @@
   "tipo": "incendio",
   "categoria": "emergencias",
   "titulo": "Bengala habría provocado incendio de matorrales en Maullín",
-  "estado": "en_curso",
+  "estado": "finalizado",
   "nivel": "alto",
   "historial_nivel": [
     {
@@ -35,5 +35,6 @@
   ],
   "creado_en": "2027-01-01T14:44:28.000Z",
   "actualizado_en": "2027-01-01T14:44:28.000Z",
-  "fijado": true
+  "fijado": false,
+  "finalizado_en": "2027-01-02T14:48:31.604Z"
 }
